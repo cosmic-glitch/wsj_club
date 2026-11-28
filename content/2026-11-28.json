@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-28",
+  "title": "Making sense of George Lucas’s new billion-dollar galaxy",
+  "articleUrl": "https://www.economist.com/culture/2026/09/21/making-sense-of-george-lucass-new-billion-dollar-galaxy",
+  "articlePageUrl": "/articles/2026-11-28.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "kitsch",
+      "partOfSpeech": "noun",
+      "pronunciation": "KITCH",
+      "articleQuote": "Yet there is something so cinematic, commercial and kitsch about the museum that it feels as if it ended up in the right city: home of the Hollywood hills and tills.",
+      "meaning": "Kitsch is art or decoration that is flashy, sentimental or mass-produced, the kind of thing critics call tacky even when many people love it. Think of a glittery souvenir snow globe or a velvet painting of a sunset. The word often carries a mild sneer, but it can also be said with affection. Here the article says the Lucas museum has a showy, movie-set feel that suits Los Angeles, the home of Hollywood.",
+      "examples": [
+        "The gift shop was full of kitsch, from plastic Eiffel Towers to singing fish on plaques.",
+        "Some people find her garden of pink flamingos and garden gnomes charming; others call it pure kitsch."
+      ]
+    },
+    {
+      "word": "incensed",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-SENSTD",
+      "articleQuote": "Mr Lucas was incensed and decided, as only a billionaire can, to launch his own museum to give illustration its due.",
+      "meaning": "To be incensed is to be extremely angry, usually because something seems unfair or insulting. The word comes from the idea of setting something on fire, so an incensed person is burning with anger. In the article, Mr Lucas was furious that a museum had no Norman Rockwell on view, and that anger pushed him to build a whole museum of his own.",
+      "examples": [
+        "The fans were incensed when the referee ignored an obvious foul.",
+        "She was incensed to find that someone had read her private diary."
+      ]
+    },
+    {
+      "word": "edifice",
+      "partOfSpeech": "noun",
+      "pronunciation": "ED-ih-fiss",
+      "articleQuote": "But will Mr Lucas’s blockbuster project, which opened on September 22nd, be remembered as an inspired creative endeavour or an expensive and flawed edifice complex?",
+      "meaning": "An edifice is a large, impressive building, such as a cathedral, a castle or a skyscraper. The word often suggests something grand and imposing, and it can also mean a big structure of ideas, like an edifice of laws. The article plays on the phrase “Oedipus complex” to joke that the museum might be an “edifice complex”: a rich person's urge to put up a giant building as a monument to themselves.",
+      "examples": [
+        "The old bank was a marble edifice that took up the whole block.",
+        "Years of cheating destroyed the whole edifice of trust the team had built."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Narrative art: why illustration versus “fine art” is an argument",
+      "articleQuote": "Its focus is “narrative art”, which tells a “story”.",
+      "meaning": "Narrative art is any picture whose main job is to tell a story: a children's-book illustration, a movie poster, a comic panel, or a painting of a famous event. The Lucas museum collects this kind of work, including paintings by Norman Rockwell, who drew covers for magazines that showed small everyday stories, such as a boy at the doctor's office.\n\nThe art world has long ranked pictures. “Fine art” is made mainly to be looked at and thought about, and hangs in grand museums. “Commercial art” or illustration is made to sell something or to illustrate a text, and was often treated as lower. That is why the article notes that some have dismissed Rockwell as a commercial illustrator rather than a fine artist.\n\nMr Lucas, a filmmaker who tells stories with images for a living, thinks that ranking is snobbery and says illustrators “create pictures for the people”. The article's gentle objection is that almost any image tells a story, so “narrative art” is a very wide label. The real question is who gets to decide what belongs on a museum wall."
+    },
+    {
+      "name": "What a curator does (and what wall text is for)",
+      "articleQuote": "There is barely any wall text to help explain what things are and why they matter.",
+      "meaning": "A museum does not simply hang objects up. A curator is the expert who chooses which works to show, decides how they are grouped, and writes the “wall text”: the short labels beside each piece saying who made it, when, and why it matters. Good curation is like a good teacher's lesson plan, turning a pile of objects into a story a visitor can follow.\n\nSome museums now deliberately use very little text, hoping visitors will react to the art itself, and they mix old and new works without comment. The article describes this at the Lucas museum, where a Van Gogh sketch sits beside a cartoonist's Kewpie doll drawing with no explanation. Visitors who are not art historians are left to guess why the two are together.\n\nThat is also why the departure of the director and chief curator matters in the story. It hints at a clash between professional judgment, which wants more explanation, and a founder's wish for control, since Mr Lucas has been acting as chief curator himself. The article's verdict is that people want more help from the museum, not less."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Mr Lucas decide to build his own museum?",
+      "options": [
+        "He could not afford to buy Star Wars props from other museums",
+        "He was angry that a museum he visited had no Norman Rockwell on view, and wanted to give illustration its due",
+        "The city of Los Angeles asked him to",
+        "He wanted to hide his collection from the public"
+      ],
+      "answerIndex": 1,
+      "explanation": "After a museum could not show him its Rockwell, he was incensed and decided to create a museum honouring illustration."
+    },
+    {
+      "question": "Why is the museum in Los Angeles?",
+      "options": [
+        "Los Angeles offered the cheapest land",
+        "Mr Lucas failed to build it in San Francisco and Chicago because of local opposition",
+        "Hollywood studios paid for it",
+        "The city has the most art museums"
+      ],
+      "answerIndex": 1,
+      "explanation": "Opposition over architecture and park land blocked his earlier plans, and a gallery in the museum shows the rejected designs."
+    },
+    {
+      "question": "What does the article criticise about the museum's galleries?",
+      "options": [
+        "There are too many Star Wars props",
+        "Entry is too expensive",
+        "There is barely any wall text, so visitors who are not art experts get little guidance",
+        "The old paintings are hidden away in storage"
+      ],
+      "answerIndex": 2,
+      "explanation": "The article says those new to art history need lots of guidance, but the museum gives very little."
+    },
+    {
+      "question": "What happened to the museum's director and chief curator?",
+      "options": [
+        "They both left in 2025, hinting at a clash with the founder's desire for control",
+        "They were promoted",
+        "They opened a rival museum in Chicago",
+        "They wrote the wall text"
+      ],
+      "answerIndex": 0,
+      "explanation": "Both left in 2025, and Mr Lucas has been acting as chief curator himself."
+    },
+    {
+      "question": "What does the phrase “edifice complex” suggest about the museum?",
+      "options": [
+        "It is built from many small buildings",
+        "It might be an expensive, flawed monument to its founder rather than a truly inspired project",
+        "It has too many staircases",
+        "It copies an older museum in New York"
+      ],
+      "answerIndex": 1,
+      "explanation": "The pun on “Oedipus complex” hints that a rich person's urge to build something huge may be the real motive."
+    }
+  ]
+}

@@ -1,0 +1,492 @@
+[
+  {
+    "k": "kitsch",
+    "t": "kitsch",
+    "kind": "vocab",
+    "pron": "KITCH",
+    "forms": [
+      "kitsch"
+    ],
+    "text": "Kitsch is art or decoration that is flashy, sentimental or mass-produced, the kind of thing critics call tacky even when many people love it. Think of a glittery souvenir snow globe or a velvet painting of a sunset.",
+    "audio": true
+  },
+  {
+    "k": "incensed",
+    "t": "incensed",
+    "kind": "vocab",
+    "pron": "in-SENSTD",
+    "forms": [
+      "incensed"
+    ],
+    "text": "To be incensed is to be extremely angry, usually because something seems unfair or insulting. The word comes from the idea of setting something on fire, so an incensed person is burning with anger.",
+    "audio": true
+  },
+  {
+    "k": "edifice",
+    "t": "edifice",
+    "kind": "vocab",
+    "pron": "ED-ih-fiss",
+    "forms": [
+      "edifice"
+    ],
+    "text": "An edifice is a large, impressive building, such as a cathedral, a castle or a skyscraper. The word often suggests something grand and imposing, and it can also mean a big structure of ideas, like an edifice of laws.",
+    "audio": true
+  },
+  {
+    "k": "death-star",
+    "t": "Death Star",
+    "kind": "name",
+    "forms": [
+      "death star"
+    ],
+    "text": "The Death Star is the moon-sized space station in the first Star Wars films, able to destroy whole planets. The writer uses it as a joke: the museum is far smaller and woos visitors more gently.",
+    "audio": true
+  },
+  {
+    "k": "woo",
+    "t": "woo",
+    "kind": "word",
+    "forms": [
+      "woo"
+    ],
+    "text": "To woo someone is to try to win their favour or attention, originally in romance. Here the museum tries to win over visitors' eyeballs, meaning their attention.",
+    "audio": true
+  },
+  {
+    "k": "eyeballs",
+    "t": "eyeballs",
+    "kind": "word",
+    "forms": [
+      "eyeballs"
+    ],
+    "text": "In business talk, eyeballs means people's attention, as in how many people look at something. The museum hopes to attract plenty of viewers.",
+    "audio": true
+  },
+  {
+    "k": "conspicuous",
+    "t": "conspicuous",
+    "kind": "word",
+    "forms": [
+      "conspicuous"
+    ],
+    "text": "Conspicuous means easy to notice because it stands out. Here the museum is one of the most attention-grabbing new ones anywhere.",
+    "audio": true
+  },
+  {
+    "k": "bn-billion",
+    "t": "1bn",
+    "kind": "phrase",
+    "forms": [
+      "$1bn"
+    ],
+    "text": "The Economist writes bn for billion, so $1bn is one billion dollars, a thousand million. It is the reported cost of building the museum.",
+    "audio": true
+  },
+  {
+    "k": "blockbuster",
+    "t": "blockbuster",
+    "kind": "word",
+    "forms": [
+      "blockbuster"
+    ],
+    "text": "A blockbuster is a hugely successful or very big and costly production, usually a film. It fits because Mr Lucas made movies and this museum is built on a movie-sized scale.",
+    "audio": true
+  },
+  {
+    "k": "endeavour",
+    "t": "endeavour",
+    "kind": "word",
+    "forms": [
+      "endeavour"
+    ],
+    "text": "An endeavour is a serious attempt or effort to achieve something. The article asks whether the museum will be seen as an inspired creative one.",
+    "audio": true
+  },
+  {
+    "k": "lucas-museum",
+    "t": "Lucas Museum of Narrative Art",
+    "kind": "name",
+    "forms": [
+      "lucas museum of narrative art"
+    ],
+    "text": "This is the new museum in Los Angeles founded by George Lucas and his wife Mellody Hobson to show their collection of art that tells stories. It opened on September 22nd.",
+    "audio": true
+  },
+  {
+    "k": "george-lucas",
+    "t": "George Lucas",
+    "kind": "name",
+    "forms": [
+      "george lucas"
+    ],
+    "text": "George Lucas is the American filmmaker who created Star Wars and Indiana Jones. He paid for the museum and has been acting as its chief curator.",
+    "audio": true
+  },
+  {
+    "k": "star-wars",
+    "t": "Star Wars",
+    "kind": "name",
+    "forms": [
+      "star wars"
+    ],
+    "text": "Star Wars is the hugely popular science-fiction film series created by George Lucas. Only 7% of the museum's gallery space is given to it.",
+    "audio": true
+  },
+  {
+    "k": "indiana-jones",
+    "t": "Indiana Jones",
+    "kind": "name",
+    "forms": [
+      "indiana jones"
+    ],
+    "text": "Indiana Jones is the adventure film series about a whip-carrying archaeologist, also created by George Lucas.",
+    "audio": true
+  },
+  {
+    "k": "props",
+    "t": "props",
+    "kind": "word",
+    "forms": [
+      "props",
+      "prop-heavy"
+    ],
+    "text": "A prop is an object used on a film or theatre set, such as a costume or a spaceship model. Here it describes the Hollywood-set feel inside the museum.",
+    "audio": true
+  },
+  {
+    "k": "trajans-column",
+    "t": "Trajan's column",
+    "kind": "name",
+    "forms": [
+      "trajan’s column"
+    ],
+    "text": "Trajan's column is a tall ancient Roman monument in Rome covered in carved scenes telling a story of war. The museum shows a digital copy on a screen.",
+    "audio": true
+  },
+  {
+    "k": "sistine-chapel",
+    "t": "Sistine Chapel",
+    "kind": "name",
+    "forms": [
+      "sistine chapel"
+    ],
+    "text": "The Sistine Chapel is a chapel in the Vatican whose ceiling and walls were painted by Michelangelo. The museum shows digital copies of his frescoes, which are wall paintings done on wet plaster.",
+    "audio": true
+  },
+  {
+    "k": "louvre",
+    "t": "Louvre",
+    "kind": "name",
+    "forms": [
+      "louvre"
+    ],
+    "text": "The Louvre in Paris is one of the world's largest and most visited art museums, home of the Mona Lisa.",
+    "audio": true
+  },
+  {
+    "k": "portal",
+    "t": "portal",
+    "kind": "word",
+    "forms": [
+      "portal"
+    ],
+    "text": "A portal is a doorway or entrance, often a magical one in science fiction. The museum calls its lobby a portal, which the writer teases as a fancy name.",
+    "audio": true
+  },
+  {
+    "k": "podracer",
+    "t": "podracer",
+    "kind": "word",
+    "forms": [
+      "podracer"
+    ],
+    "text": "A podracer is the fast, jet-powered racing vehicle driven by young Anakin Skywalker in a Star Wars film.",
+    "audio": true
+  },
+  {
+    "k": "landspeeder",
+    "t": "landspeeder",
+    "kind": "word",
+    "forms": [
+      "landspeeder"
+    ],
+    "text": "A landspeeder is the hovering car driven by Luke Skywalker in Star Wars.",
+    "audio": true
+  },
+  {
+    "k": "beepless",
+    "t": "beepless",
+    "kind": "word",
+    "forms": [
+      "beepless"
+    ],
+    "text": "Beepless is a playful made-up word meaning silent. R2-D2, the little robot who communicates in beeps, sits in a corner without making a sound.",
+    "audio": true
+  },
+  {
+    "k": "narrative-art",
+    "t": "narrative art",
+    "kind": "phrase",
+    "forms": [
+      "narrative art"
+    ],
+    "text": "Narrative art is art whose main job is to tell a story, such as illustration or posters. The article wonders whether that label is too wide, since most images tell some story.",
+    "audio": true
+  },
+  {
+    "k": "norman-rockwell",
+    "t": "Norman Rockwell",
+    "kind": "name",
+    "forms": [
+      "norman rockwell",
+      "rockwell"
+    ],
+    "text": "Norman Rockwell was an American painter famous for magazine covers showing warm scenes of everyday life. Some critics dismissed him as a mere commercial illustrator, which angered Mr Lucas.",
+    "audio": true
+  },
+  {
+    "k": "illustrator",
+    "t": "illustrator",
+    "kind": "word",
+    "forms": [
+      "illustrator",
+      "illustrators",
+      "illustration"
+    ],
+    "text": "An illustrator makes pictures for books, magazines and ads. Mr Lucas believes illustration deserves the same respect as fine art.",
+    "audio": true
+  },
+  {
+    "k": "commercial",
+    "t": "commercial",
+    "kind": "word",
+    "forms": [
+      "commercial"
+    ],
+    "text": "Here commercial means made to sell or to make money rather than for art's own sake. Calling Rockwell a commercial illustrator was meant as a put-down.",
+    "audio": true
+  },
+  {
+    "k": "incensed-phrase",
+    "t": "as only a billionaire can",
+    "kind": "phrase",
+    "forms": [
+      "as only a billionaire can"
+    ],
+    "text": "This is a wry aside meaning that only someone with huge wealth could respond to annoyance by simply building a whole museum.",
+    "audio": true
+  },
+  {
+    "k": "public-park-land",
+    "t": "public park land",
+    "kind": "phrase",
+    "forms": [
+      "public park land"
+    ],
+    "text": "Public park land is land owned by the city for everyone's use. Critics in Chicago and San Francisco objected to building on it, which helped block the museum there.",
+    "audio": true
+  },
+  {
+    "k": "opposition",
+    "t": "opposition",
+    "kind": "word",
+    "forms": [
+      "opposition"
+    ],
+    "text": "Opposition here means people organising against a plan. Local opposition to the museum's design and location pushed it to Los Angeles.",
+    "audio": true
+  },
+  {
+    "k": "shot-at",
+    "t": "a shot at",
+    "kind": "phrase",
+    "forms": [
+      "a shot at"
+    ],
+    "text": "A shot at someone is a pointed jab or insult. The gallery of rejected designs is a dig at the cities that turned the museum down.",
+    "audio": true
+  },
+  {
+    "k": "hills-and-tills",
+    "t": "hills and tills",
+    "kind": "phrase",
+    "forms": [
+      "hollywood hills and tills"
+    ],
+    "text": "Tills are cash registers. The writer rhymes hills with tills to say Hollywood is about scenery and also about making money.",
+    "audio": true
+  },
+  {
+    "k": "scorning",
+    "t": "scorning",
+    "kind": "word",
+    "forms": [
+      "scorning"
+    ],
+    "text": "Scorning means treating something as unworthy and showing contempt for it. The museum seems to look down on traditional expertise.",
+    "audio": true
+  },
+  {
+    "k": "expertise",
+    "t": "expertise",
+    "kind": "word",
+    "forms": [
+      "expertise"
+    ],
+    "text": "Expertise is deep knowledge or skill from long study. Here it means the professional judgment of trained curators.",
+    "audio": true
+  },
+  {
+    "k": "curator",
+    "t": "chief curator",
+    "kind": "name",
+    "forms": [
+      "curator",
+      "chief curator"
+    ],
+    "text": "A curator is the expert who chooses and arranges what a museum shows. After the chief curator left, Mr Lucas took the job himself.",
+    "audio": true
+  },
+  {
+    "k": "wall-text",
+    "t": "wall text",
+    "kind": "phrase",
+    "forms": [
+      "wall text"
+    ],
+    "text": "Wall text is the short label next to an artwork explaining what it is. The museum has almost none, which the article counts as a weakness.",
+    "audio": true
+  },
+  {
+    "k": "frescoes",
+    "t": "frescoes",
+    "kind": "word",
+    "forms": [
+      "frescoes"
+    ],
+    "text": "A fresco is a painting made on fresh, wet plaster on a wall or ceiling, so the colours become part of the wall.",
+    "audio": true
+  },
+  {
+    "k": "kewpie-doll",
+    "t": "Kewpie doll",
+    "kind": "name",
+    "forms": [
+      "kewpie doll"
+    ],
+    "text": "The Kewpie doll is a cute, chubby-cheeked doll based on cartoons by Rose O'Neill. The article calls it cutesy.",
+    "audio": true
+  },
+  {
+    "k": "steeped",
+    "t": "steeped",
+    "kind": "word",
+    "forms": [
+      "steeped"
+    ],
+    "text": "To be steeped in something is to be soaked in it, like tea in hot water. Those steeped in art history know it deeply.",
+    "audio": true
+  },
+  {
+    "k": "accessible",
+    "t": "accessible",
+    "kind": "word",
+    "forms": [
+      "accessible"
+    ],
+    "text": "Accessible means easy for ordinary people to approach and understand. Mr Lucas wants a museum that does not require special knowledge, though the writer doubts it works.",
+    "audio": true
+  },
+  {
+    "k": "in-vogue",
+    "t": "in vogue",
+    "kind": "phrase",
+    "forms": [
+      "in vogue"
+    ],
+    "text": "In vogue means currently fashionable. The article says the light-on-explanation approach is popular in museums right now.",
+    "audio": true
+  },
+  {
+    "k": "upend",
+    "t": "upend",
+    "kind": "word",
+    "forms": [
+      "upend"
+    ],
+    "text": "To upend something is to turn it upside down, or to overturn the usual order. These museums try to overturn the old ranking of art.",
+    "audio": true
+  },
+  {
+    "k": "hierarchies",
+    "t": "hierarchies",
+    "kind": "word",
+    "forms": [
+      "hierarchies"
+    ],
+    "text": "A hierarchy is a ranking from high to low. In art it is the old idea that some kinds of work are more important than others.",
+    "audio": true
+  },
+  {
+    "k": "snooty",
+    "t": "snooty",
+    "kind": "word",
+    "forms": [
+      "snooty"
+    ],
+    "text": "Snooty means looking down on others as inferior, a stuck-up attitude. Snooty critics sneer at the museum.",
+    "audio": true
+  },
+  {
+    "k": "sneer",
+    "t": "sneer",
+    "kind": "word",
+    "forms": [
+      "sneer"
+    ],
+    "text": "To sneer is to show contempt with a mocking look or remark.",
+    "audio": true
+  },
+  {
+    "k": "philanthropists",
+    "t": "philanthropists",
+    "kind": "word",
+    "forms": [
+      "philanthropists"
+    ],
+    "text": "A philanthropist is a wealthy person who gives money or things for the public good. The Frick and the Getty were founded this way.",
+    "audio": true
+  },
+  {
+    "k": "frick-getty",
+    "t": "Frick and Getty",
+    "kind": "name",
+    "forms": [
+      "frick",
+      "getty"
+    ],
+    "text": "The Frick in New York and the Getty in Los Angeles are famous museums started by rich art collectors.",
+    "audio": true
+  },
+  {
+    "k": "selfish-civic",
+    "t": "selfish and civic",
+    "kind": "phrase",
+    "forms": [
+      "selfish",
+      "civic"
+    ],
+    "text": "Civic means to do with the community. The professor says such museums serve the founder's ego and the public good at once.",
+    "audio": true
+  },
+  {
+    "k": "legacy",
+    "t": "legacy",
+    "kind": "word",
+    "forms": [
+      "legacy"
+    ],
+    "text": "A legacy is what a person leaves behind for later generations. Philanthropists often choose art as theirs.",
+    "audio": true
+  }
+]
