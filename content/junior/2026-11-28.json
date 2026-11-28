@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-28",
+  "title": "Biltong is going global—like South Africans",
+  "articleUrl": "https://www.economist.com/culture/2026/09/23/biltong-is-going-global-like-south-africans",
+  "articlePageUrl": "/articles/junior/2026-11-28.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "connoisseur",
+      "partOfSpeech": "noun",
+      "pronunciation": "kon-uh-SUR",
+      "articleQuote": "The meat connoisseur could be talking about South Africa.",
+      "meaning": "A connoisseur is a person who knows a great deal about one kind of thing and has a very good eye, nose, or taste for it. Here, Greg White knows biltong so well that the writer calls him a meat connoisseur. A friend who can tell a dozen kinds of cheese apart by taste is a cheese connoisseur.",
+      "examples": [
+        "My uncle is a pizza connoisseur who can name the best pizza place in every town.",
+        "The connoisseur held up the old coin and spotted the fake right away."
+      ]
+    },
+    {
+      "word": "entwined",
+      "partOfSpeech": "adjective",
+      "pronunciation": "en-TWYND",
+      "articleQuote": "Their story and that of biltong became entwined when they took it on the “Great Trek”.",
+      "meaning": "Things that are entwined are twisted or tied together so tightly that it is hard to pull them apart. It can describe real things, like vines, or ideas and stories. In the article, the story of the Boers and the story of biltong got tied together on a long journey. Two friends who always do everything together have lives that are entwined.",
+      "examples": [
+        "The two ropes were entwined, and it took us ten minutes to pull them apart.",
+        "Music and dance are entwined in many holiday celebrations."
+      ]
+    },
+    {
+      "word": "transcends",
+      "partOfSpeech": "verb",
+      "pronunciation": "tran-SENDZ",
+      "articleQuote": "Though biltong is often seen as a “white” snack, dried meat transcends race.",
+      "meaning": "When something transcends a limit or a dividing line, it goes beyond it and is not held back by it. Here, dried meat is eaten and loved by people of every race, so it goes past that dividing line. A great song can transcend language, because people enjoy it even when they do not understand the words.",
+      "examples": [
+        "Soccer transcends borders, because kids all over the world love to play it.",
+        "Her kindness transcends age, and both little kids and grandparents adore her."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Food preservation",
+      "articleQuote": "they found indigenous people preserving game with salt and drying it in the open air",
+      "meaning": "**Food preservation** means treating food so it does not rot and stays safe to eat for a long time. Before refrigerators, this was how people kept meat through winters and long trips.\n\nFood spoils because tiny living things called bacteria and mold need water to grow. Take away the water, and they cannot grow. Salt pulls water out of meat, and so does drying it in the air. Think of a grape turning into a raisin: the water leaves, and the raisin lasts for months while the grape goes bad in days.\n\nThat is how biltong began. Salted, air-dried strips of meat could be carried on long journeys. Other old methods work the same way or similarly, like smoking fish or pickling cucumbers in vinegar. The article says the Dutch added vinegar and spices, which help keep meat and add flavor."
+    },
+    {
+      "name": "Diaspora",
+      "articleQuote": "A growing diaspora and hunger for protein are driving demand.",
+      "meaning": "A **diaspora** is a group of people who come from one homeland but now live in many other places around the world. They often keep their home traditions, especially foods, music, and holidays.\n\nImagine a family from your town who moves across the world. They miss the food from home, so they cook it in their new kitchen and share it with neighbors. Now picture thousands of families doing this. Soon shops in far-away cities sell that food, and people who never lived in the homeland want to try it.\n\nThat is why the article links South Africans living abroad to biltong's growth. South Africans in Berlin, Brooklyn, and Singapore want the taste of home, and more shops start making it. The word diaspora explains why a food from one country can appear in cities everywhere."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How does food preservation help keep biltong from spoiling?",
+      "options": [
+        "Salt and air-drying remove water, so spoilage-causing germs cannot grow",
+        "Freezing the meat for many months",
+        "Cooking it in sugar until it is sweet",
+        "Wrapping it tightly in leaves"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says early people preserved meat with salt and dried it in the open air. Removing water keeps bacteria and mold from growing."
+    },
+    {
+      "question": "What does the article say makes biltong different from jerky?",
+      "options": [
+        "Biltong is only made from chicken",
+        "Biltong is air-dried slowly and jerky is dried fast and often has lots of sugar",
+        "Biltong is always sweet",
+        "Jerky is made in South Africa"
+      ],
+      "answerIndex": 1,
+      "explanation": "Jerky is often drenched in sugar and dried fast with a big hair dryer, while biltong is air-dried and ready \"now-now\"."
+    },
+    {
+      "question": "What is a diaspora?",
+      "options": [
+        "A kind of dried meat",
+        "A very old holiday",
+        "People from one homeland who now live in many places around the world",
+        "A spice from Asia"
+      ],
+      "answerIndex": 2,
+      "explanation": "A diaspora is a group spread out from its homeland. The article says a growing diaspora helps drive demand for biltong abroad."
+    },
+    {
+      "question": "Which spices did the Dutch add to the old way of preserving meat?",
+      "options": [
+        "Cinnamon and vanilla",
+        "Cloves, black pepper and coriander seeds",
+        "Only salt",
+        "Chili and mint"
+      ],
+      "answerIndex": 1,
+      "explanation": "The newcomers added vinegar and spices from their Asian trade routes—cloves, black pepper and coriander seeds."
+    },
+    {
+      "question": "What does it mean that dried meat \"transcends race\"?",
+      "options": [
+        "Only one group of people eats it",
+        "It is not eaten by anyone",
+        "It is a dividing line between groups",
+        "People of many races make and enjoy it"
+      ],
+      "answerIndex": 3,
+      "explanation": "Transcends means goes beyond. Biltong may be seen as a \"white\" snack, but there are many versions in black cuisine too."
+    }
+  ]
+}
