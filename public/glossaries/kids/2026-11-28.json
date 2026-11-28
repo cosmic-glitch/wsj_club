@@ -1,0 +1,448 @@
+[
+  {
+    "k": "recover",
+    "t": "recovered",
+    "kind": "vocab",
+    "pron": "ri-KUV-er",
+    "forms": [
+      "recovered"
+    ],
+    "text": "To recover means to get better after being sick or hurt. The sick corals recovered and got their color back.",
+    "audio": true
+  },
+  {
+    "k": "threatened",
+    "t": "threatened",
+    "kind": "vocab",
+    "pron": "THRET-und",
+    "forms": [
+      "threatened"
+    ],
+    "text": "To threaten something is to put it in danger. Bleaching has put corals around the world in danger.",
+    "audio": true
+  },
+  {
+    "k": "restore",
+    "t": "restore",
+    "kind": "vocab",
+    "pron": "ri-STOR",
+    "forms": [
+      "restore"
+    ],
+    "text": "To restore something is to bring it back to how it was. Scientists want to restore sick corals.",
+    "audio": true
+  },
+  {
+    "k": "coral",
+    "t": "corals",
+    "kind": "word",
+    "forms": [
+      "coral",
+      "corals"
+    ],
+    "text": "A coral is a tiny animal that lives in the ocean. Many corals live together and can look like rocks.",
+    "audio": true
+  },
+  {
+    "k": "colony",
+    "t": "colonies",
+    "kind": "word",
+    "forms": [
+      "colony",
+      "colonies"
+    ],
+    "text": "A colony is a big group of the same animals living together.",
+    "audio": true
+  },
+  {
+    "k": "clone",
+    "t": "clones",
+    "kind": "word",
+    "forms": [
+      "clone",
+      "clones"
+    ],
+    "text": "A clone is an exact copy of a living thing.",
+    "audio": true
+  },
+  {
+    "k": "identical",
+    "t": "identical",
+    "kind": "word",
+    "forms": [
+      "identical"
+    ],
+    "text": "Identical means exactly the same.",
+    "audio": true
+  },
+  {
+    "k": "algae",
+    "t": "algae",
+    "kind": "word",
+    "forms": [
+      "algae"
+    ],
+    "text": "Algae are tiny plants that live in water. They make food and color for the coral.",
+    "audio": true
+  },
+  {
+    "k": "bleach",
+    "t": "bleached",
+    "kind": "word",
+    "forms": [
+      "bleached",
+      "bleaching"
+    ],
+    "text": "A bleached coral has lost its color and turned white. It is sick.",
+    "audio": true
+  },
+  {
+    "k": "climate-change",
+    "t": "climate change",
+    "kind": "phrase",
+    "forms": [
+      "climate change"
+    ],
+    "text": "Climate change means the weather and oceans of the whole Earth are slowly getting warmer.",
+    "audio": true
+  },
+  {
+    "k": "stressed",
+    "t": "stressed",
+    "kind": "word",
+    "forms": [
+      "stressed"
+    ],
+    "text": "Stressed means upset and in trouble. Here, the corals are hurt by hot water.",
+    "audio": true
+  },
+  {
+    "k": "ghostly",
+    "t": "ghostly",
+    "kind": "word",
+    "forms": [
+      "ghostly"
+    ],
+    "text": "Ghostly means pale and white, like a ghost.",
+    "audio": true
+  },
+  {
+    "k": "starve",
+    "t": "starve",
+    "kind": "word",
+    "forms": [
+      "starve"
+    ],
+    "text": "To starve is to get sick or die because of no food.",
+    "audio": true
+  },
+  {
+    "k": "researcher",
+    "t": "researchers",
+    "kind": "word",
+    "forms": [
+      "researcher",
+      "researchers"
+    ],
+    "text": "A researcher is a person who studies something to learn new things.",
+    "audio": true
+  },
+  {
+    "k": "stanford",
+    "t": "Stanford",
+    "kind": "name",
+    "forms": [
+      "Stanford"
+    ],
+    "text": "Stanford is a big university in California.",
+    "audio": true
+  },
+  {
+    "k": "danny-collins",
+    "t": "Danny Collins",
+    "kind": "name",
+    "forms": [
+      "Danny Collins",
+      "Collins"
+    ],
+    "text": "Danny Collins is the scientist who ran the coral test.",
+    "audio": true
+  },
+  {
+    "k": "steve-palumbi",
+    "t": "Steve Palumbi",
+    "kind": "name",
+    "forms": [
+      "Palumbi"
+    ],
+    "text": "Steve Palumbi is a Stanford professor who studies corals.",
+    "audio": true
+  },
+  {
+    "k": "professor",
+    "t": "Professor",
+    "kind": "word",
+    "forms": [
+      "Professor",
+      "Dr."
+    ],
+    "text": "A professor is a teacher at a university. A Dr. has studied a lot.",
+    "audio": true
+  },
+  {
+    "k": "tank",
+    "t": "tank",
+    "kind": "word",
+    "forms": [
+      "tank"
+    ],
+    "text": "A tank is a big glass box filled with water.",
+    "audio": true
+  },
+  {
+    "k": "lab",
+    "t": "lab",
+    "kind": "word",
+    "forms": [
+      "lab"
+    ],
+    "text": "A lab is a room where scientists do tests.",
+    "audio": true
+  },
+  {
+    "k": "species",
+    "t": "species",
+    "kind": "word",
+    "forms": [
+      "species"
+    ],
+    "text": "A species is one kind of living thing.",
+    "audio": true
+  },
+  {
+    "k": "pair",
+    "t": "pair",
+    "kind": "word",
+    "forms": [
+      "pair",
+      "pairs",
+      "paired"
+    ],
+    "text": "A pair is two things that go together.",
+    "audio": true
+  },
+  {
+    "k": "gap",
+    "t": "gap",
+    "kind": "word",
+    "forms": [
+      "gap"
+    ],
+    "text": "A gap is a small space between two things.",
+    "audio": true
+  },
+  {
+    "k": "microscope",
+    "t": "microscope",
+    "kind": "word",
+    "forms": [
+      "microscope"
+    ],
+    "text": "A microscope is a tool that makes tiny things look big.",
+    "audio": true
+  },
+  {
+    "k": "tunnel",
+    "t": "tunnels",
+    "kind": "word",
+    "forms": [
+      "tunnel",
+      "tunnels"
+    ],
+    "text": "A tunnel is a long hole that things can go through.",
+    "audio": true
+  },
+  {
+    "k": "nutrients",
+    "t": "nutrients",
+    "kind": "word",
+    "forms": [
+      "nutrients"
+    ],
+    "text": "Nutrients are the parts of food that help living things grow.",
+    "audio": true
+  },
+  {
+    "k": "great-barrier-reef",
+    "t": "Great Barrier Reef",
+    "kind": "name",
+    "forms": [
+      "Great Barrier Reef"
+    ],
+    "text": "The Great Barrier Reef is the biggest coral reef in the world. It is near Australia.",
+    "audio": true
+  },
+  {
+    "k": "australia",
+    "t": "Australia",
+    "kind": "name",
+    "forms": [
+      "Australia"
+    ],
+    "text": "Australia is a country and a huge island far from the United States.",
+    "audio": true
+  },
+  {
+    "k": "reef",
+    "t": "reefs",
+    "kind": "word",
+    "forms": [
+      "reef",
+      "reefs"
+    ],
+    "text": "A reef is a long line of corals under the sea. Many fish live there.",
+    "audio": true
+  },
+  {
+    "k": "heal",
+    "t": "heal",
+    "kind": "word",
+    "forms": [
+      "heal"
+    ],
+    "text": "To heal is to get better after being hurt.",
+    "audio": true
+  },
+  {
+    "k": "discovery",
+    "t": "discovery",
+    "kind": "word",
+    "forms": [
+      "discovery",
+      "discovered"
+    ],
+    "text": "A discovery is something new that people find out.",
+    "audio": true
+  },
+  {
+    "k": "method",
+    "t": "method",
+    "kind": "word",
+    "forms": [
+      "method"
+    ],
+    "text": "A method is a way of doing something.",
+    "audio": true
+  },
+  {
+    "k": "serious",
+    "t": "serious",
+    "kind": "word",
+    "forms": [
+      "serious"
+    ],
+    "text": "Serious means big and important.",
+    "audio": true
+  },
+  {
+    "k": "limit",
+    "t": "limits",
+    "kind": "word",
+    "forms": [
+      "limits"
+    ],
+    "text": "A limit is something that stops you from doing more.",
+    "audio": true
+  },
+  {
+    "k": "ocean-conditions",
+    "t": "conditions",
+    "kind": "phrase",
+    "forms": [
+      "conditions"
+    ],
+    "text": "Conditions means what a place is like, such as how warm or rough it is.",
+    "audio": true
+  },
+  {
+    "k": "challenging",
+    "t": "challenging",
+    "kind": "word",
+    "forms": [
+      "challenging"
+    ],
+    "text": "Challenging means hard to do.",
+    "audio": true
+  },
+  {
+    "k": "experts",
+    "t": "Experts",
+    "kind": "word",
+    "forms": [
+      "Experts"
+    ],
+    "text": "Experts are people who know a lot about something.",
+    "audio": true
+  },
+  {
+    "k": "planet",
+    "t": "planet",
+    "kind": "word",
+    "forms": [
+      "planet"
+    ],
+    "text": "A planet is a big round world in space. We live on planet Earth.",
+    "audio": true
+  },
+  {
+    "k": "heat-wave",
+    "t": "heat wave",
+    "kind": "phrase",
+    "forms": [
+      "heat wave"
+    ],
+    "text": "A heat wave is a time when the weather is very hot for many days.",
+    "audio": true
+  },
+  {
+    "k": "hope",
+    "t": "hope",
+    "kind": "word",
+    "forms": [
+      "hope",
+      "hopes"
+    ],
+    "text": "To hope is to wish something good will happen.",
+    "audio": true
+  },
+  {
+    "k": "kick-out",
+    "t": "kick out",
+    "kind": "phrase",
+    "forms": [
+      "kick out"
+    ],
+    "text": "To kick out means to push something away. The corals push out their algae.",
+    "audio": true
+  },
+  {
+    "k": "study",
+    "t": "study",
+    "kind": "word",
+    "forms": [
+      "study"
+    ],
+    "text": "A study is a careful test or look at something to learn about it.",
+    "audio": true
+  },
+  {
+    "k": "events",
+    "t": "events",
+    "kind": "word",
+    "forms": [
+      "events"
+    ],
+    "text": "An event is something that happens. Here, a time when many corals turn white.",
+    "audio": true
+  }
+]
