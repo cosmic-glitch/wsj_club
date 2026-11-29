@@ -1,0 +1,469 @@
+[
+  {
+    "k": "exertion",
+    "t": "exertion",
+    "kind": "vocab",
+    "pron": "eg-ZUR-shun",
+    "forms": [
+      "exertion"
+    ],
+    "text": "Exertion is hard physical effort, the kind that makes you tired. An electric bike takes less exertion because the motor does part of the work.",
+    "audio": true
+  },
+  {
+    "k": "expended",
+    "t": "expended",
+    "kind": "vocab",
+    "pron": "ek-SPEN-did",
+    "forms": [
+      "expended"
+    ],
+    "text": "To expend something is to use it up, like energy. The riders used up more energy overall because they rode for so much longer.",
+    "audio": true
+  },
+  {
+    "k": "fortnight",
+    "t": "fortnight",
+    "kind": "vocab",
+    "pron": "FORT-nite",
+    "forms": [
+      "fortnight"
+    ],
+    "text": "A fortnight is two weeks, or fourteen days. People in Britain use this word a lot.",
+    "audio": true
+  },
+  {
+    "k": "exoskeletons",
+    "t": "exoskeletons",
+    "kind": "word",
+    "forms": [
+      "Exoskeletons",
+      "exoskeletons",
+      "exoskeleton"
+    ],
+    "text": "An exoskeleton is a frame you wear on the outside of your body. In this article it has little motors that help your legs move, like a bike with a motor.",
+    "audio": true
+  },
+  {
+    "k": "bionic",
+    "t": "bionic",
+    "kind": "word",
+    "forms": [
+      "bionic"
+    ],
+    "text": "Bionic describes a body part, or a whole body, helped by machines. A bionic leg is one with a robot part that works like a real leg.",
+    "audio": true
+  },
+  {
+    "k": "mainstream",
+    "t": "mainstream",
+    "kind": "word",
+    "forms": [
+      "mainstream"
+    ],
+    "text": "Mainstream means normal and common, used by lots of regular people instead of just a few. Going mainstream means everyone starts using it.",
+    "audio": true
+  },
+  {
+    "k": "rigs",
+    "t": "rigs",
+    "kind": "word",
+    "forms": [
+      "rig"
+    ],
+    "text": "A rig is a set of gear or equipment put together for a job. Here it is the exoskeleton that a person straps on.",
+    "audio": true
+  },
+  {
+    "k": "powered",
+    "t": "powered",
+    "kind": "word",
+    "forms": [
+      "powered"
+    ],
+    "text": "Powered means it runs on a motor or electricity instead of only your own muscles.",
+    "audio": true
+  },
+  {
+    "k": "motors",
+    "t": "motors",
+    "kind": "word",
+    "forms": [
+      "motors"
+    ],
+    "text": "Motors are machines that turn electric power into movement. They are what make the exoskeleton push the legs.",
+    "audio": true
+  },
+  {
+    "k": "assist",
+    "t": "assist",
+    "kind": "word",
+    "forms": [
+      "assist",
+      "assisted",
+      "assistance"
+    ],
+    "text": "To assist is to help. An electrically assisted bike has a motor that helps you pedal.",
+    "audio": true
+  },
+  {
+    "k": "offloading",
+    "t": "offloading",
+    "kind": "word",
+    "forms": [
+      "offloading"
+    ],
+    "text": "Offloading means handing a load over to something else. Here, a machine takes some of the work off the body.",
+    "audio": true
+  },
+  {
+    "k": "at-first-blush",
+    "t": "at first blush",
+    "kind": "phrase",
+    "forms": [
+      "At first blush"
+    ],
+    "text": "At first blush means at first look, before you think about it more. It often hints that a second look will change your mind.",
+    "audio": true
+  },
+  {
+    "k": "kit",
+    "t": "kit",
+    "kind": "word",
+    "forms": [
+      "kit"
+    ],
+    "text": "Kit is a British word for gear or equipment, the things you need for an activity.",
+    "audio": true
+  },
+  {
+    "k": "expenditure",
+    "t": "expenditure",
+    "kind": "word",
+    "forms": [
+      "expenditure"
+    ],
+    "text": "Expenditure is the amount of something that gets spent or used up. Here it means how much energy the body uses.",
+    "audio": true
+  },
+  {
+    "k": "on-level-ground",
+    "t": "on level ground",
+    "kind": "phrase",
+    "forms": [
+      "level ground"
+    ],
+    "text": "Level ground is flat ground with no hills.",
+    "audio": true
+  },
+  {
+    "k": "uphill",
+    "t": "uphill",
+    "kind": "word",
+    "forms": [
+      "uphill"
+    ],
+    "text": "Uphill means going up a slope, which takes much more effort than walking on flat ground.",
+    "audio": true
+  },
+  {
+    "k": "adapted",
+    "t": "adapted",
+    "kind": "word",
+    "forms": [
+      "adapted"
+    ],
+    "text": "To adapt is to change so you can handle something new. The walkers got used to the shorts within a few steps.",
+    "audio": true
+  },
+  {
+    "k": "biorobotics",
+    "t": "biorobotics",
+    "kind": "word",
+    "forms": [
+      "biorobotics"
+    ],
+    "text": "Biorobotics is the science of building robots that work with living bodies, or that copy how living things move.",
+    "audio": true
+  },
+  {
+    "k": "burn",
+    "t": "burn",
+    "kind": "word",
+    "forms": [
+      "burn"
+    ],
+    "text": "When people say they burn energy, they mean their body uses it up, like a fire uses up wood.",
+    "audio": true
+  },
+  {
+    "k": "unlock",
+    "t": "unlock",
+    "kind": "word",
+    "forms": [
+      "unlock"
+    ],
+    "text": "To unlock something is to let it open up. Unlocking your potential means letting you do more than you could before.",
+    "audio": true
+  },
+  {
+    "k": "potential",
+    "t": "potential",
+    "kind": "word",
+    "forms": [
+      "potential"
+    ],
+    "text": "Potential is what you could do or become with the right help or practice.",
+    "audio": true
+  },
+  {
+    "k": "net-gain",
+    "t": "net gain",
+    "kind": "phrase",
+    "forms": [
+      "net gain"
+    ],
+    "text": "A net gain is what is left after you add up the ups and the downs. It means the total result is more, not less.",
+    "audio": true
+  },
+  {
+    "k": "e-bikes",
+    "t": "e-bikes",
+    "kind": "word",
+    "forms": [
+      "e-bikes"
+    ],
+    "text": "E-bikes are bicycles with an electric motor that helps you pedal. The e stands for electric.",
+    "audio": true
+  },
+  {
+    "k": "participants",
+    "t": "participants",
+    "kind": "word",
+    "forms": [
+      "participants"
+    ],
+    "text": "Participants are the people who take part in a study or an activity.",
+    "audio": true
+  },
+  {
+    "k": "random-order",
+    "t": "random order",
+    "kind": "phrase",
+    "forms": [
+      "random order"
+    ],
+    "text": "Random order means chosen by chance, with no pattern, so no one gets a built-in advantage.",
+    "audio": true
+  },
+  {
+    "k": "cycling",
+    "t": "cycling",
+    "kind": "word",
+    "forms": [
+      "cycling"
+    ],
+    "text": "Cycling means riding a bicycle.",
+    "audio": true
+  },
+  {
+    "k": "follow-suit",
+    "t": "follow suit",
+    "kind": "phrase",
+    "forms": [
+      "follow suit"
+    ],
+    "text": "To follow suit means to do the same thing someone else did. Here it means exoskeletons will probably work like e-bikes did.",
+    "audio": true
+  },
+  {
+    "k": "joints",
+    "t": "joints",
+    "kind": "word",
+    "forms": [
+      "joints"
+    ],
+    "text": "Joints are the places where two bones meet and bend, like your knee, hip, or ankle.",
+    "audio": true
+  },
+  {
+    "k": "reroutes",
+    "t": "reroutes",
+    "kind": "word",
+    "forms": [
+      "reroutes"
+    ],
+    "text": "To reroute is to send something along a different path. An exoskeleton can send forces through a different path in the body.",
+    "audio": true
+  },
+  {
+    "k": "overloading",
+    "t": "overloading",
+    "kind": "word",
+    "forms": [
+      "overloading"
+    ],
+    "text": "Overloading means putting too much weight or work on something so it may get hurt.",
+    "audio": true
+  },
+  {
+    "k": "unassisted",
+    "t": "unassisted",
+    "kind": "word",
+    "forms": [
+      "unassisted"
+    ],
+    "text": "Unassisted means without any help. Unassisted joints are the ones with no machine helping them.",
+    "audio": true
+  },
+  {
+    "k": "localised",
+    "t": "localised",
+    "kind": "word",
+    "forms": [
+      "localised"
+    ],
+    "text": "Localised means focused on one small spot, not the whole body. It is the British spelling of localized.",
+    "audio": true
+  },
+  {
+    "k": "trial",
+    "t": "trial",
+    "kind": "word",
+    "forms": [
+      "trial"
+    ],
+    "text": "A trial is a test to find out whether something works.",
+    "audio": true
+  },
+  {
+    "k": "randomly-assigned",
+    "t": "randomly assigned",
+    "kind": "phrase",
+    "forms": [
+      "randomly assigned"
+    ],
+    "text": "Randomly assigned means put into groups by chance, like drawing names from a hat.",
+    "audio": true
+  },
+  {
+    "k": "hip",
+    "t": "hip",
+    "kind": "word",
+    "forms": [
+      "hip"
+    ],
+    "text": "Your hip is the joint where your leg meets your body. It does a lot of the work when you walk.",
+    "audio": true
+  },
+  {
+    "k": "on-average",
+    "t": "on average",
+    "kind": "phrase",
+    "forms": [
+      "on average"
+    ],
+    "text": "On average means the typical amount when you add everything up and divide. Some people did more and some did less.",
+    "audio": true
+  },
+  {
+    "k": "bolster",
+    "t": "bolster",
+    "kind": "word",
+    "forms": [
+      "bolster"
+    ],
+    "text": "To bolster something is to make it stronger or better supported.",
+    "audio": true
+  },
+  {
+    "k": "restore",
+    "t": "restore",
+    "kind": "word",
+    "forms": [
+      "restore"
+    ],
+    "text": "To restore something is to give it back or bring it back to how it was.",
+    "audio": true
+  },
+  {
+    "k": "workload",
+    "t": "workload",
+    "kind": "word",
+    "forms": [
+      "workload"
+    ],
+    "text": "Your workload is how much work you have to do. For muscles, it means how much effort each one makes.",
+    "audio": true
+  },
+  {
+    "k": "great-wall",
+    "t": "Great Wall",
+    "kind": "name",
+    "forms": [
+      "Great Wall"
+    ],
+    "text": "The Great Wall is a huge, very old wall in China that stretches for thousands of miles. People hike along parts of it.",
+    "audio": true
+  },
+  {
+    "k": "harvard-biodesign-lab",
+    "t": "Harvard Biodesign Lab",
+    "kind": "name",
+    "forms": [
+      "Harvard Biodesign Lab"
+    ],
+    "text": "The Harvard Biodesign Lab is a research group at Harvard University that builds wearable robots.",
+    "audio": true
+  },
+  {
+    "k": "georgia-tech",
+    "t": "Georgia Tech",
+    "kind": "name",
+    "forms": [
+      "Georgia Tech"
+    ],
+    "text": "Georgia Tech is a university in Atlanta, Georgia, known for engineering.",
+    "audio": true
+  },
+  {
+    "k": "nature-machine-intelligence",
+    "t": "Nature Machine Intelligence",
+    "kind": "name",
+    "forms": [
+      "Nature Machine Intelligence"
+    ],
+    "text": "Nature Machine Intelligence is a science magazine that publishes research about robots and smart machines.",
+    "audio": true
+  },
+  {
+    "k": "scientific-reports",
+    "t": "Scientific Reports",
+    "kind": "name",
+    "forms": [
+      "Scientific Reports"
+    ],
+    "text": "Scientific Reports is a science journal where researchers publish their studies.",
+    "audio": true
+  },
+  {
+    "k": "mo-go",
+    "t": "MO/GO",
+    "kind": "name",
+    "forms": [
+      "MO/GO"
+    ],
+    "text": "MO/GO is the brand name of a pair of powered knee modules, a kind of exoskeleton.",
+    "audio": true
+  },
+  {
+    "k": "seoul",
+    "t": "Seoul",
+    "kind": "name",
+    "forms": [
+      "Seoul"
+    ],
+    "text": "Seoul is the capital city of South Korea.",
+    "audio": true
+  }
+]

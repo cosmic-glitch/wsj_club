@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-29",
+  "title": "With exoskeletons, the bionic body will go mainstream",
+  "articleUrl": "https://www.economist.com/the-world-ahead/2026/11/18/with-exoskeletons-the-bionic-body-will-go-mainstream",
+  "articlePageUrl": "/articles/junior/2026-11-29.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "exertion",
+      "partOfSpeech": "noun",
+      "pronunciation": "eg-ZUR-shun",
+      "articleQuote": "This more than made up for the reduced exertion",
+      "meaning": "Exertion is hard physical or mental effort, the kind that makes you breathe fast or tired. Here, riding an electric bike takes less exertion than a regular bike, because the motor does part of the work. Carrying a heavy backpack up three flights of stairs takes real exertion.",
+      "examples": [
+        "After the hard exertion of the race, she lay on the grass to rest.",
+        "Walking slowly on flat ground takes very little exertion."
+      ]
+    },
+    {
+      "word": "expended",
+      "partOfSpeech": "verb",
+      "pronunciation": "ek-SPEN-did",
+      "articleQuote": "participants expended 48% more energy cycling with electrical help than without it",
+      "meaning": "To expend something is to use it up, like energy, time, or money. Here, the riders used up more energy overall, because they rode for so much longer. A soccer team that runs all game has expended a lot of energy by the end.",
+      "examples": [
+        "He expended all his energy on the last lap and had nothing left for the finish.",
+        "We expended a whole afternoon building the fort."
+      ]
+    },
+    {
+      "word": "fortnight",
+      "partOfSpeech": "noun",
+      "pronunciation": "FORT-nite",
+      "articleQuote": "use an ordinary bicycle and an electrically assisted one for a fortnight each",
+      "meaning": "A fortnight is two weeks, or fourteen days. People in Britain and other countries use the word a lot. In the article, each rider spent two weeks on the regular bike and two weeks on the electric one. If your school break lasts fourteen days, it is a fortnight long.",
+      "examples": [
+        "Our family is going on vacation for a fortnight this summer.",
+        "The library lets you keep a book for a fortnight."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Randomized trial",
+      "articleQuote": "Researchers in Seoul randomly assigned 60 older people to six weeks of walking exercises, either with or without a hip exoskeleton.",
+      "meaning": "A **randomized trial** is a test where people are put into groups by chance, like drawing names from a hat. One group gets the new thing, and the other group does not. Then the scientists compare the groups.\n\nHere is why chance matters. Say you want to know if a new snack makes kids run faster. If you let kids pick, the fastest runners might all pick the snack, and you would be fooled. If you draw names from a hat, fast and slow kids land in both groups about equally. So if one group does better at the end, the snack is the likely reason.\n\nThat is what the researchers in Seoul did. They picked 60 older people by chance, and only some wore the hip exoskeleton. Because chance chose the groups, the scientists could trust that the exoskeleton, not who the walkers were, made the difference. Many medicine and science studies work this way."
+    },
+    {
+      "name": "Calories",
+      "articleQuote": "the device cut energy expenditure by 10% on average",
+      "meaning": "A **calorie** is a unit for measuring energy. The food you eat holds calories, and your body uses them to move, think, and stay warm. When people say they \"burn\" calories, they mean their body is using up that energy.\n\nThink of your body like a phone. Food is the charger, and the calories are the battery power. Sitting still uses a little power. Running up a hill uses a lot more. A harder activity burns more calories each minute.\n\nThat is what the article means by \"energy expenditure.\" The robotic shorts did some of the work, so walkers burned fewer calories on each walk. But the article's twist is that people with help went farther and longer, so over a whole day they could burn more calories, not fewer."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did the German e-bike study find?",
+      "options": [
+        "People rode less on the e-bike",
+        "People spent 76% more time cycling on the e-bike",
+        "People refused to ride the e-bike",
+        "People rode only downhill"
+      ],
+      "answerIndex": 1,
+      "explanation": "On the e-bike, riders spent 76% more time cycling, which more than made up for the easier effort."
+    },
+    {
+      "question": "What does \"exertion\" mean?",
+      "options": [
+        "A long break",
+        "Hard physical effort",
+        "A kind of motor",
+        "A new year's promise"
+      ],
+      "answerIndex": 1,
+      "explanation": "Exertion is hard effort. The e-bike reduced the exertion, but people still ended up using more energy overall."
+    },
+    {
+      "question": "Why did the Seoul study put people into groups by chance?",
+      "options": [
+        "So the groups would be fair and the exoskeleton's effect could be trusted",
+        "So everyone would wear the exoskeleton",
+        "So the older people would not know each other",
+        "So it would take less time"
+      ],
+      "answerIndex": 0,
+      "explanation": "Random assignment is the idea of a randomized trial. It keeps the groups alike, so a difference at the end points to the exoskeleton."
+    },
+    {
+      "question": "How long is a fortnight?",
+      "options": [
+        "One week",
+        "Four days",
+        "Two weeks",
+        "One month"
+      ],
+      "answerIndex": 2,
+      "explanation": "A fortnight is fourteen days. Each rider in the German study used each kind of bike for two weeks."
+    },
+    {
+      "question": "What did the Seoul study find about the older people's ankle muscles?",
+      "options": [
+        "The exoskeleton seemed to give the ankle muscles more of the work back, making them stronger",
+        "The ankles got weaker",
+        "The ankles stopped working",
+        "Nothing changed at all"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says the exoskeleton appeared to restore some of the workload to the ankle muscles, strengthening them, so artificial muscles can bolster real ones."
+    }
+  ]
+}
