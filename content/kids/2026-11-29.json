@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-29",
+  "title": "Hermit crabs are wearing trash as shells",
+  "articleUrl": "https://www.timeforkids.com/g34/creative-crabs-g3/",
+  "articlePageUrl": "/articles/kids/2026-11-29.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "protection",
+      "partOfSpeech": "noun",
+      "pronunciation": "pruh-TEK-shun",
+      "articleQuote": "For protection, they typically wear seashells.",
+      "meaning": "Protection is something that keeps you safe from harm. A helmet gives your head protection. In the article, a shell gives a soft hermit crab protection, so nothing can easily hurt its body.",
+      "examples": [
+        "My raincoat gives me protection from the rain.",
+        "Sunscreen is protection for your skin at the beach."
+      ]
+    },
+    {
+      "word": "decline",
+      "partOfSpeech": "verb",
+      "pronunciation": "dih-KLINE",
+      "articleQuote": "Some sea snail populations are declining.",
+      "meaning": "To decline means to get smaller or fewer over time. You can notice it when there is less of something than before. In the article, fewer sea snails are living in the ocean, so there are fewer empty shells for crabs.",
+      "examples": [
+        "The number of cookies in the jar began to decline after school.",
+        "The bird visitors to our yard declined when winter came."
+      ]
+    },
+    {
+      "word": "theory",
+      "partOfSpeech": "noun",
+      "pronunciation": "THEE-uh-ree",
+      "articleQuote": "But they have theories.",
+      "meaning": "A theory is a smart idea that tries to explain why something happens. It is a good guess, but nobody is sure yet. In the article, scientists have theories about why crabs pick trash for shells.",
+      "examples": [
+        "My theory is that the cat hides under the bed because it hears the vacuum.",
+        "Our class had a theory about why the plant grew so tall."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Pollution",
+      "articleQuote": "Scientists agree that plastic pollution harms wildlife and habitats.",
+      "meaning": "Hermit crabs are wearing plastic and glass. That trash is a kind of pollution. Pollution is anything dirty or harmful that people add to the air, water, or land.\n\nThink of a clean pond with ducks and fish. Now picture someone dropping bottles and bags into it. The water gets dirty. The animals have a harder time finding food and staying safe. That is pollution.\n\nPlastic is a big kind of pollution because it does not break down fast. A bottle cap can stay in the ocean for a very long time. Animals can get tangled in it or try to eat it.\n\nThe good news is that people can help. We can pick up litter, recycle, and throw trash in the bin. Less trash means a cleaner home for animals."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What are some hermit crabs using as shells?",
+      "options": [
+        "Pieces of trash like bottle caps",
+        "Rocks from the beach",
+        "Leaves and sticks",
+        "Their own bodies"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scientists found crabs wearing bottle caps, glass, and metal from soda cans."
+    },
+    {
+      "question": "Where do hermit crabs usually find their shells?",
+      "options": [
+        "They buy them",
+        "They make them from sand",
+        "Left behind by dead sea snails",
+        "They grow them on their backs"
+      ],
+      "answerIndex": 2,
+      "explanation": "Hermit crabs usually wear shells that dead sea snails left behind."
+    },
+    {
+      "question": "How did the scientists find so many crabs wearing trash?",
+      "options": [
+        "They dug up every beach",
+        "They looked at photos people posted online",
+        "They asked the crabs",
+        "They flew a plane over the ocean"
+      ],
+      "answerIndex": 1,
+      "explanation": "The scientists used photos of hermit crabs that people had posted on the Internet."
+    },
+    {
+      "question": "Some sea snail populations are \"declining.\" What does that mean?",
+      "options": [
+        "There are more of them",
+        "They are moving to land",
+        "They are changing color",
+        "There are fewer of them"
+      ],
+      "answerIndex": 3,
+      "explanation": "Decline means to get smaller or fewer, so there are fewer snails and fewer empty shells."
+    },
+    {
+      "question": "What is pollution?",
+      "options": [
+        "Dirty or harmful things people add to air, water, or land",
+        "A very small seashell",
+        "A kind of ocean animal",
+        "A game crabs play"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pollution is anything harmful that people add to the air, water, or land, like plastic trash."
+    }
+  ]
+}

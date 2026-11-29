@@ -1,0 +1,493 @@
+[
+  {
+    "k": "protection",
+    "t": "protection",
+    "kind": "vocab",
+    "pron": "pruh-TEK-shun",
+    "forms": [
+      "protection"
+    ],
+    "text": "Protection is something that keeps you safe from harm. A shell gives a hermit crab protection.",
+    "audio": true
+  },
+  {
+    "k": "decline",
+    "t": "declining",
+    "kind": "vocab",
+    "pron": "dih-KLINE",
+    "forms": [
+      "declining"
+    ],
+    "text": "To decline means to get fewer or smaller over time. Fewer sea snails are living in the ocean.",
+    "audio": true
+  },
+  {
+    "k": "theory",
+    "t": "theories",
+    "kind": "vocab",
+    "pron": "THEE-uh-ree",
+    "forms": [
+      "theories"
+    ],
+    "text": "A theory is a smart idea that tries to explain why something happens. Nobody is sure yet.",
+    "audio": true
+  },
+  {
+    "k": "plastic",
+    "t": "plastic",
+    "kind": "word",
+    "forms": [
+      "plastic"
+    ],
+    "text": "Plastic is a light material that people make. Bottles, bags, and toys are often plastic.",
+    "audio": true
+  },
+  {
+    "k": "waste",
+    "t": "waste",
+    "kind": "word",
+    "forms": [
+      "waste"
+    ],
+    "text": "Waste is trash, things people throw away.",
+    "audio": true
+  },
+  {
+    "k": "garbage-truck",
+    "t": "garbage trucks",
+    "kind": "phrase",
+    "forms": [
+      "garbage trucks"
+    ],
+    "text": "A garbage truck is a big truck that picks up trash. Two thousand of them is a huge pile.",
+    "audio": true
+  },
+  {
+    "k": "united-nations",
+    "t": "United Nations",
+    "kind": "name",
+    "forms": [
+      "United Nations"
+    ],
+    "text": "The United Nations is a group of many countries that work together on big world problems.",
+    "audio": true
+  },
+  {
+    "k": "ocean",
+    "t": "oceans",
+    "kind": "word",
+    "forms": [
+      "oceans",
+      "ocean"
+    ],
+    "text": "An ocean is a very big body of salt water.",
+    "audio": true
+  },
+  {
+    "k": "rivers",
+    "t": "rivers",
+    "kind": "word",
+    "forms": [
+      "rivers"
+    ],
+    "text": "A river is a long stream of water that flows to the sea.",
+    "audio": true
+  },
+  {
+    "k": "lakes",
+    "t": "lakes",
+    "kind": "word",
+    "forms": [
+      "lakes"
+    ],
+    "text": "A lake is a large body of water with land all around it.",
+    "audio": true
+  },
+  {
+    "k": "mount-everest",
+    "t": "Mount Everest",
+    "kind": "name",
+    "forms": [
+      "Mount Everest"
+    ],
+    "text": "Mount Everest is the tallest mountain in the world. It is very cold and high.",
+    "audio": true
+  },
+  {
+    "k": "unlikely",
+    "t": "unlikely",
+    "kind": "word",
+    "forms": [
+      "unlikely"
+    ],
+    "text": "Unlikely means not what you would expect. You would not expect to find plastic there.",
+    "audio": true
+  },
+  {
+    "k": "hermit-crab",
+    "t": "hermit crabs",
+    "kind": "name",
+    "forms": [
+      "hermit crabs",
+      "hermit crab"
+    ],
+    "text": "A hermit crab is a small crab with a soft body. It wears an empty shell like a house.",
+    "audio": true
+  },
+  {
+    "k": "study",
+    "t": "study",
+    "kind": "word",
+    "forms": [
+      "study",
+      "study’s",
+      "studies",
+      "studied"
+    ],
+    "text": "A study is careful research to learn something new.",
+    "audio": true
+  },
+  {
+    "k": "journal",
+    "t": "journal",
+    "kind": "word",
+    "forms": [
+      "journal"
+    ],
+    "text": "A journal is a magazine where scientists share what they learned.",
+    "audio": true
+  },
+  {
+    "k": "science-of-the-total-environment",
+    "t": "Science of the Total Environment",
+    "kind": "name",
+    "forms": [
+      "Science of the Total Environment"
+    ],
+    "text": "This is the name of a science journal.",
+    "audio": true
+  },
+  {
+    "k": "biologist",
+    "t": "biologist",
+    "kind": "word",
+    "forms": [
+      "biologist"
+    ],
+    "text": "A biologist is a scientist who studies living things like plants and animals.",
+    "audio": true
+  },
+  {
+    "k": "university-of-warsaw",
+    "t": "University of Warsaw",
+    "kind": "name",
+    "forms": [
+      "University of Warsaw"
+    ],
+    "text": "This is a school for grown-up students in Warsaw, a city in Poland.",
+    "audio": true
+  },
+  {
+    "k": "poland",
+    "t": "Poland",
+    "kind": "name",
+    "forms": [
+      "Poland"
+    ],
+    "text": "Poland is a country in Europe.",
+    "audio": true
+  },
+  {
+    "k": "lead-author",
+    "t": "lead author",
+    "kind": "phrase",
+    "forms": [
+      "lead author"
+    ],
+    "text": "The lead author is the main writer of a study.",
+    "audio": true
+  },
+  {
+    "k": "icon",
+    "t": "icon",
+    "kind": "word",
+    "forms": [
+      "icon"
+    ],
+    "text": "An icon is a picture or thing that stands for a big idea.",
+    "audio": true
+  },
+  {
+    "k": "rubbish",
+    "t": "rubbish",
+    "kind": "word",
+    "forms": [
+      "rubbish"
+    ],
+    "text": "Rubbish is another word for trash. People in Britain and Poland often say it.",
+    "audio": true
+  },
+  {
+    "k": "anthropocene",
+    "t": "Anthropocene",
+    "kind": "name",
+    "forms": [
+      "Anthropocene"
+    ],
+    "text": "The Anthropocene is the name for our time. People now change the Earth a lot.",
+    "audio": true
+  },
+  {
+    "k": "geologic-age",
+    "t": "geologic age",
+    "kind": "phrase",
+    "forms": [
+      "geologic age"
+    ],
+    "text": "A geologic age is a very long stretch of Earth's history, much longer than a person's life.",
+    "audio": true
+  },
+  {
+    "k": "human-activity",
+    "t": "human activity",
+    "kind": "phrase",
+    "forms": [
+      "human activity"
+    ],
+    "text": "Human activity means the things people do, like building and making trash.",
+    "audio": true
+  },
+  {
+    "k": "environment",
+    "t": "environment",
+    "kind": "word",
+    "forms": [
+      "environment"
+    ],
+    "text": "The environment is the land, water, and air around us, and the living things in it.",
+    "audio": true
+  },
+  {
+    "k": "species",
+    "t": "species",
+    "kind": "word",
+    "forms": [
+      "species"
+    ],
+    "text": "A species is one kind of living thing. Lions are one species.",
+    "audio": true
+  },
+  {
+    "k": "documented",
+    "t": "documented",
+    "kind": "word",
+    "forms": [
+      "documented"
+    ],
+    "text": "Documented means written down or recorded with proof, like in photos.",
+    "audio": true
+  },
+  {
+    "k": "bottle-caps",
+    "t": "bottle caps",
+    "kind": "phrase",
+    "forms": [
+      "bottle caps"
+    ],
+    "text": "A bottle cap is the little lid on a bottle.",
+    "audio": true
+  },
+  {
+    "k": "lightbulbs",
+    "t": "lightbulbs",
+    "kind": "word",
+    "forms": [
+      "lightbulbs"
+    ],
+    "text": "A lightbulb is the glass part of a lamp that makes light.",
+    "audio": true
+  },
+  {
+    "k": "conduct",
+    "t": "conduct",
+    "kind": "word",
+    "forms": [
+      "conduct"
+    ],
+    "text": "To conduct research means to do it.",
+    "audio": true
+  },
+  {
+    "k": "researchers",
+    "t": "researchers",
+    "kind": "word",
+    "forms": [
+      "researchers",
+      "researcher"
+    ],
+    "text": "Researchers are people who study something to learn more.",
+    "audio": true
+  },
+  {
+    "k": "scanned",
+    "t": "scanned",
+    "kind": "word",
+    "forms": [
+      "scanned"
+    ],
+    "text": "To scan means to look over many things quickly.",
+    "audio": true
+  },
+  {
+    "k": "nature-photographers",
+    "t": "nature photographers",
+    "kind": "phrase",
+    "forms": [
+      "nature photographers"
+    ],
+    "text": "A nature photographer takes pictures of animals and plants outdoors.",
+    "audio": true
+  },
+  {
+    "k": "snail",
+    "t": "snails",
+    "kind": "word",
+    "forms": [
+      "snails",
+      "snail"
+    ],
+    "text": "A sea snail is a small ocean animal with a hard shell on its back.",
+    "audio": true
+  },
+  {
+    "k": "seashell",
+    "t": "seashells",
+    "kind": "word",
+    "forms": [
+      "seashells",
+      "seashell"
+    ],
+    "text": "A seashell is the hard home of a sea animal, left on the beach when the animal dies.",
+    "audio": true
+  },
+  {
+    "k": "populations",
+    "t": "populations",
+    "kind": "word",
+    "forms": [
+      "populations"
+    ],
+    "text": "A population is how many of one kind of animal live in a place.",
+    "audio": true
+  },
+  {
+    "k": "litter",
+    "t": "litter",
+    "kind": "word",
+    "forms": [
+      "litter"
+    ],
+    "text": "Litter is trash left on the ground where it does not belong.",
+    "audio": true
+  },
+  {
+    "k": "flashy",
+    "t": "flashy",
+    "kind": "word",
+    "forms": [
+      "flashy"
+    ],
+    "text": "Flashy means bright and eye-catching.",
+    "audio": true
+  },
+  {
+    "k": "pollution",
+    "t": "pollution",
+    "kind": "word",
+    "forms": [
+      "pollution"
+    ],
+    "text": "Pollution is dirty or harmful stuff people add to air, water, or land.",
+    "audio": true
+  },
+  {
+    "k": "wildlife",
+    "t": "wildlife",
+    "kind": "word",
+    "forms": [
+      "wildlife"
+    ],
+    "text": "Wildlife means animals that live in nature, not at home.",
+    "audio": true
+  },
+  {
+    "k": "habitats",
+    "t": "habitats",
+    "kind": "word",
+    "forms": [
+      "habitats"
+    ],
+    "text": "A habitat is the place where an animal lives, like a pond or forest.",
+    "audio": true
+  },
+  {
+    "k": "adaptation",
+    "t": "adaptation",
+    "kind": "word",
+    "forms": [
+      "adaptation"
+    ],
+    "text": "An adaptation is a change that helps a living thing fit its home. Here, crabs adapt by using trash.",
+    "audio": true
+  },
+  {
+    "k": "consequences",
+    "t": "consequences",
+    "kind": "word",
+    "forms": [
+      "consequences"
+    ],
+    "text": "Consequences are what happens because of something.",
+    "audio": true
+  },
+  {
+    "k": "iecology",
+    "t": "iEcology",
+    "kind": "name",
+    "forms": [
+      "iEcology"
+    ],
+    "text": "iEcology is short for Internet Ecology. It means studying nature with online information.",
+    "audio": true
+  },
+  {
+    "k": "data",
+    "t": "data",
+    "kind": "word",
+    "forms": [
+      "data"
+    ],
+    "text": "Data is information, like numbers or photos, that people collect.",
+    "audio": true
+  },
+  {
+    "k": "biased",
+    "t": "biased",
+    "kind": "word",
+    "forms": [
+      "biased"
+    ],
+    "text": "Biased means not fair or not showing the whole picture.",
+    "audio": true
+  },
+  {
+    "k": "pattern",
+    "t": "patterns",
+    "kind": "word",
+    "forms": [
+      "patterns"
+    ],
+    "text": "A pattern is something that happens again and again.",
+    "audio": true
+  }
+]
