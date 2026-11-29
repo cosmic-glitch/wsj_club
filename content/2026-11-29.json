@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-29",
+  "title": "In praise of experimenting on children",
+  "articleUrl": "https://www.economist.com/britain/2026/11/26/in-praise-of-experimenting-on-children",
+  "articlePageUrl": "/articles/2026-11-29.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "cavalierly",
+      "partOfSpeech": "adverb",
+      "pronunciation": "KAV-uh-LEER-lee",
+      "articleQuote": "Crash-test dummies would never be treated as cavalierly as children are.",
+      "meaning": "To do something cavalierly is to treat it in a careless, offhand way, without giving it the serious thought or care it deserves. The word comes from “cavalier”, an old word for a swaggering horseman who did as he pleased. Here the writer says that car makers test their dummies with great care, while schools change how children learn with far less rigour.",
+      "examples": [
+        "The mayor cavalierly dismissed the engineers' warnings about the bridge.",
+        "He cavalierly lent out his friend's new bike without even asking."
+      ]
+    },
+    {
+      "word": "proxy",
+      "partOfSpeech": "noun",
+      "pronunciation": "PROK-see",
+      "articleQuote": "People’s answers, as with milk-and-tea, can purport to be empirical when they are really ideological, and often a proxy for poshness.",
+      "meaning": "A proxy is a stand-in: one thing that represents or takes the place of another. A scientist may use a proxy when the real thing is hard to measure, such as using tree rings to stand in for old weather records. A proxy can also be a person who acts or votes for someone else. In the article, a view on Latin or private schools is often really a proxy for something else, namely how posh a person wants to seem.",
+      "examples": [
+        "Test scores are an imperfect proxy for how much a student has actually learned.",
+        "The two countries fought a proxy war, each backing a different side in a third country."
+      ]
+    },
+    {
+      "word": "empirical",
+      "partOfSpeech": "adjective",
+      "pronunciation": "em-PEER-ih-kul",
+      "articleQuote": "The empirical ideal, that one should “test the proposition”, protects you every time you get into your car.",
+      "meaning": "Something empirical is based on evidence from observation or experiment rather than on theory, habit or opinion. An empirical claim is one you could check by looking at the facts. The article contrasts the empirical approach, which tests whether an idea works, with an ideological one, which simply assumes it does.",
+      "examples": [
+        "There is empirical evidence that sleep helps memory: students who slept did better on the test.",
+        "She wanted an empirical answer, so she measured how fast each plant grew."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Randomised controlled trials (RCTs)",
+      "articleQuote": "The book also popularised randomised control trials (RCTs)—and thereby changed the world.",
+      "meaning": "This idea comes from statistics and medicine. Suppose you want to know whether a new teaching method works. If you simply give it to one class and compare it with another, you cannot tell whether the method made the difference or whether the class was already stronger, keener or richer. A randomised controlled trial fixes this by chance. You split people at random into two groups, give one group the new thing (the treatment) and the other group the usual thing (the control), and then measure both. Because chance, not choice, decided who was in which group, the groups should be alike in everything except the treatment, so any gap in results is probably caused by it.\n\nThe article's tea story shows the logic in miniature: to test whether a woman can tell if milk went in first, you pour cups in a random order so she cannot guess a pattern. The same method is used for new drugs and vaccines, and the Education Endowment Foundation uses it to test teaching methods in English schools. The article's bold proposal is to run such trials on things like phones and AI in the classroom."
+    },
+    {
+      "name": "Observational comparisons: why PISA is “better than nothing” but not a trial",
+      "articleQuote": "PISA is not perfect. It is not a proper trial and certainly not an RCT. But it is better than nothing.",
+      "meaning": "PISA is a test given to 15-year-olds in dozens of countries so that their results can be compared. It is an observational comparison: researchers watch what happens in places that already differ, rather than assigning children to different treatments themselves. That is useful, but it is weaker evidence than a trial. England, Scotland and Wales differ in many ways besides how much they test, such as funding, wealth and teacher training, so any one of these could be part of the reason for the gap.\n\nThe article argues that Britain accidentally ran a large experiment: after devolution, England chose frequent testing while Scotland and Wales chose a gentler, “freedom to discover” approach. This is sometimes called a natural experiment, because nobody designed it. Its weakness is that no one randomly assigned the countries to their approaches, so it suggests an answer rather than proving one. That is why the writer wants deliberate, randomised trials in schools."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Ronald Fisher do after the afternoon tea in the late 1920s?",
+      "options": [
+        "He banned milk-first tea in Cambridge",
+        "He wrote a book on designing experiments that helped popularise randomised control trials",
+        "He invented the crash-test dummy",
+        "He became England's education secretary"
+      ],
+      "answerIndex": 1,
+      "explanation": "Fisher went on to write “The Design of Experiments”, which popularised randomised control trials."
+    },
+    {
+      "question": "Why does the writer bring up crash-test dummies?",
+      "options": [
+        "To argue that children should be tested in cars",
+        "To show that careful, repeated testing has made roads much safer, yet children's education is rarely tested so carefully",
+        "To praise a new dummy made in Scotland",
+        "To explain why PISA scores fell"
+      ],
+      "answerIndex": 1,
+      "explanation": "Road deaths fell sharply thanks to thousands of trials, while education has been treated far less carefully."
+    },
+    {
+      "question": "What is the main idea behind a randomised controlled trial?",
+      "options": [
+        "Asking experts which group should get the treatment",
+        "Letting people choose their own group",
+        "Using chance to split people into groups so that any difference in results is likely caused by the treatment",
+        "Giving everyone the same treatment and comparing them with last year"
+      ],
+      "answerIndex": 2,
+      "explanation": "Random assignment makes the groups alike in other ways, so differences in outcomes can be traced to the treatment."
+    },
+    {
+      "question": "How did England's approach to education differ from Scotland's and Wales's, according to the article?",
+      "options": [
+        "England used far more testing and trials, while Scotland and Wales took a gentler route",
+        "England banned tests while Scotland and Wales introduced them",
+        "All three used identical methods",
+        "Scotland ran more randomised trials than England"
+      ],
+      "answerIndex": 0,
+      "explanation": "England embraced tests and evidence, while Scotland, for example, did not support national testing."
+    },
+    {
+      "question": "Why does the writer say PISA is “not perfect”?",
+      "options": [
+        "It only tests English children",
+        "It is not a proper trial or an RCT, so it compares countries without randomly assigning methods",
+        "It was released too late in the year",
+        "It measures only reading"
+      ],
+      "answerIndex": 1,
+      "explanation": "PISA compares countries that already differ in many ways, so it cannot prove what caused the gap, though it is better than nothing."
+    }
+  ]
+}
