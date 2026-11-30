@@ -1,0 +1,107 @@
+{
+  "date": "2026-11-30",
+  "title": "The United States stops making pennies",
+  "articleUrl": "https://www.timeforkids.com/g34/penniless-g3/",
+  "articlePageUrl": "/articles/kids/2026-11-30.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "collector",
+      "partOfSpeech": "noun",
+      "pronunciation": "kuh-LEK-ter",
+      "articleQuote": "They’re tossed into fountains and valued by collectors.",
+      "meaning": "A collector is a person who gathers a lot of one kind of thing. They keep the things and take good care of them. In the article, collectors keep pennies because the coins are special.",
+      "examples": [
+        "My uncle is a stamp collector, and he has hundreds of stamps.",
+        "The shell collector put each shell in a box with a label."
+      ]
+    },
+    {
+      "word": "wasteful",
+      "partOfSpeech": "adjective",
+      "pronunciation": "WAYST-ful",
+      "articleQuote": "This is so wasteful!",
+      "meaning": "Something wasteful uses up more than it should. It throws away things you could have kept. In the article, the president said making pennies is wasteful because each penny costs more than it is worth.",
+      "examples": [
+        "It is wasteful to leave the water running while you brush your teeth.",
+        "Throwing away a whole sandwich is wasteful when you could share it."
+      ]
+    },
+    {
+      "word": "discontinue",
+      "partOfSpeech": "verb",
+      "pronunciation": "dis-kun-TIN-yoo",
+      "articleQuote": "Discontinuing the coin will save money: Last May, the U.S. Mint said the cost of producing one penny is nearly four times its value.",
+      "meaning": "To discontinue something means to stop making it or doing it for good. A store might discontinue a toy that nobody buys. In the article, the government is discontinuing the penny, so no new ones will be made.",
+      "examples": [
+        "The bakery will discontinue its lemon cookies at the end of the month.",
+        "Our school will discontinue the old bus route and start a new one."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Legal tender",
+      "articleQuote": "They’ll still be accepted as legal tender.",
+      "meaning": "The United States stopped making new pennies. But you can still spend the pennies you have. That is because a penny is legal tender.\n\nLegal tender is money that a country says must be accepted. If you hand a store a penny, a dime, or a dollar bill, the store can use it as real money. Think of a lemonade stand. If a friend pays with a coin, you take it, because it is real money.\n\nA country decides what its legal tender is. Old pennies stay legal tender even when no new ones are made. There are about 250 billion pennies still out in the world, and they all still count.\n\nSo legal tender means money that is allowed to be used to pay for things."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What big thing happened on November 12, 2025?",
+      "options": [
+        "The U.S. Mint made its final batch of pennies",
+        "The U.S. Mint made its first penny",
+        "Pennies were thrown away",
+        "A new coin was made"
+      ],
+      "answerIndex": 0,
+      "explanation": "The United States Mint made its last batch of pennies that day, after 232 years."
+    },
+    {
+      "question": "Why will the government stop making pennies?",
+      "options": [
+        "Nobody likes the color copper",
+        "Making one penny costs nearly four times what it is worth",
+        "Pennies are too big",
+        "Canada asked it to stop"
+      ],
+      "answerIndex": 1,
+      "explanation": "A penny is worth one cent, but it costs almost four cents to make. Stopping will save $56 million a year."
+    },
+    {
+      "question": "Can you still spend the pennies you already have?",
+      "options": [
+        "No, they are now useless",
+        "Only in Denver",
+        "Yes, they are still legal tender",
+        "Only collectors can use them"
+      ],
+      "answerIndex": 2,
+      "explanation": "About 250 billion pennies are still around, and they can still be used as money."
+    },
+    {
+      "question": "The president said making pennies is \"wasteful.\" What does wasteful mean?",
+      "options": [
+        "Very shiny",
+        "Very old",
+        "Easy to carry",
+        "Using up more than you should"
+      ],
+      "answerIndex": 3,
+      "explanation": "Something wasteful uses up more than it should. Each penny costs more to make than it is worth."
+    },
+    {
+      "question": "What did Canada do after it stopped making its penny?",
+      "options": [
+        "It told stores to round cash prices to the nearest 5 cents",
+        "It made a bigger penny",
+        "It stopped using money",
+        "It started making only dimes"
+      ],
+      "answerIndex": 0,
+      "explanation": "Since 2012, Canadian stores round cash payments to the nearest 5 cents."
+    }
+  ]
+}

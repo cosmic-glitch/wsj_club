@@ -1,0 +1,476 @@
+[
+  {
+    "k": "collector",
+    "t": "collectors",
+    "kind": "vocab",
+    "pron": "kuh-LEK-ter",
+    "forms": [
+      "collectors",
+      "collector"
+    ],
+    "text": "A collector is a person who gathers a lot of one kind of thing and keeps it. Some collectors keep pennies.",
+    "audio": true
+  },
+  {
+    "k": "wasteful",
+    "t": "wasteful",
+    "kind": "vocab",
+    "pron": "WAYST-ful",
+    "forms": [
+      "wasteful"
+    ],
+    "text": "Wasteful means using up more than you should. Making a penny costs more than the penny is worth.",
+    "audio": true
+  },
+  {
+    "k": "discontinue",
+    "t": "Discontinuing",
+    "kind": "vocab",
+    "pron": "dis-kun-TIN-yoo",
+    "forms": [
+      "Discontinuing",
+      "discontinuing"
+    ],
+    "text": "To discontinue something is to stop making it for good. The government is discontinuing the penny.",
+    "audio": true
+  },
+  {
+    "k": "penny",
+    "t": "pennies",
+    "kind": "word",
+    "forms": [
+      "pennies",
+      "penny",
+      "Pennies"
+    ],
+    "text": "A penny is a small coin worth one cent. It is the smallest coin in the United States.",
+    "audio": true
+  },
+  {
+    "k": "fountain",
+    "t": "fountains",
+    "kind": "word",
+    "forms": [
+      "fountains"
+    ],
+    "text": "A fountain shoots water into the air. People toss coins into some fountains and make a wish.",
+    "audio": true
+  },
+  {
+    "k": "good-luck",
+    "t": "good luck",
+    "kind": "phrase",
+    "forms": [
+      "good luck"
+    ],
+    "text": "Good luck means good things that happen by chance. Some people think finding a penny brings it.",
+    "audio": true
+  },
+  {
+    "k": "us-mint",
+    "t": "United States Mint",
+    "kind": "name",
+    "forms": [
+      "United States Mint",
+      "U.S. Mint"
+    ],
+    "text": "The Mint is the place that makes all the coins for the United States.",
+    "audio": true
+  },
+  {
+    "k": "produce",
+    "t": "produced",
+    "kind": "word",
+    "forms": [
+      "produced",
+      "producing",
+      "production"
+    ],
+    "text": "To produce something is to make it. The Mint produced a lot of pennies.",
+    "audio": true
+  },
+  {
+    "k": "batch",
+    "t": "batch",
+    "kind": "word",
+    "forms": [
+      "batch"
+    ],
+    "text": "A batch is a group of things made at the same time. The last batch of pennies was made in November.",
+    "audio": true
+  },
+  {
+    "k": "final",
+    "t": "final",
+    "kind": "word",
+    "forms": [
+      "final"
+    ],
+    "text": "Final means last. There will be no more after it.",
+    "audio": true
+  },
+  {
+    "k": "circulation",
+    "t": "circulation",
+    "kind": "word",
+    "forms": [
+      "circulation"
+    ],
+    "text": "Money in circulation is money that people are using right now. They pass it from person to person.",
+    "audio": true
+  },
+  {
+    "k": "legal-tender",
+    "t": "legal tender",
+    "kind": "phrase",
+    "forms": [
+      "legal tender"
+    ],
+    "text": "Legal tender is money that a country says must be accepted. You can still spend a penny.",
+    "audio": true
+  },
+  {
+    "k": "officially",
+    "t": "officially",
+    "kind": "word",
+    "forms": [
+      "officially"
+    ],
+    "text": "Officially means by a rule or an announcement from leaders. It is not just a guess.",
+    "audio": true
+  },
+  {
+    "k": "penniless",
+    "t": "penniless",
+    "kind": "word",
+    "forms": [
+      "penniless"
+    ],
+    "text": "Penniless means having no money at all. The title is a joke. It says the country will have no pennies.",
+    "audio": true
+  },
+  {
+    "k": "officials",
+    "t": "officials",
+    "kind": "word",
+    "forms": [
+      "officials"
+    ],
+    "text": "Officials are people with important jobs in the government.",
+    "audio": true
+  },
+  {
+    "k": "winding-down",
+    "t": "winding down",
+    "kind": "phrase",
+    "forms": [
+      "winding down"
+    ],
+    "text": "Winding down means slowly stopping something, a little at a time.",
+    "audio": true
+  },
+  {
+    "k": "cost",
+    "t": "cost",
+    "kind": "word",
+    "forms": [
+      "cost",
+      "costs"
+    ],
+    "text": "Cost is the amount of money you pay to get or make something.",
+    "audio": true
+  },
+  {
+    "k": "value",
+    "t": "value",
+    "kind": "word",
+    "forms": [
+      "value",
+      "valued"
+    ],
+    "text": "Value is how much something is worth. A penny has a value of one cent.",
+    "audio": true
+  },
+  {
+    "k": "expects",
+    "t": "expects",
+    "kind": "word",
+    "forms": [
+      "expects"
+    ],
+    "text": "To expect something is to think it will happen.",
+    "audio": true
+  },
+  {
+    "k": "save",
+    "t": "save",
+    "kind": "word",
+    "forms": [
+      "save"
+    ],
+    "text": "To save money is to spend less. Not making pennies will save the government money.",
+    "audio": true
+  },
+  {
+    "k": "million",
+    "t": "$56 million",
+    "kind": "word",
+    "forms": [
+      "$56 million"
+    ],
+    "text": "Fifty-six million is a very big number. It is more than fifty million dollars.",
+    "audio": true
+  },
+  {
+    "k": "copper",
+    "t": "copper",
+    "kind": "word",
+    "forms": [
+      "copper"
+    ],
+    "text": "Copper is a shiny, reddish-brown metal. Old pennies were made of it.",
+    "audio": true
+  },
+  {
+    "k": "zinc",
+    "t": "zinc",
+    "kind": "word",
+    "forms": [
+      "zinc"
+    ],
+    "text": "Zinc is a silvery metal. Pennies are now made mostly of zinc.",
+    "audio": true
+  },
+  {
+    "k": "plating",
+    "t": "plating",
+    "kind": "word",
+    "forms": [
+      "plating"
+    ],
+    "text": "Plating is a thin coating of metal on the outside. A penny has a thin copper coat.",
+    "audio": true
+  },
+  {
+    "k": "philadelphia",
+    "t": "Philadelphia",
+    "kind": "name",
+    "forms": [
+      "Philadelphia"
+    ],
+    "text": "Philadelphia is a big city in Pennsylvania, a state in the United States.",
+    "audio": true
+  },
+  {
+    "k": "denver",
+    "t": "Denver",
+    "kind": "name",
+    "forms": [
+      "Denver"
+    ],
+    "text": "Denver is a big city in Colorado, a state in the United States.",
+    "audio": true
+  },
+  {
+    "k": "lawmakers",
+    "t": "Lawmakers",
+    "kind": "word",
+    "forms": [
+      "Lawmakers"
+    ],
+    "text": "Lawmakers are people who make the laws for a country.",
+    "audio": true
+  },
+  {
+    "k": "congress",
+    "t": "Congress",
+    "kind": "name",
+    "forms": [
+      "Congress"
+    ],
+    "text": "Congress is the group of lawmakers who make the laws for the United States.",
+    "audio": true
+  },
+  {
+    "k": "bill",
+    "t": "bill",
+    "kind": "word",
+    "forms": [
+      "bill"
+    ],
+    "text": "A bill is an idea for a new law. Lawmakers vote on it. If it passes, it becomes a law.",
+    "audio": true
+  },
+  {
+    "k": "rounded",
+    "t": "rounded",
+    "kind": "word",
+    "forms": [
+      "rounded"
+    ],
+    "text": "To round a number is to change it to a nearby, easier number. A price of 12 cents could round to 10 cents.",
+    "audio": true
+  },
+  {
+    "k": "transactions",
+    "t": "transactions",
+    "kind": "word",
+    "forms": [
+      "transactions"
+    ],
+    "text": "A transaction is when you pay money and get something in return, like buying a snack.",
+    "audio": true
+  },
+  {
+    "k": "nickel",
+    "t": "nickel",
+    "kind": "word",
+    "forms": [
+      "nickel"
+    ],
+    "text": "A nickel is a coin worth five cents.",
+    "audio": true
+  },
+  {
+    "k": "obama",
+    "t": "Barack Obama",
+    "kind": "name",
+    "forms": [
+      "Barack Obama"
+    ],
+    "text": "Barack Obama was the president of the United States from 2009 to 2017.",
+    "audio": true
+  },
+  {
+    "k": "trump",
+    "t": "Donald Trump",
+    "kind": "name",
+    "forms": [
+      "Donald Trump"
+    ],
+    "text": "Donald Trump is a president of the United States.",
+    "audio": true
+  },
+  {
+    "k": "social-media",
+    "t": "social media",
+    "kind": "phrase",
+    "forms": [
+      "social media"
+    ],
+    "text": "Social media is a set of websites and apps where people share messages and pictures.",
+    "audio": true
+  },
+  {
+    "k": "retail",
+    "t": "Retail",
+    "kind": "word",
+    "forms": [
+      "Retail",
+      "retailers"
+    ],
+    "text": "Retail is selling things to people in stores. A retailer is a store or a shop owner.",
+    "audio": true
+  },
+  {
+    "k": "survey",
+    "t": "survey",
+    "kind": "word",
+    "forms": [
+      "survey"
+    ],
+    "text": "A survey asks many people the same questions to find out what they think.",
+    "audio": true
+  },
+  {
+    "k": "canada",
+    "t": "Canada",
+    "kind": "name",
+    "forms": [
+      "Canada",
+      "Canadian"
+    ],
+    "text": "Canada is a country just north of the United States.",
+    "audio": true
+  },
+  {
+    "k": "trade-associations",
+    "t": "trade associations",
+    "kind": "phrase",
+    "forms": [
+      "trade associations"
+    ],
+    "text": "A trade association is a group of businesses that work together to share ideas and ask for help.",
+    "audio": true
+  },
+  {
+    "k": "guidance",
+    "t": "guidance",
+    "kind": "word",
+    "forms": [
+      "guidance"
+    ],
+    "text": "Guidance is help that tells you what to do.",
+    "audio": true
+  },
+  {
+    "k": "hurdles",
+    "t": "hurdles",
+    "kind": "word",
+    "forms": [
+      "hurdles"
+    ],
+    "text": "A hurdle is something that makes a job harder, like a bump in the road.",
+    "audio": true
+  },
+  {
+    "k": "challenging",
+    "t": "challenging",
+    "kind": "word",
+    "forms": [
+      "challenging"
+    ],
+    "text": "Challenging means hard to do.",
+    "audio": true
+  },
+  {
+    "k": "phrases",
+    "t": "phrases",
+    "kind": "word",
+    "forms": [
+      "phrases"
+    ],
+    "text": "A phrase is a short group of words that go together.",
+    "audio": true
+  },
+  {
+    "k": "pound",
+    "t": "pound",
+    "kind": "word",
+    "forms": [
+      "pound"
+    ],
+    "text": "A pound is a unit of money in the United Kingdom. It is worth much more than a penny.",
+    "audio": true
+  },
+  {
+    "k": "penny-wise",
+    "t": "penny-wise",
+    "kind": "phrase",
+    "forms": [
+      "penny-wise"
+    ],
+    "text": "Penny-wise means careful with small amounts of money.",
+    "audio": true
+  },
+  {
+    "k": "pretty-penny",
+    "t": "pretty penny",
+    "kind": "phrase",
+    "forms": [
+      "pretty penny"
+    ],
+    "text": "A pretty penny means a lot of money. It is a way of saying something was expensive.",
+    "audio": true
+  }
+]
