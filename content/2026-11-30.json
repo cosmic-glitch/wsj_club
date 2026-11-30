@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-30",
+  "title": "The Romanisation of Hindi",
+  "articleUrl": "https://www.economist.com/asia/2026/11/29/the-romanisation-of-hindi",
+  "articlePageUrl": "/articles/2026-11-30.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "plurality",
+      "partOfSpeech": "noun",
+      "pronunciation": "plur-AL-ih-tee",
+      "articleQuote": "which is spoken by a plurality of (mostly northern) Indians",
+      "meaning": "A plurality is the largest share of a group, even when it is less than half. If four candidates split a vote 40%, 30%, 20% and 10%, the first has a plurality but not a majority. Here the writer means that Hindi is spoken by more Indians than any other language, though not by most of them, which is why insisting on it annoys so many people.",
+      "examples": [
+        "The winning candidate took a plurality of the votes, but far fewer than half.",
+        "A plurality of students chose pizza, though most picked something else."
+      ]
+    },
+    {
+      "word": "indigenous",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-DIJ-uh-nus",
+      "articleQuote": "a country with dozens of indigenous writing systems",
+      "meaning": "Indigenous means native to a place, belonging to it from the beginning rather than arriving from somewhere else. It is used for peoples, plants, animals and, as here, scripts. The article contrasts India's many home-grown scripts with the Roman alphabet, which arrived from outside only a few centuries ago.",
+      "examples": [
+        "Kangaroos are indigenous to Australia, but rabbits were brought there by settlers.",
+        "The museum showed the art of indigenous peoples of the Amazon."
+      ]
+    },
+    {
+      "word": "delineated",
+      "partOfSpeech": "verb",
+      "pronunciation": "dih-LIN-ee-AY-tid",
+      "articleQuote": "The shapes of its modern states were delineated on linguistic lines.",
+      "meaning": "To delineate something is to draw or describe its outline precisely, whether on a map or in words. A border is delineated when someone marks exactly where it runs. In the article, India's state boundaries were drawn to follow where each language is spoken, which is why language is such a political topic there.",
+      "examples": [
+        "The surveyors delineated the boundary between the two farms with white stakes.",
+        "The teacher clearly delineated what would and would not be on the exam."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Script versus language",
+      "articleQuote": "If language is about identity, script is often just about convenience.",
+      "meaning": "Linguistics separates a language (the sounds, words and grammar people speak) from a script (the marks used to write it down). They are independent, like a song and the way it is notated. English is written in the Roman alphabet, but it could be written in another script and would still be English. Many languages have switched scripts: Turkish moved from Arabic letters to Roman ones in 1928, and Marathi, as the article notes, long ago adopted Devnagari. Some languages even use several scripts at once: Konkani can be written in as many as five.\n\nThat is why the article can say that people feel strongly about language yet shrug about script. Language carries identity: it is how a community talks, jokes and argues. A script is more like a tool, and people pick whichever is quickest. On phones and keyboards, the Roman alphabet needs only 26 letters, while Hindi has 11 vowels, 35 consonants and special half-letters, and Tamil has 247 characters. So Indians increasingly type Hindi or Tamil sounds in Roman letters (“Roman Hindi”) while the spoken language stays exactly the same."
+    },
+    {
+      "name": "Linguistic states and the Hindi “imposition” debate",
+      "articleQuote": "Protests about Hindi “imposition” are common.",
+      "meaning": "This is an idea from political science about how a country holds many peoples together. When India became independent in 1947 it had hundreds of languages. After years of campaigning, its internal borders were redrawn in the 1950s so that each big state would mostly speak one language: Tamil Nadu for Tamil, Kerala for Malayalam, Maharashtra for Marathi, and so on. That made local governments and schools work in people's own tongue, but it also made language a badge of belonging.\n\nThat explains the “imposition” fights. Hindi is the largest language and the central government has often promoted it, so speakers of Tamil, Kannada or Bengali worry that learning Hindi would be required and their own language would fade. Rules that shop signs must use the local tongue are the other side of the same coin. The article's point is that script does not stir the same fear: switching how a language is written threatens no one's identity the way pushing a different language does."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the article, why is the Roman alphabet spreading across Indian languages online?",
+      "options": [
+        "Indian governments have banned local scripts",
+        "Local scripts are beautiful but slow to type on keyboards, so Roman is quicker and more convenient",
+        "Roman letters are older than Indian scripts",
+        "Google only understands English"
+      ],
+      "answerIndex": 1,
+      "explanation": "The main reason is technology: scripts like Devnagari and Tamil have many characters and are not keyboard friendly."
+    },
+    {
+      "question": "The writer says that language is an emotional issue but script mostly is not. Which example from the article best supports that?",
+      "options": [
+        "Protests happen when people are told to learn Hindi, yet Marathi gave up its original script without any campaign to bring it back",
+        "Tamil has 247 unique characters",
+        "The euro is written in three scripts on banknotes",
+        "Bollywood posters are often in Roman letters"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hindi “imposition” sparks protests, but Marathi switched scripts long ago and no one wants to go back."
+    },
+    {
+      "question": "What does “plurality” mean in the phrase “a plurality of (mostly northern) Indians”?",
+      "options": [
+        "Exactly half of the people",
+        "The largest group, even though it is not a majority",
+        "Every single person",
+        "A tiny minority"
+      ],
+      "answerIndex": 1,
+      "explanation": "A plurality is the biggest share without being more than half; Hindi is the most spoken Indian language, not the majority one."
+    },
+    {
+      "question": "Why does the article say Roman is not only a product of the internet age?",
+      "options": [
+        "Bollywood posters, advertising and political slogans have long used Roman to reach audiences across the country",
+        "Roman was invented in India",
+        "Indian schools teach only Roman",
+        "The Mughal emperor Babur adopted it"
+      ],
+      "answerIndex": 0,
+      "explanation": "The writer notes that films, ads and slogans have used Roman for decades when they wanted to communicate as widely as possible."
+    },
+    {
+      "question": "What is the writer's overall conclusion about the rise of Roman Hindi?",
+      "options": [
+        "It is a disaster that will kill Indian scripts",
+        "It is nothing to mourn: local scripts are being supplemented rather than replaced, and a shared script could help bring Indians closer",
+        "It will force everyone to speak English",
+        "It should be banned in government forms"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article says not to get misty-eyed: scripts are supplemented, Roman helps wider understanding, and a shared script can unite."
+    }
+  ]
+}
