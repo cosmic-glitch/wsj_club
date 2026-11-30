@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-30",
+  "title": "New Forest commoners bid to bolster an ancient way of life",
+  "articleUrl": "https://www.economist.com/britain/2026/11/29/new-forest-commoners-bid-to-bolster-an-ancient-way-of-life",
+  "articlePageUrl": "/articles/junior/2026-11-30.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "meandering",
+      "partOfSpeech": "verb",
+      "pronunciation": "mee-AN-dur-ing",
+      "articleQuote": "Four young saddlebacks are meandering across.",
+      "meaning": "To meander is to walk or move slowly, in a wandering path with no hurry and no straight line. Here, the pigs are strolling across the road as if they have all day. A lazy river that curves back and forth also meanders.",
+      "examples": [
+        "The puppy kept meandering around the yard, sniffing every flower.",
+        "We went meandering through the park instead of racing home."
+      ]
+    },
+    {
+      "word": "robust",
+      "partOfSpeech": "adjective",
+      "pronunciation": "roh-BUST",
+      "articleQuote": "Pigs, which are more robust, are released to hoover up the bounty.",
+      "meaning": "Something robust is strong and hard to hurt or break. Here, pigs can eat acorns that would poison a pony, because their bodies are tougher. A robust backpack survives a whole year of being dropped and dragged.",
+      "examples": [
+        "The robust little tree survived the big storm.",
+        "She is a robust player who does not get tired easily."
+      ]
+    },
+    {
+      "word": "codified",
+      "partOfSpeech": "verb",
+      "pronunciation": "KOD-ih-fyd",
+      "articleQuote": "a special charter codified locals' rights",
+      "meaning": "To codify something is to write down rules or customs in an official, organized way, so everyone knows them. Here, rights people had used for a long time were put into a written charter. When your class writes its rules on a poster, it has codified them.",
+      "examples": [
+        "The coach codified the team rules in a list on the wall.",
+        "Our club codified its games so there would be no more arguments."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Common land",
+      "articleQuote": "residents who enjoy ancient rights to use the land",
+      "meaning": "**Common land** is land that someone owns, but other people have old, shared rights to use. The rights might be to graze animals, collect firewood, or let pigs eat acorns. The owner and the users share the place.\n\nThink of a school playground. The school owns it, but every student has the right to play there. Nobody can fence it off and keep it for themselves. Common land works a bit like that, except the users are neighbors who have used it for hundreds of years.\n\nThat is what the commoners of the New Forest have. They do not own the forest, but each autumn they can turn their pigs out to eat acorns, and all year they can graze cattle and ponies. These shared rights are what \"commoning\" means, and there are about 8,000 commoners across Britain."
+    },
+    {
+      "name": "Cultural heritage",
+      "articleQuote": "recognised as intangible cultural heritage, a UNESCO category",
+      "meaning": "**Cultural heritage** is the traditions, places, and skills a community hands down from the past. Some heritage you can touch, like a castle. Some you cannot, like a song, a dance, a festival, or a way of farming. That second kind is called intangible, which means you cannot hold it.\n\nImagine your family has a special holiday recipe that grandparents taught you. If nobody learns it, it disappears. Heritage is like that: it lasts only if people keep passing it on.\n\nUNESCO is a United Nations group that gives heritage a special status to help protect it. The New Forest commoners want their way of life on that list, hoping it brings attention and money so young people will keep the tradition going."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why are pigs let loose in the New Forest each autumn?",
+      "options": [
+        "To eat acorns that are poisonous to the ponies",
+        "To guard the roads",
+        "To race against the ponies",
+        "To plant new trees"
+      ],
+      "answerIndex": 0,
+      "explanation": "Acorns poison the wild ponies, but pigs are tougher and can eat them, so they clear them up."
+    },
+    {
+      "question": "What does \"robust\" mean?",
+      "options": [
+        "Very noisy",
+        "Strong and hard to hurt",
+        "Slow and lazy",
+        "Brightly colored"
+      ],
+      "answerIndex": 1,
+      "explanation": "Robust means strong and tough. Pigs are more robust than ponies when it comes to acorns."
+    },
+    {
+      "question": "What is common land?",
+      "options": [
+        "Land nobody has ever visited",
+        "Land that only the owner may enter",
+        "Land that is owned, but others have shared rights to use",
+        "Land with no trees"
+      ],
+      "answerIndex": 2,
+      "explanation": "On common land, people such as the commoners have old shared rights to use it, even though they do not own it."
+    },
+    {
+      "question": "What problem do the commoners face?",
+      "options": [
+        "There are too many young commoners",
+        "The community is shrinking and getting older",
+        "Pigs are no longer allowed in Britain",
+        "Tourists have banned pannage"
+      ],
+      "answerIndex": 1,
+      "explanation": "Young people are leaving, and the average commoner is in their 70s, so the way of life is at risk."
+    },
+    {
+      "question": "Why do the commoners want UNESCO to recognise commoning?",
+      "options": [
+        "To sell more pigs to tourists",
+        "To close the forest to visitors",
+        "To get more say in local decisions and possibly more money to protect their way of life",
+        "To move to a new forest"
+      ],
+      "answerIndex": 2,
+      "explanation": "The commoners hope the status gives them more say over planning and may unlock money to keep the tradition alive."
+    }
+  ]
+}
