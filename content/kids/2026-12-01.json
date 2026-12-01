@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-01",
+  "title": "Three wild dogs walk more than 2,500 miles",
+  "articleUrl": "https://newsforkids.net/articles/2026/10/22/three-african-wild-dogs-travel-over-2500-miles/",
+  "articlePageUrl": "/articles/kids/2026-12-01.html",
+  "voiceQuiz": true,
+  "source": "News for Kids",
+  "vocab": [
+    {
+      "word": "recognize",
+      "partOfSpeech": "verb",
+      "pronunciation": "REK-ug-nize",
+      "articleQuote": "Wild dogs have an incredible sense of smell, and can recognize each other from far away.",
+      "meaning": "To recognize someone means to know who they are when you see, hear, or smell them. You have seen or met them before. In the article, wild dogs can tell their own family apart from far away by smell.",
+      "examples": [
+        "My dog can recognize my voice before I even open the door.",
+        "I did not recognize my teacher at the park because she wore a big hat."
+      ]
+    },
+    {
+      "word": "settled",
+      "partOfSpeech": "verb",
+      "pronunciation": "SET-uld",
+      "articleQuote": "The scientists believe the dogs have settled in this area as their new home.",
+      "meaning": "To settle somewhere means to stop moving around and make a place your home. You stay there. In the article, the dogs walked for months, and then they stayed in one new place.",
+      "examples": [
+        "After the long car ride, our family settled into the new house.",
+        "The bird settled on the branch and built a nest."
+      ]
+    },
+    {
+      "word": "depend",
+      "partOfSpeech": "verb",
+      "pronunciation": "dih-PEND",
+      "articleQuote": "But it also makes it clear that the animals depend on connecting pathways to allow them to move safely between protected areas.",
+      "meaning": "To depend on something means you need it. You cannot do well without it. In the article, the wild dogs need paths between safe places, so they depend on those paths.",
+      "examples": [
+        "Plants depend on water and sunlight to grow.",
+        "Our puppy depends on us to feed him every day."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Mammal",
+      "articleQuote": "It became the longest journey ever recorded by a mammal in Africa.",
+      "meaning": "The three wild dogs set a record for a mammal in Africa. But what is a mammal?\n\nA mammal is an animal that has fur or hair and feeds its babies milk. Dogs, cats, cows, and mice are mammals. So are lions, elephants, and you!\n\nMammals are warm-blooded. That means their bodies stay warm, even on a cold day. Most mammal babies grow inside their mother before they are born.\n\nBirds, fish, and frogs are not mammals. A mammal has hair and drinks milk as a baby."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did the three wild dogs leave their pack?",
+      "options": [
+        "They were looking for mates and a new home",
+        "They wanted to visit a zoo",
+        "They were chasing a truck",
+        "They were lost"
+      ],
+      "answerIndex": 0,
+      "explanation": "Older wild dogs often leave to find a partner and start a new pack."
+    },
+    {
+      "question": "About how far did the three brothers travel?",
+      "options": [
+        "25 miles",
+        "250 miles",
+        "More than 2,500 miles",
+        "Exactly 100 miles"
+      ],
+      "answerIndex": 2,
+      "explanation": "They went 2,563 miles. It was the longest trip ever recorded for a mammal in Africa."
+    },
+    {
+      "question": "How do scientists follow where the dogs go?",
+      "options": [
+        "They follow paw prints in the sand",
+        "They put trackers on the dogs",
+        "They ask the dogs",
+        "They watch from a tall tree"
+      ],
+      "answerIndex": 1,
+      "explanation": "Researchers attached trackers to over 500 wild dogs so they can see where they travel."
+    },
+    {
+      "question": "What does \"settled\" mean in this article?",
+      "options": [
+        "Ran very fast",
+        "Hid from people",
+        "Went to sleep",
+        "Stopped moving and made a place home"
+      ],
+      "answerIndex": 3,
+      "explanation": "The dogs stayed in the Luangwa Valley as their new home."
+    },
+    {
+      "question": "Which of these animals is a mammal?",
+      "options": [
+        "A frog",
+        "A wild dog",
+        "A fish",
+        "A bird"
+      ],
+      "answerIndex": 1,
+      "explanation": "A wild dog has fur and feeds its pups milk, so it is a mammal."
+    }
+  ]
+}

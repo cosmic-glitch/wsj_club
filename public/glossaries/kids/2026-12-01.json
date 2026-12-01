@@ -1,0 +1,460 @@
+[
+  {
+    "k": "recognize",
+    "t": "recognize",
+    "kind": "vocab",
+    "pron": "REK-ug-nize",
+    "forms": [
+      "recognize"
+    ],
+    "text": "To recognize someone is to know who they are when you see, hear, or smell them. Wild dogs can tell each other apart by smell.",
+    "audio": true
+  },
+  {
+    "k": "settle",
+    "t": "settled",
+    "kind": "vocab",
+    "pron": "SET-uld",
+    "forms": [
+      "settled"
+    ],
+    "text": "To settle is to stop moving and make a place your home. The dogs stayed in one new place.",
+    "audio": true
+  },
+  {
+    "k": "depend",
+    "t": "depend",
+    "kind": "vocab",
+    "pron": "dih-PEND",
+    "forms": [
+      "depend"
+    ],
+    "text": "To depend on something is to need it. The dogs need safe paths to travel.",
+    "audio": true
+  },
+  {
+    "k": "african-wild-dog",
+    "t": "African wild dogs",
+    "kind": "name",
+    "forms": [
+      "African wild dogs",
+      "African wild dog",
+      "wild dogs",
+      "wild dog",
+      "dogs"
+    ],
+    "text": "African wild dogs are wild animals that look a bit like pet dogs. They live in Africa and hunt in packs.",
+    "audio": true
+  },
+  {
+    "k": "zambia",
+    "t": "Zambia",
+    "kind": "name",
+    "forms": [
+      "Zambia",
+      "Zambia’s"
+    ],
+    "text": "Zambia is a country in Africa.",
+    "audio": true
+  },
+  {
+    "k": "luangwa-valley",
+    "t": "Luangwa Valley",
+    "kind": "name",
+    "forms": [
+      "Luangwa Valley"
+    ],
+    "text": "Luangwa Valley is a wide green valley in eastern Zambia. It is a protected area for wildlife.",
+    "audio": true
+  },
+  {
+    "k": "kafue-national-park",
+    "t": "Kafue National Park",
+    "kind": "name",
+    "forms": [
+      "Kafue National Park"
+    ],
+    "text": "Kafue National Park is a huge park in Zambia where wild animals are kept safe.",
+    "audio": true
+  },
+  {
+    "k": "national-park",
+    "t": "national park",
+    "kind": "phrase",
+    "forms": [
+      "national park"
+    ],
+    "text": "A national park is a big piece of land set aside to protect nature and animals.",
+    "audio": true
+  },
+  {
+    "k": "mammal",
+    "t": "mammal",
+    "kind": "phrase",
+    "forms": [
+      "mammal"
+    ],
+    "text": "A mammal is an animal with fur or hair that feeds its babies milk. Dogs and cats are mammals.",
+    "audio": true
+  },
+  {
+    "k": "mate",
+    "t": "mates",
+    "kind": "word",
+    "forms": [
+      "mates"
+    ],
+    "text": "A mate is an animal partner. Two mates can have babies together.",
+    "audio": true
+  },
+  {
+    "k": "journey",
+    "t": "journey",
+    "kind": "word",
+    "forms": [
+      "journey",
+      "trip"
+    ],
+    "text": "A journey is a long trip from one place to another.",
+    "audio": true
+  },
+  {
+    "k": "endangered",
+    "t": "endangered",
+    "kind": "word",
+    "forms": [
+      "endangered"
+    ],
+    "text": "Endangered means there are so few left that the animal could die out forever.",
+    "audio": true
+  },
+  {
+    "k": "pack",
+    "t": "packs",
+    "kind": "word",
+    "forms": [
+      "packs",
+      "pack"
+    ],
+    "text": "A pack is a group of wild dogs that live and hunt together, like a family.",
+    "audio": true
+  },
+  {
+    "k": "hunt",
+    "t": "hunt",
+    "kind": "word",
+    "forms": [
+      "hunt",
+      "hunting"
+    ],
+    "text": "To hunt is to chase and catch animals for food.",
+    "audio": true
+  },
+  {
+    "k": "partner",
+    "t": "partner",
+    "kind": "word",
+    "forms": [
+      "partner"
+    ],
+    "text": "A partner is a friend and helper to live and work with. Here, it is a dog to start a new pack with.",
+    "audio": true
+  },
+  {
+    "k": "travel",
+    "t": "traveled",
+    "kind": "word",
+    "forms": [
+      "traveled",
+      "travel"
+    ],
+    "text": "To travel is to go from place to place.",
+    "audio": true
+  },
+  {
+    "k": "huge",
+    "t": "huge",
+    "kind": "word",
+    "forms": [
+      "huge"
+    ],
+    "text": "Huge means very, very big.",
+    "audio": true
+  },
+  {
+    "k": "area",
+    "t": "area",
+    "kind": "word",
+    "forms": [
+      "area",
+      "areas"
+    ],
+    "text": "An area is a part of a place, like a section of land.",
+    "audio": true
+  },
+  {
+    "k": "protect",
+    "t": "protected",
+    "kind": "word",
+    "forms": [
+      "protected"
+    ],
+    "text": "Protected means kept safe from harm.",
+    "audio": true
+  },
+  {
+    "k": "connected",
+    "t": "connected",
+    "kind": "word",
+    "forms": [
+      "connected"
+    ],
+    "text": "Connected means joined together. These safe areas are not joined, so the dogs must cross unsafe land.",
+    "audio": true
+  },
+  {
+    "k": "researcher",
+    "t": "researchers",
+    "kind": "word",
+    "forms": [
+      "researchers",
+      "scientists"
+    ],
+    "text": "A researcher is a scientist who studies something to learn new facts.",
+    "audio": true
+  },
+  {
+    "k": "tracker",
+    "t": "trackers",
+    "kind": "word",
+    "forms": [
+      "trackers",
+      "tracker"
+    ],
+    "text": "A tracker is a small device on an animal. It shows scientists where the animal goes.",
+    "audio": true
+  },
+  {
+    "k": "attach",
+    "t": "attached",
+    "kind": "word",
+    "forms": [
+      "attached"
+    ],
+    "text": "Attached means fastened onto something.",
+    "audio": true
+  },
+  {
+    "k": "movements",
+    "t": "movements",
+    "kind": "word",
+    "forms": [
+      "movements"
+    ],
+    "text": "Movements here means where the dogs go and how they travel.",
+    "audio": true
+  },
+  {
+    "k": "brothers",
+    "t": "brothers",
+    "kind": "word",
+    "forms": [
+      "brothers"
+    ],
+    "text": "Brothers are boys or male animals with the same parents.",
+    "audio": true
+  },
+  {
+    "k": "females",
+    "t": "females",
+    "kind": "word",
+    "forms": [
+      "females",
+      "males"
+    ],
+    "text": "Females are girl animals. Males are boy animals.",
+    "audio": true
+  },
+  {
+    "k": "challenges",
+    "t": "challenges",
+    "kind": "word",
+    "forms": [
+      "challenges"
+    ],
+    "text": "A challenge is something hard to do.",
+    "audio": true
+  },
+  {
+    "k": "crossing",
+    "t": "crossing",
+    "kind": "word",
+    "forms": [
+      "crossing"
+    ],
+    "text": "Crossing means going from one side to the other.",
+    "audio": true
+  },
+  {
+    "k": "rivers",
+    "t": "rivers",
+    "kind": "word",
+    "forms": [
+      "rivers"
+    ],
+    "text": "A river is a long stream of water that flows across land.",
+    "audio": true
+  },
+  {
+    "k": "human-cities",
+    "t": "human cities",
+    "kind": "phrase",
+    "forms": [
+      "human cities"
+    ],
+    "text": "Cities are places where many people live and work. The dogs stayed away from them.",
+    "audio": true
+  },
+  {
+    "k": "backed-up",
+    "t": "backed up",
+    "kind": "phrase",
+    "forms": [
+      "backed up"
+    ],
+    "text": "Backed up means went backward, the way they came.",
+    "audio": true
+  },
+  {
+    "k": "sense-of-smell",
+    "t": "sense of smell",
+    "kind": "phrase",
+    "forms": [
+      "sense of smell"
+    ],
+    "text": "A sense of smell is how well an animal can notice things with its nose.",
+    "audio": true
+  },
+  {
+    "k": "incredible",
+    "t": "incredible",
+    "kind": "word",
+    "forms": [
+      "incredible"
+    ],
+    "text": "Incredible means so amazing it is hard to believe.",
+    "audio": true
+  },
+  {
+    "k": "silently",
+    "t": "silently",
+    "kind": "word",
+    "forms": [
+      "silently"
+    ],
+    "text": "Silently means without making any sound.",
+    "audio": true
+  },
+  {
+    "k": "miles",
+    "t": "miles",
+    "kind": "word",
+    "forms": [
+      "miles",
+      "kilometers"
+    ],
+    "text": "A mile is a way to measure distance. A mile is about 20 minutes of walking, and a kilometer is a bit shorter.",
+    "audio": true
+  },
+  {
+    "k": "forest",
+    "t": "forest",
+    "kind": "word",
+    "forms": [
+      "forest"
+    ],
+    "text": "A forest is a big area full of trees.",
+    "audio": true
+  },
+  {
+    "k": "injured",
+    "t": "injured",
+    "kind": "word",
+    "forms": [
+      "injured"
+    ],
+    "text": "Injured means hurt.",
+    "audio": true
+  },
+  {
+    "k": "settled-area",
+    "t": "protected area",
+    "kind": "phrase",
+    "forms": [
+      "protected area",
+      "protected areas"
+    ],
+    "text": "A protected area is a place where animals are kept safe from harm.",
+    "audio": true
+  },
+  {
+    "k": "pathways",
+    "t": "pathways",
+    "kind": "word",
+    "forms": [
+      "pathways"
+    ],
+    "text": "Pathways are paths. They let animals move from one place to another.",
+    "audio": true
+  },
+  {
+    "k": "matthew-becker",
+    "t": "Matthew Becker",
+    "kind": "name",
+    "forms": [
+      "Matthew Becker"
+    ],
+    "text": "Matthew Becker is a scientist who studies the wild dogs.",
+    "audio": true
+  },
+  {
+    "k": "difficult",
+    "t": "difficult",
+    "kind": "word",
+    "forms": [
+      "difficult"
+    ],
+    "text": "Difficult means hard to do.",
+    "audio": true
+  },
+  {
+    "k": "dangerous",
+    "t": "dangerous",
+    "kind": "word",
+    "forms": [
+      "dangerous"
+    ],
+    "text": "Dangerous means could cause harm.",
+    "audio": true
+  },
+  {
+    "k": "straight-line",
+    "t": "straight line",
+    "kind": "phrase",
+    "forms": [
+      "straight line"
+    ],
+    "text": "A straight line goes one way with no turns.",
+    "audio": true
+  },
+  {
+    "k": "map",
+    "t": "map",
+    "kind": "word",
+    "forms": [
+      "map"
+    ],
+    "text": "A map is a drawing that shows where places are.",
+    "audio": true
+  }
+]
