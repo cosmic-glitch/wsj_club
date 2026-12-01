@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-01",
+  "title": "Why kids love (and parents hate) “Dog Man”",
+  "articleUrl": "https://www.economist.com/culture/2026/11/30/why-kids-love-and-parents-hate-dog-man",
+  "articlePageUrl": "/articles/junior/2026-12-01.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "alluring",
+      "partOfSpeech": "adjective",
+      "pronunciation": "uh-LOOR-ing",
+      "articleQuote": "Why is “Dog Man” so alluring to youngsters?",
+      "meaning": "Something alluring is so interesting or attractive that it pulls you toward it. Here, the Dog Man books pull young readers in like a magnet. A warm plate of cookies can be alluring when you walk into the kitchen.",
+      "examples": [
+        "The alluring smell of pizza drifted down the hall.",
+        "The new video game looked so alluring that he could not stop staring at the poster."
+      ]
+    },
+    {
+      "word": "conspicuous",
+      "partOfSpeech": "adjective",
+      "pronunciation": "kun-SPIK-yoo-us",
+      "articleQuote": "including a conspicuous “top-secret workshop”",
+      "meaning": "Something conspicuous is easy to notice because it stands out. Here, the \"top-secret\" workshop in the books is not hidden at all, which is part of the joke. A kid in a bright orange coat is conspicuous in a crowd of kids in gray ones.",
+      "examples": [
+        "The giant red balloon was conspicuous in the empty gym.",
+        "He felt conspicuous when he was the only one standing up."
+      ]
+    },
+    {
+      "word": "overbearing",
+      "partOfSpeech": "adjective",
+      "pronunciation": "oh-ver-BAIR-ing",
+      "articleQuote": "Adult characters are often grumpy or overbearing.",
+      "meaning": "An overbearing person is bossy in a pushy way and wants to control everything. Here, the grown-ups in the books boss the kids around, which kids find funny. A coach who yells orders at every single player is overbearing.",
+      "examples": [
+        "My overbearing cousin tried to tell everyone how to play the game.",
+        "The overbearing captain would not let anyone else make a choice."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Market share",
+      "articleQuote": "nearly one in four children’s graphic novels and comics sold in America in 2025",
+      "meaning": "**Market share** is the slice of all sales that one product or company gets. If a whole market is a pizza, market share is how many slices one maker holds.\n\nImagine your school sells 100 snacks at lunch in a day, and 25 of them are the same brand of cookie. That cookie has a market share of one-quarter, or 25 percent. A bigger slice means more kids chose it over the others.\n\nThat is what the article says about \"Dog Man\": nearly one in four children's graphic novels and comics sold in America in 2025 were Dog Man books. Market share tells you not just that something sells well, but how it stacks up against everything else on the shelf. Companies watch it closely, and market trackers measure it."
+    },
+    {
+      "name": "Pun",
+      "articleQuote": "they can settle for “Lord of the Fleas” or “A Tale of Two Kitties”",
+      "meaning": "A **pun** is a joke that plays with a word that has two meanings, or with words that sound alike. The joke works because you hear both meanings at once.\n\nHere is one: \"I'm reading a book about anti-gravity. It's impossible to put down.\" \"Put down\" can mean stop reading, or set something on the ground. Both fit, and that is the laugh.\n\nThe article is full of puns because its subject is a dog. Dog Man is \"unleashed into the world,\" fans are \"barking mad,\" and a stack of books are \"mutts-read.\" The last sentence changes the classic book titles *Lord of the Flies* and *A Tale of Two Cities* into \"Lord of the Fleas\" and \"A Tale of Two Kitties.\" Fleas live on dogs and kitties are cats, so the new titles fit the theme. Spotting puns is a good way to notice how writers play with words."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What kind of hero is Dog Man?",
+      "options": [
+        "Half dog, half human",
+        "Half cat, half human",
+        "A robot dog",
+        "A talking horse"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article calls him a half-dog, half-human hero."
+    },
+    {
+      "question": "What does \"alluring\" mean?",
+      "options": [
+        "Boring and slow",
+        "Very attractive and pulls you in",
+        "Hard to see",
+        "Loud and rude"
+      ],
+      "answerIndex": 1,
+      "explanation": "Alluring means attractive or interesting enough to draw you in, like Dog Man for young readers."
+    },
+    {
+      "question": "\"Dog Man\" made up nearly one in four children's graphic novels and comics sold in America in 2025. What idea is this?",
+      "options": [
+        "Pun",
+        "Market share",
+        "Overbearing",
+        "Translation"
+      ],
+      "answerIndex": 1,
+      "explanation": "Market share is the slice of all sales that one product gets."
+    },
+    {
+      "question": "Why does the article say children enjoy the grown-ups in the books?",
+      "options": [
+        "The adults are often grumpy or overbearing, which questions grown-up authority",
+        "The adults give away free books",
+        "The adults are never in the stories",
+        "The adults are always dogs"
+      ],
+      "answerIndex": 0,
+      "explanation": "The books poke fun at bossy adults, which kids find fun while they learn to live in a world run by grown-ups."
+    },
+    {
+      "question": "Which of these is a pun from the article?",
+      "options": [
+        "\"Lord of the Fleas\"",
+        "\"Once upon a time\"",
+        "\"Chapter One\"",
+        "\"The end\""
+      ],
+      "answerIndex": 0,
+      "explanation": "\"Lord of the Fleas\" twists \"Lord of the Flies\" into a dog joke, which is a pun."
+    }
+  ]
+}
