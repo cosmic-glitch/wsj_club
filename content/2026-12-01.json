@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-01",
+  "title": "Spain’s election shows how bad housing policy poisons politics",
+  "articleUrl": "https://www.economist.com/leaders/2026/11/30/spains-election-shows-how-bad-housing-policy-poisons-politics",
+  "articlePageUrl": "/articles/2026-12-01.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "rapacious",
+      "partOfSpeech": "adjective",
+      "pronunciation": "ruh-PAY-shus",
+      "articleQuote": "A rent freeze stops rapacious landlords from raising the rent.",
+      "meaning": "Rapacious describes someone who is greedy in a grasping, predatory way, always taking as much as they can. It is a strong, negative word, used for people or companies accused of squeezing others. The article uses it to show how left-wing housing policy pictures landlords: as villains who must be stopped, even though the writer argues the policy backfires.",
+      "examples": [
+        "The rapacious king taxed his people until they had almost nothing left.",
+        "Critics called the company rapacious for doubling its prices during the storm."
+      ]
+    },
+    {
+      "word": "excoriate",
+      "partOfSpeech": "verb",
+      "pronunciation": "ek-SKOR-ee-ayt",
+      "articleQuote": "It was to be expected that he would excoriate the populist-right, xenophobic Vox party.",
+      "meaning": "To excoriate someone is to criticise them severely and publicly, so harshly that it feels like stripping off their skin (the word's Latin root). It is much stronger than “criticise” or “disagree with”. Here the writer says Mr Sánchez was always going to attack Vox fiercely, but went too far by treating the mainstream centre-right the same way.",
+      "examples": [
+        "The newspaper excoriated the mayor for ignoring the flood warnings.",
+        "She excoriated the referee in her post-match interview."
+      ]
+    },
+    {
+      "word": "expropriate",
+      "partOfSpeech": "verb",
+      "pronunciation": "ek-SPRO-pree-ayt",
+      "articleQuote": "Die Linke, a populist-left party, wants to expropriate corporate-owned properties",
+      "meaning": "When a government expropriates property, it takes it from the owner for public use or to hand it to someone else, usually by force of law and sometimes with little or no payment. It differs from ordinary buying, because the owner cannot say no. In the article, a German party proposes taking apartment buildings away from big companies as a way to fight high rents.",
+      "examples": [
+        "The government expropriated a strip of farmland to build the new railway.",
+        "Some countries have expropriated foreign-owned mines, which scared off investors."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Rent control and eviction bans",
+      "articleQuote": "he tried to combat the high cost of housing by passing laws ordering landlords to keep rents low and by barring them from evicting vulnerable tenants",
+      "meaning": "Rent control is a law that limits how much a landlord may charge for housing, or how fast the rent can rise. An eviction ban stops landlords from removing tenants, even ones who have stopped paying. Both are meant to protect people from losing their homes, and they do help the tenants who already have a place.\n\nThe catch is that housing is also a business. A developer decides whether to build an apartment block by comparing the cost of building with the rent it will earn over the years. If the law caps the rent or makes it impossible to remove someone who does not pay, the expected profit shrinks, so fewer buildings get started. Fewer homes means more people competing for each one, which pushes prices up for everyone not already protected. That is the article's argument: in 2025 Spain completed just 92,000 homes while 240,000 new households formed, and the gap hit students, immigrants and other newcomers hardest. Voters like the idea of the protection, but they dislike the shortage that follows."
+    },
+    {
+      "name": "Permitting and the housing supply",
+      "articleQuote": "restrictive and complicated permitting laws",
+      "meaning": "A permit is official permission to build. Before putting up a house, a developer usually needs approvals from the local council and sometimes the regional government: for the land use, the design, the roads and the environment. These rules exist for good reasons, such as safety and protecting neighbourhoods, but when they pile up they act like a brake on construction.\n\nThe article says Spanish developers can wait ten years after buying land before they may start building. During that time they pay interest and taxes with no income, which makes projects risky and expensive, so fewer get built. Economists call the result a supply problem: when the number of homes cannot grow to match the number of households, prices and rents rise. Because permits are often decided locally, fixing them needs cooperation between levels of government, which is why the writer says Mr Sánchez’s attacks on the centre-right, who run many regions, made reform impossible. Many rich countries share this problem."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the article, why did Spain fail to build enough homes?",
+      "options": [
+        "There was not enough land in the country",
+        "Restrictive and complicated permitting laws, plus rules that discouraged developers",
+        "The government built too many homes for immigrants",
+        "Banks refused to lend to anyone"
+      ],
+      "answerIndex": 1,
+      "explanation": "The writer blames permitting rules that can leave developers waiting ten years, and rent and eviction laws that make building less profitable."
+    },
+    {
+      "question": "Why does the writer think rent freezes and eviction bans make a housing shortage worse?",
+      "options": [
+        "They make landlords richer",
+        "They deter developers from starting new projects, so fewer homes exist",
+        "They cause more people to move abroad",
+        "They raise the cost of bricks"
+      ],
+      "answerIndex": 1,
+      "explanation": "If developers cannot charge profitable rents or evict non-payers, they stop building, and the shortage deepens."
+    },
+    {
+      "question": "What does “excoriate” mean in “he would excoriate the populist-right, xenophobic Vox party”?",
+      "options": [
+        "Quietly ignore",
+        "Criticise very harshly",
+        "Invite into government",
+        "Copy"
+      ],
+      "answerIndex": 1,
+      "explanation": "To excoriate is to condemn fiercely and publicly."
+    },
+    {
+      "question": "What mistake does the writer say Mr Sánchez made with the centre-right PP?",
+      "options": [
+        "He demonised it too, which made it impossible to work with regional governments on easing permitting",
+        "He gave it too many ministries",
+        "He copied its immigration policy",
+        "He ignored it completely"
+      ],
+      "answerIndex": 0,
+      "explanation": "By painting everyone on the right as nativists, he lost the cooperation needed to reform local permitting rules."
+    },
+    {
+      "question": "What lesson does the article offer to liberals who favour immigration?",
+      "options": [
+        "Immigration always hurts the economy",
+        "Immigration should be banned",
+        "If you let in many immigrants without working out how to house them, voters may turn against you",
+        "Language barriers are the main obstacle"
+      ],
+      "answerIndex": 2,
+      "explanation": "The writer says Spain’s immigration helped the economy, but the government ignored the extra housing demand, and voters eventually “evicted” it."
+    }
+  ]
+}
