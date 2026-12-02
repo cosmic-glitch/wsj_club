@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-02",
+  "title": "Why museums are lending out precious artefacts",
+  "articleUrl": "https://www.economist.com/culture/2026/11/27/why-museums-are-lending-out-precious-artefacts",
+  "articlePageUrl": "/articles/junior/2026-12-02.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "benevolent",
+      "partOfSpeech": "adjective",
+      "pronunciation": "buh-NEV-uh-lunt",
+      "articleQuote": "loans allow them to look generous and benevolent",
+      "meaning": "Someone benevolent is kind and wants to do good for others. Here, museums that lend out treasures get to look kind and giving. A benevolent neighbor might shovel your driveway without being asked.",
+      "examples": [
+        "The benevolent principal gave every student an extra five minutes of recess.",
+        "She was a benevolent babysitter who always shared her snacks."
+      ]
+    },
+    {
+      "word": "peruse",
+      "partOfSpeech": "verb",
+      "pronunciation": "puh-ROOZ",
+      "articleQuote": "peruse its pages and you’ll see the Aztecs settle in Lake Texcoco",
+      "meaning": "To peruse something is to read or look through it slowly and carefully. Here, you would look through the old book's pages one by one. You might peruse the menu before choosing your lunch.",
+      "examples": [
+        "I like to peruse the shelves at the library before I pick a book.",
+        "He took time to peruse the map before the hike."
+      ]
+    },
+    {
+      "word": "contraption",
+      "partOfSpeech": "noun",
+      "pronunciation": "kun-TRAP-shun",
+      "articleQuote": "the sort of nifty contraptions needed to transport precious objects",
+      "meaning": "A contraption is an odd-looking machine or gadget, often made to do one special job. Here, it means the special crates and carriers that keep old treasures safe when they travel. A homemade machine that flips pancakes would be a contraption.",
+      "examples": [
+        "My uncle built a strange contraption to water his plants.",
+        "The kids made a contraption from string and cups to send notes across the room."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Codex",
+      "articleQuote": "Such codices are rare: many were burned by the Spanish in the 16th century.",
+      "meaning": "A **codex** is a handmade book from long ago, written or painted by hand before printing machines existed. The plural is *codices*.\n\nThink of a homemade comic book you drew yourself, with every page painted by hand and only one copy in the world. If it got lost or burned, that story would be gone forever. That is why a codex is so precious.\n\nThe article is about the Codex Azcatitlan, painted by Aztec artists. Its pages show the history of the Aztecs, from settling by a lake to building their capital city and defending it from Spanish conquerors. Because many codices were burned long ago, the few that survive are treasures that tell us what the Aztecs themselves remembered."
+    },
+    {
+      "name": "Conservation",
+      "articleQuote": "Loans are often accompanied by new conservation efforts and studies",
+      "meaning": "**Conservation** means protecting something old or valuable so it lasts as long as possible. In a museum, it is the careful work of keeping objects from breaking, fading, or rotting.\n\nImagine you have your grandparent's old baseball card. You would not leave it in a hot, damp garage. You would put it in a plastic sleeve, keep it dry, and hold it by the edges. That is conservation.\n\nMuseums do the same for huge treasures. The article says the cost of conservation and of controlling the air around an object is one reason lending is hard. The Bayeux tapestry traveled in a climate-controlled crate with shock-absorbers, so the temperature and bumps could not harm it."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which two treasures did France lend out, according to the article?",
+      "options": [
+        "The Bayeux tapestry and the Codex Azcatitlan",
+        "The Parthenon marbles and a Maori sail",
+        "The Mona Lisa and a Greek vase",
+        "The Codex Boturini and gold regalia"
+      ],
+      "answerIndex": 0,
+      "explanation": "France lent the Bayeux tapestry to Britain and the Codex Azcatitlan to Mexico."
+    },
+    {
+      "question": "What does \"benevolent\" mean?",
+      "options": [
+        "Kind and wanting to do good",
+        "Angry and loud",
+        "Very old",
+        "Hard to carry"
+      ],
+      "answerIndex": 0,
+      "explanation": "Benevolent means kind and caring, like a museum that looks generous by lending out treasures."
+    },
+    {
+      "question": "A museum keeps an old painting in a cool, dry room and handles it with great care. What idea is this?",
+      "options": [
+        "Conservation",
+        "Codex",
+        "Contraption",
+        "Peruse"
+      ],
+      "answerIndex": 0,
+      "explanation": "Conservation is protecting something old or valuable so it lasts."
+    },
+    {
+      "question": "Why has Greece refused to accept a loan of the Parthenon marbles?",
+      "options": [
+        "It would mean recognising the British Museum as their owner",
+        "The marbles are too heavy to carry",
+        "Greece does not like art",
+        "The loan would cost too much money"
+      ],
+      "answerIndex": 0,
+      "explanation": "Accepting a loan would mean agreeing that the British Museum owns the marbles."
+    },
+    {
+      "question": "What is a codex?",
+      "options": [
+        "A handmade book from long ago",
+        "A kind of museum guard",
+        "A shipping crate",
+        "A modern computer code"
+      ],
+      "answerIndex": 0,
+      "explanation": "A codex is a book made by hand before printing, like the Aztec Codex Azcatitlan."
+    }
+  ]
+}
