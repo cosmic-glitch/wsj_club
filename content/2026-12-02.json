@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-02",
+  "title": "Warren Buffett was America’s greatest investor",
+  "articleUrl": "https://www.economist.com/obituary/2026/12/01/warren-buffett-was-americas-greatest-investor",
+  "articlePageUrl": "/articles/2026-12-02.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "disbursement",
+      "partOfSpeech": "noun",
+      "pronunciation": "dis-BURS-ment",
+      "articleQuote": "as part of the disbursement",
+      "meaning": "A disbursement is a payout: money (or assets) handed out from a larger pot to the people entitled to it. It is a formal word you meet in finance, law and charity. Here, when Mr Buffett closed his investment partnership in 1969, he paid investors back with cash and with shares in Berkshire Hathaway, and the article calls that handing-out the disbursement.",
+      "examples": [
+        "The disbursement of the scholarship fund happens every September.",
+        "After the company was sold, the disbursement to shareholders took several months."
+      ]
+    },
+    {
+      "word": "derided",
+      "partOfSpeech": "verb (past tense)",
+      "pronunciation": "dih-RY-did",
+      "articleQuote": "For a while, he was derided.",
+      "meaning": "To deride someone is to mock them or laugh at them with contempt, treating their ideas as foolish. It is stronger than simply disagreeing. In the article, investors who were getting rich on dotcom stocks laughed at Mr Buffett for refusing to buy what he did not understand, until many of those stocks collapsed and he looked wise.",
+      "examples": [
+        "Early critics derided the inventor’s plan as hopeless, but it worked.",
+        "She was derided for wearing the same coat every day, and she did not care."
+      ]
+    },
+    {
+      "word": "apostle",
+      "partOfSpeech": "noun",
+      "pronunciation": "uh-POSS-ul",
+      "articleQuote": "an apostle of sound finance",
+      "meaning": "Originally, an apostle was one of the earliest followers sent out to spread a religious teaching. Today it describes any passionate champion of an idea, someone who preaches it to others. The article calls Mr Buffett an apostle of sound finance: a man famous for believing in careful, sensible money management and urging others to do the same.",
+      "examples": [
+        "He became an apostle of cycling, urging everyone in town to give up their cars.",
+        "The scientist was an apostle of open data and shared every result online."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Value investing and “Mr Market”",
+      "articleQuote": "Graham was a believer in a bargain, finding shares that were overlooked by the rest of the market.",
+      "meaning": "A share is a small slice of ownership in a company, and its price changes every day. Value investing starts from a simple idea: a company is worth something real, based on the profits it is likely to earn over the years. Call that its “intrinsic value”. The price on the screen can drift far above or below it, and a value investor buys only when the price is clearly lower than the real worth, like buying a good coat at half price.\n\nBenjamin Graham, Mr Buffett’s teacher, gave this a famous picture: Mr Market, a business partner with wild moods. Some days he is euphoric and offers to buy your share at a silly high price; other days he is gloomy and offers to sell his at a silly low one. You never have to deal with him. You can ignore him, and just take advantage when his mood is extreme. That is why Mr Buffett bought Coca-Cola after the 1987 crash had knocked its price down: the business was still strong, only Mr Market was depressed. He then held on for years, because a bargain only pays off if you are patient enough to let the real worth show.\n\nThe article adds a twist: Mr Buffett widened Graham’s approach beyond cheap, unloved shares to excellent companies with strong brands and high returns, as long as the price was fair."
+    },
+    {
+      "name": "Insurance “float” and compounding",
+      "articleQuote": "customers pay premiums upfront and their claims occur much later. That cash was available for Mr Buffett to invest.",
+      "meaning": "An insurance company sells protection. Customers pay a fee, called a premium, at the start, and the company pays out only if something goes wrong, often months or years later. In between, the company is holding a big pile of other people’s money. That pile is called the float, and the company can invest it and keep the gains, as long as it stays able to pay claims when they arrive. It is a bit like borrowing money that costs you little or nothing.\n\nMr Buffett bought insurers for exactly this reason. The float gave Berkshire Hathaway a steady stream of cash to put into shares and whole businesses. Then comes the second ingredient, compounding: when an investment earns a return and you leave the earnings invested, next year you earn on the original money and on last year’s earnings too. Growth snowballs, but slowly at first. That is why Mr Buffett said his ideal holding period was “forever”. A $12 Berkshire share in 1965 is now worth more than $850,000, which is what decades of compounding can do.\n\nThe lesson: a cheap, long-lasting supply of money plus patience beats cleverness over a few weeks."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is “value investing”, the style Mr Buffett learned from Benjamin Graham?",
+      "options": [
+        "Buying whichever shares have risen fastest this month",
+        "Buying shares that sell for less than the company is really worth",
+        "Only buying shares in insurance companies",
+        "Selling shares quickly to lock in small profits"
+      ],
+      "answerIndex": 1,
+      "explanation": "Graham believed in finding shares overlooked by the market and priced below their intrinsic value."
+    },
+    {
+      "question": "What is the insurance “float” that Mr Buffett found so attractive?",
+      "options": [
+        "A fee charged when a customer cancels a policy",
+        "Premiums paid upfront that sit with the insurer until claims arrive later, and can be invested",
+        "A government loan to insurers",
+        "The price of an insurance company’s shares"
+      ],
+      "answerIndex": 1,
+      "explanation": "Customers pay premiums upfront and claims come much later, so the cash is available to invest in the meantime."
+    },
+    {
+      "question": "In the story of “Mr Market”, how should an investor treat him?",
+      "options": [
+        "Follow his mood, buying when he is euphoric",
+        "Do whatever he does so as not to lose out",
+        "Take advantage of his moods, buying when he is gloomy and selling when he is euphoric",
+        "Never speak to any stockbroker"
+      ],
+      "answerIndex": 2,
+      "explanation": "Mr Market is alternately euphoric or depressed; investors should exploit his extremes rather than copy them."
+    },
+    {
+      "question": "What does “derided” mean in “For a while, he was derided”?",
+      "options": [
+        "Mocked with contempt",
+        "Praised loudly",
+        "Ignored politely",
+        "Sued in court"
+      ],
+      "answerIndex": 0,
+      "explanation": "To deride is to ridicule. Investors laughed at Mr Buffett for avoiding dotcom stocks until they collapsed."
+    },
+    {
+      "question": "According to the article, what will Mr Buffett’s legacy most likely be?",
+      "options": [
+        "A famous product that everyone uses",
+        "His skill and patience as an investor, rather than any business innovation",
+        "A company that will surely stay together forever",
+        "Inventing the stock market"
+      ],
+      "answerIndex": 1,
+      "explanation": "The writer says he leaves no product or innovation, and Berkshire might even be broken up, but his investing skill seems unchallengeable."
+    }
+  ]
+}
