@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-02",
+  "title": "Scientists find a tiny new wild cat",
+  "articleUrl": "https://newsforkids.net/articles/2026/09/24/tiny-new-tiger-cat-species-discovered/",
+  "articlePageUrl": "/articles/kids/2026-12-02.html",
+  "voiceQuiz": true,
+  "source": "News for Kids",
+  "vocab": [
+    {
+      "word": "realize",
+      "partOfSpeech": "verb",
+      "pronunciation": "REE-uh-lize",
+      "articleQuote": "In time, they realized there were at least two, and perhaps as many as four different species.",
+      "meaning": "To realize something means to suddenly understand it. You didn't know it before, and now you do. In the article, scientists realized there was more than one kind of tiger cat.",
+      "examples": [
+        "I realized I left my lunch box on the bus.",
+        "Mom realized the cookies were gone when she saw crumbs on my shirt."
+      ]
+    },
+    {
+      "word": "rodent",
+      "partOfSpeech": "noun",
+      "pronunciation": "ROH-dunt",
+      "articleQuote": "But they believe these tiger cats may eat rats or other small rodents, and may do most of their hunting at night.",
+      "meaning": "A rodent is a small animal with sharp front teeth that it uses to gnaw. Mice, rats and squirrels are rodents. In the article, the tiger cats may hunt rats and other small rodents for food.",
+      "examples": [
+        "A hamster is a pet rodent that loves to run on a wheel.",
+        "The squirrel is a rodent that gathers nuts in our park."
+      ]
+    },
+    {
+      "word": "suited",
+      "partOfSpeech": "adjective",
+      "pronunciation": "SOO-tid",
+      "articleQuote": "But after keeping the animal for a year, they realized that it wasn’t really suited to living with people.",
+      "meaning": "If something is suited to a place or a job, it fits well there. It is a good match. In the article, the tiny cat was not suited to living in a house, because it was a wild animal.",
+      "examples": [
+        "Thick boots are suited to a walk in the snow.",
+        "A fish is suited to life in water, not on land."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Wildlife sanctuary",
+      "articleQuote": "The family took the tiny cat to the Senda Verde Wildlife Sanctuary.",
+      "meaning": "A family found a small cat and took it in, but the cat was wild. So they brought it to a wildlife sanctuary. That is where the cat got help.\n\nA wildlife sanctuary is a safe place for wild animals. Workers there feed the animals and keep them safe. Think of a pet shelter, but for wild animals like cats, birds and monkeys. A house cat lives happily with a family. A wild cat needs a place that is more like its real home.\n\nSanctuary workers also learn about the animals. In this story, the workers at Senda Verde met the tiny cat, and that led scientists to study it.\n\nSo a sanctuary is a safe home and a helping place for animals that can't live on their own."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Where is the new wild cat found?",
+      "options": [
+        "Bolivia",
+        "Australia",
+        "Alaska",
+        "Egypt"
+      ],
+      "answerIndex": 0,
+      "explanation": "The tiny tilcayo is found in Bolivia, in South America."
+    },
+    {
+      "question": "Why did the family take the cat to a sanctuary?",
+      "options": [
+        "It was sick with a cold",
+        "It was a wild animal and not suited to living with people",
+        "It ate too much food",
+        "It was too loud"
+      ],
+      "answerIndex": 1,
+      "explanation": "The family saw that the cat was wild. It was not suited to living in a house."
+    },
+    {
+      "question": "What is a wildlife sanctuary?",
+      "options": [
+        "A big store for pet food",
+        "A school for cats",
+        "A safe place for wild animals",
+        "A zoo with no animals"
+      ],
+      "answerIndex": 2,
+      "explanation": "Workers at a sanctuary feed wild animals and keep them safe."
+    },
+    {
+      "question": "How many species of South American tiger cat are there now?",
+      "options": [
+        "One",
+        "Two",
+        "Four",
+        "Five"
+      ],
+      "answerIndex": 3,
+      "explanation": "Scientists studied DNA from 38 tiger cats and found five species."
+    },
+    {
+      "question": "What might the tiny tiger cats eat?",
+      "options": [
+        "Rats and other small rodents",
+        "Only fruit",
+        "Big deer",
+        "Fish from the sea"
+      ],
+      "answerIndex": 0,
+      "explanation": "Scientists think these cats may eat rats or other small rodents, and hunt mostly at night."
+    }
+  ]
+}
