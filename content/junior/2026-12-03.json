@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-03",
+  "title": "What makes eggshells easier to break from the inside than the outside?",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/02/what-makes-eggshells-easier-to-break-from-the-inside-than-the-outside",
+  "articlePageUrl": "/articles/junior/2026-12-03.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "perplex",
+      "partOfSpeech": "verb",
+      "pronunciation": "per-PLEX",
+      "articleQuote": "has perplexed biologists for decades",
+      "meaning": "To perplex someone is to confuse them so much that they cannot figure something out. Here, scientists were puzzled for many years about how an eggshell can be strong and weak at once. A tricky riddle with no clear answer can perplex a whole class.",
+      "examples": [
+        "The magic trick perplexed everyone at the party.",
+        "The strange noise in the basement perplexed my dad."
+      ]
+    },
+    {
+      "word": "vulnerable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "VUL-ner-uh-bul",
+      "articleQuote": "these defences are highly vulnerable to attacks from within",
+      "meaning": "Something vulnerable is easy to hurt, break, or damage. Here, the shell's protection is weak against pushing from the inside, which lets a chick escape. A sandcastle at the edge of the water is vulnerable to the waves.",
+      "examples": [
+        "A baby bird is vulnerable until its feathers grow in.",
+        "Our team felt vulnerable when our best player got hurt."
+      ]
+    },
+    {
+      "word": "distribute",
+      "partOfSpeech": "verb",
+      "pronunciation": "dis-TRIB-yoot",
+      "articleQuote": "helps distribute stress across the shell",
+      "meaning": "To distribute something is to spread it out over an area or among many people. Here, the membrane spreads a push across a wide part of the shell instead of one small spot. A teacher can distribute worksheets to every desk in the room.",
+      "examples": [
+        "Please distribute the snacks evenly so everyone gets some.",
+        "A backpack with wide straps helps distribute the weight across your shoulders."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Membrane",
+      "articleQuote": "The stretchy collagen-rich membrane that lies between the shell and its contents",
+      "meaning": "A **membrane** is a very thin, soft layer that covers or separates things. Many membranes are stretchy, and some let certain things pass through while keeping others out.\n\nPeel a hard-boiled egg and you will see one: the thin, slippery skin stuck to the inside of the shell. Your own body has membranes too, like the thin lining inside your mouth and nose.\n\nIn the article, the egg's membrane is a big part of the shell's defense. It is stretchy, so it spreads a push over a wider area, and it is much harder to break than the shell by itself. That is why a cracked egg can still hold its insides together for a moment."
+    },
+    {
+      "name": "Calcium",
+      "articleQuote": "the embryonic chick absorbs calcium from the mammillary cones to help its bones develop",
+      "meaning": "**Calcium** is a mineral that living things use to build hard parts of their bodies, like bones and teeth. It is also the main ingredient in eggshells, and in chalk and seashells.\n\nThink of calcium like the bricks of a house. Your body needs a steady supply of bricks to keep its walls strong, which is why milk, cheese, and leafy greens, which are full of calcium, are good for growing kids.\n\nA growing chick needs those bricks too. The article says the chick takes calcium from the inside of its own eggshell to build its bones. That makes the shell a little thinner from the inside, which helps the chick break out when it is ready to hatch."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why is an eggshell stronger against pushes from outside than from inside?",
+      "options": [
+        "Its curved shape and stretchy membrane spread out the force from outside",
+        "The shell is thicker on the outside",
+        "Chicks have very weak beaks",
+        "The shell is made of glass"
+      ],
+      "answerIndex": 0,
+      "explanation": "The dome shape and membrane spread outside force around, but those defenses are weak against a sharp push from within."
+    },
+    {
+      "question": "What does \"vulnerable\" mean?",
+      "options": [
+        "Easy to hurt or break",
+        "Very loud",
+        "Hard to see",
+        "Full of calcium"
+      ],
+      "answerIndex": 0,
+      "explanation": "Something vulnerable is easy to damage, like a sandcastle near the waves."
+    },
+    {
+      "question": "Which sentence uses \"distribute\" correctly?",
+      "options": [
+        "The coach will distribute jerseys to every player.",
+        "I will distribute my nap until dinner.",
+        "The puzzle was too distribute to solve.",
+        "She distribute happy yesterday."
+      ],
+      "answerIndex": 0,
+      "explanation": "To distribute means to spread something out or hand it out to many."
+    },
+    {
+      "question": "What is a membrane, like the one inside an eggshell?",
+      "options": [
+        "A thin, soft, often stretchy layer",
+        "A hard crust of stone",
+        "A kind of bird",
+        "A tool for cracking eggs"
+      ],
+      "answerIndex": 0,
+      "explanation": "A membrane is a thin, soft layer that covers or separates things."
+    },
+    {
+      "question": "Why does the chick take calcium from the inside of its shell?",
+      "options": [
+        "To build its bones, which also makes the shell a bit easier to break",
+        "To make the shell thicker",
+        "To grow feathers",
+        "To keep warm"
+      ],
+      "answerIndex": 0,
+      "explanation": "Calcium builds the chick's bones, and taking it from the shell thins the shell slightly for hatching."
+    }
+  ]
+}
