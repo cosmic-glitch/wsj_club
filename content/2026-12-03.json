@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-03",
+  "title": "When China makes everything",
+  "articleUrl": "https://www.economist.com/leaders/2026/12/03/when-china-makes-everything",
+  "articlePageUrl": "/articles/2026-12-03.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "formidable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "FOR-mih-duh-bul",
+      "articleQuote": "Its formidable factories pose a challenge for the rest of the world.",
+      "meaning": "Formidable describes something that is impressively strong or difficult, so that you would think twice before facing it. It is about the respect or worry a thing inspires, whether that is a team, an opponent or a task. Here the Economist uses it for China’s factories: their sheer size and range make them a force other countries must take seriously.",
+      "examples": [
+        "Our chess club’s captain is a formidable opponent; nobody wants to draw her in the first round.",
+        "Learning three languages at once is a formidable task, but she is determined."
+      ]
+    },
+    {
+      "word": "belligerence",
+      "partOfSpeech": "noun",
+      "pronunciation": "buh-LIJ-er-ents",
+      "articleQuote": "people who cannot sack their leaders must endure the blowback from those leaders’ belligerence",
+      "meaning": "Belligerence is an aggressive, hostile eagerness to fight, whether in a war or just in a quarrel. The related adjective belligerent can describe a country, or a person who picks arguments. In the article it describes leaders who start conflicts: when citizens cannot vote such leaders out, they are the ones who suffer the consequences of that aggression.",
+      "examples": [
+        "His belligerence at the game made the referee warn him twice.",
+        "The two countries traded belligerence for weeks before sitting down to talk."
+      ]
+    },
+    {
+      "word": "negligent",
+      "partOfSpeech": "adjective",
+      "pronunciation": "NEG-lih-jent",
+      "articleQuote": "it is negligent to rely on an adversary to supply what you would need to win a fight",
+      "meaning": "Negligent means failing to take the care that a sensible person would, so that harm becomes more likely. It is stronger than forgetful: it suggests you should have known better. The article says it is negligent for democracies to depend on a rival for the things they would need in a conflict, because that is a risk that careful planning could avoid.",
+      "examples": [
+        "The lifeguard was negligent when he left his chair to check his phone.",
+        "It would be negligent to start a long hike without carrying any water."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Value added",
+      "articleQuote": "China’s share of global value-added in manufacturing has risen to about a third",
+      "meaning": "China makes about a third of the world’s manufacturing output, and America only 15%. But what is being counted? The economics measure here is **value added**, and it avoids double counting.\n\nImagine a bakery. It buys flour, sugar and eggs for $3 and sells a cake for $10. The value the bakery *added* is $10 minus $3, so $7: the work, skill and equipment it brought to the ingredients. If you counted both the farmer’s eggs and the finished cake at full price, the eggs would be counted twice. Add up the value added at every step of a supply chain and you get exactly the final price, with nothing counted twice.\n\nNation by nation, adding up the value added by every factory inside its borders gives that country’s manufacturing value-added, the usual way of comparing industrial size. It is a part of GDP, the value added by the whole economy. A country can assemble many gadgets from imported parts and add little value; a country that makes the parts, the machines and the final product adds a lot. That is why the article’s point is striking: China’s total is large and also spans the whole chain, from flip-flops to electric cars.\n\nWhenever someone compares how much two countries make, ask whether the number counts value added or just the total value of goods that pass through."
+    },
+    {
+      "name": "Current-account surplus",
+      "articleQuote": "Inadequate domestic demand means China exports much more than it imports.",
+      "meaning": "Some people say China’s factory power is just the result of an unbalanced economy: it sells far more to the world than it buys. The economics term for that gap is the **current-account surplus**.\n\nA country’s *current account* is the running tally of money flowing across its borders for goods, services and income. Add up what foreigners pay the country for what it sells them, then subtract what the country pays foreigners. If more comes in than goes out, that is a *surplus*; if more goes out, it is a *deficit*.\n\nTake a simple version: a town of bakers that sells $100 of bread to the next town, but buys only $60 of goods back. Its surplus is $40. The town has been paid $40 it has not yet spent, so it saves it, often by lending to other places. America runs the opposite, a deficit, buying more than it sells.\n\nThe article uses the idea to test a proposed fix. China’s surplus is less than a fifth the size of its manufacturing value-added. So even if China bought more and sold less until the surplus vanished, most of its factory capacity would still be there.\n\nWhen a country’s trade is in surplus, ask who is buying the extra goods and with whose savings."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the article, what is China’s share of global value-added in manufacturing?",
+      "options": [
+        "About one-sixth",
+        "About a third, against America’s 15%",
+        "About 15%, the same as America",
+        "About two-thirds"
+      ],
+      "answerIndex": 1,
+      "explanation": "China’s share has risen to about a third, with America in second place at 15%."
+    },
+    {
+      "question": "How did China show in 2025 that its industrial strength could make America back down?",
+      "options": [
+        "By cutting its own tariffs to zero",
+        "By briefly starving some American production lines of rare-earth magnets",
+        "By buying every American car factory",
+        "By banning all American tourists"
+      ],
+      "answerIndex": 1,
+      "explanation": "Rare-earth magnets are low-value but essential inputs to electric vehicles, and China’s controls briefly stopped some US lines."
+    },
+    {
+      "question": "A bakery buys $3 of ingredients and sells a cake for $10. What is the value it added?",
+      "options": [
+        "$3",
+        "$7",
+        "$10",
+        "$13"
+      ],
+      "answerIndex": 1,
+      "explanation": "Value added is the sale price minus the cost of the inputs bought in: $10 − $3 = $7."
+    },
+    {
+      "question": "Why does the article say forcing China to rebalance its economy would not solve the problem?",
+      "options": [
+        "China’s current-account surplus is small compared with its manufacturing value-added, so its industrial muscle would survive",
+        "China would refuse to trade with anyone",
+        "Rebalancing would make China’s stock market rise",
+        "America’s economy would collapse first"
+      ],
+      "answerIndex": 0,
+      "explanation": "The surplus is less than a fifth of manufacturing value-added, so China’s size and diversity would keep its industrial advantage."
+    },
+    {
+      "question": "What does the article recommend as the best option for America and its allies?",
+      "options": [
+        "Copy Mr Trump’s tariffs on friend and foe alike",
+        "Seek peace through industrial strength, building a friendly supply chain for robots",
+        "Stop trading with every country",
+        "Rely on China to keep supplying parts"
+      ],
+      "answerIndex": 1,
+      "explanation": "Together the allies can still out-manufacture China, and the capacity to wage a robotised war makes one less likely."
+    }
+  ]
+}
