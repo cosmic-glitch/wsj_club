@@ -1,0 +1,416 @@
+[
+  {
+    "k": "massive",
+    "t": "massive",
+    "kind": "vocab",
+    "pron": "MASS-iv",
+    "forms": [
+      "massive"
+    ],
+    "text": "Massive means very big and heavy. The ship was massive, even longer than the Titanic.",
+    "audio": true
+  },
+  {
+    "k": "attract",
+    "t": "attract",
+    "kind": "vocab",
+    "pron": "uh-TRAKT",
+    "forms": [
+      "attract"
+    ],
+    "text": "To attract something is to make it come closer. The reef should attract big fish.",
+    "audio": true
+  },
+  {
+    "k": "specialize",
+    "t": "specializes",
+    "kind": "vocab",
+    "pron": "SPESH-uh-lize-iz",
+    "forms": [
+      "specializes"
+    ],
+    "text": "When someone specializes in something, they do that one thing very well. This company is an expert at building reefs.",
+    "audio": true
+  },
+  {
+    "k": "ss-united-states",
+    "t": "SS United States",
+    "kind": "phrase",
+    "forms": [
+      "SS United States"
+    ],
+    "text": "The name of a very big, fast ocean ship. SS stands for steamship.",
+    "audio": true
+  },
+  {
+    "k": "destin",
+    "t": "Destin",
+    "kind": "name",
+    "forms": [
+      "Destin"
+    ],
+    "text": "A city in Florida, next to the sea.",
+    "audio": true
+  },
+  {
+    "k": "florida",
+    "t": "Florida",
+    "kind": "name",
+    "forms": [
+      "Florida"
+    ],
+    "text": "A state in the southeast of the United States. It has lots of beaches.",
+    "audio": true
+  },
+  {
+    "k": "artificial-reef",
+    "t": "artificial reef",
+    "kind": "phrase",
+    "forms": [
+      "artificial reef",
+      "artificial reefs"
+    ],
+    "text": "A reef made by people, not by nature. It gives sea animals a place to live.",
+    "audio": true
+  },
+  {
+    "k": "man-made",
+    "t": "man-made",
+    "kind": "word",
+    "forms": [
+      "man-made"
+    ],
+    "text": "Made by people, not by nature.",
+    "audio": true
+  },
+  {
+    "k": "coral",
+    "t": "corals",
+    "kind": "word",
+    "forms": [
+      "corals"
+    ],
+    "text": "Coral looks like rock, but it is made of tiny animals. They stick to hard things in the sea.",
+    "audio": true
+  },
+  {
+    "k": "atlantic",
+    "t": "Atlantic Ocean",
+    "kind": "name",
+    "forms": [
+      "Atlantic Ocean"
+    ],
+    "text": "A huge ocean between America and Europe.",
+    "audio": true
+  },
+  {
+    "k": "titanic",
+    "t": "Titanic",
+    "kind": "phrase",
+    "forms": [
+      "Titanic"
+    ],
+    "text": "A famous giant ship that sank a long time ago.",
+    "audio": true
+  },
+  {
+    "k": "mph",
+    "t": "mph",
+    "kind": "word",
+    "forms": [
+      "mph"
+    ],
+    "text": "Short for miles per hour. It tells how fast something goes.",
+    "audio": true
+  },
+  {
+    "k": "kph",
+    "t": "kph",
+    "kind": "word",
+    "forms": [
+      "kph"
+    ],
+    "text": "Short for kilometers per hour. It is another way to tell how fast something goes.",
+    "audio": true
+  },
+  {
+    "k": "meters",
+    "t": "meters",
+    "kind": "word",
+    "forms": [
+      "meters"
+    ],
+    "text": "A meter is a way to measure length. It is a bit longer than a big step.",
+    "audio": true
+  },
+  {
+    "k": "record",
+    "t": "record",
+    "kind": "word",
+    "forms": [
+      "record"
+    ],
+    "text": "A record is the best or fastest ever done.",
+    "audio": true
+  },
+  {
+    "k": "scrap",
+    "t": "scrap metal",
+    "kind": "phrase",
+    "forms": [
+      "scrap metal"
+    ],
+    "text": "Old metal that is melted down and used again.",
+    "audio": true
+  },
+  {
+    "k": "okaloosa",
+    "t": "Okaloosa County",
+    "kind": "name",
+    "forms": [
+      "Okaloosa County"
+    ],
+    "text": "A part of Florida, like a big neighborhood run by local leaders.",
+    "audio": true
+  },
+  {
+    "k": "county",
+    "t": "county",
+    "kind": "word",
+    "forms": [
+      "county"
+    ],
+    "text": "A part of a state with its own local leaders.",
+    "audio": true
+  },
+  {
+    "k": "marlin",
+    "t": "marlin",
+    "kind": "word",
+    "forms": [
+      "marlin"
+    ],
+    "text": "A big, strong fish with a long pointy nose.",
+    "audio": true
+  },
+  {
+    "k": "tuna",
+    "t": "tuna",
+    "kind": "word",
+    "forms": [
+      "tuna"
+    ],
+    "text": "A large fish that swims very fast.",
+    "audio": true
+  },
+  {
+    "k": "tourists",
+    "t": "tourists",
+    "kind": "word",
+    "forms": [
+      "tourists"
+    ],
+    "text": "People who travel to a place for fun.",
+    "audio": true
+  },
+  {
+    "k": "dive",
+    "t": "dive",
+    "kind": "word",
+    "forms": [
+      "dive"
+    ],
+    "text": "To swim down under the water.",
+    "audio": true
+  },
+  {
+    "k": "tipping",
+    "t": "tipping",
+    "kind": "word",
+    "forms": [
+      "tipping"
+    ],
+    "text": "Falling over onto one side.",
+    "audio": true
+  },
+  {
+    "k": "settle",
+    "t": "settle",
+    "kind": "word",
+    "forms": [
+      "settle"
+    ],
+    "text": "To slowly sink down and rest in one place.",
+    "audio": true
+  },
+  {
+    "k": "coleen",
+    "t": "Coleen Marine",
+    "kind": "phrase",
+    "forms": [
+      "Coleen Marine"
+    ],
+    "text": "The name of a company that builds reefs under the sea.",
+    "audio": true
+  },
+  {
+    "k": "rust",
+    "t": "rust",
+    "kind": "word",
+    "forms": [
+      "rust"
+    ],
+    "text": "The brown, flaky stuff that grows on old metal.",
+    "audio": true
+  },
+  {
+    "k": "decks",
+    "t": "decks",
+    "kind": "word",
+    "forms": [
+      "decks"
+    ],
+    "text": "The flat floors of a ship.",
+    "audio": true
+  },
+  {
+    "k": "portholes",
+    "t": "portholes",
+    "kind": "word",
+    "forms": [
+      "portholes"
+    ],
+    "text": "Small, round windows on a ship.",
+    "audio": true
+  },
+  {
+    "k": "smokestacks",
+    "t": "smokestacks",
+    "kind": "word",
+    "forms": [
+      "smokestacks"
+    ],
+    "text": "Tall pipes on a ship that let smoke out.",
+    "audio": true
+  },
+  {
+    "k": "hull",
+    "t": "hull",
+    "kind": "word",
+    "forms": [
+      "hull"
+    ],
+    "text": "The main body of a ship.",
+    "audio": true
+  },
+  {
+    "k": "tanks",
+    "t": "tanks",
+    "kind": "word",
+    "forms": [
+      "tanks"
+    ],
+    "text": "Big containers that hold water or other things.",
+    "audio": true
+  },
+  {
+    "k": "seawater",
+    "t": "seawater",
+    "kind": "word",
+    "forms": [
+      "seawater"
+    ],
+    "text": "The salty water of the sea.",
+    "audio": true
+  },
+  {
+    "k": "beneath",
+    "t": "beneath",
+    "kind": "word",
+    "forms": [
+      "beneath"
+    ],
+    "text": "Under something.",
+    "audio": true
+  },
+  {
+    "k": "waves",
+    "t": "waves",
+    "kind": "word",
+    "forms": [
+      "waves"
+    ],
+    "text": "Moving ridges of water on the sea.",
+    "audio": true
+  },
+  {
+    "k": "susan",
+    "t": "Susan Gibbs",
+    "kind": "name",
+    "forms": [
+      "Susan Gibbs"
+    ],
+    "text": "A woman whose grandfather designed the ship.",
+    "audio": true
+  },
+  {
+    "k": "designed",
+    "t": "designed",
+    "kind": "word",
+    "forms": [
+      "designed"
+    ],
+    "text": "Planned how something should look and work.",
+    "audio": true
+  },
+  {
+    "k": "mixed",
+    "t": "mixed feelings",
+    "kind": "phrase",
+    "forms": [
+      "mixed feelings"
+    ],
+    "text": "Feeling two different ways at once, like happy and sad.",
+    "audio": true
+  },
+  {
+    "k": "scuba",
+    "t": "scuba divers",
+    "kind": "phrase",
+    "forms": [
+      "scuba divers"
+    ],
+    "text": "People who swim deep under water with air tanks on their backs.",
+    "audio": true
+  },
+  {
+    "k": "surface",
+    "t": "surface",
+    "kind": "word",
+    "forms": [
+      "surface"
+    ],
+    "text": "The top of the water.",
+    "audio": true
+  },
+  {
+    "k": "oriskany",
+    "t": "USS Oriskany",
+    "kind": "phrase",
+    "forms": [
+      "USS Oriskany"
+    ],
+    "text": "A giant old war ship that was also sunk to make a reef.",
+    "audio": true
+  },
+  {
+    "k": "aircraft",
+    "t": "aircraft carrier",
+    "kind": "phrase",
+    "forms": [
+      "aircraft carrier"
+    ],
+    "text": "A huge ship where airplanes take off and land.",
+    "audio": true
+  }
+]
