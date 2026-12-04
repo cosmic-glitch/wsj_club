@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-04",
+  "title": "Why African wild dogs walk 4,000km",
+  "articleUrl": "https://www.economist.com/middle-east-and-africa/2026/12/03/why-african-wild-dogs-walk-4000km",
+  "articlePageUrl": "/articles/junior/2026-12-04.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "odyssey",
+      "partOfSpeech": "noun",
+      "pronunciation": "OD-ih-see",
+      "articleQuote": "able to undertake such odysseys",
+      "meaning": "An odyssey is a long, adventurous journey, often with many twists and challenges along the way. The word comes from an ancient Greek story about a hero's ten-year trip home. Here, it describes the wild dogs' trek of thousands of kilometres across roads and rivers.",
+      "examples": [
+        "Our road trip across the country turned into a week-long odyssey.",
+        "Finding the lost puppy was an odyssey that took us through the whole neighborhood."
+      ]
+    },
+    {
+      "word": "burgeoning",
+      "partOfSpeech": "adjective",
+      "pronunciation": "BUR-jun-ing",
+      "articleQuote": "near burgeoning industrial towns",
+      "meaning": "Something burgeoning is growing or spreading quickly. Here, the towns near the dogs' path are getting bigger fast, which leaves less open land for wildlife. A burgeoning pile of laundry can take over your whole bedroom floor.",
+      "examples": [
+        "The burgeoning crowd outside the stadium grew bigger every minute.",
+        "Her burgeoning collection of stickers filled three whole albums."
+      ]
+    },
+    {
+      "word": "permeable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "PER-mee-uh-bul",
+      "articleQuote": "they are “permeable”",
+      "meaning": "Something permeable lets other things pass through it. A coffee filter is permeable to water but not to coffee grounds. Here, a permeable landscape is one where animals can still get through, because fences and other barriers are few.",
+      "examples": [
+        "A paper towel is permeable, so it soaks up spilled juice.",
+        "The soccer team's defense was permeable, and the other team scored again and again."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Endangered species",
+      "articleQuote": "among the continent’s most endangered big carnivores",
+      "meaning": "Imagine a school with only a few students left in one grade. If just a handful of them moved away, the grade might disappear. An **endangered species** is in the same kind of trouble: so few of its animals are left that it could vanish from the Earth forever. When every one of a species is gone, we call it **extinct**, and that cannot be undone.\n\nScientists in the field of conservation biology decide which species are endangered by counting animals, watching whether the numbers are falling, and checking how much land is left for them. A group called the IUCN keeps a worldwide list, with levels that run from \"vulnerable\" to \"endangered\" to \"critically endangered\".\n\nSpecies usually become endangered because people take away their homes, hunt them, or trap them. African wild dogs have fewer than 7,000 adults left, and humans cause most of their deaths. Knowing a species is endangered tells you its numbers are low and falling, and that protecting its land and its safety can still save it."
+    },
+    {
+      "name": "Genetic diversity",
+      "articleQuote": "maintain genetic diversity by allowing for movement and mating between distant populations",
+      "meaning": "Every animal gets its **genes**, the instructions for how its body is built, from its parents. In a group, the genes are never all identical. Some dogs may have genes for stronger lungs, others for better resistance to a disease. This mix of different genes is called **genetic diversity**, and biologists study it in the field of genetics.\n\nThink of a class where every student studies only one way. If that way fails on the test, everyone fails. A class with many study methods is safer, because some students will still do well. A species works the same way. If a new disease arrives, a diverse group is likely to have some animals that can survive it.\n\nA small, cut-off pack has to breed with relatives, and its genes become more and more alike. That is why wild dogs need to travel and meet other packs far away. Mixing genes between distant groups keeps a species healthy over time."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What made the journey of the three wild dog brothers special?",
+      "options": [
+        "It was the longest trip ever recorded for an African mammal",
+        "It was the first time wild dogs had crossed a river",
+        "It ended in a national park with more than a hundred dogs",
+        "It was the shortest trip scientists tracked"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says the three brothers trekked over 4,000km, the longest journey recorded for an African mammal."
+    },
+    {
+      "question": "Why did the researchers find the wild dog study to be good news?",
+      "options": [
+        "It showed that wild dog numbers have doubled",
+        "It showed that populations are still connected across large landscapes",
+        "It showed that wild dogs no longer need open land",
+        "It showed that humans no longer harm wild dogs"
+      ],
+      "answerIndex": 1,
+      "explanation": "The study found the dogs still travel far enough to link distant populations, so the connections between them still exist."
+    },
+    {
+      "question": "Why do wild dog packs need to travel and mate with distant populations?",
+      "options": [
+        "To find bigger national parks to live in",
+        "To get away from towns and farms",
+        "To keep a healthy mix of genes in the species",
+        "To hunt larger animals"
+      ],
+      "answerIndex": 2,
+      "explanation": "Movement and mating between far-apart populations maintains genetic diversity."
+    },
+    {
+      "question": "In the article, what does it mean for a landscape to be \"permeable\"?",
+      "options": [
+        "It is covered in thick forest",
+        "It is free of every human being",
+        "It has lots of water",
+        "Animals can move through it without many barriers"
+      ],
+      "answerIndex": 3,
+      "explanation": "A permeable landscape lets wildlife pass through, which can mean removing fences and other barriers."
+    },
+    {
+      "question": "Which step does the article suggest could help wild dogs survive?",
+      "options": [
+        "Moving all wild dogs into zoos",
+        "Removing fences and curbing the snaring of animals",
+        "Building more roads through national parks",
+        "Keeping packs apart from each other"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article says keeping land permeable may mean removing fences and barriers and curbing the snaring of animals for bushmeat."
+    }
+  ]
+}
