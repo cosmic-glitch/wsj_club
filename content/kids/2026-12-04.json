@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-04",
+  "title": "Tiny living things hide in caves made by lava",
+  "articleUrl": "https://www.timeforkids.com/g34/life-in-lava-tubes-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-04.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "survive",
+      "partOfSpeech": "verb",
+      "pronunciation": "sur-VYVE",
+      "articleQuote": "This might help them survive.",
+      "meaning": "To survive means to stay alive, even when things are hard. You might survive a cold night by wearing a warm coat. In the article, tiny cave microbes find ways to stay alive in a dark, quiet place.",
+      "examples": [
+        "A cactus can survive in the desert with very little water.",
+        "Our pet fish cannot survive without clean water."
+      ]
+    },
+    {
+      "word": "communicate",
+      "partOfSpeech": "verb",
+      "pronunciation": "kuh-MYOO-nih-kate",
+      "articleQuote": "Scientists are now learning how groups of microbes communicate.",
+      "meaning": "To communicate means to share a message with someone. You can talk, wave, or write a note. In the article, microbes send out chemical signals to talk to each other.",
+      "examples": [
+        "My dog communicates with me by wagging her tail.",
+        "I communicate with my grandma by calling her on the phone."
+      ]
+    },
+    {
+      "word": "environment",
+      "partOfSpeech": "noun",
+      "pronunciation": "en-VY-run-ment",
+      "articleQuote": "Cave microbes have their own ways of surviving their environment.",
+      "meaning": "An environment is the place where something lives, with everything around it. It includes the air, the water, the ground, and the weather. In the article, the cave is the microbes' environment.",
+      "examples": [
+        "A pond is a good environment for frogs.",
+        "The playground is a fun environment for kids to run and play."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Volcano",
+      "articleQuote": "They were formed by volcanic activity.",
+      "meaning": "The caves in this article were made by a volcano. A volcano is a mountain with a hole at the top. Hot melted rock from deep inside the Earth can push out of it.\n\nMelted rock is called lava. Think of hot chocolate that is so hot it flows. When a volcano erupts, lava runs down the mountain like a river. The air cools the top of the lava, and it turns into hard black rock.\n\nSometimes the lava under the hard top keeps flowing away. Then it leaves an empty tunnel behind. That tunnel is a lava tube, and you can walk inside it like a cave.\n\nSo a volcano can build mountains, make new rock, and even carve out caves."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What are the colorful patches on the cave walls?",
+      "options": [
+        "Paint left by visitors",
+        "Groups of tiny living things called microbes",
+        "Pieces of gold and silver",
+        "Flowers that grow in the dark"
+      ],
+      "answerIndex": 1,
+      "explanation": "The gold, silver, tan, and pink splotches are made of microbes."
+    },
+    {
+      "question": "How is a lava tube made?",
+      "options": [
+        "Lava keeps flowing underneath and leaves an empty tube",
+        "Scientists dig it with big tools",
+        "Rain washes the rock away",
+        "Microbes eat a hole in the ground"
+      ],
+      "answerIndex": 0,
+      "explanation": "The top of the lava turns hard, and the lava below drains away. That leaves an empty tube."
+    },
+    {
+      "question": "Why do scientists study microbes in Hawaii's caves?",
+      "options": [
+        "They want to find gold",
+        "They want to make the caves bigger",
+        "Mars has lava tubes too, so the microbes might be like life there",
+        "They want to find new pets"
+      ],
+      "answerIndex": 2,
+      "explanation": "Mars has lava tubes. Scientists wonder if rock-loving microbes live there too."
+    },
+    {
+      "question": "Microbes can send chemical signals to talk to each other. What word means to share a message?",
+      "options": [
+        "Survive",
+        "Environment",
+        "Erupt",
+        "Communicate"
+      ],
+      "answerIndex": 3,
+      "explanation": "To communicate means to share a message. Microbes do it with chemical signals."
+    },
+    {
+      "question": "How might microbes help astronauts on Mars?",
+      "options": [
+        "They could help make soil where plants can grow",
+        "They could fly the rocket",
+        "They could build a house",
+        "They could make the trip shorter"
+      ],
+      "answerIndex": 0,
+      "explanation": "Some microbes eat rocks and release nutrients. That could turn Martian dirt into good soil for gardens."
+    }
+  ]
+}
