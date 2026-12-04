@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-04",
+  "title": "Is AI to blame for the graduate recession?",
+  "articleUrl": "https://www.economist.com/finance-and-economics/2026/12/03/is-ai-to-blame-for-the-graduate-recession",
+  "articlePageUrl": "/articles/2026-12-04.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "incriminate",
+      "partOfSpeech": "verb",
+      "pronunciation": "in-KRIM-ih-nayt",
+      "articleQuote": "The early evidence incriminating artificial intelligence in the graduate slump is murkier than it might seem.",
+      "meaning": "To incriminate someone is to show, or make it look, as though they are guilty of a crime or a wrongdoing. It is a detective word: fingerprints, a text message or a muddy footprint can all incriminate a suspect. The Economist uses it playfully for AI, treated as the suspect in the case of the missing graduate jobs. The evidence pointing at AI, it says, is less damning than people assume.",
+      "examples": [
+        "The muddy footprints on the carpet seemed to incriminate the dog, but the cat had a guilty look too.",
+        "He refused to answer the question, saying the answer might incriminate him."
+      ]
+    },
+    {
+      "word": "osmosis",
+      "partOfSpeech": "noun",
+      "pronunciation": "oz-MOH-sis",
+      "articleQuote": "With fewer opportunities to learn by osmosis, rookies take longer to become productive, making them a less attractive investment.",
+      "meaning": "In science, osmosis is how water slowly seeps through a thin membrane, such as the wall of a plant root. In everyday speech, to learn something by osmosis is to pick it up gradually and without trying, just by being around it. The article's point is that new employees absorb a lot simply by sitting near experienced colleagues, and working from home removes that.",
+      "examples": [
+        "She never took a Spanish class, but she picked up a lot by osmosis from living next door to her grandparents.",
+        "Good manners are often learned by osmosis, from watching how the grown-ups around you behave."
+      ]
+    },
+    {
+      "word": "premium",
+      "partOfSpeech": "noun",
+      "pronunciation": "PREE-mee-um",
+      "articleQuote": "Supervising inexperienced workers is likewise trickier from afar, putting a premium on recruits who need little hand-holding.",
+      "meaning": "A premium is an extra amount, whether extra money paid for something better or, as here, extra value placed on a quality. To put a premium on something is to treat it as especially valuable. Employers who find it hard to supervise from afar put a premium on workers who can manage alone, so experienced candidates are favoured. You may also meet the word as the regular fee paid for insurance.",
+      "examples": [
+        "Because the tickets were nearly sold out, scalpers sold them at a steep premium.",
+        "In a crowded airport, a hotel room near the gate carries a premium that tired travellers will pay."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Confounding variables",
+      "articleQuote": "One complication is that jobs most exposed to AI are also among the easiest to do from home.",
+      "meaning": "The article's puzzle is: graduates are struggling to find work, and AI arrived at about the same time, so is AI the cause? The trouble is that something else arrived too: remote work. When two possible causes travel together, untangling them is hard. A hidden extra factor mixed up with the one you are studying is called a **confounder**, or *confounding variable*.\n\nHere is a simple version. Suppose students who eat breakfast get better grades. Does breakfast raise grades? Maybe. But students who eat breakfast may also sleep more, live in calmer homes and arrive on time. Those other things are tangled up with breakfast, so a simple comparison cannot tell you which one is doing the work.\n\nThe usual fix is to compare cases where the confounder is held still. That is what the economists in the article do. They ask: among jobs that are equally remote, does being exposed to AI still predict fewer junior hires? One study finds that once remote work is accounted for, AI exposure loses much of its explanatory power. Another finds the reverse after tweaking its choices, which is why the article says the debate is far from settled.\n\nWhenever you hear that X caused Y, ask what else changed at the same time as X."
+    },
+    {
+      "name": "Human capital",
+      "articleQuote": "In a remote world, better to buy human capital than to build it.",
+      "meaning": "Economists call the skills, knowledge and experience that make a worker productive **human capital**. Like a factory or a machine, it is something that earns a return over time, but it lives in people's heads and hands, and it has to be created.\n\nA firm can get it in two ways. It can *build* it: hire a young graduate who knows little, then spend months training them until they are useful. Or it can *buy* it: hire someone who already has the experience and pay them more. Building is a bet. It costs time and supervision up front, and the trained worker may leave for a rival afterwards.\n\nThe article's argument is that remote work makes building more expensive. Rookies learn less by watching colleagues and need more supervision, which is harder to give over a video call. So more firms choose to buy, and experienced workers win. That is why entry-level postings have fallen while senior ones have jumped.\n\nIt is also why a first job matters beyond the pay: it is where much of a person's human capital gets built."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the article, why might blaming AI for the graduate slump be premature?",
+      "options": [
+        "The slowdown in junior hiring began soon after ChatGPT's release, when few firms were actually using it",
+        "Graduates are no longer interested in office jobs",
+        "AI has not yet been invented in a form firms can use",
+        "Unemployment among graduates is lower than the national rate"
+      ],
+      "answerIndex": 0,
+      "explanation": "The slowdown began suspiciously soon after ChatGPT appeared, before most firms used generative AI, and tech was also recovering from a pandemic-era hiring binge."
+    },
+    {
+      "question": "What did the Ramp and Revelio Labs study find about companies investing heavily in AI?",
+      "options": [
+        "They cut their junior ranks by 12%",
+        "They expanded their junior ranks by 12% relative to comparable firms",
+        "They stopped hiring graduates entirely",
+        "They moved all their staff back to the office"
+      ],
+      "answerIndex": 1,
+      "explanation": "Companies investing most in AI grew their junior ranks by 12% relative to similar firms over two years, so AI may even boost demand for junior workers."
+    },
+    {
+      "question": "Why does remote work make firms less keen on hiring inexperienced workers?",
+      "options": [
+        "Remote workers refuse to be trained",
+        "Rookies learn less by osmosis and are harder to supervise from afar",
+        "Remote work lowers salaries for everyone",
+        "Graduates dislike working from home"
+      ],
+      "answerIndex": 1,
+      "explanation": "With fewer chances to learn from nearby colleagues and harder supervision, rookies take longer to become productive."
+    },
+    {
+      "question": "What is a confounding variable?",
+      "options": [
+        "A hidden extra factor tangled up with the one being studied, making cause hard to pin down",
+        "A mistake in a spreadsheet",
+        "The final result of an experiment",
+        "A factor that has no effect on anything"
+      ],
+      "answerIndex": 0,
+      "explanation": "Remote work and AI exposure travel together, so each can masquerade as the cause of the graduate slump."
+    },
+    {
+      "question": "What does it mean that firms prefer to 'buy human capital' rather than 'build' it?",
+      "options": [
+        "They hire experienced workers instead of training beginners",
+        "They purchase more computers",
+        "They build bigger offices",
+        "They pay graduates in shares"
+      ],
+      "answerIndex": 0,
+      "explanation": "Building human capital means training beginners, which costs time and supervision; buying means hiring people who already have the skills."
+    }
+  ]
+}
