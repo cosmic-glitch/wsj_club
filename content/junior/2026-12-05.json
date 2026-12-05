@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-05",
+  "title": "Can ultra-processed foods be healthy?",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/04/can-ultra-processed-foods-be-healthy",
+  "articlePageUrl": "/articles/junior/2026-12-05.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "misnomer",
+      "partOfSpeech": "noun",
+      "pronunciation": "mis-NOH-mer",
+      "articleQuote": "something of a misnomer",
+      "meaning": "A misnomer is a name that does not fit the thing it names. A \"firefly\" is a misnomer if you think of it as a fly, because it is really a beetle. Here, the article says the label \"ultra-processed\" may be a misnomer for a healthy dinner that only looks processed on paper.",
+      "examples": [
+        "Calling a tomato a vegetable is a misnomer, since scientists say it is a fruit.",
+        "\"Quick Lunch\" was a misnomer for the cafeteria line, which took twenty minutes."
+      ]
+    },
+    {
+      "word": "rigorous",
+      "partOfSpeech": "adjective",
+      "pronunciation": "RIG-er-us",
+      "articleQuote": "the most rigorous study on this topic",
+      "meaning": "Something rigorous is done very carefully, with strict rules and no shortcuts. A rigorous science test checks everything twice. Here, the study was the most careful one scientists had done on the question.",
+      "examples": [
+        "Our coach ran a rigorous practice, and nobody was allowed to skip a drill.",
+        "She did a rigorous check of her math homework before handing it in."
+      ]
+    },
+    {
+      "word": "exempt",
+      "partOfSpeech": "adjective",
+      "pronunciation": "eg-ZEMPT",
+      "articleQuote": "would not be exempt",
+      "meaning": "If you are exempt, a rule does not apply to you. A student who already passed the swim test may be exempt from taking it again. Here, healthy foods are exempt from the \"ultra-processed\" label, but foods with sweeteners or colourings would not be exempt.",
+      "examples": [
+        "Kids who finished their reading log were exempt from the extra homework.",
+        "The goalie is exempt from the rule about not touching the ball with hands."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Food additives",
+      "articleQuote": "thickeners, preservatives and artificial dyes",
+      "meaning": "Think about baking cookies at home. You use flour, butter, sugar and eggs. Now look at a package of store-bought cookies. The label may list extra ingredients you would never find in your kitchen. These are **food additives**: substances that companies add to food to change how it looks, feels or lasts.\n\nThere are a few main kinds. **Thickeners** make a sauce or yogurt feel smooth and creamy. **Preservatives** slow down spoiling, so a food stays safe on the shelf for months. **Dyes** add colour, so a drink looks bright red or a candy looks bright green. Other additives are sweeteners, which add a sweet taste without as many calories.\n\nMost additives are tested before they are allowed, and many are harmless. But scientists still argue about a few of them, such as some sweeteners and dyes. That is why the new American rule treats foods with them more strictly. Knowing what an additive does helps you read an ingredient label like a detective."
+    },
+    {
+      "name": "Whole grains",
+      "articleQuote": "whole grains, vegetables, beans",
+      "meaning": "A grain is the seed of a grass plant, like wheat, rice, corn or oats. Every grain has three parts: the tough outer **bran**, the tiny **germ** in the middle, and the soft **endosperm**, which is mostly starch. A **whole grain** keeps all three parts.\n\nWhite flour is different. When a mill makes it, the bran and germ are scraped off, and only the starchy middle is left. That makes bread soft and white, but it removes most of the fibre and many vitamins. Fibre is the part of plants that your body cannot digest, and it helps you feel full for longer.\n\nThink of a whole grain as a pizza with all its toppings, and white flour as just the plain crust. That is why wholegrain bread is often called a healthier choice, and why the new rule counts whole grains as a mark of a healthy food."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does the new American definition of an ultra-processed food depend on most?",
+      "options": [
+        "How healthy the food is",
+        "How much the food costs",
+        "Which factory made the food",
+        "Whether the food comes in a box"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says the definition hinges on how healthy a food is, almost regardless of how it was made."
+    },
+    {
+      "question": "Under the older NOVA system, why does a food count as ultra-processed?",
+      "options": [
+        "It has more than 3,400 calories",
+        "It is sold in a restaurant",
+        "It has ingredients not found in a home kitchen, such as preservatives and dyes",
+        "It was invented in America"
+      ],
+      "answerIndex": 2,
+      "explanation": "NOVA counts packaged foods as UPFs if they contain ingredients like thickeners, preservatives and artificial dyes."
+    },
+    {
+      "question": "What did the study at the National Institutes of Health find?",
+      "options": [
+        "People ate the same amount no matter what the menu was",
+        "People ate far more when the menu was mostly calorie-dense, hyper-palatable UPFs",
+        "People who ate UPFs lost the most weight",
+        "People could not finish any of the menus"
+      ],
+      "answerIndex": 1,
+      "explanation": "People ate over 3,400 calories a day on that kind of menu, but only about 2,600 on the other menus."
+    },
+    {
+      "question": "In the article, what does \"misnomer\" mean?",
+      "options": [
+        "A very long word",
+        "A kind of vegetable",
+        "A rule that nobody follows",
+        "A name that does not fit what it describes"
+      ],
+      "answerIndex": 3,
+      "explanation": "The article says UPF becomes something of a misnomer for a balanced dinner that NOVA would have labelled ultra-processed."
+    },
+    {
+      "question": "Which food would NOT be exempt from the UPF label under the new rule?",
+      "options": [
+        "A food low in salt that is full of vegetables",
+        "A food with whole grains and beans",
+        "A food made with eggs or fish and little sugar",
+        "A food containing zero-calorie sweeteners or food colourings"
+      ],
+      "answerIndex": 3,
+      "explanation": "The article says a food with zero-calorie sweeteners or food colourings would not be exempt."
+    }
+  ]
+}
