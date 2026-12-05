@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-05",
+  "title": "Penguins sleep in thousands of tiny naps",
+  "articleUrl": "https://www.timeforkids.com/g34/power-nappers-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-05.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "unusual",
+      "partOfSpeech": "adjective",
+      "pronunciation": "un-YOO-zhoo-ul",
+      "articleQuote": "It found that chinstrap penguins have one of the most unusual sleep styles in the animal kingdom.",
+      "meaning": "Something unusual is not like the others. You do not see it very often. In the article, the penguins sleep in a way that is very different from most animals.",
+      "examples": [
+        "A purple dog would be an unusual pet.",
+        "It was unusual to see snow at the beach."
+      ]
+    },
+    {
+      "word": "gather",
+      "partOfSpeech": "verb",
+      "pronunciation": "GATH-er",
+      "articleQuote": "Each November, many chinstraps gather on King George Island to breed.",
+      "meaning": "To gather means to come together in one place. You can also gather things, like picking them up and putting them in a pile. In the article, many penguins come together on one island.",
+      "examples": [
+        "We gather around the table for dinner.",
+        "I gather shells at the beach and put them in a bucket."
+      ]
+    },
+    {
+      "word": "predator",
+      "partOfSpeech": "noun",
+      "pronunciation": "PRED-uh-ter",
+      "articleQuote": "The scientists think that by resting in short bursts, the penguins can watch for predators.",
+      "meaning": "A predator is an animal that hunts other animals for food. A cat is a predator when it chases a mouse. In the article, penguins must watch out for predators that might harm them or their eggs.",
+      "examples": [
+        "A hawk is a predator that hunts small birds.",
+        "The mouse hid from the predator under a rock."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Antarctica",
+      "articleQuote": "King George Island is about 75 miles off the coast of Antarctica.",
+      "meaning": "The penguins in the article live near Antarctica. Antarctica is a huge land at the very bottom of our planet. It is at the South Pole.\n\nAntarctica is the coldest place on Earth. It is covered with thick ice and snow. Think of the coldest day you know, then make it much colder. No people live there all year. Only scientists visit, and they wear very warm coats.\n\nStill, many animals call it home. Penguins have thick feathers and a layer of fat to stay warm. They find food in the cold ocean nearby.\n\nSo Antarctica is the icy land at the bottom of the world, where penguins live."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How long does a penguin's nap last, on average?",
+      "options": [
+        "About four seconds",
+        "About four minutes",
+        "About four hours",
+        "All night long"
+      ],
+      "answerIndex": 0,
+      "explanation": "The naps lasted four seconds on average. But there were thousands of them."
+    },
+    {
+      "question": "Why do the penguins need to stay watchful?",
+      "options": [
+        "They must protect their eggs",
+        "They are afraid of the dark",
+        "They want to play games",
+        "They are looking for blankets"
+      ],
+      "answerIndex": 0,
+      "explanation": "Penguin parents take turns protecting the nest and the eggs."
+    },
+    {
+      "question": "What does \"unusual\" mean?",
+      "options": [
+        "Very loud",
+        "Very big",
+        "Not like the others",
+        "Very old"
+      ],
+      "answerIndex": 2,
+      "explanation": "Unusual means not like the others. The penguins' sleep is very different."
+    },
+    {
+      "question": "How did scientists see when the penguins were sleeping?",
+      "options": [
+        "They watched all night with flashlights",
+        "They asked the penguins",
+        "They counted the eggs",
+        "They used devices that tracked the penguins' brain activity"
+      ],
+      "answerIndex": 3,
+      "explanation": "The devices tracked brain activity for about 11 days. That showed when the birds slept."
+    },
+    {
+      "question": "Where is Antarctica?",
+      "options": [
+        "In the middle of a desert",
+        "At the very bottom of our planet",
+        "On top of a mountain in France",
+        "Next to the beach in Florida"
+      ],
+      "answerIndex": 1,
+      "explanation": "Antarctica is a very cold, icy land at the South Pole, at the bottom of the world."
+    }
+  ]
+}

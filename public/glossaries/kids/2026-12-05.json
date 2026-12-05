@@ -1,0 +1,505 @@
+[
+  {
+    "k": "unusual",
+    "t": "unusual",
+    "kind": "vocab",
+    "pron": "un-YOO-zhoo-ul",
+    "forms": [
+      "unusual"
+    ],
+    "text": "Unusual means not like the others. The penguins' sleep is very different.",
+    "audio": true
+  },
+  {
+    "k": "gather",
+    "t": "gather",
+    "kind": "vocab",
+    "pron": "GATH-er",
+    "forms": [
+      "gather"
+    ],
+    "text": "To gather means to come together in one place. Many penguins come together on one island.",
+    "audio": true
+  },
+  {
+    "k": "predator",
+    "t": "predators",
+    "kind": "vocab",
+    "pron": "PRED-uh-ter",
+    "forms": [
+      "predators"
+    ],
+    "text": "A predator is an animal that hunts other animals for food. Penguins must watch out for them.",
+    "audio": true
+  },
+  {
+    "k": "cuddle",
+    "t": "cuddle",
+    "kind": "word",
+    "forms": [
+      "cuddle"
+    ],
+    "text": "To cuddle is to snuggle up close and get cozy.",
+    "audio": true
+  },
+  {
+    "k": "blanket",
+    "t": "blanket",
+    "kind": "word",
+    "forms": [
+      "blanket"
+    ],
+    "text": "A blanket is a soft cover that keeps you warm in bed.",
+    "audio": true
+  },
+  {
+    "k": "kingdom",
+    "t": "kingdom",
+    "kind": "word",
+    "forms": [
+      "kingdom"
+    ],
+    "text": "The animal kingdom means all the animals in the world.",
+    "audio": true
+  },
+  {
+    "k": "study",
+    "t": "study",
+    "kind": "word",
+    "forms": [
+      "study",
+      "studied",
+      "studies"
+    ],
+    "text": "A study is when scientists look closely at something to learn about it.",
+    "audio": true
+  },
+  {
+    "k": "journal",
+    "t": "journal",
+    "kind": "word",
+    "forms": [
+      "journal"
+    ],
+    "text": "A journal is a magazine where scientists share what they learned.",
+    "audio": true
+  },
+  {
+    "k": "science-journal",
+    "t": "Science",
+    "kind": "name",
+    "forms": [
+      "Science"
+    ],
+    "text": "Science is a famous magazine where scientists share their work.",
+    "audio": true
+  },
+  {
+    "k": "chinstrap-penguin",
+    "t": "chinstrap penguins",
+    "kind": "name",
+    "forms": [
+      "chinstrap penguins",
+      "chinstraps",
+      "chinstrap penguin"
+    ],
+    "text": "Chinstrap penguins are black and white penguins. They have a thin black line under the chin, like a helmet strap.",
+    "audio": true
+  },
+  {
+    "k": "micro-nap",
+    "t": "micro-naps",
+    "kind": "word",
+    "forms": [
+      "micro-naps"
+    ],
+    "text": "A micro-nap is a very, very short nap. Micro means tiny.",
+    "audio": true
+  },
+  {
+    "k": "nap",
+    "t": "nap",
+    "kind": "word",
+    "forms": [
+      "nap",
+      "naps",
+      "napped"
+    ],
+    "text": "A nap is a short sleep.",
+    "audio": true
+  },
+  {
+    "k": "king-george-island",
+    "t": "King George Island",
+    "kind": "name",
+    "forms": [
+      "King George Island"
+    ],
+    "text": "King George Island is a small island near Antarctica. It is cold and rocky.",
+    "audio": true
+  },
+  {
+    "k": "antarctica",
+    "t": "Antarctica",
+    "kind": "name",
+    "forms": [
+      "Antarctica"
+    ],
+    "text": "Antarctica is a huge, icy land at the bottom of the world.",
+    "audio": true
+  },
+  {
+    "k": "coast",
+    "t": "coast",
+    "kind": "word",
+    "forms": [
+      "coast"
+    ],
+    "text": "The coast is the land right next to the sea.",
+    "audio": true
+  },
+  {
+    "k": "french",
+    "t": "French",
+    "kind": "word",
+    "forms": [
+      "French"
+    ],
+    "text": "French means from the country of France.",
+    "audio": true
+  },
+  {
+    "k": "scientist",
+    "t": "scientist",
+    "kind": "word",
+    "forms": [
+      "scientist",
+      "scientists"
+    ],
+    "text": "A scientist is a person who studies how the world works.",
+    "audio": true
+  },
+  {
+    "k": "paul-antoine-libourel",
+    "t": "Paul-Antoine Libourel",
+    "kind": "name",
+    "forms": [
+      "Paul-Antoine Libourel"
+    ],
+    "text": "Paul-Antoine Libourel is a scientist from France. He studies how animals sleep.",
+    "audio": true
+  },
+  {
+    "k": "research",
+    "t": "research",
+    "kind": "word",
+    "forms": [
+      "research"
+    ],
+    "text": "To research is to look for facts and learn more about something.",
+    "audio": true
+  },
+  {
+    "k": "breed",
+    "t": "breed",
+    "kind": "word",
+    "forms": [
+      "breed"
+    ],
+    "text": "To breed means to have babies. Penguins breed by laying eggs.",
+    "audio": true
+  },
+  {
+    "k": "nest",
+    "t": "nest",
+    "kind": "word",
+    "forms": [
+      "nest",
+      "nests"
+    ],
+    "text": "A nest is a home that a bird makes for its eggs.",
+    "audio": true
+  },
+  {
+    "k": "stones",
+    "t": "stones",
+    "kind": "word",
+    "forms": [
+      "stones"
+    ],
+    "text": "Stones are small rocks. Penguins pile them up to make nests.",
+    "audio": true
+  },
+  {
+    "k": "males",
+    "t": "males",
+    "kind": "word",
+    "forms": [
+      "males"
+    ],
+    "text": "Males are the boys of a kind of animal. Dad penguins are male.",
+    "audio": true
+  },
+  {
+    "k": "females",
+    "t": "females",
+    "kind": "word",
+    "forms": [
+      "females"
+    ],
+    "text": "Females are the girls of a kind of animal. Mom penguins are female.",
+    "audio": true
+  },
+  {
+    "k": "eggs",
+    "t": "eggs",
+    "kind": "word",
+    "forms": [
+      "eggs"
+    ],
+    "text": "An egg is where a baby bird grows before it hatches.",
+    "audio": true
+  },
+  {
+    "k": "take-turns",
+    "t": "take turns",
+    "kind": "phrase",
+    "forms": [
+      "take turns"
+    ],
+    "text": "To take turns means one goes, then the other goes.",
+    "audio": true
+  },
+  {
+    "k": "protect",
+    "t": "protecting",
+    "kind": "word",
+    "forms": [
+      "protecting",
+      "protect"
+    ],
+    "text": "To protect means to keep safe from harm.",
+    "audio": true
+  },
+  {
+    "k": "hunting",
+    "t": "hunting",
+    "kind": "word",
+    "forms": [
+      "hunting"
+    ],
+    "text": "Hunting means looking for food to catch. Penguins hunt for fish.",
+    "audio": true
+  },
+  {
+    "k": "intense",
+    "t": "intense",
+    "kind": "word",
+    "forms": [
+      "intense"
+    ],
+    "text": "Intense means very strong or very hard.",
+    "audio": true
+  },
+  {
+    "k": "challenge",
+    "t": "challenge",
+    "kind": "word",
+    "forms": [
+      "challenge",
+      "challenges"
+    ],
+    "text": "A challenge is something hard to do.",
+    "audio": true
+  },
+  {
+    "k": "fitted",
+    "t": "fitted",
+    "kind": "word",
+    "forms": [
+      "fitted"
+    ],
+    "text": "Fitted means they put the devices on the penguins so they stayed on.",
+    "audio": true
+  },
+  {
+    "k": "devices",
+    "t": "devices",
+    "kind": "word",
+    "forms": [
+      "devices"
+    ],
+    "text": "Devices are small machines that do a job. These ones measured the penguins' brains.",
+    "audio": true
+  },
+  {
+    "k": "brain-activity",
+    "t": "brain activity",
+    "kind": "phrase",
+    "forms": [
+      "brain activity"
+    ],
+    "text": "Brain activity is the tiny signals your brain makes. Scientists can measure it.",
+    "audio": true
+  },
+  {
+    "k": "average",
+    "t": "average",
+    "kind": "word",
+    "forms": [
+      "average"
+    ],
+    "text": "Average means what is typical, found by adding up and sharing evenly.",
+    "audio": true
+  },
+  {
+    "k": "burst",
+    "t": "bursts",
+    "kind": "word",
+    "forms": [
+      "bursts"
+    ],
+    "text": "A burst is a short, quick amount of something.",
+    "audio": true
+  },
+  {
+    "k": "nod-off",
+    "t": "nod off",
+    "kind": "phrase",
+    "forms": [
+      "nod off"
+    ],
+    "text": "To nod off means to fall asleep for a moment, with your head dropping down.",
+    "audio": true
+  },
+  {
+    "k": "drowsy",
+    "t": "drowsy",
+    "kind": "word",
+    "forms": [
+      "drowsy"
+    ],
+    "text": "Drowsy means sleepy.",
+    "audio": true
+  },
+  {
+    "k": "habitat",
+    "t": "habitats",
+    "kind": "word",
+    "forms": [
+      "habitats"
+    ],
+    "text": "A habitat is the natural place where an animal lives.",
+    "audio": true
+  },
+  {
+    "k": "lab",
+    "t": "lab",
+    "kind": "word",
+    "forms": [
+      "lab"
+    ],
+    "text": "A lab is a room where scientists do tests.",
+    "audio": true
+  },
+  {
+    "k": "university-of-oxford",
+    "t": "University of Oxford",
+    "kind": "name",
+    "forms": [
+      "University of Oxford"
+    ],
+    "text": "The University of Oxford is a very old school for grown-ups in England.",
+    "audio": true
+  },
+  {
+    "k": "england",
+    "t": "England",
+    "kind": "name",
+    "forms": [
+      "England"
+    ],
+    "text": "England is a country in Europe. It is part of the United Kingdom.",
+    "audio": true
+  },
+  {
+    "k": "vladyslav-vyazovskiy",
+    "t": "Vladyslav Vyazovskiy",
+    "kind": "name",
+    "forms": [
+      "Vladyslav Vyazovskiy"
+    ],
+    "text": "Vladyslav Vyazovskiy is a scientist who studies sleep.",
+    "audio": true
+  },
+  {
+    "k": "notable",
+    "t": "notable",
+    "kind": "word",
+    "forms": [
+      "notable"
+    ],
+    "text": "Notable means worth noticing, because it is special.",
+    "audio": true
+  },
+  {
+    "k": "bottlenose-dolphins",
+    "t": "Bottlenose dolphins",
+    "kind": "name",
+    "forms": [
+      "Bottlenose dolphins"
+    ],
+    "text": "Bottlenose dolphins are gray dolphins with a short snout. They are smart and live in the sea.",
+    "audio": true
+  },
+  {
+    "k": "elephants",
+    "t": "African elephants",
+    "kind": "name",
+    "forms": [
+      "African elephants"
+    ],
+    "text": "African elephants are the biggest animals that live on land.",
+    "audio": true
+  },
+  {
+    "k": "mammal",
+    "t": "mammal",
+    "kind": "word",
+    "forms": [
+      "mammal"
+    ],
+    "text": "A mammal is an animal with fur or hair that feeds milk to its babies.",
+    "audio": true
+  },
+  {
+    "k": "otters",
+    "t": "otters",
+    "kind": "word",
+    "forms": [
+      "otters"
+    ],
+    "text": "Otters are furry animals that swim and play in water.",
+    "audio": true
+  },
+  {
+    "k": "snooze",
+    "t": "snooze",
+    "kind": "word",
+    "forms": [
+      "snooze"
+    ],
+    "text": "To snooze means to sleep.",
+    "audio": true
+  },
+  {
+    "k": "float",
+    "t": "float",
+    "kind": "word",
+    "forms": [
+      "float"
+    ],
+    "text": "To float means to rest on top of water.",
+    "audio": true
+  }
+]
