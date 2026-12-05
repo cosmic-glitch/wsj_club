@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-05",
+  "title": "Youngsters are AI-proofing their future careers",
+  "articleUrl": "https://www.economist.com/finance-and-economics/2026/12/01/youngsters-are-ai-proofing-their-future-careers",
+  "articlePageUrl": "/articles/2026-12-05.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "adept",
+      "partOfSpeech": "adjective",
+      "pronunciation": "uh-DEPT",
+      "articleQuote": "Historically, the young have been adept at foreseeing technological change—and responding quickly.",
+      "meaning": "Adept means very skilled at something, especially something that takes practice or a quick mind. You can be adept at chess, at fixing bikes or at talking your way out of trouble. The Economist says young people have a long track record of spotting new technology early and changing their plans fast, well before older workers notice the shift.",
+      "examples": [
+        "My cousin is so adept at video editing that she finished the whole project in one evening.",
+        "Adept at reading the crowd, the comedian changed her jokes halfway through the show."
+      ]
+    },
+    {
+      "word": "retroactively",
+      "partOfSpeech": "adverb",
+      "pronunciation": "reh-troh-AK-tiv-lee",
+      "articleQuote": "It finds that people under 30 are especially likely to retroactively edit the description of jobs they have already left—often to boost their AI credentials.",
+      "meaning": "Doing something retroactively means doing it now in a way that reaches back and applies to the past. A rule can be applied retroactively, so that it covers things already done. In the article, young people go back to old entries on LinkedIn and rewrite them to sound more AI-savvy, as if they had been that way all along.",
+      "examples": [
+        "The school retroactively gave everyone full credit for the question after teachers found it was unfair.",
+        "She retroactively added her sister's name to the group photo caption so no one would feel left out."
+      ]
+    },
+    {
+      "word": "newfangled",
+      "partOfSpeech": "adjective",
+      "pronunciation": "NOO-fang-guld",
+      "articleQuote": "In the 1910s young Americans anticipated the threat that newfangled motor lorries posed to horse-cart operations.",
+      "meaning": "Newfangled describes something new and different, usually with a hint that the speaker finds it odd or is not sure it is an improvement. It is often used by older people grumbling about modern gadgets. Here it gives a wink: trucks were the newfangled invention of the 1910s, and they would eventually put horse-drawn carts out of business.",
+      "examples": [
+        "My grandfather refuses to use any newfangled app and still writes his shopping list on paper.",
+        "When smartwatches first appeared, many people dismissed them as a newfangled toy."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Technological displacement",
+      "articleQuote": "when mechanisation began to threaten artisanal bootmaking jobs in Victorian Britain, young men almost entirely stopped entering the old craft.",
+      "meaning": "When a new technology can do a job more cheaply, the people who did that job lose work. Economists call this **technological displacement**. It is rarely sudden. Workers do not vanish overnight; the damage spreads over years, which is why the article can say entry into carting fell by a third in the 1910s while total employment only collapsed in the 1920s.\n\nTake the bootmaker. Before factories, a craftsman made each pair by hand, and a boy who became his apprentice had a secure future. Then machines began stitching boots faster and cheaper. Older bootmakers kept working for a while, but nobody in their right mind started a new apprenticeship. The young left the trade first, long before the old were pushed out.\n\nThe article's twist is that today's young are doing the same thing in advance. They watch AI improve at maths and coding and move toward work it cannot yet do, such as building bridges or caring for patients. The warning is that guessing wrong is costly: teenagers told to learn to code found AI had become good at coding."
+    },
+    {
+      "name": "Vocational education and apprenticeships",
+      "articleQuote": "On November 30th the British government announced that it would reform the national curriculum in a few years, introducing more vocational programmes such as engineering and robotics.",
+      "meaning": "Schooling comes in two broad flavours. **Academic** education teaches ideas and theory, mostly in classrooms, and usually leads toward a university degree. **Vocational** education teaches the practical skills for a particular trade or job, such as electrical work, nursing, welding or engineering.\n\nAn **apprenticeship** is the classic vocational route: you are hired by an employer, paid a modest wage, and learn the trade by working beside an expert while also taking some classes. At the end you hold a recognised qualification and often a job. Switzerland is famous for it, and many Swiss teenagers pick an apprenticeship over university.\n\nThe article's point is that young people are tilting from the academic, desk-based side toward the hands-on side. The Swiss study found less interest in apprenticeships heavy on thinking tasks, such as business administration, and more in manual trades. Britain's government is now trying to catch up by adding vocational courses to school."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the article, what is probably the main reason for graduates' poor job prospects so far?",
+      "options": [
+        "Artificial intelligence has already replaced most graduate jobs",
+        "The rise of remote work, which makes experienced workers more attractive to bosses",
+        "A sharp fall in the number of university graduates",
+        "Strict government rules on hiring young people"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article says AI is probably not the main culprit yet; academic evidence points to remote work, which raises the cost of monitoring juniors."
+    },
+    {
+      "question": "What happened to young Americans' entry into horse-cart work in the 1910s?",
+      "options": [
+        "It rose by a third as demand for carts grew",
+        "It stayed the same until the 1920s",
+        "It fell by a third, well before overall employment in the trade collapsed",
+        "The trade was banned by the government"
+      ],
+      "answerIndex": 2,
+      "explanation": "Young workers anticipated the threat from motor lorries and left the trade early, before total employment collapsed in the 1920s."
+    },
+    {
+      "question": "Which of these is one of the three ways the article says youngsters are adapting?",
+      "options": [
+        "Refusing to use AI tools at all",
+        "Choosing degrees and work experience seen as harder for AI to replace",
+        "Moving abroad to avoid technology",
+        "Waiting until AI fails before choosing a career"
+      ],
+      "answerIndex": 1,
+      "explanation": "The three responses are getting better at AI, picking degrees thought immune to AI disruption, and seeking more hands-on work experience."
+    },
+    {
+      "question": "What is technological displacement?",
+      "options": [
+        "Moving a factory to another country",
+        "New technology doing a job more cheaply, so people in that job lose work",
+        "A computer breaking down",
+        "Workers being paid more because of new machines"
+      ],
+      "answerIndex": 1,
+      "explanation": "Bootmaking and horse-cart work are examples: machines and motor lorries replaced the old crafts, and the young left them first."
+    },
+    {
+      "question": "What is an apprenticeship?",
+      "options": [
+        "A university degree in theory",
+        "An exam taken at the end of school",
+        "A paid job in which you learn a trade from experts while also taking some classes",
+        "A short internship with no pay or training"
+      ],
+      "answerIndex": 2,
+      "explanation": "Apprenticeships are the classic vocational route; the Swiss study in the article found young people favouring manual ones over cognitive, office-style ones."
+    }
+  ]
+}

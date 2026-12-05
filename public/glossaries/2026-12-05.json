@@ -1,0 +1,515 @@
+[
+  {
+    "k": "adept",
+    "t": "adept",
+    "kind": "vocab",
+    "pron": "uh-DEPT",
+    "forms": [
+      "adept"
+    ],
+    "text": "Adept means very skilled at something. Here the young are described as quick to see technological change coming and quick to respond.",
+    "audio": true
+  },
+  {
+    "k": "retroactively",
+    "t": "retroactively",
+    "kind": "vocab",
+    "pron": "reh-troh-AK-tiv-lee",
+    "forms": [
+      "retroactively"
+    ],
+    "text": "Doing something retroactively means applying it back to the past. Here young people rewrite old job descriptions on LinkedIn to look more AI-savvy.",
+    "audio": true
+  },
+  {
+    "k": "newfangled",
+    "t": "newfangled",
+    "kind": "vocab",
+    "pron": "NOO-fang-guld",
+    "forms": [
+      "newfangled"
+    ],
+    "text": "Newfangled means new and different, often with a hint of suspicion. Here the motor lorry is the strange new machine of the 1910s that threatened horse-drawn carts.",
+    "audio": true
+  },
+  {
+    "k": "glum",
+    "t": "glum",
+    "kind": "word",
+    "forms": [
+      "glum"
+    ],
+    "text": "Glum means gloomy and downhearted. Young Americans are described as unusually pessimistic about finding work.",
+    "audio": true
+  },
+  {
+    "k": "covid-19",
+    "t": "covid-19",
+    "kind": "name",
+    "forms": [
+      "covid-19"
+    ],
+    "text": "Covid-19 is the disease behind the pandemic that began in 2020. Its lockdowns caused a sharp jolt to jobs, yet young people felt more hopeful then than now.",
+    "audio": true
+  },
+  {
+    "k": "financial-crisis",
+    "t": "the financial crisis of 2007-09",
+    "kind": "phrase",
+    "forms": [
+      "financial crisis of 2007-09"
+    ],
+    "text": "The financial crisis was a banking collapse that triggered the worst global recession since the 1930s. Millions lost jobs, so it is a harsh benchmark for how gloomy today's young people are.",
+    "audio": true
+  },
+  {
+    "k": "oecd",
+    "t": "OECD",
+    "kind": "name",
+    "forms": [
+      "OECD"
+    ],
+    "text": "The OECD is a club of mostly rich countries that gathers economic data and compares policies. Its figures let the article speak about young workers across many nations at once.",
+    "audio": true
+  },
+  {
+    "k": "weighted",
+    "t": "weighted by labour force",
+    "kind": "phrase",
+    "forms": [
+      "weighted by labour force"
+    ],
+    "text": "A weighted average gives bigger countries more influence than smaller ones. Weighting by labour force means a country with more workers counts for more in the youth unemployment figure.",
+    "audio": true
+  },
+  {
+    "k": "higher-up-ladder",
+    "t": "higher up the career ladder",
+    "kind": "phrase",
+    "forms": [
+      "higher up the career ladder"
+    ],
+    "text": "The career ladder is a picture of a job path where each step is a promotion. Those higher up are older, more experienced workers, who are doing better than the young.",
+    "audio": true
+  },
+  {
+    "k": "hardest-done-by",
+    "t": "hardest done by",
+    "kind": "phrase",
+    "forms": [
+      "hardest done by"
+    ],
+    "text": "To feel hard done by is to feel treated unfairly. Graduates feel this most because they expected a degree to open doors.",
+    "audio": true
+  },
+  {
+    "k": "culprit",
+    "t": "culprit",
+    "kind": "word",
+    "forms": [
+      "culprit"
+    ],
+    "text": "A culprit is the one to blame for a wrong. The article says AI is probably not yet the main culprit in poor graduate job prospects.",
+    "audio": true
+  },
+  {
+    "k": "remote-work",
+    "t": "remote work",
+    "kind": "word",
+    "forms": [
+      "remote work"
+    ],
+    "text": "Remote work means doing a job away from the office, often from home. The article's evidence suggests it hurts graduates because bosses find it harder to supervise beginners.",
+    "audio": true
+  },
+  {
+    "k": "monitoring",
+    "t": "monitoring",
+    "kind": "word",
+    "forms": [
+      "monitoring"
+    ],
+    "text": "Monitoring means watching and checking someone's work. When managers are at home, it costs more effort, so they lean toward staff who need less checking.",
+    "audio": true
+  },
+  {
+    "k": "underlings",
+    "t": "underlings",
+    "kind": "word",
+    "forms": [
+      "underlings"
+    ],
+    "text": "Underlings are people of lower rank who work for someone more senior. The word is a little mocking, as if bosses were lords of their kitchen tables.",
+    "audio": true
+  },
+  {
+    "k": "knottiest",
+    "t": "knottiest",
+    "kind": "word",
+    "forms": [
+      "knottiest"
+    ],
+    "text": "Knotty means tangled and hard to solve, like a knot in string. The knottiest problems are the hardest unsolved ones in mathematics, which chatbots are now cracking.",
+    "audio": true
+  },
+  {
+    "k": "upwardly-mobile",
+    "t": "upwardly mobile",
+    "kind": "phrase",
+    "forms": [
+      "upwardly mobile"
+    ],
+    "text": "Upwardly mobile people are moving up to higher pay and status than their parents had. Paralegal or analyst jobs were once the usual first step.",
+    "audio": true
+  },
+  {
+    "k": "paralegals",
+    "t": "paralegals",
+    "kind": "word",
+    "forms": [
+      "paralegals"
+    ],
+    "text": "A paralegal is a trained assistant who does legal research and paperwork for lawyers. It is a typical entry-level white-collar job that AI may eliminate.",
+    "audio": true
+  },
+  {
+    "k": "junior-financial-analysts",
+    "t": "junior financial analysts",
+    "kind": "phrase",
+    "forms": [
+      "junior financial analysts"
+    ],
+    "text": "Junior financial analysts are beginners at banks and firms who build spreadsheets and reports about companies. Their routine tasks are the sort AI could do.",
+    "audio": true
+  },
+  {
+    "k": "disciplines",
+    "t": "discipline",
+    "kind": "word",
+    "forms": [
+      "discipline’s"
+    ],
+    "text": "A discipline is a field of study, such as mathematics or history. Here it simply means the whole field of mathematics.",
+    "audio": true
+  },
+  {
+    "k": "made-to-measure",
+    "t": "made-to-measure",
+    "kind": "phrase",
+    "forms": [
+      "made-to-measure"
+    ],
+    "text": "Made-to-measure clothing is cut and sewn to fit one person's body. It stands for skilled hands-on work that machines are far from matching.",
+    "audio": true
+  },
+  {
+    "k": "prize",
+    "t": "prize",
+    "kind": "word",
+    "forms": [
+      "prize"
+    ],
+    "text": "To prize something is to value it highly. Young people prize skills AI cannot easily copy, such as working with people or with their hands.",
+    "audio": true
+  },
+  {
+    "k": "book-smarts",
+    "t": "book smarts",
+    "kind": "phrase",
+    "forms": [
+      "book smarts"
+    ],
+    "text": "Book smarts means knowledge learned from study rather than experience. The article says machines will master these faster than practical skills.",
+    "audio": true
+  },
+  {
+    "k": "mechanisation",
+    "t": "mechanisation",
+    "kind": "word",
+    "forms": [
+      "mechanisation"
+    ],
+    "text": "Mechanisation is replacing human labour with machines. It is the older cousin of automation, here seen threatening bootmakers in Victorian times.",
+    "audio": true
+  },
+  {
+    "k": "artisanal",
+    "t": "artisanal",
+    "kind": "word",
+    "forms": [
+      "artisanal"
+    ],
+    "text": "Artisanal means made by a skilled craftsperson, usually by hand and in small amounts. Bootmaking was a craft like this before factory machines arrived.",
+    "audio": true
+  },
+  {
+    "k": "victorian-britain",
+    "t": "Victorian Britain",
+    "kind": "name",
+    "forms": [
+      "Victorian Britain"
+    ],
+    "text": "Victorian Britain is Britain during Queen Victoria's reign, from 1837 to 1901, the age of factories and steam. Handcrafts were being replaced by machines.",
+    "audio": true
+  },
+  {
+    "k": "motor-lorries",
+    "t": "motor lorries",
+    "kind": "word",
+    "forms": [
+      "motor lorries"
+    ],
+    "text": "A lorry is the British word for a truck. Motor lorries were new engine-powered trucks that threatened horse-drawn carts.",
+    "audio": true
+  },
+  {
+    "k": "steam-power",
+    "t": "steam power",
+    "kind": "phrase",
+    "forms": [
+      "steam power"
+    ],
+    "text": "Steam power meant engines driven by boiling water. It drove the first factories in the late 1700s and replaced work done by hand.",
+    "audio": true
+  },
+  {
+    "k": "apprenticeships",
+    "t": "apprenticeships",
+    "kind": "word",
+    "forms": [
+      "apprenticeships"
+    ],
+    "text": "An apprenticeship is a job in which a beginner learns a trade from experts. Young people cooled on them when machines threatened the old crafts.",
+    "audio": true
+  },
+  {
+    "k": "cooled-on",
+    "t": "cooled on",
+    "kind": "phrase",
+    "forms": [
+      "cooled on"
+    ],
+    "text": "To cool on something is to lose interest in it. Young people lost interest in apprenticeships that machines were making pointless.",
+    "audio": true
+  },
+  {
+    "k": "generative-ai",
+    "t": "generative AI",
+    "kind": "phrase",
+    "forms": [
+      "generative AI"
+    ],
+    "text": "Generative AI is software that creates new text, images or code, like ChatGPT. The article says seven in ten young people in OECD countries used it recently.",
+    "audio": true
+  },
+  {
+    "k": "indeed",
+    "t": "Indeed",
+    "kind": "name",
+    "forms": [
+      "Indeed"
+    ],
+    "text": "Indeed is a website where employers post jobs and people search for them. Its postings show how often employers now ask for AI skills.",
+    "audio": true
+  },
+  {
+    "k": "telling",
+    "t": "Telling",
+    "kind": "word",
+    "forms": [
+      "Telling"
+    ],
+    "text": "Telling here means revealing or significant. A telling fact tells you something important beyond itself.",
+    "audio": true
+  },
+  {
+    "k": "stanford",
+    "t": "Stanford University",
+    "kind": "name",
+    "forms": [
+      "Stanford University"
+    ],
+    "text": "Stanford is a leading American university in California, close to Silicon Valley. Its economists helped study how workers describe their AI skills.",
+    "audio": true
+  },
+  {
+    "k": "revelio-labs",
+    "t": "Revelio Labs",
+    "kind": "name",
+    "forms": [
+      "Revelio Labs"
+    ],
+    "text": "Revelio Labs is a research firm that studies workforce data, such as public career profiles, to see what is happening in jobs.",
+    "audio": true
+  },
+  {
+    "k": "credentials",
+    "t": "credentials",
+    "kind": "word",
+    "forms": [
+      "credentials"
+    ],
+    "text": "Credentials are qualifications or evidence that you are able to do something. Boosting AI credentials means making yourself look more skilled with AI.",
+    "audio": true
+  },
+  {
+    "k": "cohorts",
+    "t": "cohorts",
+    "kind": "word",
+    "forms": [
+      "cohorts"
+    ],
+    "text": "A cohort is a group of people who share something, such as an age or a start year. Here it means groups of older workers, set against the young.",
+    "audio": true
+  },
+  {
+    "k": "immune",
+    "t": "immune",
+    "kind": "word",
+    "forms": [
+      "immune"
+    ],
+    "text": "Immune means protected from something. Students pick subjects they think are immune to AI disruption, as if AI were a disease.",
+    "audio": true
+  },
+  {
+    "k": "shun",
+    "t": "shun",
+    "kind": "word",
+    "forms": [
+      "shun"
+    ],
+    "text": "To shun is to deliberately avoid. Students are staying away from the fields most at risk from AI.",
+    "audio": true
+  },
+  {
+    "k": "enrolment",
+    "t": "enrolment",
+    "kind": "word",
+    "forms": [
+      "enrolment"
+    ],
+    "text": "Enrolment is the number of students signing up for a course. Computer science enrolment fell 18% in two years while health care and engineering surged.",
+    "audio": true
+  },
+  {
+    "k": "vocational",
+    "t": "vocational",
+    "kind": "word",
+    "forms": [
+      "vocational"
+    ],
+    "text": "Vocational means focused on practical skills for a specific job rather than general academic study. Britain plans more of it, such as engineering and robotics.",
+    "audio": true
+  },
+  {
+    "k": "national-curriculum",
+    "t": "national curriculum",
+    "kind": "phrase",
+    "forms": [
+      "national curriculum"
+    ],
+    "text": "The national curriculum is the set of subjects every state school in England must teach. Reforming it changes what millions of pupils learn.",
+    "audio": true
+  },
+  {
+    "k": "automatable",
+    "t": "automatable",
+    "kind": "word",
+    "forms": [
+      "automatable"
+    ],
+    "text": "Automatable means able to be done by machines. Translation is seen as highly automatable, so language degrees are losing appeal.",
+    "audio": true
+  },
+  {
+    "k": "pacific-heights",
+    "t": "Pacific Heights",
+    "kind": "name",
+    "forms": [
+      "Pacific Heights"
+    ],
+    "text": "Pacific Heights is a wealthy hillside neighbourhood in San Francisco, home to many tech leaders and their families.",
+    "audio": true
+  },
+  {
+    "k": "jensen-huang",
+    "t": "Jensen Huang",
+    "kind": "name",
+    "forms": [
+      "Jensen Huang"
+    ],
+    "text": "Jensen Huang is the co-founder and chief executive of Nvidia, whose chips power most AI systems. His wealth marks the neighbourhood as rich.",
+    "audio": true
+  },
+  {
+    "k": "nvidia",
+    "t": "Nvidia",
+    "kind": "name",
+    "forms": [
+      "Nvidia"
+    ],
+    "text": "Nvidia is a company that designs the powerful chips used to train and run AI, which made it one of the world's most valuable firms.",
+    "audio": true
+  },
+  {
+    "k": "boomerang-boss",
+    "t": "boomerang boss",
+    "kind": "phrase",
+    "forms": [
+      "boomerang boss"
+    ],
+    "text": "A boomerang boss is a playful label for a leader who has returned to a role or company. The article uses it for Nvidia's chief, a billionaire whose home neighbourhood shows how privileged the local teenagers are.",
+    "audio": true
+  },
+  {
+    "k": "privileged",
+    "t": "privileged",
+    "kind": "word",
+    "forms": [
+      "privileged"
+    ],
+    "text": "Privileged means having advantages such as wealth or good schools that most people lack. The teenagers here are rich, yet still do humble jobs.",
+    "audio": true
+  },
+  {
+    "k": "manual-labour",
+    "t": "manual labour",
+    "kind": "phrase",
+    "forms": [
+      "manual labour"
+    ],
+    "text": "Manual labour is physical work done with the hands, such as construction or cleaning. The article says young people increasingly turn toward it.",
+    "audio": true
+  },
+  {
+    "k": "blue-collar",
+    "t": "blue-collar",
+    "kind": "word",
+    "forms": [
+      "blue-collar"
+    ],
+    "text": "Blue-collar describes hands-on work in trades, factories or construction, in contrast to white-collar office jobs.",
+    "audio": true
+  },
+  {
+    "k": "learn-to-code",
+    "t": "learn to code",
+    "kind": "phrase",
+    "forms": [
+      "learn to code"
+    ],
+    "text": "Learn to code was popular advice in the 2010s to study programming for a safe, well-paid career. AI now writes code very well, so the advice aged badly.",
+    "audio": true
+  },
+  {
+    "k": "leg-up",
+    "t": "leg-up",
+    "kind": "phrase",
+    "forms": [
+      "leg-up"
+    ],
+    "text": "A leg-up is a helping boost that puts you ahead, as when someone gives you a lift to climb over a wall.",
+    "audio": true
+  }
+]
