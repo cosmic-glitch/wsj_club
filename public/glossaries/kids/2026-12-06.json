@@ -1,0 +1,440 @@
+[
+  {
+    "k": "venom",
+    "t": "venom",
+    "kind": "vocab",
+    "pron": "VEN-um",
+    "forms": [
+      "venom",
+      "venom-filled"
+    ],
+    "text": "Venom is a poison some animals make to sting or bite. Jellyfish have venom in their tentacles.",
+    "audio": true
+  },
+  {
+    "k": "resembles",
+    "t": "resembles",
+    "kind": "vocab",
+    "pron": "rih-ZEM-bulz",
+    "forms": [
+      "resembles"
+    ],
+    "text": "To resemble something is to look like it. This green slug looks like a plant.",
+    "audio": true
+  },
+  {
+    "k": "specialized",
+    "t": "specialized",
+    "kind": "vocab",
+    "pron": "SPESH-uh-lyzd",
+    "forms": [
+      "specialized"
+    ],
+    "text": "Specialized means made to do one job very well. These cells only store stings.",
+    "audio": true
+  },
+  {
+    "k": "thieves",
+    "t": "thieves",
+    "kind": "word",
+    "forms": [
+      "Thieves",
+      "thieves"
+    ],
+    "text": "Thieves are people or animals that take things that are not theirs.",
+    "audio": true
+  },
+  {
+    "k": "lurking",
+    "t": "lurking",
+    "kind": "word",
+    "forms": [
+      "lurking"
+    ],
+    "text": "To lurk is to hide and wait quietly. The slugs stay hidden under the water.",
+    "audio": true
+  },
+  {
+    "k": "surface",
+    "t": "surface",
+    "kind": "word",
+    "forms": [
+      "surface"
+    ],
+    "text": "The surface is the top of the water, where it meets the air.",
+    "audio": true
+  },
+  {
+    "k": "sea-slugs",
+    "t": "sea slugs",
+    "kind": "name",
+    "forms": [
+      "sea slugs",
+      "Sea slugs",
+      "sea slug"
+    ],
+    "text": "Sea slugs are soft sea animals with no shell. Many have bright colors.",
+    "audio": true
+  },
+  {
+    "k": "nudibranchs",
+    "t": "nudibranchs",
+    "kind": "name",
+    "pron": "NOO-duh-branks",
+    "forms": [
+      "nudibranchs",
+      "nudibranch"
+    ],
+    "text": "Nudibranchs are colorful sea slugs. The name is a long word for a kind of sea slug.",
+    "audio": true
+  },
+  {
+    "k": "shell",
+    "t": "shell",
+    "kind": "word",
+    "forms": [
+      "shell"
+    ],
+    "text": "A shell is a hard cover on an animal's body, like a snail's home.",
+    "audio": true
+  },
+  {
+    "k": "spiny",
+    "t": "spiny",
+    "kind": "word",
+    "forms": [
+      "spiny"
+    ],
+    "text": "Spiny means covered in sharp points, like a hedgehog.",
+    "audio": true
+  },
+  {
+    "k": "sting",
+    "t": "sting",
+    "kind": "word",
+    "forms": [
+      "sting",
+      "stings"
+    ],
+    "text": "A sting is a sharp, hurting poke, like from a bee or a jellyfish.",
+    "audio": true
+  },
+  {
+    "k": "store",
+    "t": "store",
+    "kind": "word",
+    "forms": [
+      "store",
+      "storing"
+    ],
+    "text": "To store something is to keep it to use later, like putting toys in a box.",
+    "audio": true
+  },
+  {
+    "k": "pirates",
+    "t": "pirates",
+    "kind": "word",
+    "forms": [
+      "pirates",
+      "Pirates"
+    ],
+    "text": "Pirates are robbers who sail on ships and steal from other ships.",
+    "audio": true
+  },
+  {
+    "k": "pillage",
+    "t": "pillage",
+    "kind": "word",
+    "forms": [
+      "pillage"
+    ],
+    "text": "To pillage is to rob a place by force and take everything.",
+    "audio": true
+  },
+  {
+    "k": "enemies",
+    "t": "enemies",
+    "kind": "word",
+    "forms": [
+      "enemies’"
+    ],
+    "text": "Enemies are those who want to hurt you. Here they are the slugs' animal enemies.",
+    "audio": true
+  },
+  {
+    "k": "weapons",
+    "t": "weapons",
+    "kind": "word",
+    "forms": [
+      "weapons",
+      "weapon"
+    ],
+    "text": "A weapon is a tool used to fight or protect yourself.",
+    "audio": true
+  },
+  {
+    "k": "jessica-goodheart",
+    "t": "Jessica Goodheart",
+    "kind": "name",
+    "forms": [
+      "Jessica Goodheart",
+      "Goodheart"
+    ],
+    "text": "Jessica Goodheart is a scientist who studies sea slugs.",
+    "audio": true
+  },
+  {
+    "k": "professor",
+    "t": "professor",
+    "kind": "word",
+    "forms": [
+      "professor"
+    ],
+    "text": "A professor is a teacher at a college who also does research.",
+    "audio": true
+  },
+  {
+    "k": "assistant-curator",
+    "t": "assistant curator",
+    "kind": "phrase",
+    "forms": [
+      "assistant curator"
+    ],
+    "text": "A curator takes care of the animals and objects in a museum. An assistant curator helps.",
+    "audio": true
+  },
+  {
+    "k": "american-museum-of-natural-history",
+    "t": "American Museum of Natural History",
+    "kind": "name",
+    "forms": [
+      "American Museum of Natural History"
+    ],
+    "text": "This is a big science museum in New York City. It has dinosaur bones and many animals.",
+    "audio": true
+  },
+  {
+    "k": "new-york-city",
+    "t": "New York City",
+    "kind": "name",
+    "forms": [
+      "New York City"
+    ],
+    "text": "New York City is the biggest city in the United States.",
+    "audio": true
+  },
+  {
+    "k": "species",
+    "t": "species",
+    "kind": "word",
+    "forms": [
+      "species"
+    ],
+    "text": "A species is one kind of living thing. All house cats are one species.",
+    "audio": true
+  },
+  {
+    "k": "cerata",
+    "t": "cerata",
+    "kind": "word",
+    "pron": "sih-RAH-tuh",
+    "forms": [
+      "cerata"
+    ],
+    "text": "Cerata are the soft spikes on some nudibranchs. They help the slug breathe and hold stings.",
+    "audio": true
+  },
+  {
+    "k": "breathing",
+    "t": "breathing",
+    "kind": "word",
+    "forms": [
+      "breathing"
+    ],
+    "text": "Breathing is taking in air or, for sea animals, taking in oxygen from water.",
+    "audio": true
+  },
+  {
+    "k": "dispensing",
+    "t": "dispensing",
+    "kind": "word",
+    "forms": [
+      "dispensing"
+    ],
+    "text": "To dispense something is to give it out. The slug gives out stings when it is attacked.",
+    "audio": true
+  },
+  {
+    "k": "jellyfish",
+    "t": "jellyfish",
+    "kind": "word",
+    "forms": [
+      "jellyfish"
+    ],
+    "text": "A jellyfish is a soft, clear sea animal with long tentacles that can sting.",
+    "audio": true
+  },
+  {
+    "k": "tentacles",
+    "t": "tentacles",
+    "kind": "word",
+    "forms": [
+      "tentacles"
+    ],
+    "text": "Tentacles are long, bendy arms. Jellyfish use them to catch food.",
+    "audio": true
+  },
+  {
+    "k": "cells",
+    "t": "cells",
+    "kind": "word",
+    "forms": [
+      "cells"
+    ],
+    "text": "Cells are the tiny building blocks of every living thing. They are too small to see.",
+    "audio": true
+  },
+  {
+    "k": "eject",
+    "t": "eject",
+    "kind": "word",
+    "forms": [
+      "eject"
+    ],
+    "text": "To eject something is to shoot it out fast.",
+    "audio": true
+  },
+  {
+    "k": "harpoons",
+    "t": "harpoons",
+    "kind": "word",
+    "forms": [
+      "harpoons"
+    ],
+    "text": "A harpoon is a pointed spear on a rope. These tiny harpoons are part of a sting.",
+    "audio": true
+  },
+  {
+    "k": "nematocysts",
+    "t": "nematocysts",
+    "kind": "word",
+    "pron": "nuh-MAT-uh-sists",
+    "forms": [
+      "nematocysts"
+    ],
+    "text": "Nematocysts are tiny stinging parts inside some sea animals' cells.",
+    "audio": true
+  },
+  {
+    "k": "predator",
+    "t": "predator",
+    "kind": "word",
+    "forms": [
+      "predator"
+    ],
+    "text": "A predator is an animal that hunts and eats other animals.",
+    "audio": true
+  },
+  {
+    "k": "mouthful",
+    "t": "mouthful",
+    "kind": "word",
+    "forms": [
+      "mouthful"
+    ],
+    "text": "A mouthful is as much as fits in your mouth at one time.",
+    "audio": true
+  },
+  {
+    "k": "foreign",
+    "t": "foreign",
+    "kind": "word",
+    "forms": [
+      "foreign"
+    ],
+    "text": "Foreign means from outside, not belonging in a place. Foreign objects are things that do not belong in the body.",
+    "audio": true
+  },
+  {
+    "k": "immune-system",
+    "t": "immune system",
+    "kind": "phrase",
+    "forms": [
+      "immune system",
+      "immunity"
+    ],
+    "text": "The immune system is the part of your body that fights germs to keep you healthy.",
+    "audio": true
+  },
+  {
+    "k": "bacteria",
+    "t": "bacteria",
+    "kind": "word",
+    "forms": [
+      "bacteria"
+    ],
+    "text": "Bacteria are tiny living things. Some of them can make you sick.",
+    "audio": true
+  },
+  {
+    "k": "digestion",
+    "t": "digestion",
+    "kind": "word",
+    "forms": [
+      "digestion"
+    ],
+    "text": "Digestion is how a body breaks down food to use it.",
+    "audio": true
+  },
+  {
+    "k": "medicine",
+    "t": "medicine",
+    "kind": "word",
+    "forms": [
+      "medicine"
+    ],
+    "text": "Medicine is something you take to feel better when you are sick.",
+    "audio": true
+  },
+  {
+    "k": "investigating",
+    "t": "investigating",
+    "kind": "word",
+    "forms": [
+      "investigating"
+    ],
+    "text": "To investigate is to look closely to find out the facts.",
+    "audio": true
+  },
+  {
+    "k": "costasiella",
+    "t": "Costasiella",
+    "kind": "name",
+    "pron": "kos-tuh-SEE-el-uh",
+    "forms": [
+      "Costasiella"
+    ],
+    "text": "The Costasiella is a tiny green sea slug. People call it a leaf sheep slug.",
+    "audio": true
+  },
+  {
+    "k": "seaweed",
+    "t": "seaweed",
+    "kind": "word",
+    "forms": [
+      "seaweed"
+    ],
+    "text": "Seaweed is a plant that grows in the sea.",
+    "audio": true
+  },
+  {
+    "k": "photosynthesis",
+    "t": "photosynthesis",
+    "kind": "word",
+    "forms": [
+      "photosynthesis"
+    ],
+    "text": "Photosynthesis is how plants make food and energy from sunlight.",
+    "audio": true
+  }
+]
