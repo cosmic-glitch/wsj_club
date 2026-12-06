@@ -1,0 +1,435 @@
+[
+  {
+    "k": "ramifications",
+    "t": "ramifications",
+    "kind": "vocab",
+    "pron": "ram-uh-fuh-KAY-shunz",
+    "forms": [
+      "ramifications"
+    ],
+    "text": "Ramifications are the further consequences that branch out from a decision. Here the worry is that losing chips could also drive China's best engineers abroad.",
+    "audio": true
+  },
+  {
+    "k": "proprietary",
+    "t": "proprietary",
+    "kind": "vocab",
+    "pron": "pruh-PRY-uh-terr-ee",
+    "forms": [
+      "proprietary"
+    ],
+    "text": "Proprietary means owned and controlled by one company. Here Alibaba must lean on chips made by its own subsidiary, since Nvidia's are harder to get.",
+    "audio": true
+  },
+  {
+    "k": "cushion",
+    "t": "cushion",
+    "kind": "vocab",
+    "pron": "KUUSH-un",
+    "forms": [
+      "cushion"
+    ],
+    "text": "To cushion is to soften an impact, like a pillow softening a fall. Here stockpiled Nvidia chips will soften the first effects of the new rules without removing them.",
+    "audio": true
+  },
+  {
+    "k": "capable",
+    "t": "capable",
+    "kind": "word",
+    "forms": [
+      "capable"
+    ],
+    "text": "Capable here means able to do difficult tasks well. A more capable AI model can handle harder problems than a less capable one.",
+    "audio": true
+  },
+  {
+    "k": "grounds",
+    "t": "grounds",
+    "kind": "word",
+    "forms": [
+      "grounds"
+    ],
+    "text": "Grounds here means reasons or evidence for a belief, not soil. If confidence is not without grounds, there are good reasons for it.",
+    "audio": true
+  },
+  {
+    "k": "counterparts",
+    "t": "counterparts",
+    "kind": "word",
+    "forms": [
+      "counterparts"
+    ],
+    "text": "Counterparts are people or groups in an equivalent position elsewhere. Here they are American model-makers compared with Chinese ones.",
+    "audio": true
+  },
+  {
+    "k": "choke-off",
+    "t": "choke off",
+    "kind": "phrase",
+    "forms": [
+      "choke off"
+    ],
+    "text": "To choke something off is to cut off its supply until it nearly stops, as if squeezing a pipe. Here America wants to stop China getting advanced chips.",
+    "audio": true
+  },
+  {
+    "k": "semiconductors",
+    "t": "semiconductors",
+    "kind": "word",
+    "forms": [
+      "semiconductors"
+    ],
+    "text": "Semiconductors are materials, usually silicon, used to make computer chips. A chip is a tiny circuit etched into one, and AI depends on very advanced ones.",
+    "audio": true
+  },
+  {
+    "k": "working-their-way",
+    "t": "working their way through Congress",
+    "kind": "phrase",
+    "forms": [
+      "working their way through Congress"
+    ],
+    "text": "This idiom means a bill is moving slowly through the stages of review and votes in the US legislature. It has not yet become law.",
+    "audio": true
+  },
+  {
+    "k": "remotely",
+    "t": "remotely",
+    "kind": "word",
+    "forms": [
+      "remotely"
+    ],
+    "text": "Remotely means from a distance, over a network. Here Chinese firms use chips physically located in other countries' data centres through the internet.",
+    "audio": true
+  },
+  {
+    "k": "data-centres",
+    "t": "data centres",
+    "kind": "word",
+    "forms": [
+      "data centres"
+    ],
+    "text": "A data centre is a large building full of server computers that store data and run calculations. AI training often takes thousands of chips in one.",
+    "audio": true
+  },
+  {
+    "k": "smuggle",
+    "t": "smuggle",
+    "kind": "word",
+    "forms": [
+      "smuggle"
+    ],
+    "text": "To smuggle is to move goods across a border illegally and secretly. Here it means getting banned chips into China.",
+    "audio": true
+  },
+  {
+    "k": "distil",
+    "t": "distil",
+    "kind": "word",
+    "forms": [
+      "distil"
+    ],
+    "text": "To distil an AI model means to ask it many questions and use its answers to train another model. Here American labs are blocking Chinese attempts to do this.",
+    "audio": true
+  },
+  {
+    "k": "querying",
+    "t": "querying",
+    "kind": "word",
+    "forms": [
+      "querying"
+    ],
+    "text": "Querying means asking a system a question, here sending prompts to an AI model and recording the replies.",
+    "audio": true
+  },
+  {
+    "k": "think-tank",
+    "t": "think-tank",
+    "kind": "word",
+    "forms": [
+      "think-tank"
+    ],
+    "text": "A think-tank is an organisation of researchers who study policy questions and publish reports to influence debate.",
+    "audio": true
+  },
+  {
+    "k": "tightened",
+    "t": "tightened",
+    "kind": "word",
+    "forms": [
+      "tightened"
+    ],
+    "text": "Tightened means made stricter. When chip restrictions are tightened, fewer companies can legally buy the chips.",
+    "audio": true
+  },
+  {
+    "k": "conglomerates",
+    "t": "conglomerates",
+    "kind": "word",
+    "forms": [
+      "conglomerates"
+    ],
+    "text": "A conglomerate is a large company made of many businesses in different fields. Tencent and Alibaba both run shops, games, cloud services and more.",
+    "audio": true
+  },
+  {
+    "k": "deficit",
+    "t": "deficit",
+    "kind": "word",
+    "forms": [
+      "deficit"
+    ],
+    "text": "A deficit is a shortfall, having less than you need. Here Alibaba says its computing-power deficit could grow.",
+    "audio": true
+  },
+  {
+    "k": "proprietary-hardware",
+    "t": "hardware",
+    "kind": "word",
+    "forms": [
+      "hardware"
+    ],
+    "text": "Hardware means the physical machinery of computing, such as chips, as opposed to software, the programs that run on it.",
+    "audio": true
+  },
+  {
+    "k": "stockpiles",
+    "t": "stockpiles",
+    "kind": "word",
+    "forms": [
+      "stockpiles"
+    ],
+    "text": "A stockpile is a large reserve saved up for later. Here Chinese giants bought many Nvidia chips before the rules tightened.",
+    "audio": true
+  },
+  {
+    "k": "silicon",
+    "t": "silicon",
+    "kind": "word",
+    "forms": [
+      "silicon"
+    ],
+    "text": "Silicon is the element chips are made from. Journalists often say silicon as a stand-in for chips themselves.",
+    "audio": true
+  },
+  {
+    "k": "first-in-line",
+    "t": "first in line",
+    "kind": "phrase",
+    "forms": [
+      "first in line"
+    ],
+    "text": "To be first in line is to get something before everyone else. Here the giants get the best Chinese-made chips before smaller labs.",
+    "audio": true
+  },
+  {
+    "k": "leading-edge",
+    "t": "leading edge",
+    "kind": "phrase",
+    "forms": [
+      "leading edge"
+    ],
+    "text": "The leading edge is the most advanced point in a field. Chips at the leading edge are the newest and fastest.",
+    "audio": true
+  },
+  {
+    "k": "fall-back-on",
+    "t": "fall back on",
+    "kind": "phrase",
+    "forms": [
+      "fall back on"
+    ],
+    "text": "To fall back on something means to rely on it when plans fail. Big firms can fall back on other businesses; small labs cannot.",
+    "audio": true
+  },
+  {
+    "k": "stalling-out",
+    "t": "stalling out",
+    "kind": "phrase",
+    "forms": [
+      "stalling out"
+    ],
+    "text": "Stalling out means stopping progress, like an engine that cuts out. Here it means a lab that cannot release new models.",
+    "audio": true
+  },
+  {
+    "k": "trickle",
+    "t": "trickle",
+    "kind": "word",
+    "forms": [
+      "trickle"
+    ],
+    "text": "To trickle is to move in a slow, thin stream. Here chips might slowly flow into China from Hong Kong stockpiles.",
+    "audio": true
+  },
+  {
+    "k": "middlemen",
+    "t": "Middlemen",
+    "kind": "word",
+    "forms": [
+      "Middlemen"
+    ],
+    "text": "Middlemen are go-betweens who buy from one side and sell to another, taking a cut. Here they would rent foreign computing power to Chinese firms.",
+    "audio": true
+  },
+  {
+    "k": "lease",
+    "t": "lease",
+    "kind": "word",
+    "forms": [
+      "lease"
+    ],
+    "text": "To lease is to rent something for a set period. Here it means renting computing power rather than owning chips.",
+    "audio": true
+  },
+  {
+    "k": "h200",
+    "t": "H200",
+    "kind": "name",
+    "forms": [
+      "H200"
+    ],
+    "text": "The H200 is an Nvidia AI chip, less advanced than Nvidia's best. America has allowed it to be sold to China.",
+    "audio": true
+  },
+  {
+    "k": "domestic",
+    "t": "domestic",
+    "kind": "word",
+    "forms": [
+      "domestic"
+    ],
+    "text": "Domestic means from inside one's own country. Domestic alternatives here are Chinese-made chips instead of imports.",
+    "audio": true
+  },
+  {
+    "k": "self-sufficiency",
+    "t": "self-sufficiency",
+    "kind": "word",
+    "forms": [
+      "self-sufficiency"
+    ],
+    "text": "Self-sufficiency means providing everything you need yourself without imports. Here China wants to make its own advanced chips.",
+    "audio": true
+  },
+  {
+    "k": "foundry",
+    "t": "foundry",
+    "kind": "word",
+    "forms": [
+      "foundry"
+    ],
+    "text": "A chip foundry is a factory that manufactures chips designed by other companies. SMIC does this for Huawei.",
+    "audio": true
+  },
+  {
+    "k": "snags",
+    "t": "snags",
+    "kind": "word",
+    "forms": [
+      "snags"
+    ],
+    "text": "Snags are unexpected problems that interfere with a plan. Here, manufacturing snags mean only a fifth of CXMT's memory output works.",
+    "audio": true
+  },
+  {
+    "k": "nodes",
+    "t": "nodes",
+    "kind": "word",
+    "forms": [
+      "nodes"
+    ],
+    "text": "In chipmaking, a node is a generation of manufacturing technology. More advanced nodes pack tinier parts onto a chip and are harder to make.",
+    "audio": true
+  },
+  {
+    "k": "eating-away",
+    "t": "eating away at",
+    "kind": "phrase",
+    "forms": [
+      "eating away at"
+    ],
+    "text": "Eating away at means slowly wearing down. Here Chinese chipmakers are gradually taking market share from foreign suppliers.",
+    "audio": true
+  },
+  {
+    "k": "market-share",
+    "t": "market share",
+    "kind": "phrase",
+    "forms": [
+      "market share"
+    ],
+    "text": "Market share is the fraction of total sales in a market that one company wins. Huawei took a fifth of the Chinese AI-processor market.",
+    "audio": true
+  },
+  {
+    "k": "broker",
+    "t": "broker",
+    "kind": "word",
+    "forms": [
+      "broker"
+    ],
+    "text": "A broker is a firm that buys and sells investments for clients and often publishes research on companies.",
+    "audio": true
+  },
+  {
+    "k": "nvidia",
+    "t": "Nvidia",
+    "kind": "name",
+    "forms": [
+      "Nvidia"
+    ],
+    "text": "Nvidia is the American company whose chips are the most widely used for training AI models.",
+    "audio": true
+  },
+  {
+    "k": "huawei",
+    "t": "Huawei",
+    "kind": "name",
+    "forms": [
+      "Huawei"
+    ],
+    "text": "Huawei is a Chinese technology company that makes phones, networking gear and AI processors.",
+    "audio": true
+  },
+  {
+    "k": "smic",
+    "t": "SMIC",
+    "kind": "name",
+    "forms": [
+      "SMIC"
+    ],
+    "text": "SMIC is China's state-backed chip foundry, the biggest maker of chips inside China.",
+    "audio": true
+  },
+  {
+    "k": "cxmt",
+    "t": "CXMT",
+    "kind": "name",
+    "forms": [
+      "CXMT"
+    ],
+    "text": "CXMT is a Chinese maker of memory chips, the kind that store data AI processors need to work fast.",
+    "audio": true
+  },
+  {
+    "k": "deepseek",
+    "t": "DeepSeek",
+    "kind": "name",
+    "forms": [
+      "DeepSeek"
+    ],
+    "text": "DeepSeek is a Chinese AI lab known for training strong models with relatively little computing power.",
+    "audio": true
+  },
+  {
+    "k": "hbm3",
+    "t": "HBM3",
+    "kind": "name",
+    "forms": [
+      "HBM3"
+    ],
+    "text": "HBM3 is a generation of high-bandwidth memory, very fast chips stacked close to an AI processor so data reaches it quickly.",
+    "audio": true
+  }
+]

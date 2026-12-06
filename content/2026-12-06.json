@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-06",
+  "title": "America’s new chip controls will hit China’s AI industry hard",
+  "articleUrl": "https://www.economist.com/business/2026/12/01/americas-new-chip-controls-will-hit-chinas-ai-industry-hard",
+  "articlePageUrl": "/articles/2026-12-06.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "ramifications",
+      "partOfSpeech": "noun",
+      "pronunciation": "ram-uh-fuh-KAY-shunz",
+      "articleQuote": "Some worry about wider ramifications for China’s AI industry.",
+      "meaning": "Ramifications are the further consequences that spread out from an action or decision, often complicated or unexpected ones. The word comes from a Latin root for a branch, so picture one decision splitting into many smaller effects, like a tree. Here the worry is that chip restrictions do more than slow down computers: they could also push talented engineers to leave China.",
+      "examples": [
+        "Skipping the group project meeting seemed minor, but the ramifications included a lower grade for the whole team.",
+        "Before the league changed the eligibility rules, nobody had thought through the ramifications for younger players."
+      ]
+    },
+    {
+      "word": "proprietary",
+      "partOfSpeech": "adjective",
+      "pronunciation": "pruh-PRY-uh-terr-ee",
+      "articleQuote": "the new restrictions mean that its Qwen models will increasingly be trained on its proprietary hardware, made by T-Head, a subsidiary.",
+      "meaning": "Proprietary describes something that a particular company owns and controls, so that others cannot freely copy or use it. A secret recipe, a brand’s software and a patented design are all proprietary. In the article, Alibaba must rely on chips made by its own subsidiary, hardware it owns, because it can no longer easily get Nvidia’s.",
+      "examples": [
+        "The game studio kept its engine proprietary, so other developers could not use it without paying.",
+        "Soda makers guard their formulas as proprietary secrets."
+      ]
+    },
+    {
+      "word": "cushion",
+      "partOfSpeech": "verb",
+      "pronunciation": "KUUSH-un",
+      "articleQuote": "which will help cushion the blow from the new rules.",
+      "meaning": "To cushion something is to soften its impact, the way a pillow softens a fall. People say a savings account cushions the blow of losing a job, or that padding cushions a landing. Here, the stockpiles of Nvidia chips that Chinese tech giants already own will soften the first effects of the restrictions, though they will not erase them.",
+      "examples": [
+        "Her earlier practice scores cushioned the blow of one bad quiz.",
+        "Foam mats cushion the fall when gymnasts miss their landing."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "AI computing power",
+      "articleQuote": "remote access to AI computing power accounts for nearly a quarter of China’s supply, with smuggled semiconductors providing a further fifth",
+      "meaning": "The article treats chips as something a country can run short of, like oil. Why? Because of how an AI model is made. **Training** means showing a model enormous amounts of text and images and nudging billions of numbers inside it, again and again, until it gets good at predicting what comes next. Each nudge is a tiny calculation, and the total is so huge that it needs thousands of specialised processors running together for weeks.\n\nThose processors are **AI chips**, the best of them designed by Nvidia and, in China, Huawei. The word **compute** is shorthand for the total calculating capacity you can get hold of. A lab gets compute in three ways, and the article names them: buying chips and housing them in its own **data centres** (big warehouses of server computers); **renting** capacity remotely, so the chips sit in, say, Malaysia but the lab’s work runs on them over the internet; or **smuggling** chips in. The new rules squeeze the second and third routes.\n\nA bigger or faster training run means a more capable model, which is why compute, not just clever ideas, decides who stays near the leading edge. Whenever a story says a country or company is \"short of compute\", it means it cannot do enough calculations to train or run the next model."
+    },
+    {
+      "name": "Model distillation",
+      "articleQuote": "America’s top AI labs have also cracked down on Chinese efforts to “distil” their models, which involves repeatedly querying them in order to learn their responses.",
+      "meaning": "Why would a lab copy another lab’s answers instead of doing everything itself? Because answers are cheap and training is expensive. In the computer-science technique of **distillation**, you take a strong, costly model (the **teacher**) and ask it a huge number of questions. You save every answer, then use those question-and-answer pairs as training material for a smaller or newer model (the **student**). The student learns to imitate the teacher’s behaviour without having to repeat the teacher’s expensive training.\n\nPhysically, nothing is stolen from a server. The student lab sends text to the teacher’s public service, receives text back, and stores it. Distillation is also used legitimately: companies often distil their own large model into a smaller one that runs on a phone. The dispute in the article is about doing it to a *rival’s* model, which usually breaks the rival’s terms of service. That is why the American labs respond by spotting and blocking accounts that send suspiciously large, repetitive streams of questions.\n\nThe takeaway: when compute is scarce, copying a teacher’s outputs is one of the few shortcuts left, so expect fights over who is allowed to ask whom."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the article, how do China’s AI labs get a large share of their computing power despite earlier chip restrictions?",
+      "options": [
+        "By renting AI computing power remotely from data centres in other countries, supplemented by smuggled chips",
+        "By buying all the chips they need directly from Nvidia",
+        "By building every chip themselves at SMIC",
+        "By borrowing chips from the American government"
+      ],
+      "answerIndex": 0,
+      "explanation": "Remote access accounts for nearly a quarter of China’s supply and smuggled chips for a further fifth, which is what the new rules target."
+    },
+    {
+      "question": "Why does the article say smaller labs such as DeepSeek, MiniMax and Z.ai are in a worse position than Alibaba or Tencent?",
+      "options": [
+        "They have no engineers",
+        "They are not profitable and must keep releasing new models to raise money, unlike giants with other income",
+        "They are banned from using Chinese-made chips",
+        "They have larger stockpiles of Nvidia chips"
+      ],
+      "answerIndex": 1,
+      "explanation": "The giants have other businesses and stockpiles to fall back on; the smaller labs depend on constant releases to keep investors."
+    },
+    {
+      "question": "What does it mean that stockpiles of Nvidia chips will \"cushion the blow\" of the new rules?",
+      "options": [
+        "They will make the rules illegal",
+        "They will soften the early effects without removing them",
+        "They will make the chips cheaper",
+        "They will speed up training"
+      ],
+      "answerIndex": 1,
+      "explanation": "To cushion is to soften an impact, like a pillow softening a fall."
+    },
+    {
+      "question": "In AI, what is distillation?",
+      "options": [
+        "Cleaning data before training",
+        "Using a stronger model’s answers as training material for another model",
+        "Cooling a data centre",
+        "Translating a model into another language"
+      ],
+      "answerIndex": 1,
+      "explanation": "A student model learns from the question-and-answer pairs of a teacher model, which is why labs try to block rivals from doing it."
+    },
+    {
+      "question": "What is the article’s overall conclusion about the new restrictions?",
+      "options": [
+        "They will have no effect",
+        "They will permanently end China’s AI industry",
+        "They will hit hard now, but China’s growing domestic chipmaking means they will not work for ever",
+        "They will help Huawei fall behind forever"
+      ],
+      "answerIndex": 2,
+      "explanation": "The final lines say the restrictions will hurt, but domestic chipmakers could supply nearly 90% of China’s new AI processors by 2028."
+    }
+  ]
+}
