@@ -1,0 +1,592 @@
+[
+  {
+    "k": "inescapable",
+    "t": "inescapable",
+    "kind": "vocab",
+    "pron": "in-ih-SKAY-puh-bul",
+    "forms": [
+      "inescapable"
+    ],
+    "text": "Something inescapable cannot be avoided. Here, stopping to refuel is a part of driving that every driver has to face.",
+    "audio": true
+  },
+  {
+    "k": "durable",
+    "t": "durable",
+    "kind": "vocab",
+    "pron": "DUR-uh-bul",
+    "forms": [
+      "durable"
+    ],
+    "text": "Something durable lasts a long time without breaking or wearing out. The charging roads have to be tough enough for heavy trucks to drive over them every day.",
+    "audio": true
+  },
+  {
+    "k": "prototype",
+    "t": "prototype",
+    "kind": "vocab",
+    "pron": "PROH-tuh-type",
+    "forms": [
+      "prototype"
+    ],
+    "text": "A prototype is a first test version of something, built to see if the idea works. Here, the test cars and trucks are fitted with special coils underneath.",
+    "audio": true
+  },
+  {
+    "k": "electric-vehicles",
+    "t": "EVs",
+    "kind": "name",
+    "forms": [
+      "EVs",
+      "EV"
+    ],
+    "text": "EV is short for electric vehicle, a car, bus or truck that runs on a battery instead of gasoline. The article uses the short name again and again.",
+    "audio": true
+  },
+  {
+    "k": "incarnation",
+    "t": "incarnation",
+    "kind": "word",
+    "forms": [
+      "incarnation"
+    ],
+    "text": "An incarnation is one form or version of something that keeps coming back in new shapes. Here, this is the newest version of an old idea.",
+    "audio": true
+  },
+  {
+    "k": "topped-up",
+    "t": "topped up",
+    "kind": "phrase",
+    "forms": [
+      "topped up"
+    ],
+    "text": "To top up something means to add a little more so that it is full again. An EV that is topped up as it drives never lets its battery get very low.",
+    "audio": true
+  },
+  {
+    "k": "trials",
+    "t": "trials",
+    "kind": "word",
+    "forms": [
+      "trials",
+      "trialling"
+    ],
+    "text": "A trial is a test to see whether something works. Companies run trials on short stretches of road before they spend money on more.",
+    "audio": true
+  },
+  {
+    "k": "justified",
+    "t": "justified",
+    "kind": "word",
+    "forms": [
+      "justified"
+    ],
+    "text": "If something justifies an action, it gives a good reason for it. Here, there are finally enough EVs on the road to make big spending sensible.",
+    "audio": true
+  },
+  {
+    "k": "electrified",
+    "t": "electrified",
+    "kind": "word",
+    "forms": [
+      "electrified"
+    ],
+    "text": "To electrify something means to fit it with electric power. An electrified road has electrical equipment built into it.",
+    "audio": true
+  },
+  {
+    "k": "on-the-go",
+    "t": "on-the-go",
+    "kind": "phrase",
+    "forms": [
+      "on-the-go"
+    ],
+    "text": "On-the-go means done while you are moving instead of stopping. On-the-go charging fills a battery while the vehicle keeps driving.",
+    "audio": true
+  },
+  {
+    "k": "lorries",
+    "t": "lorries",
+    "kind": "word",
+    "forms": [
+      "lorries",
+      "lorry"
+    ],
+    "text": "Lorry is the British word for a big truck that carries goods. The Economist is a British magazine, so it says lorries where Americans say trucks.",
+    "audio": true
+  },
+  {
+    "k": "electromagnetic-induction",
+    "t": "electromagnetic induction",
+    "kind": "word",
+    "forms": [
+      "electromagnetic induction"
+    ],
+    "text": "Electromagnetic induction is when a changing magnetic field makes electric current flow in a nearby coil of wire. It lets energy cross a gap with no plug or cable.",
+    "audio": true
+  },
+  {
+    "k": "alternating-current",
+    "t": "alternating current",
+    "kind": "word",
+    "forms": [
+      "alternating current"
+    ],
+    "text": "Alternating current is electric current that switches direction back and forth many times each second. The wall sockets in your home use it.",
+    "audio": true
+  },
+  {
+    "k": "coil",
+    "t": "coil",
+    "kind": "word",
+    "forms": [
+      "coil",
+      "coils"
+    ],
+    "text": "A coil is a wire wound around and around in loops. Here, one coil in the road and one under the car pass energy between them through a magnetic field.",
+    "audio": true
+  },
+  {
+    "k": "magnetic-field",
+    "t": "magnetic field",
+    "kind": "word",
+    "forms": [
+      "magnetic field"
+    ],
+    "text": "A magnetic field is the invisible area around a magnet or an electric current where magnetic forces act. A field that keeps changing can push current into a nearby coil.",
+    "audio": true
+  },
+  {
+    "k": "varying",
+    "t": "varying",
+    "kind": "word",
+    "forms": [
+      "varying"
+    ],
+    "text": "Varying means changing or not staying the same. A varying magnetic field is one that keeps getting stronger and weaker.",
+    "audio": true
+  },
+  {
+    "k": "direct-current",
+    "t": "direct current",
+    "kind": "word",
+    "forms": [
+      "direct current"
+    ],
+    "text": "Direct current is electric current that flows in only one direction. Batteries store and give out this kind.",
+    "audio": true
+  },
+  {
+    "k": "stationary",
+    "t": "stationary",
+    "kind": "word",
+    "forms": [
+      "stationary"
+    ],
+    "text": "Stationary means not moving. A stationary EV is one that is parked while it charges.",
+    "audio": true
+  },
+  {
+    "k": "taxi-ranks",
+    "t": "taxi ranks",
+    "kind": "phrase",
+    "forms": [
+      "taxi ranks"
+    ],
+    "text": "A taxi rank is a spot where taxis line up and wait for passengers. In American English it is called a taxi stand.",
+    "audio": true
+  },
+  {
+    "k": "efficient",
+    "t": "efficient",
+    "kind": "word",
+    "forms": [
+      "efficient"
+    ],
+    "text": "Something efficient wastes very little. A more efficient energy transfer means more of the power reaches the battery.",
+    "audio": true
+  },
+  {
+    "k": "transmitting-coil",
+    "t": "transmitting coil",
+    "kind": "phrase",
+    "forms": [
+      "transmitting coil",
+      "transmitting coils"
+    ],
+    "text": "The transmitting coil is the one buried in the road that sends out energy. The receiving coil under the car picks it up.",
+    "audio": true
+  },
+  {
+    "k": "receiving-coil",
+    "t": "receiving coil",
+    "kind": "phrase",
+    "forms": [
+      "receiving coil",
+      "receiving coils"
+    ],
+    "text": "The receiving coil is the one fitted under the vehicle that picks up energy from the road. Larger vehicles can carry several of them.",
+    "audio": true
+  },
+  {
+    "k": "synchronisation",
+    "t": "synchronisation",
+    "kind": "word",
+    "forms": [
+      "synchronisation"
+    ],
+    "text": "Synchronisation means making two things happen at exactly the same time or rate. Here, both coils must switch their current back and forth at the same speed.",
+    "audio": true
+  },
+  {
+    "k": "frequency",
+    "t": "frequency",
+    "kind": "word",
+    "forms": [
+      "frequency"
+    ],
+    "text": "Frequency is how many times something repeats each second. A high frequency means the current switches direction very fast.",
+    "audio": true
+  },
+  {
+    "k": "heat",
+    "t": "heat",
+    "kind": "word",
+    "forms": [
+      "heat"
+    ],
+    "text": "Heat is energy that spreads out as warmth. When power is lost as heat, it is wasted and does not reach the battery.",
+    "audio": true
+  },
+  {
+    "k": "embedded",
+    "t": "embedded",
+    "kind": "word",
+    "forms": [
+      "embedded"
+    ],
+    "text": "Embedded means set firmly inside something else. The coils are embedded in the road so cars drive right over them.",
+    "audio": true
+  },
+  {
+    "k": "energised",
+    "t": "energised",
+    "kind": "word",
+    "forms": [
+      "energised"
+    ],
+    "text": "A coil is energised when electric current is switched on and flows through it. The road's coils switch on only when a vehicle is directly overhead.",
+    "audio": true
+  },
+  {
+    "k": "sensors",
+    "t": "sensors",
+    "kind": "word",
+    "forms": [
+      "sensors"
+    ],
+    "text": "A sensor is a device that detects something, such as a nearby vehicle, and sends a signal. Here, sensors tell the coils when to switch on.",
+    "audio": true
+  },
+  {
+    "k": "continuous",
+    "t": "continuous",
+    "kind": "word",
+    "forms": [
+      "continuous"
+    ],
+    "text": "Continuous means going on without a break. Many short bursts one after another can add up to a continuous supply of power.",
+    "audio": true
+  },
+  {
+    "k": "kilowatts",
+    "t": "kilowatts",
+    "kind": "word",
+    "forms": [
+      "kilowatts",
+      "kW"
+    ],
+    "text": "A kilowatt is 1,000 watts, a unit of power that tells how fast energy is delivered. A bigger number means a faster charge.",
+    "audio": true
+  },
+  {
+    "k": "motorway",
+    "t": "motorway",
+    "kind": "word",
+    "forms": [
+      "motorway"
+    ],
+    "text": "Motorway is the British word for a highway with fast traffic and few exits. The A10 near Paris is one.",
+    "audio": true
+  },
+  {
+    "k": "vinci",
+    "t": "VINCI Autoroutes",
+    "kind": "name",
+    "forms": [
+      "VINCI Autoroutes"
+    ],
+    "text": "VINCI Autoroutes is the company that runs most of France's toll highways. It is running the trial on the A10.",
+    "audio": true
+  },
+  {
+    "k": "fast-chargers",
+    "t": "fast-chargers",
+    "kind": "phrase",
+    "forms": [
+      "fast-chargers"
+    ],
+    "text": "A plug-in fast-charger is a station where you connect an EV with a cable and charge it quickly. The road system is said to match their power.",
+    "audio": true
+  },
+  {
+    "k": "authority",
+    "t": "Authority",
+    "kind": "name",
+    "forms": [
+      "Authority"
+    ],
+    "text": "An expressway authority is a government body that builds and runs a toll road. Here, it is the group in charge of road work near Orlando.",
+    "audio": true
+  },
+  {
+    "k": "toll",
+    "t": "toll",
+    "kind": "word",
+    "forms": [
+      "toll"
+    ],
+    "text": "A toll road charges drivers a fee to use it. The money helps pay for building and repairing the road.",
+    "audio": true
+  },
+  {
+    "k": "loops",
+    "t": "loops",
+    "kind": "word",
+    "forms": [
+      "loops"
+    ],
+    "text": "A loop is a wire or path that curves around and joins back to where it started. These loops are made of cable laid along the road.",
+    "audio": true
+  },
+  {
+    "k": "induce",
+    "t": "induce",
+    "kind": "word",
+    "forms": [
+      "induce"
+    ],
+    "text": "To induce something means to cause it to happen. Here, the loops cause an electric current to flow in the car's coil.",
+    "audio": true
+  },
+  {
+    "k": "obstacles",
+    "t": "obstacles",
+    "kind": "word",
+    "forms": [
+      "obstacles"
+    ],
+    "text": "An obstacle is something that stands in the way of a goal. Cost is the biggest obstacle to building charging roads.",
+    "audio": true
+  },
+  {
+    "k": "potholes",
+    "t": "potholes",
+    "kind": "word",
+    "forms": [
+      "potholes"
+    ],
+    "text": "A pothole is a hole in a road's surface, often caused by wear and weather. Road crews are already struggling to fix them.",
+    "audio": true
+  },
+  {
+    "k": "withstand",
+    "t": "withstand",
+    "kind": "word",
+    "forms": [
+      "withstand"
+    ],
+    "text": "To withstand something is to hold up against it without being damaged. The road must withstand heavy traffic.",
+    "audio": true
+  },
+  {
+    "k": "pounding",
+    "t": "pounding",
+    "kind": "word",
+    "forms": [
+      "pounding"
+    ],
+    "text": "Pounding here means being hit again and again with heavy force. Large trucks driving over a road give it a pounding.",
+    "audio": true
+  },
+  {
+    "k": "teamed-up",
+    "t": "teamed up",
+    "kind": "phrase",
+    "forms": [
+      "teamed up"
+    ],
+    "text": "To team up means to join with another person or company to work together. Honda joined a construction group for its test.",
+    "audio": true
+  },
+  {
+    "k": "prefecture",
+    "t": "prefecture",
+    "kind": "word",
+    "forms": [
+      "prefecture"
+    ],
+    "text": "A prefecture is a region of Japan, like a state. Chiba is one of them.",
+    "audio": true
+  },
+  {
+    "k": "strips",
+    "t": "strips",
+    "kind": "word",
+    "forms": [
+      "strips"
+    ],
+    "text": "A strip is a long, thin, flat piece of something. Honda made its coils from flat copper strips instead of round wire.",
+    "audio": true
+  },
+  {
+    "k": "surface-area",
+    "t": "surface area",
+    "kind": "phrase",
+    "forms": [
+      "surface area"
+    ],
+    "text": "Surface area is the total size of the outside of an object. A flat strip has more of it than a round wire of the same metal.",
+    "audio": true
+  },
+  {
+    "k": "power-electronics",
+    "t": "power electronics",
+    "kind": "phrase",
+    "forms": [
+      "power electronics"
+    ],
+    "text": "Power electronics are the parts that control and change the flow of electric power. Honda built some into the coils themselves.",
+    "audio": true
+  },
+  {
+    "k": "kit",
+    "t": "kit",
+    "kind": "word",
+    "forms": [
+      "kit"
+    ],
+    "text": "Kit here means equipment, the set of devices needed to do a job. It is a casual British way to say gear.",
+    "audio": true
+  },
+  {
+    "k": "peak",
+    "t": "peak",
+    "kind": "word",
+    "forms": [
+      "peak"
+    ],
+    "text": "A peak is the highest level something reaches. A peak power of 150 kilowatts is the most the coil can deliver.",
+    "audio": true
+  },
+  {
+    "k": "revenue",
+    "t": "revenue",
+    "kind": "word",
+    "forms": [
+      "revenue"
+    ],
+    "text": "Revenue is money that a business or organisation takes in. Road operators could earn it by billing drivers for the power they use.",
+    "audio": true
+  },
+  {
+    "k": "billing",
+    "t": "billing",
+    "kind": "word",
+    "forms": [
+      "billing"
+    ],
+    "text": "Billing means sending someone a charge for what they used. Drivers could be billed for each unit of power they take from the road.",
+    "audio": true
+  },
+  {
+    "k": "confined",
+    "t": "confined",
+    "kind": "word",
+    "forms": [
+      "confined"
+    ],
+    "text": "Confined means kept inside limits. Charging lanes are likely to be confined to short stretches, not every road.",
+    "audio": true
+  },
+  {
+    "k": "capacity",
+    "t": "capacity",
+    "kind": "word",
+    "forms": [
+      "capacity"
+    ],
+    "text": "Capacity is the most that something can hold. A battery's capacity is how much energy it can store.",
+    "audio": true
+  },
+  {
+    "k": "range",
+    "t": "range",
+    "kind": "word",
+    "forms": [
+      "range"
+    ],
+    "text": "A vehicle's range is how far it can travel before it needs more energy. A short charging lane adds only a few kilometres of range.",
+    "audio": true
+  },
+  {
+    "k": "commercial-vehicles",
+    "t": "Commercial vehicles",
+    "kind": "phrase",
+    "forms": [
+      "Commercial vehicles"
+    ],
+    "text": "Commercial vehicles are those used for business, like delivery vans, buses and big trucks. They drive regular routes, so charging roads suit them.",
+    "audio": true
+  },
+  {
+    "k": "plying",
+    "t": "plying",
+    "kind": "word",
+    "forms": [
+      "plying"
+    ],
+    "text": "To ply a route means to travel back and forth along it regularly. Buses plying a route pass the same road all day.",
+    "audio": true
+  },
+  {
+    "k": "snatch",
+    "t": "snatch",
+    "kind": "word",
+    "forms": [
+      "snatch"
+    ],
+    "text": "To snatch something is to grab it quickly. Here, a vehicle grabs a lot of charge in a short time as it passes.",
+    "audio": true
+  },
+  {
+    "k": "accommodate",
+    "t": "accommodate",
+    "kind": "word",
+    "forms": [
+      "accommodate"
+    ],
+    "text": "To accommodate something means to have room for it. Bigger vehicles have room for several receiving coils.",
+    "audio": true
+  },
+  {
+    "k": "theoretically",
+    "t": "Theoretically",
+    "kind": "word",
+    "forms": [
+      "Theoretically"
+    ],
+    "text": "Theoretically means that something should work according to the idea, though it may not have been proven yet.",
+    "audio": true
+  }
+]

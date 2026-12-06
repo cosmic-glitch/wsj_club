@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-06",
+  "title": "Companies are trialling ways to refill vehicles’ batteries as they drive",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/02/companies-are-trialling-ways-to-refill-vehicles-batteries-as-they-drive",
+  "articlePageUrl": "/articles/junior/2026-12-06.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "inescapable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-ih-SKAY-puh-bul",
+      "articleQuote": "an inescapable part of driving",
+      "meaning": "Something inescapable cannot be avoided, no matter how hard you try. Homework before a test is inescapable if you want a good grade. Here, the article says stopping to refuel is something every driver has to do sooner or later.",
+      "examples": [
+        "Waking up early is an inescapable part of having a school bus to catch.",
+        "After the big game, it was inescapable that the whole team would be sore the next day."
+      ]
+    },
+    {
+      "word": "durable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "DUR-uh-bul",
+      "articleQuote": "durable enough to withstand heavy traffic",
+      "meaning": "Something durable lasts a long time without breaking or wearing out. A durable backpack survives a whole year of being dropped and dragged. Here, the charging roads must be tough enough that heavy trucks driving over them do not damage them.",
+      "examples": [
+        "My soccer cleats are durable, so they still look fine after two seasons.",
+        "A durable phone case saved my phone when it fell on the sidewalk."
+      ]
+    },
+    {
+      "word": "prototype",
+      "partOfSpeech": "noun",
+      "pronunciation": "PROH-tuh-type",
+      "articleQuote": "various prototype vehicles",
+      "meaning": "A prototype is the first test version of something, built to see if the idea works before many are made. A robot club might build one prototype robot before building ten. Here, the cars and trucks are test models fitted with special equipment for the road trial.",
+      "examples": [
+        "Our science team built a prototype of a paper bridge before making the final one.",
+        "The toy company showed a prototype of the new game to kids to see if they liked it."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Kilowatts",
+      "articleQuote": "deliver an average of 200 kilowatts (kW)",
+      "meaning": "A charging road that gives \"200 kilowatts\" sounds impressive, but what is a kilowatt? It is a unit of **power**, and physicists use \"power\" to mean how fast energy moves. The word part helps: a **watt** is a small unit, and *kilo* means a thousand, so one kilowatt is 1,000 watts.\n\nPower is different from the amount of energy stored. Think of filling a bucket from a hose. The size of the bucket is the energy a battery can hold. How fast the water flows from the hose is the power. A wide hose fills the bucket fast, and a thin hose fills it slowly, even though the bucket is the same size.\n\nA phone charger for the wall gives only about 20 watts, which is why a phone takes an hour or two to fill. A car charger that gives 200 kilowatts delivers 10,000 times as much energy every second. That is why it can fill a big battery quickly.\n\nSo when you see kilowatts, read it as \"how fast can the battery fill?\" The bigger the number, the faster the charge."
+    },
+    {
+      "name": "Alternating current",
+      "articleQuote": "passing an alternating current through a coil",
+      "meaning": "Electric current is a flow of tiny charged particles called electrons moving through a wire. There are two ways that flow can behave. In **direct current**, or DC, the electrons move in one direction only. A battery gives DC, like water flowing down one pipe. In **alternating current**, or AC, the electrons switch direction again and again, many times every second. The wall sockets in your home give AC.\n\nThe two kinds are used for different jobs. AC is easy to send over long distances from power plants, so that is what the electric grid carries to your house. But a battery can only store DC. So any charger has to change AC into DC before the energy goes into the battery.\n\nThe article shows both kinds working together. The road's coils use AC, because a current that keeps switching makes a magnetic field that keeps changing, and a changing field is what pushes a current into the coil under the car. Then the car changes that current to DC to fill its battery.\n\nRemember it this way: batteries need one-way current, and the grid delivers back-and-forth current, so a converter sits in between."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the main idea the article describes testing on roads?",
+      "options": [
+        "Cars that never need batteries",
+        "Roads that charge electric vehicles while they drive",
+        "Gas stations that charge faster",
+        "Solar panels glued to car roofs"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article describes coils buried in roads that top up an electric vehicle's battery as it drives."
+    },
+    {
+      "question": "Who does the article say will probably benefit from charging roads first?",
+      "options": [
+        "Sports cars",
+        "Motorcycles",
+        "Working vehicles such as lorries and buses",
+        "Bicycles"
+      ],
+      "answerIndex": 2,
+      "explanation": "Commercial vehicles on regular routes are bigger, can fit more receiving coils and so can snatch much more charge."
+    },
+    {
+      "question": "What is the biggest obstacle to building charging roads?",
+      "options": [
+        "The cost of digging up roads and supplying power",
+        "No company wants to try it",
+        "Electric cars are too heavy",
+        "Roads are too narrow"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says digging up roads and providing power could cost several million dollars a kilometre."
+    },
+    {
+      "question": "In the article, what does \"durable\" mean?",
+      "options": [
+        "Very expensive",
+        "Lasting a long time without wearing out",
+        "Very fast",
+        "Hard to see"
+      ],
+      "answerIndex": 1,
+      "explanation": "The trials must show the systems are durable enough to withstand heavy traffic and large lorries."
+    },
+    {
+      "question": "Why must a charger change alternating current into direct current?",
+      "options": [
+        "Because a battery stores one-way (direct) current",
+        "Because direct current is cheaper to dig up",
+        "Because alternating current is not electricity",
+        "Because roads can only carry direct current"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says the transmitted current is converted to a direct current, which is used to recharge the battery."
+    }
+  ]
+}
