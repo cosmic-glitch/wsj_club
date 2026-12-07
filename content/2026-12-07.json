@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-07",
+  "title": "Americans, anxious about costs, are spending as if they aren’t",
+  "articleUrl": "https://www.economist.com/united-states/2026/12/06/americans-anxious-about-costs-are-spending-as-if-they-arent",
+  "articlePageUrl": "/articles/2026-12-07.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "ascetic",
+      "partOfSpeech": "noun",
+      "pronunciation": "uh-SET-ik",
+      "articleQuote": "The shoppers of half a century ago were not ascetics by choice.",
+      "meaning": "An ascetic is a person who deliberately lives with very few comforts or luxuries, often for spiritual or self-discipline reasons, like a monk who owns almost nothing. The word can also be used as an adjective, as in an ascetic lifestyle. Here the Economist means that 1970s Americans did not buy less because they loved simple living; they simply had less, and bought more as soon as they could.",
+      "examples": [
+        "After a month of eating only rice and vegetables to prove a point, he joked that he was becoming an ascetic.",
+        "The monastery’s ascetic routine meant no phones, no desserts and a 4 a.m. wake-up."
+      ]
+    },
+    {
+      "word": "discretionary",
+      "partOfSpeech": "adjective",
+      "pronunciation": "dis-KRESH-uh-nair-ee",
+      "articleQuote": "items that Americans do not consider discretionary, from petrol to health insurance.",
+      "meaning": "Discretionary describes something you choose to do or buy, as opposed to something you are forced to. Economists split a budget into essentials, such as rent and medicine, and discretionary spending, such as concert tickets or new sneakers. In the article, the point is that some rising prices hit things people cannot skip, so their worry about costs is not simply irrational.",
+      "examples": [
+        "When money got tight, the family cut discretionary spending like streaming subscriptions but kept paying for groceries.",
+        "A coach has discretionary power to let a player skip practice, but nobody is forced to give it."
+      ]
+    },
+    {
+      "word": "amenities",
+      "partOfSpeech": "noun",
+      "pronunciation": "uh-MEN-uh-teez",
+      "articleQuote": "which attempt to adjust for increases in size and improvements in amenities",
+      "meaning": "Amenities are features that make a place more comfortable, pleasant or convenient, beyond its bare basics. A hotel advertises a pool and free breakfast; a house advertises air conditioning and extra bathrooms. In the article, today’s houses cost more partly because they come with more amenities than houses did in 1973, so the price rise is not just inflation.",
+      "examples": [
+        "The apartment building’s amenities include a gym, a rooftop garden and a bike room.",
+        "The campsite was cheap, but it had no amenities beyond a water tap."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "The K-shaped economy",
+      "articleQuote": "the idea that wealthy consumers are splurging even as everyone else struggles",
+      "meaning": "Economists draw recoveries as letters. A **V** is a sharp drop and a quick rebound; a **U** is a slower one. A **K** has two arms: one line shooting up, one sliding down, starting from the same point. In a K-shaped economy, different groups travel in opposite directions at the same time. Picture two neighbours after a period of high prices. One owns stocks and a home that have gained value, so she feels richer and keeps spending. The other rents, has no savings and watches groceries and insurance climb faster than his pay, so he cuts back.\n\nThe idea is attractive because it explains a puzzle: why surveys show gloom while retail sales boom. If the winners are doing the spending, the average can look strong while many households feel squeezed. The Economist tests that theory against the Bureau of Labour Statistics’ household survey and finds the richest tenth of earners make up less than a quarter of consumer spending. That is too small a share to carry the whole boom, so the K explains only part of the puzzle. Whenever you read that an economy is \"K-shaped\", ask who is on each arm and how big each group really is."
+    },
+    {
+      "name": "Quality-adjusted prices (and real terms)",
+      "articleQuote": "“quality-adjusted” rise in house prices, which attempt to adjust for increases in size and improvements in amenities",
+      "meaning": "Suppose a burger cost $4 in 1990 and costs $12 today. Prices tripled, but you might not be comparing the same burger: perhaps today’s is twice the size, with better ingredients. Economists handle this with two corrections. The first is **real terms**: converting old dollars into today’s dollars using inflation, so a 1973 price can be compared fairly with a 2025 one. The second is **quality adjustment**: asking what it would cost today to buy the same thing as before, not a bigger and fancier version.\n\nThe article applies both to houses. The median new house in 1973 had 1,525 square feet and half had air conditioning; in 2025 it had 2,142 square feet and 98% had it. The median new home now sells for 75% more in real terms than then. But a 1,500-square-foot house of the old kind costs only about a fifth more than in 1973, and a quality-adjusted house costs around half as much again. Much of the increase is therefore Americans choosing bigger, nicer homes. Prices are still up, so this does not mean people are wrong to feel strain, only that headline price comparisons across decades can mislead."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What puzzle does the article open with?",
+      "options": [
+        "Americans say affordability is a top problem, yet consumer spending is growing strongly",
+        "Americans are saving more than ever while prices fall",
+        "Americans want to spend more but cannot find goods to buy",
+        "Online shopping fell on Cyber Monday despite low prices"
+      ],
+      "answerIndex": 0,
+      "explanation": "Almost 90% of voters ranked affordability as a major issue, yet third-quarter consumer spending grew at 4.2% in real terms."
+    },
+    {
+      "question": "Why does the article say the “K-shaped” economy cannot fully explain the puzzle?",
+      "options": [
+        "Because the richest tenth of earners account for less than a quarter of consumer spending",
+        "Because poorer households are spending more than richer ones",
+        "Because the economy is actually shaped like a V",
+        "Because rich people do not shop online"
+      ],
+      "answerIndex": 0,
+      "explanation": "The wealthy are too small a share of spending to account for the whole boom."
+    },
+    {
+      "question": "What does “discretionary” mean in the phrase “items that Americans do not consider discretionary”?",
+      "options": [
+        "Illegal to sell",
+        "Optional, something you choose to buy",
+        "Very expensive",
+        "Sold only in secret"
+      ],
+      "answerIndex": 1,
+      "explanation": "Discretionary spending is the optional kind; items like petrol and health insurance are ones people feel they cannot skip."
+    },
+    {
+      "question": "According to the article, why have house prices risen so much since 1973?",
+      "options": [
+        "Houses are smaller but sit on more expensive land",
+        "Part of the rise reflects bigger houses with more bathrooms and features such as air conditioning",
+        "Average households have grown larger",
+        "Americans now spend far more of their income on housing"
+      ],
+      "answerIndex": 1,
+      "explanation": "Median new houses grew from 1,525 to 2,142 square feet and added bathrooms and air conditioning, while the share of income spent on housing stayed roughly the same."
+    },
+    {
+      "question": "What did Keynes get wrong in his 1930 prediction, according to the article?",
+      "options": [
+        "He underestimated how rich rich countries would become",
+        "He assumed people would work less once their needs were met, but desires for more proved insatiable",
+        "He predicted prices would fall",
+        "He thought cars would never become popular"
+      ],
+      "answerIndex": 1,
+      "explanation": "Output per person rose almost as much as he foresaw, but people kept wanting more rather than moving to a fifteen-hour week."
+    }
+  ]
+}
