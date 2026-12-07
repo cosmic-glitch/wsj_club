@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-07",
+  "title": "How much cardio is too much?",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/11/27/how-much-cardio-is-too-much",
+  "articlePageUrl": "/articles/junior/2026-12-07.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "insidious",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-SID-ee-us",
+      "articleQuote": "causes insidious, long-term damage",
+      "meaning": "Something insidious causes harm slowly and quietly, so you do not notice it until later. A tiny leak in a bike tire is insidious: the tire looks fine in the morning but is flat by the afternoon. Here, the article says that never exercising may hurt the body in a slow, hidden way.",
+      "examples": [
+        "Staying up too late every night has an insidious effect on how well you do in school.",
+        "The insidious cracks in the old wall were hard to see until the paint peeled."
+      ]
+    },
+    {
+      "word": "plague",
+      "partOfSpeech": "verb",
+      "pronunciation": "PLAYG",
+      "articleQuote": "overuse injuries plague novice runners and cyclists",
+      "meaning": "To plague someone means to bother or trouble them again and again. A plague of mosquitoes can ruin a whole camping trip. Here, sore knees and tendons keep troubling people who are new to running and cycling.",
+      "examples": [
+        "Bad luck seemed to plague our soccer team all season.",
+        "Slow internet can plague a class trying to watch a video."
+      ]
+    },
+    {
+      "word": "reassuring",
+      "partOfSpeech": "adjective",
+      "pronunciation": "ree-uh-SHUR-ing",
+      "articleQuote": "seems relatively reassuring",
+      "meaning": "Something reassuring makes you feel less worried. A teacher saying \"you did well on the test\" is reassuring if you were nervous. Here, the newer studies suggest that very hard exercise is less dangerous than scientists once feared.",
+      "examples": [
+        "It was reassuring to hear my dad's voice when I got lost at the mall.",
+        "The doctor's reassuring smile helped me stop worrying about my shot."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Hypothesis",
+      "articleQuote": "The extreme-exercise hypothesis, though, concerns the long run.",
+      "meaning": "A **hypothesis** is an idea that scientists think might be true and then test. It is a smart guess, not a fact yet. Science is mostly the work of testing hypotheses to see which survive.\n\nImagine you wonder whether plants grow taller with music. Your hypothesis is \"plants with music will grow taller.\" Then you set up two pots, one with music and one without, and measure. If both grow the same, your hypothesis was wrong, and that is a useful answer too.\n\nThe article follows this exact path. In 2012 a doctor combined some clues, such as blood markers and clogged arteries in elite athletes, into a hypothesis: maybe doing extreme exercise for a lifetime can hurt the heart. Then other scientists tested it by studying hundreds of thousands of people. They did not find that these athletes died sooner, so the hypothesis did not hold up well.\n\nSo when you hear \"scientists have a hypothesis,\" read it as \"here is an idea waiting for evidence.\" It can turn out to be right, wrong, or only partly right."
+    },
+    {
+      "name": "Cardiovascular system",
+      "articleQuote": "damage to your cardiovascular system",
+      "meaning": "Your **cardiovascular system** is your body's delivery network: the heart plus the blood vessels. The word is easy to split: *cardio* means heart, and *vascular* means tubes that carry fluid. The heart is the pump, and the vessels are the roads.\n\nThe system has one big job: carrying blood, which brings oxygen to every muscle. When you run, your muscles want more oxygen, so your heart beats faster and pushes more blood along. Practicing again and again makes the heart stronger, just like lifting weights makes your arms stronger. That is why \"cardio\" exercise means exercise that works the heart and lungs, like running, swimming and biking.\n\nThe arteries are the vessels that carry blood away from the heart. Over many years, a sticky material called **plaque** can build up inside them, like grease in a kitchen pipe, so less blood gets through. The article talks about plaque and an uneven heartbeat, which are both problems of this system.\n\nRemember it this way: the heart is the pump, the vessels are the pipes, and cardio exercise trains the whole delivery team."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What question does the article try to answer?",
+      "options": [
+        "Whether too much exercise can harm the heart or shorten life",
+        "Which sport is the most fun",
+        "How to run a marathon faster",
+        "Whether water is bad for you"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article asks whether extreme amounts of cardio damage the heart and whether they cause people to die earlier."
+    },
+    {
+      "question": "What did the three big studies from 2022 find?",
+      "options": [
+        "People who exercised hardest died much sooner",
+        "People who exercised hardest did not have a higher risk of death",
+        "Exercise has no health benefits at all",
+        "Only cross-country skiers were studied"
+      ],
+      "answerIndex": 1,
+      "explanation": "They analysed hundreds of thousands of people and found no sign that heavy exercisers had a higher risk of death."
+    },
+    {
+      "question": "What does the article say about doing a lot of extreme exercise for years?",
+      "options": [
+        "It never changes the heart at all",
+        "It does seem to raise the risk of an uneven heartbeat",
+        "It always causes hospital stays",
+        "It makes tendons stronger than hearts"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article says a lifetime of extreme exercise does seem to raise the risk of arrhythmia, a disrupted heart rhythm."
+    },
+    {
+      "question": "In the article, what does \"plague\" mean in \"overuse injuries plague novice runners\"?",
+      "options": [
+        "Trouble again and again",
+        "Help quickly",
+        "Teach carefully",
+        "Pay for"
+      ],
+      "answerIndex": 0,
+      "explanation": "Overuse injuries keep troubling new runners because their tendons and joints adapt more slowly than their hearts."
+    },
+    {
+      "question": "What is a hypothesis?",
+      "options": [
+        "A fact that nobody can test",
+        "An idea scientists think might be true and then test",
+        "A kind of exercise",
+        "A result that is always correct"
+      ],
+      "answerIndex": 1,
+      "explanation": "A hypothesis is a testable idea, like the extreme-exercise hypothesis that other scientists checked with big studies."
+    }
+  ]
+}

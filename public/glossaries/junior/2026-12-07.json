@@ -1,0 +1,409 @@
+[
+  {
+    "k": "insidious",
+    "t": "insidious",
+    "kind": "vocab",
+    "pron": "in-SID-ee-us",
+    "forms": [
+      "insidious"
+    ],
+    "text": "Something insidious causes harm slowly and quietly, so you do not notice it until later. Here, never exercising may hurt the body in a hidden, slow way.",
+    "audio": true
+  },
+  {
+    "k": "plague",
+    "t": "plague",
+    "kind": "vocab",
+    "pron": "PLAYG",
+    "forms": [
+      "plague"
+    ],
+    "text": "To plague someone means to trouble them again and again. Here, sore knees and tendons keep bothering people who are new to running and cycling.",
+    "audio": true
+  },
+  {
+    "k": "reassuring",
+    "t": "reassuring",
+    "kind": "vocab",
+    "pron": "ree-uh-SHUR-ing",
+    "forms": [
+      "reassuring"
+    ],
+    "text": "Something reassuring makes you feel less worried. Here, newer studies suggest very hard exercise is less dangerous than scientists once feared.",
+    "audio": true
+  },
+  {
+    "k": "cardio",
+    "t": "cardio",
+    "kind": "word",
+    "forms": [
+      "cardio",
+      "cardiovascular"
+    ],
+    "text": "Cardio is short for cardiovascular exercise, the kind that makes your heart and lungs work hard, like running, swimming or biking.",
+    "audio": true
+  },
+  {
+    "k": "paracelsus",
+    "t": "Paracelsus",
+    "kind": "name",
+    "forms": [
+      "Paracelsus"
+    ],
+    "text": "Paracelsus was a Swiss scientist and doctor who lived about 500 years ago. He is famous for saying that the dose makes the poison: even good things can hurt if you take too much.",
+    "audio": true
+  },
+  {
+    "k": "alchemist",
+    "t": "alchemist",
+    "kind": "word",
+    "forms": [
+      "alchemist"
+    ],
+    "text": "An alchemist was an early kind of scientist who tried, among other things, to turn metals into gold and to make medicines.",
+    "audio": true
+  },
+  {
+    "k": "the-dose-makes-the-poison",
+    "t": "it is the dose that makes the poison",
+    "kind": "phrase",
+    "forms": [
+      "dose",
+      "poison"
+    ],
+    "text": "A dose is an amount of something, like medicine. The saying means that almost anything can be harmful if you take too much of it, even water or exercise.",
+    "audio": true
+  },
+  {
+    "k": "excessive",
+    "t": "excessive",
+    "kind": "word",
+    "forms": [
+      "excessive"
+    ],
+    "text": "Excessive means more than is needed or healthy. Here, it means a huge amount of exercise.",
+    "audio": true
+  },
+  {
+    "k": "trivial",
+    "t": "trivial",
+    "kind": "word",
+    "forms": [
+      "trivial"
+    ],
+    "text": "Trivial means small and not very important. Here, the harms are minor ones, like sore legs, not dangerous ones.",
+    "audio": true
+  },
+  {
+    "k": "overuse-injuries",
+    "t": "overuse injuries",
+    "kind": "name",
+    "forms": [
+      "overuse injuries"
+    ],
+    "text": "Overuse injuries happen when you do the same motion too many times without enough rest, like a sore knee from running too much.",
+    "audio": true
+  },
+  {
+    "k": "novice",
+    "t": "novice",
+    "kind": "word",
+    "forms": [
+      "novice"
+    ],
+    "text": "A novice is a beginner, someone who has just started doing something.",
+    "audio": true
+  },
+  {
+    "k": "tendons",
+    "t": "tendons",
+    "kind": "word",
+    "forms": [
+      "tendons"
+    ],
+    "text": "Tendons are strong cords that connect your muscles to your bones. You can feel the big one at the back of your ankle.",
+    "audio": true
+  },
+  {
+    "k": "hyponatremia",
+    "t": "hyponatremia",
+    "kind": "name",
+    "forms": [
+      "Hyponatremia"
+    ],
+    "text": "Hyponatremia is when the salt in your blood gets too low, for example from drinking far too much water. It is usually mild but can be dangerous.",
+    "audio": true
+  },
+  {
+    "k": "sodium",
+    "t": "sodium",
+    "kind": "word",
+    "forms": [
+      "sodium"
+    ],
+    "text": "Sodium is a main part of salt. Your body needs the right amount of it to work well.",
+    "audio": true
+  },
+  {
+    "k": "rhabdomyolysis",
+    "t": "rhabdomyolysis",
+    "kind": "name",
+    "forms": [
+      "Rhabdomyolysis"
+    ],
+    "text": "Rhabdomyolysis is a rare problem where muscles break down quickly after very hard exercise. People with it often need to stay in the hospital.",
+    "audio": true
+  },
+  {
+    "k": "hypothesis",
+    "t": "hypothesis",
+    "kind": "word",
+    "forms": [
+      "hypothesis"
+    ],
+    "text": "A hypothesis is an idea that scientists think might be true and then test.",
+    "audio": true
+  },
+  {
+    "k": "weekend-warriors",
+    "t": "weekend warriors",
+    "kind": "phrase",
+    "forms": [
+      "weekend warriors"
+    ],
+    "text": "Weekend warriors are people who play sports hard on the weekend but do little exercise during the week.",
+    "audio": true
+  },
+  {
+    "k": "recreational",
+    "t": "recreational",
+    "kind": "word",
+    "forms": [
+      "recreational"
+    ],
+    "text": "Recreational means done for fun, not as a job. A recreational athlete plays sports for enjoyment.",
+    "audio": true
+  },
+  {
+    "k": "albeit",
+    "t": "albeit",
+    "kind": "word",
+    "forms": [
+      "albeit"
+    ],
+    "text": "Albeit means although. Here, the benefits keep rising, although more slowly.",
+    "audio": true
+  },
+  {
+    "k": "couch-potatodom",
+    "t": "couch-potatodom",
+    "kind": "word",
+    "forms": [
+      "couch-potatodom"
+    ],
+    "text": "A couch potato is someone who sits around a lot and rarely moves. Couch-potatodom is a made-up word for living that way.",
+    "audio": true
+  },
+  {
+    "k": "insidious-long-term",
+    "t": "long-term",
+    "kind": "phrase",
+    "forms": [
+      "long-term"
+    ],
+    "text": "Long-term means lasting or happening over many years, not just for a short time.",
+    "audio": true
+  },
+  {
+    "k": "biomarkers",
+    "t": "chemical markers",
+    "kind": "name",
+    "forms": [
+      "chemical markers",
+      "biomarkers"
+    ],
+    "text": "A marker is a clue in the blood that doctors can measure. Some markers can warn that the heart is under stress.",
+    "audio": true
+  },
+  {
+    "k": "triathlon",
+    "t": "triathlon",
+    "kind": "word",
+    "forms": [
+      "triathlon"
+    ],
+    "text": "A triathlon is a race with three parts: swimming, then biking, then running.",
+    "audio": true
+  },
+  {
+    "k": "calcification",
+    "t": "calcification",
+    "kind": "name",
+    "forms": [
+      "calcification"
+    ],
+    "text": "Calcification is when hard calcium builds up in a body part where it does not belong, like in the walls of arteries.",
+    "audio": true
+  },
+  {
+    "k": "plaque",
+    "t": "plaque",
+    "kind": "name",
+    "forms": [
+      "plaque",
+      "plaques"
+    ],
+    "text": "Plaque is a sticky build-up inside the arteries that can narrow them, so less blood gets through.",
+    "audio": true
+  },
+  {
+    "k": "arteries",
+    "t": "arteries",
+    "kind": "word",
+    "forms": [
+      "arteries"
+    ],
+    "text": "Arteries are the tubes that carry blood from your heart to the rest of your body.",
+    "audio": true
+  },
+  {
+    "k": "endurance",
+    "t": "endurance",
+    "kind": "word",
+    "forms": [
+      "endurance"
+    ],
+    "text": "Endurance is the ability to keep going for a long time, like in a long race.",
+    "audio": true
+  },
+  {
+    "k": "atrial-fibrillation",
+    "t": "atrial fibrillation",
+    "kind": "name",
+    "forms": [
+      "atrial fibrillation"
+    ],
+    "text": "Atrial fibrillation is a heart problem where the heart beats in an uneven, messy rhythm.",
+    "audio": true
+  },
+  {
+    "k": "arrhythmia",
+    "t": "arrhythmia",
+    "kind": "name",
+    "forms": [
+      "arrhythmia"
+    ],
+    "text": "An arrhythmia is a heartbeat that is too fast, too slow or uneven.",
+    "audio": true
+  },
+  {
+    "k": "cardiologist",
+    "t": "cardiologist",
+    "kind": "word",
+    "forms": [
+      "cardiologist"
+    ],
+    "text": "A cardiologist is a doctor who takes care of hearts.",
+    "audio": true
+  },
+  {
+    "k": "sedentary",
+    "t": "sedentary",
+    "kind": "word",
+    "forms": [
+      "sedentary"
+    ],
+    "text": "Sedentary means sitting a lot and not moving much.",
+    "audio": true
+  },
+  {
+    "k": "frown",
+    "t": "frown",
+    "kind": "word",
+    "forms": [
+      "frown"
+    ],
+    "text": "To frown is to pull your eyebrows together because you are worried or unhappy. Here, a doctor would be concerned.",
+    "audio": true
+  },
+  {
+    "k": "hard-outcomes",
+    "t": "hard outcomes",
+    "kind": "phrase",
+    "forms": [
+      "hard outcomes"
+    ],
+    "text": "Hard outcomes are big, clear results like getting sick or dying, as opposed to small signs in a blood test.",
+    "audio": true
+  },
+  {
+    "k": "epidemiologists",
+    "t": "epidemiologists",
+    "kind": "name",
+    "forms": [
+      "epidemiologists"
+    ],
+    "text": "Epidemiologists are scientists who study large groups of people to learn what causes illness and what keeps people healthy.",
+    "audio": true
+  },
+  {
+    "k": "prematurely",
+    "t": "prematurely",
+    "kind": "word",
+    "forms": [
+      "prematurely"
+    ],
+    "text": "Prematurely means earlier than normal. Dying prematurely means dying younger than expected.",
+    "audio": true
+  },
+  {
+    "k": "analysed",
+    "t": "analysed",
+    "kind": "word",
+    "forms": [
+      "analysed"
+    ],
+    "text": "To analyse something means to study it closely. Here, scientists looked carefully at data from many people.",
+    "audio": true
+  },
+  {
+    "k": "cardio-junkies",
+    "t": "cardio junkies",
+    "kind": "phrase",
+    "forms": [
+      "cardio junkies"
+    ],
+    "text": "A junkie is someone who is very hooked on something. Cardio junkies are people who love lots of cardio exercise.",
+    "audio": true
+  },
+  {
+    "k": "eye-wateringly",
+    "t": "eye-wateringly",
+    "kind": "word",
+    "forms": [
+      "eye-wateringly"
+    ],
+    "text": "Eye-wateringly means so much that it is shocking, enough to make your eyes water.",
+    "audio": true
+  },
+  {
+    "k": "cram",
+    "t": "cram",
+    "kind": "word",
+    "forms": [
+      "cram"
+    ],
+    "text": "To cram is to squeeze a lot into a small space or short time.",
+    "audio": true
+  },
+  {
+    "k": "flatten-off",
+    "t": "flatten off",
+    "kind": "phrase",
+    "forms": [
+      "flatten off"
+    ],
+    "text": "To flatten off means to stop rising. On a graph the line stops going up and goes level.",
+    "audio": true
+  }
+]
