@@ -1,0 +1,446 @@
+[
+  {
+    "k": "migrate",
+    "t": "migrating",
+    "kind": "vocab",
+    "pron": "MY-grayt",
+    "forms": [
+      "migrate",
+      "migrating",
+      "migrated"
+    ],
+    "text": "To migrate is to travel a long way to a new place and come back later. Monarchs migrate when the weather changes.",
+    "audio": true
+  },
+  {
+    "k": "poisonous",
+    "t": "poisonous",
+    "kind": "vocab",
+    "pron": "POY-zun-us",
+    "forms": [
+      "poisonous"
+    ],
+    "text": "Something poisonous can make you sick if you eat it. Milkweed is poisonous to many animals.",
+    "audio": true
+  },
+  {
+    "k": "population",
+    "t": "population",
+    "kind": "vocab",
+    "pron": "pop-yuh-LAY-shun",
+    "forms": [
+      "population"
+    ],
+    "text": "A population is all the animals of one kind in a place. A smaller population means fewer animals.",
+    "audio": true
+  },
+  {
+    "k": "monarch",
+    "t": "monarch",
+    "kind": "word",
+    "forms": [
+      "monarch",
+      "monarchs",
+      "Monarchs",
+      "Monarch"
+    ],
+    "text": "A monarch is a butterfly with orange and black wings.",
+    "audio": true
+  },
+  {
+    "k": "milkweed",
+    "t": "milkweed",
+    "kind": "word",
+    "forms": [
+      "milkweeds",
+      "milkweed",
+      "Milkweed"
+    ],
+    "text": "Milkweed is a plant. Monarch caterpillars eat it.",
+    "audio": true
+  },
+  {
+    "k": "california",
+    "t": "California",
+    "kind": "name",
+    "forms": [
+      "California"
+    ],
+    "text": "California is a state on the west coast of the United States.",
+    "audio": true
+  },
+  {
+    "k": "mexico",
+    "t": "Mexico",
+    "kind": "name",
+    "forms": [
+      "Mexico"
+    ],
+    "text": "Mexico is a country just south of the United States.",
+    "audio": true
+  },
+  {
+    "k": "coast",
+    "t": "coast",
+    "kind": "word",
+    "forms": [
+      "coast"
+    ],
+    "text": "The coast is the land right next to the sea.",
+    "audio": true
+  },
+  {
+    "k": "professor",
+    "t": "professor",
+    "kind": "word",
+    "forms": [
+      "professor"
+    ],
+    "text": "A professor is a teacher at a college. Colleges are schools for grown-ups.",
+    "audio": true
+  },
+  {
+    "k": "tufts-university",
+    "t": "Tufts University",
+    "kind": "name",
+    "forms": [
+      "Tufts University"
+    ],
+    "text": "Tufts University is a college in Massachusetts.",
+    "audio": true
+  },
+  {
+    "k": "massachusetts",
+    "t": "Massachusetts",
+    "kind": "name",
+    "forms": [
+      "Massachusetts"
+    ],
+    "text": "Massachusetts is a state in the northeast of the United States.",
+    "audio": true
+  },
+  {
+    "k": "elizabeth-crone",
+    "t": "Elizabeth Crone",
+    "kind": "name",
+    "forms": [
+      "Elizabeth Crone"
+    ],
+    "text": "Elizabeth Crone is a scientist who studies monarchs.",
+    "audio": true
+  },
+  {
+    "k": "decline",
+    "t": "decline",
+    "kind": "word",
+    "forms": [
+      "decline",
+      "dropped"
+    ],
+    "text": "A decline is a drop. When something declines, there is less of it.",
+    "audio": true
+  },
+  {
+    "k": "staggering",
+    "t": "staggering",
+    "kind": "word",
+    "forms": [
+      "staggering"
+    ],
+    "text": "Staggering means so big that it is shocking. The drop in monarchs was staggering.",
+    "audio": true
+  },
+  {
+    "k": "hillary-sardinas",
+    "t": "Hillary Sardiñas",
+    "kind": "name",
+    "forms": [
+      "Hillary Sardiñas"
+    ],
+    "text": "Hillary Sardiñas works to protect wild animals in California.",
+    "audio": true
+  },
+  {
+    "k": "california-department-of-fish-and-wildlife",
+    "t": "California Department of Fish and Wildlife",
+    "kind": "name",
+    "forms": [
+      "California Department of Fish and Wildlife"
+    ],
+    "text": "This is a state group that takes care of wild animals and where they live. It is also called CDFW.",
+    "audio": true
+  },
+  {
+    "k": "cdfw",
+    "t": "CDFW",
+    "kind": "name",
+    "forms": [
+      "CDFW"
+    ],
+    "text": "CDFW is short for California Department of Fish and Wildlife.",
+    "audio": true
+  },
+  {
+    "k": "river-partners",
+    "t": "River Partners",
+    "kind": "name",
+    "forms": [
+      "River Partners"
+    ],
+    "text": "River Partners is a group that plants trees and flowers along rivers.",
+    "audio": true
+  },
+  {
+    "k": "species",
+    "t": "species",
+    "kind": "word",
+    "forms": [
+      "species"
+    ],
+    "text": "A species is one kind of living thing. Monarchs are one species of butterfly.",
+    "audio": true
+  },
+  {
+    "k": "breed",
+    "t": "breed",
+    "kind": "word",
+    "forms": [
+      "breed"
+    ],
+    "text": "To breed is to have babies. Monarchs breed where milkweed grows.",
+    "audio": true
+  },
+  {
+    "k": "caterpillar",
+    "t": "caterpillar",
+    "kind": "word",
+    "forms": [
+      "caterpillars"
+    ],
+    "text": "A caterpillar is a baby butterfly. It looks like a fuzzy worm.",
+    "audio": true
+  },
+  {
+    "k": "predator",
+    "t": "predators",
+    "kind": "word",
+    "forms": [
+      "predators"
+    ],
+    "text": "A predator is an animal that hunts other animals to eat them.",
+    "audio": true
+  },
+  {
+    "k": "deadly",
+    "t": "deadly",
+    "kind": "word",
+    "forms": [
+      "deadly"
+    ],
+    "text": "Deadly means able to kill. Monarchs taste bad, so animals learn to leave them alone.",
+    "audio": true
+  },
+  {
+    "k": "cheryl-schultz",
+    "t": "Cheryl Schultz",
+    "kind": "name",
+    "forms": [
+      "Cheryl Schultz"
+    ],
+    "text": "Cheryl Schultz is a scientist who studies butterflies.",
+    "audio": true
+  },
+  {
+    "k": "washington-state-university",
+    "t": "Washington State University",
+    "kind": "name",
+    "forms": [
+      "Washington State University"
+    ],
+    "text": "Washington State University is a college in the state of Washington.",
+    "audio": true
+  },
+  {
+    "k": "adviser",
+    "t": "adviser",
+    "kind": "word",
+    "forms": [
+      "adviser"
+    ],
+    "text": "An adviser is someone who gives help and ideas to a team.",
+    "audio": true
+  },
+  {
+    "k": "virtually-gone",
+    "t": "virtually gone",
+    "kind": "phrase",
+    "forms": [
+      "virtually gone"
+    ],
+    "text": "Virtually gone means almost all gone. Only a tiny bit is left.",
+    "audio": true
+  },
+  {
+    "k": "landscape",
+    "t": "landscape",
+    "kind": "word",
+    "forms": [
+      "landscape"
+    ],
+    "text": "The landscape is the land you can see, with its plants and hills.",
+    "audio": true
+  },
+  {
+    "k": "eastern-monarchs",
+    "t": "Eastern monarchs",
+    "kind": "name",
+    "forms": [
+      "Eastern monarchs"
+    ],
+    "text": "Eastern monarchs live in the eastern half of North America.",
+    "audio": true
+  },
+  {
+    "k": "rocky-mountains",
+    "t": "Rocky Mountains",
+    "kind": "name",
+    "forms": [
+      "Rocky Mountains",
+      "Rockies"
+    ],
+    "text": "The Rocky Mountains are a long line of tall mountains in North America.",
+    "audio": true
+  },
+  {
+    "k": "western-monarchs",
+    "t": "Western monarchs",
+    "kind": "name",
+    "forms": [
+      "Western monarchs"
+    ],
+    "text": "Western monarchs live in the western half of North America.",
+    "audio": true
+  },
+  {
+    "k": "inland",
+    "t": "inland",
+    "kind": "word",
+    "forms": [
+      "inland"
+    ],
+    "text": "Inland means away from the sea.",
+    "audio": true
+  },
+  {
+    "k": "habitat",
+    "t": "habitat",
+    "kind": "word",
+    "forms": [
+      "habitat"
+    ],
+    "text": "A habitat is the place where an animal lives and finds food.",
+    "audio": true
+  },
+  {
+    "k": "climate-change",
+    "t": "climate change",
+    "kind": "phrase",
+    "forms": [
+      "climate change"
+    ],
+    "text": "Climate change means the weather of the whole Earth is slowly changing.",
+    "audio": true
+  },
+  {
+    "k": "pesticide",
+    "t": "pesticides",
+    "kind": "word",
+    "forms": [
+      "pesticides"
+    ],
+    "text": "Pesticides are poisons that kill bugs. They can hurt helpful bugs too.",
+    "audio": true
+  },
+  {
+    "k": "united-states-fish-and-wildlife-service",
+    "t": "United States Fish and Wildlife Service",
+    "kind": "name",
+    "forms": [
+      "United States Fish and Wildlife Service"
+    ],
+    "text": "This is a group of the United States government. It protects wild animals.",
+    "audio": true
+  },
+  {
+    "k": "rhizome",
+    "t": "rhizomes",
+    "kind": "word",
+    "forms": [
+      "rhizomes",
+      "rhizome"
+    ],
+    "text": "A rhizome is a piece of a plant that grows under the ground. You can plant it to grow a new plant.",
+    "audio": true
+  },
+  {
+    "k": "asia-jones",
+    "t": "Asia Jones",
+    "kind": "name",
+    "forms": [
+      "Asia Jones"
+    ],
+    "text": "Asia Jones led the team that planted milkweed.",
+    "audio": true
+  },
+  {
+    "k": "crew",
+    "t": "crew",
+    "kind": "word",
+    "forms": [
+      "crew"
+    ],
+    "text": "A crew is a team that works together.",
+    "audio": true
+  },
+  {
+    "k": "yolo-bypass-wildlife-area",
+    "t": "Yolo Bypass Wildlife Area",
+    "kind": "name",
+    "forms": [
+      "Yolo Bypass Wildlife Area"
+    ],
+    "text": "This is a nature area in California where wild animals live.",
+    "audio": true
+  },
+  {
+    "k": "native",
+    "t": "native",
+    "kind": "word",
+    "forms": [
+      "native"
+    ],
+    "text": "A native plant is one that grows in a place all by itself, without help from people.",
+    "audio": true
+  },
+  {
+    "k": "western-monarch-milkweed-mapper",
+    "t": "Western Monarch Milkweed Mapper",
+    "kind": "name",
+    "forms": [
+      "Western Monarch Milkweed Mapper"
+    ],
+    "text": "This is a website where people share photos of monarchs and milkweed. It helps scientists see where they are.",
+    "audio": true
+  },
+  {
+    "k": "restore",
+    "t": "restoring",
+    "kind": "word",
+    "forms": [
+      "Restoring",
+      "restore"
+    ],
+    "text": "To restore something is to fix it and make it like it was before.",
+    "audio": true
+  }
+]

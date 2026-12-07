@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-07",
+  "title": "Monarch butterflies need help, and milkweed plants are the key",
+  "articleUrl": "https://www.timeforkids.com/g34/saving-monarchs/",
+  "articlePageUrl": "/articles/kids/2026-12-07.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "migrate",
+      "partOfSpeech": "verb",
+      "pronunciation": "MY-grayt",
+      "articleQuote": "They migrate south to Mexico in the fall.",
+      "meaning": "To migrate means to travel a long way to a new place, and then come back later. Many birds and butterflies do it when the weather changes. In the article, monarch butterflies migrate to a warm place for the winter.",
+      "examples": [
+        "The geese migrate south every fall to find warm weather.",
+        "Whales migrate across the ocean to have their babies in warm water."
+      ]
+    },
+    {
+      "word": "poisonous",
+      "partOfSpeech": "adjective",
+      "pronunciation": "POY-zun-us",
+      "articleQuote": "The plant is poisonous to many animals.",
+      "meaning": "Something poisonous can make you very sick if you eat it. Some plants and animals are poisonous to keep from being eaten. In the article, milkweed is poisonous to many animals, but monarch caterpillars can eat it safely.",
+      "examples": [
+        "Mom told me not to eat the poisonous berries in the yard.",
+        "The bright frog was poisonous, so the birds left it alone."
+      ]
+    },
+    {
+      "word": "population",
+      "partOfSpeech": "noun",
+      "pronunciation": "pop-yuh-LAY-shun",
+      "articleQuote": "Their population has dropped more than 99%.",
+      "meaning": "A population is all the animals or people of one kind in a place. You can count them to see if there are more or fewer. In the article, the monarch population has dropped, so there are far fewer butterflies than before.",
+      "examples": [
+        "The town has a big population of ducks at the pond.",
+        "Our class counted the population of ants on the sidewalk."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Host plant",
+      "articleQuote": "Monarch caterpillars eat it.",
+      "meaning": "Monarch butterflies are in trouble because their special plant is disappearing. That plant is milkweed. Scientists call it a host plant.\n\nA host plant is a plant that one kind of animal needs to grow up. Think of how a baby needs milk. A monarch caterpillar needs milkweed. A mother monarch lays her eggs on it. When the eggs hatch, the caterpillars eat the leaves.\n\nOther plants will not work. A monarch caterpillar cannot just eat grass or clover instead. No milkweed means no baby monarchs. That is why people in California are planting 30,000 milkweeds.\n\nSo when a plant disappears, the animals that need it can disappear too."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What do monarch caterpillars eat?",
+      "options": [
+        "Grass",
+        "Milkweed",
+        "Clover",
+        "Apples"
+      ],
+      "answerIndex": 1,
+      "explanation": "Monarch caterpillars eat milkweed. Mother monarchs lay their eggs on it."
+    },
+    {
+      "question": "What happened to the number of monarchs in California?",
+      "options": [
+        "It stayed the same",
+        "It went up a little",
+        "It dropped by a huge amount",
+        "Nobody counted them"
+      ],
+      "answerIndex": 2,
+      "explanation": "The monarch population dropped more than 99%. Fewer than 2,000 were counted in 2020."
+    },
+    {
+      "question": "What does it mean that milkweed is \"poisonous\"?",
+      "options": [
+        "It can make animals sick if they eat it",
+        "It is very tall",
+        "It is bright orange",
+        "It grows in water"
+      ],
+      "answerIndex": 0,
+      "explanation": "Poisonous means it can make you sick. Monarchs can eat milkweed, and that makes them hard for other animals to eat."
+    },
+    {
+      "question": "Why are groups planting 30,000 milkweeds in California?",
+      "options": [
+        "To make a pretty garden",
+        "To feed cows",
+        "To give monarchs places to lay eggs and grow",
+        "To hide the butterflies"
+      ],
+      "answerIndex": 2,
+      "explanation": "Monarchs need milkweed to breed. Planting it gives them places to lay eggs."
+    },
+    {
+      "question": "How can kids help monarchs?",
+      "options": [
+        "Catch them in a net",
+        "Plant native milkweed",
+        "Feed them sugar",
+        "Keep them inside"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kids can plant native milkweed. They can also take a photo of a monarch and upload it to the Western Monarch Milkweed Mapper."
+    }
+  ]
+}
