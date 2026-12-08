@@ -1,0 +1,417 @@
+[
+  {
+    "k": "fad",
+    "t": "fad",
+    "kind": "vocab",
+    "pron": "FAD",
+    "forms": [
+      "fad"
+    ],
+    "text": "A fad is something that gets very popular very fast and then fades away. Here, the article says events are the new thing media companies are all excited about.",
+    "audio": true
+  },
+  {
+    "k": "predominantly",
+    "t": "predominantly",
+    "kind": "vocab",
+    "pron": "pree-DOM-ih-nunt-lee",
+    "forms": [
+      "predominantly"
+    ],
+    "text": "Predominantly means mostly or for the most part. Here, most of the people who use Letterboxd are young, though some are not.",
+    "audio": true
+  },
+  {
+    "k": "fodder",
+    "t": "fodder",
+    "kind": "vocab",
+    "pron": "FOD-er",
+    "forms": [
+      "fodder"
+    ],
+    "text": "Fodder is food for farm animals. People also use it for anything that gives you material to work with. Here, Letterboxd gives the Times ideas and material for events.",
+    "audio": true
+  },
+  {
+    "k": "cinema",
+    "t": "cinema",
+    "kind": "word",
+    "forms": [
+      "cinema"
+    ],
+    "text": "A cinema is a movie theater, a place where you go to watch films on a big screen.",
+    "audio": true
+  },
+  {
+    "k": "credits",
+    "t": "credits",
+    "kind": "word",
+    "forms": [
+      "credits"
+    ],
+    "text": "The credits are the list of names that rolls up the screen at the end of a movie, showing who worked on it.",
+    "audio": true
+  },
+  {
+    "k": "logging",
+    "t": "logging",
+    "kind": "word",
+    "forms": [
+      "logging"
+    ],
+    "text": "Logging usually means cutting down trees. Here it means writing down in an app that you watched a film, like keeping a diary of movies.",
+    "audio": true
+  },
+  {
+    "k": "cult-favourite",
+    "t": "cult favourite",
+    "kind": "phrase",
+    "forms": [
+      "cult favourite"
+    ],
+    "text": "A cult favourite is something not loved by everyone, but loved a great deal by a smaller group of devoted fans.",
+    "audio": true
+  },
+  {
+    "k": "cinephiles",
+    "t": "cinephiles",
+    "kind": "word",
+    "forms": [
+      "cinephiles"
+    ],
+    "text": "Cinephiles are people who love movies very much. The word comes from cinema and a Greek word for love.",
+    "audio": true
+  },
+  {
+    "k": "platform",
+    "t": "platform",
+    "kind": "word",
+    "forms": [
+      "platform"
+    ],
+    "text": "A platform is often a raised stage or a train station spot. Here it means a website or app where many people share and read things.",
+    "audio": true
+  },
+  {
+    "k": "new-york-times",
+    "t": "New York Times",
+    "kind": "name",
+    "forms": [
+      "New York Times",
+      "Times"
+    ],
+    "text": "The New York Times is a famous American newspaper. The article calls it the Times for short.",
+    "audio": true
+  },
+  {
+    "k": "acquiring",
+    "t": "acquiring",
+    "kind": "word",
+    "forms": [
+      "acquiring"
+    ],
+    "text": "To acquire something is to get it. For a company, it usually means buying another company.",
+    "audio": true
+  },
+  {
+    "k": "bolster",
+    "t": "bolster",
+    "kind": "word",
+    "forms": [
+      "bolster"
+    ],
+    "text": "To bolster something is to make it stronger or to support it. The Times hopes the new companies will strengthen its news business.",
+    "audio": true
+  },
+  {
+    "k": "wirecutter",
+    "t": "Wirecutter",
+    "kind": "name",
+    "forms": [
+      "Wirecutter"
+    ],
+    "text": "Wirecutter is a website that tests products, like headphones or backpacks, and says which ones are best.",
+    "audio": true
+  },
+  {
+    "k": "the-athletic",
+    "t": "the Athletic",
+    "kind": "name",
+    "forms": [
+      "the Athletic"
+    ],
+    "text": "The Athletic is a website that writes about sports. The New York Times bought it.",
+    "audio": true
+  },
+  {
+    "k": "wordle",
+    "t": "Wordle",
+    "kind": "name",
+    "forms": [
+      "Wordle"
+    ],
+    "text": "Wordle is a word-guessing game where you have six tries to find a secret five-letter word.",
+    "audio": true
+  },
+  {
+    "k": "ad-business",
+    "t": "ad business",
+    "kind": "phrase",
+    "forms": [
+      "ad business"
+    ],
+    "text": "Ads are the messages companies pay to show you. An ad business earns money by selling that space to advertisers.",
+    "audio": true
+  },
+  {
+    "k": "medialand",
+    "t": "medialand",
+    "kind": "word",
+    "forms": [
+      "medialand"
+    ],
+    "text": "A playful word the writer made up for the world of news, TV and film companies.",
+    "audio": true
+  },
+  {
+    "k": "blockbuster",
+    "t": "blockbuster",
+    "kind": "word",
+    "forms": [
+      "blockbuster"
+    ],
+    "text": "A blockbuster is usually a hugely popular movie. Here it describes a price that is huge and surprising.",
+    "audio": true
+  },
+  {
+    "k": "projected",
+    "t": "projected",
+    "kind": "word",
+    "forms": [
+      "projected"
+    ],
+    "text": "Projected means guessed ahead of time using the facts you have. Projected earnings are the money a company thinks it will make.",
+    "audio": true
+  },
+  {
+    "k": "earnings",
+    "t": "earnings",
+    "kind": "word",
+    "forms": [
+      "earnings"
+    ],
+    "text": "Earnings are the money a company makes after paying its costs. It is like your profit from a lemonade stand.",
+    "audio": true
+  },
+  {
+    "k": "membership",
+    "t": "membership",
+    "kind": "word",
+    "forms": [
+      "membership"
+    ],
+    "text": "Membership is the number of people who have joined a group or website.",
+    "audio": true
+  },
+  {
+    "k": "covid-19-pandemic",
+    "t": "covid-19 pandemic",
+    "kind": "word",
+    "forms": [
+      "covid-19 pandemic"
+    ],
+    "text": "The covid-19 pandemic was the worldwide spread of a sickness that began in 2020. Many people stayed home, which gave them lots of time for movies.",
+    "audio": true
+  },
+  {
+    "k": "viral",
+    "t": "viral",
+    "kind": "word",
+    "forms": [
+      "Viral"
+    ],
+    "text": "Viral usually means to do with a virus. Online, it means something that spreads quickly as many people share it.",
+    "audio": true
+  },
+  {
+    "k": "tuberculosis",
+    "t": "tuberculosis",
+    "kind": "word",
+    "pron": "too-bur-kyoo-LOH-sis",
+    "forms": [
+      "tuberculosis"
+    ],
+    "text": "Tuberculosis is a serious lung sickness that was very common long ago and killed many people.",
+    "audio": true
+  },
+  {
+    "k": "adaptation",
+    "t": "adaptation",
+    "kind": "word",
+    "forms": [
+      "adaptation"
+    ],
+    "text": "An adaptation is a film or show made from a book or story. In science it can mean a change that helps an animal survive.",
+    "audio": true
+  },
+  {
+    "k": "verdict",
+    "t": "verdict",
+    "kind": "word",
+    "forms": [
+      "verdict"
+    ],
+    "text": "A verdict is a final decision or opinion. In court it is the jury's answer, and here it is a user's opinion of a film.",
+    "audio": true
+  },
+  {
+    "k": "glimpse",
+    "t": "glimpse",
+    "kind": "word",
+    "forms": [
+      "glimpse"
+    ],
+    "text": "To glimpse something is to see it very briefly or just a little.",
+    "audio": true
+  },
+  {
+    "k": "idols",
+    "t": "idols",
+    "kind": "word",
+    "forms": [
+      "idols"
+    ],
+    "text": "Idols are people you admire and look up to a great deal.",
+    "audio": true
+  },
+  {
+    "k": "mega-trend",
+    "t": "mega-trend",
+    "kind": "word",
+    "forms": [
+      "mega-trend"
+    ],
+    "text": "A mega-trend is a very big change in how lots of people behave over many years.",
+    "audio": true
+  },
+  {
+    "k": "niches",
+    "t": "niches",
+    "kind": "word",
+    "forms": [
+      "niches"
+    ],
+    "text": "A niche is a small special corner of a larger area, a topic that some people care about a lot.",
+    "audio": true
+  },
+  {
+    "k": "obscure",
+    "t": "obscure",
+    "kind": "word",
+    "forms": [
+      "obscure"
+    ],
+    "text": "Obscure means not well known. An obscure film is one that very few people have heard of.",
+    "audio": true
+  },
+  {
+    "k": "abundance",
+    "t": "abundance",
+    "kind": "word",
+    "forms": [
+      "abundance"
+    ],
+    "text": "An abundance is a very large amount, more than enough.",
+    "audio": true
+  },
+  {
+    "k": "hyper-specific",
+    "t": "hyper-specific",
+    "kind": "word",
+    "forms": [
+      "hyper-specific"
+    ],
+    "text": "Hyper means extra or very. Hyper-specific means very, very exact, like a list about one tiny kind of scene.",
+    "audio": true
+  },
+  {
+    "k": "user-generated",
+    "t": "user-generated",
+    "kind": "word",
+    "forms": [
+      "user-generated"
+    ],
+    "text": "User-generated means made by the people who use a website, not by the company itself.",
+    "audio": true
+  },
+  {
+    "k": "programming",
+    "t": "programming",
+    "kind": "word",
+    "forms": [
+      "programming"
+    ],
+    "text": "Programming often means writing computer code. Here it means choosing which films a cinema will show.",
+    "audio": true
+  },
+  {
+    "k": "jumping-off-point",
+    "t": "jumping-off point",
+    "kind": "phrase",
+    "forms": [
+      "jumping-off point"
+    ],
+    "text": "A jumping-off point is a place to start from when you are choosing or exploring something.",
+    "audio": true
+  },
+  {
+    "k": "revives",
+    "t": "revives",
+    "kind": "word",
+    "forms": [
+      "revives"
+    ],
+    "text": "To revive something is to bring it back to life or make it popular again.",
+    "audio": true
+  },
+  {
+    "k": "classic-oldies",
+    "t": "classic oldies",
+    "kind": "phrase",
+    "forms": [
+      "classic oldies"
+    ],
+    "text": "Classic oldies are old films that people still love and that are thought to be very good.",
+    "audio": true
+  },
+  {
+    "k": "palette",
+    "t": "palette",
+    "kind": "word",
+    "forms": [
+      "palette"
+    ],
+    "text": "A palette is a board painters mix colors on. Here it means a wide range of choices, like many colors to pick from.",
+    "audio": true
+  },
+  {
+    "k": "legacy-media",
+    "t": "legacy media",
+    "kind": "word",
+    "forms": [
+      "legacy"
+    ],
+    "text": "Legacy media means older kinds of media that have been around a long time, like newspapers and movie theaters.",
+    "audio": true
+  },
+  {
+    "k": "pull-off-the-same-trick",
+    "t": "pull off the same trick",
+    "kind": "phrase",
+    "forms": [
+      "pull off the same trick"
+    ],
+    "text": "To pull off a trick means to succeed at something hard. Here the Times hopes to help another old business grow again.",
+    "audio": true
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-08",
+  "title": "Letterboxd has transformed how people watch movies",
+  "articleUrl": "https://www.economist.com/culture/2026/12/07/letterboxd-has-transformed-how-people-watch-movies",
+  "articlePageUrl": "/articles/junior/2026-12-08.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "fad",
+      "partOfSpeech": "noun",
+      "pronunciation": "FAD",
+      "articleQuote": "the latest fad in medialand",
+      "meaning": "A fad is something that gets very popular very fast and then fades away. Think of a toy or a dance that everyone at school loves for a month and then forgets. Here, the article says that events are the new thing media companies are all excited about.",
+      "examples": [
+        "Fidget spinners were a fad: every kid had one, and then they were gone.",
+        "My brother thought the new dance was a fad that would not last till summer."
+      ]
+    },
+    {
+      "word": "predominantly",
+      "partOfSpeech": "adverb",
+      "pronunciation": "pree-DOM-ih-nunt-lee",
+      "articleQuote": "Letterboxd’s predominantly young users",
+      "meaning": "Predominantly means mostly or for the most part. If a class is predominantly girls, there are more girls than boys, but not only girls. Here, most of the people who use Letterboxd are young, though some are not.",
+      "examples": [
+        "Our soccer team is predominantly sixth graders, with two fifth graders.",
+        "The sky was predominantly blue, with a few small clouds."
+      ]
+    },
+    {
+      "word": "fodder",
+      "partOfSpeech": "noun",
+      "pronunciation": "FOD-er",
+      "articleQuote": "provide fodder for events",
+      "meaning": "Fodder is food for farm animals like cows and horses. People also use it for anything that gives you material to work with. A funny video can be fodder for jokes at lunch. Here, Letterboxd's reviews and lists give the Times ideas and material for events.",
+      "examples": [
+        "The strange new teacher was fodder for gossip all week.",
+        "The farmer stacked fodder in the barn so the cows could eat all winter."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Acquisition",
+      "articleQuote": "the New York Times announced on December 7th that it had agreed to buy the company for $330m",
+      "meaning": "An **acquisition** is when one company buys another company. After the deal, the buyer owns it and decides what it does. The company that was bought may keep its name, like Letterboxd probably will.\n\nImagine you run a lemonade stand and your friend runs a cookie stand. If you buy her stand, you now own it. You get her cookies, her customers and her recipe. Now your stand sells two things, so more people stop by.\n\nThat is why companies make acquisitions. The article says the New York Times has done this again and again: it bought Wirecutter for product reviews, the Athletic for sports and Wordle for puzzles. Each one brings in readers who might never have opened the news pages. The Times hopes Letterboxd's 35 million members will do the same.\n\nThe price matters too. A buyer pays more when a company is growing fast. Letterboxd cost over five times what it sold for three years ago, because so many more people joined.\n\nSo when you read \"company A acquired company B,\" think: A bought B and now owns it."
+    },
+    {
+      "name": "Niche",
+      "articleQuote": "the rise of niches",
+      "meaning": "A **niche** (say \"nitch\" or \"neesh\") is a small, special corner of a bigger area. It is a topic that only some people care about, but they care a lot. Chess is a niche inside games, and fantasy books about dragons are a niche inside books.\n\nThink of a big library. One shelf is only about space rockets. Few people visit that shelf, but the ones who do know everything about it.\n\nThe article says the internet has made niches grow. Long ago, a cinema or a TV channel had to pick what most people would like. Now anyone can find the exact kind of thing they love, no matter how odd. Letterboxd members make lists that are extremely specific, such as period dramas with a certain kind of grassy hill. Others on the site who love the same thing can find those lists.\n\nThis changes what businesses do. The article says a London cinema uses Letterboxd's top list to choose old films, and younger crowds come to see them.\n\nSo a niche is a small group with a big love for one thing, and the internet helps it find its people."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did the New York Times agree to do?",
+      "options": [
+        "Buy Letterboxd for $330 million",
+        "Close Letterboxd",
+        "Make a new movie",
+        "Sell Wordle"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says the Times announced on December 7th that it had agreed to buy the review-sharing company."
+    },
+    {
+      "question": "What was Letterboxd's membership growth, according to the article?",
+      "options": [
+        "From 1.7 million in 2020 to 35 million today",
+        "From 35 million in 2020 to 1.7 million today",
+        "It stayed about the same",
+        "From 100 to 1,000"
+      ],
+      "answerIndex": 0,
+      "explanation": "Membership grew a lot, from 1.7 million in 2020 to 35 million, which helps explain the high price."
+    },
+    {
+      "question": "Why does the article say Letterboxd is so popular?",
+      "options": [
+        "It sits at the center of a trend: people digging into niches",
+        "It is the only way to watch movies",
+        "It makes people pay for every review",
+        "Only film directors can join"
+      ],
+      "answerIndex": 0,
+      "explanation": "Letterboxd lets people go deep into whatever kind of film they love, with millions of very specific lists."
+    },
+    {
+      "question": "In the article, what does \"predominantly\" mean in \"predominantly young users\"?",
+      "options": [
+        "Mostly",
+        "Never",
+        "Only a few",
+        "Secretly"
+      ],
+      "answerIndex": 0,
+      "explanation": "Predominantly means for the most part, so most of the users are young."
+    },
+    {
+      "question": "What is an acquisition?",
+      "options": [
+        "When one company buys another company",
+        "When a company closes its doors",
+        "A very long movie",
+        "A review written by a user"
+      ],
+      "answerIndex": 0,
+      "explanation": "An acquisition is a purchase of a company. The Times bought Wirecutter, the Athletic, Wordle and now Letterboxd."
+    }
+  ]
+}
