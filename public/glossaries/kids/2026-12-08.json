@@ -1,0 +1,585 @@
+[
+  {
+    "k": "candidate",
+    "t": "candidates",
+    "kind": "vocab",
+    "pron": "KAN-duh-dayt",
+    "forms": [
+      "candidates",
+      "candidate"
+    ],
+    "text": "A candidate is a person trying to get a job. They are picked from many people. These candidates were picked to train as astronauts.",
+    "audio": true
+  },
+  {
+    "k": "elite",
+    "t": "elite",
+    "kind": "vocab",
+    "pron": "ee-LEET",
+    "forms": [
+      "elite"
+    ],
+    "text": "Elite means a small group of the very best. Only a few people get to join.",
+    "audio": true
+  },
+  {
+    "k": "requirement",
+    "t": "requirements",
+    "kind": "vocab",
+    "pron": "rih-KWIRE-munts",
+    "forms": [
+      "requirements"
+    ],
+    "text": "Requirements are things you must have or must do. You need them to be allowed to join.",
+    "audio": true
+  },
+  {
+    "k": "spacecraft",
+    "t": "spacecraft",
+    "kind": "word",
+    "forms": [
+      "spacecraft"
+    ],
+    "text": "A spacecraft is a vehicle that travels in space.",
+    "audio": true
+  },
+  {
+    "k": "orbit",
+    "t": "orbit",
+    "kind": "word",
+    "forms": [
+      "orbit"
+    ],
+    "text": "To be in orbit is to travel around Earth, high up in space.",
+    "audio": true
+  },
+  {
+    "k": "nasa",
+    "t": "NASA",
+    "kind": "name",
+    "forms": [
+      "NASA",
+      "NASA's"
+    ],
+    "text": "NASA is the United States space agency. It sends astronauts and rockets into space.",
+    "audio": true
+  },
+  {
+    "k": "astronaut",
+    "t": "astronauts",
+    "kind": "word",
+    "forms": [
+      "astronauts",
+      "astronaut"
+    ],
+    "text": "An astronaut is a person trained to travel in space.",
+    "audio": true
+  },
+  {
+    "k": "agency",
+    "t": "agency",
+    "kind": "word",
+    "forms": [
+      "agency",
+      "agency's"
+    ],
+    "text": "An agency is a group that does a special job for the government.",
+    "audio": true
+  },
+  {
+    "k": "program",
+    "t": "program",
+    "kind": "word",
+    "forms": [
+      "Program",
+      "program"
+    ],
+    "text": "A program is a plan for learning or doing something. This one is a course of training.",
+    "audio": true
+  },
+  {
+    "k": "recruits",
+    "t": "recruits",
+    "kind": "word",
+    "forms": [
+      "recruits"
+    ],
+    "text": "Recruits are new people who just joined a group or a job.",
+    "audio": true
+  },
+  {
+    "k": "newcomers",
+    "t": "newcomers",
+    "kind": "word",
+    "forms": [
+      "newcomers"
+    ],
+    "text": "Newcomers are people who are new to a place or group.",
+    "audio": true
+  },
+  {
+    "k": "ceremony",
+    "t": "ceremony",
+    "kind": "word",
+    "forms": [
+      "ceremony"
+    ],
+    "text": "A ceremony is a special event to celebrate something important.",
+    "audio": true
+  },
+  {
+    "k": "johnson-space-center",
+    "t": "Johnson Space Center",
+    "kind": "name",
+    "forms": [
+      "Johnson Space Center"
+    ],
+    "text": "This is a NASA place in Houston, Texas. Astronauts train there.",
+    "audio": true
+  },
+  {
+    "k": "houston",
+    "t": "Houston",
+    "kind": "name",
+    "forms": [
+      "Houston"
+    ],
+    "text": "Houston is a big city in Texas.",
+    "audio": true
+  },
+  {
+    "k": "texas",
+    "t": "Texas",
+    "kind": "name",
+    "forms": [
+      "Texas"
+    ],
+    "text": "Texas is a large state in the southern United States.",
+    "audio": true
+  },
+  {
+    "k": "administrator",
+    "t": "administrator",
+    "kind": "word",
+    "forms": [
+      "administrator"
+    ],
+    "text": "An administrator is the boss who runs a group.",
+    "audio": true
+  },
+  {
+    "k": "sean-duffy",
+    "t": "Sean Duffy",
+    "kind": "name",
+    "forms": [
+      "Sean Duffy",
+      "Duffy"
+    ],
+    "text": "Sean Duffy was the leader of NASA for a short time. He gave a speech.",
+    "audio": true
+  },
+  {
+    "k": "determined",
+    "t": "determined",
+    "kind": "word",
+    "forms": [
+      "determined"
+    ],
+    "text": "Determined means you do not give up, even when it is hard.",
+    "audio": true
+  },
+  {
+    "k": "dreamer",
+    "t": "dreamer",
+    "kind": "word",
+    "forms": [
+      "dreamer"
+    ],
+    "text": "A dreamer is a person with big hopes for the future.",
+    "audio": true
+  },
+  {
+    "k": "achieve",
+    "t": "achieve",
+    "kind": "word",
+    "forms": [
+      "achieve"
+    ],
+    "text": "To achieve something is to reach a goal after hard work.",
+    "audio": true
+  },
+  {
+    "k": "selected",
+    "t": "selected",
+    "kind": "word",
+    "forms": [
+      "selected"
+    ],
+    "text": "Selected means picked from a group.",
+    "audio": true
+  },
+  {
+    "k": "applied",
+    "t": "applied",
+    "kind": "word",
+    "forms": [
+      "applied"
+    ],
+    "text": "To apply is to ask for a job or a place in a program.",
+    "audio": true
+  },
+  {
+    "k": "backgrounds",
+    "t": "backgrounds",
+    "kind": "word",
+    "forms": [
+      "backgrounds"
+    ],
+    "text": "Your background is the work and school you did before. It tells where you come from.",
+    "audio": true
+  },
+  {
+    "k": "military",
+    "t": "military",
+    "kind": "word",
+    "forms": [
+      "military"
+    ],
+    "text": "The military is the army, navy and air force that protect a country.",
+    "audio": true
+  },
+  {
+    "k": "adam-fuhrmann",
+    "t": "Adam Fuhrmann",
+    "kind": "name",
+    "forms": [
+      "Adam Fuhrmann",
+      "Fuhrmann"
+    ],
+    "text": "Adam Fuhrmann is one of the new astronaut candidates. He is a pilot in the Air Force.",
+    "audio": true
+  },
+  {
+    "k": "major",
+    "t": "major",
+    "kind": "word",
+    "forms": [
+      "major"
+    ],
+    "text": "Here, major is a rank in the Air Force. It is a job title with a lot of responsibility.",
+    "audio": true
+  },
+  {
+    "k": "air-force",
+    "t": "Air Force",
+    "kind": "name",
+    "forms": [
+      "Air Force"
+    ],
+    "text": "The Air Force is the part of the military that flies planes.",
+    "audio": true
+  },
+  {
+    "k": "scientists",
+    "t": "scientists",
+    "kind": "word",
+    "forms": [
+      "scientists",
+      "scientist"
+    ],
+    "text": "Scientists are people who study how the world works.",
+    "audio": true
+  },
+  {
+    "k": "lauren-edgar",
+    "t": "Lauren Edgar",
+    "kind": "name",
+    "forms": [
+      "Lauren Edgar",
+      "Edgar"
+    ],
+    "text": "Lauren Edgar is one of the new candidates. She studies rocks.",
+    "audio": true
+  },
+  {
+    "k": "geologist",
+    "t": "geologist",
+    "kind": "word",
+    "forms": [
+      "geologist"
+    ],
+    "text": "A geologist is a scientist who studies rocks and the ground.",
+    "audio": true
+  },
+  {
+    "k": "rebecca-lawler",
+    "t": "Rebecca Lawler",
+    "kind": "name",
+    "forms": [
+      "Rebecca Lawler",
+      "Lawler"
+    ],
+    "text": "Rebecca Lawler is one of the new candidates. She is a pilot.",
+    "audio": true
+  },
+  {
+    "k": "lieutenant-commander",
+    "t": "lieutenant commander",
+    "kind": "word",
+    "forms": [
+      "lieutenant commander"
+    ],
+    "text": "This is a rank in the Navy. It is a job with a lot of responsibility.",
+    "audio": true
+  },
+  {
+    "k": "navy",
+    "t": "Navy",
+    "kind": "name",
+    "forms": [
+      "Navy"
+    ],
+    "text": "The Navy is the part of the military that works on ships.",
+    "audio": true
+  },
+  {
+    "k": "logged",
+    "t": "logged",
+    "kind": "word",
+    "forms": [
+      "logged"
+    ],
+    "text": "Logged means written down in a record. She wrote down her flying hours.",
+    "audio": true
+  },
+  {
+    "k": "aircraft",
+    "t": "aircraft",
+    "kind": "word",
+    "forms": [
+      "aircraft"
+    ],
+    "text": "An aircraft is any vehicle that flies, like a plane or helicopter.",
+    "audio": true
+  },
+  {
+    "k": "hurricane-hunter",
+    "t": "hurricane hunter",
+    "kind": "phrase",
+    "forms": [
+      "hurricane hunter"
+    ],
+    "text": "A hurricane hunter flies a plane into a big storm to measure it.",
+    "audio": true
+  },
+  {
+    "k": "hurricanes",
+    "t": "hurricanes",
+    "kind": "word",
+    "forms": [
+      "hurricanes"
+    ],
+    "text": "A hurricane is a huge, spinning storm with strong winds and heavy rain.",
+    "audio": true
+  },
+  {
+    "k": "gather",
+    "t": "gather",
+    "kind": "word",
+    "forms": [
+      "gather"
+    ],
+    "text": "To gather is to collect things. Here, scientists collect facts.",
+    "audio": true
+  },
+  {
+    "k": "data",
+    "t": "data",
+    "kind": "word",
+    "forms": [
+      "data"
+    ],
+    "text": "Data is facts and numbers that scientists collect to learn something.",
+    "audio": true
+  },
+  {
+    "k": "kid-reporter",
+    "t": "TFK Kid Reporter",
+    "kind": "phrase",
+    "forms": [
+      "TFK Kid Reporter"
+    ],
+    "text": "A TFK Kid Reporter is a kid who writes news for TIME for Kids.",
+    "audio": true
+  },
+  {
+    "k": "robotics",
+    "t": "robotics",
+    "kind": "word",
+    "forms": [
+      "robotics"
+    ],
+    "text": "Robotics is the study of how to build and use robots.",
+    "audio": true
+  },
+  {
+    "k": "geology",
+    "t": "geology",
+    "kind": "word",
+    "forms": [
+      "geology"
+    ],
+    "text": "Geology is the study of rocks and the Earth.",
+    "audio": true
+  },
+  {
+    "k": "medicine",
+    "t": "medicine",
+    "kind": "word",
+    "forms": [
+      "medicine"
+    ],
+    "text": "Medicine is the science of keeping people healthy and helping sick people.",
+    "audio": true
+  },
+  {
+    "k": "simulated",
+    "t": "simulated",
+    "kind": "word",
+    "forms": [
+      "simulated"
+    ],
+    "text": "Simulated means pretend, but very close to the real thing. It is practice.",
+    "audio": true
+  },
+  {
+    "k": "spacewalks",
+    "t": "spacewalks",
+    "kind": "word",
+    "forms": [
+      "spacewalks"
+    ],
+    "text": "A spacewalk is when an astronaut goes outside the spacecraft to work in space.",
+    "audio": true
+  },
+  {
+    "k": "communication",
+    "t": "communication",
+    "kind": "word",
+    "forms": [
+      "communication"
+    ],
+    "text": "Communication is sharing ideas by talking, writing or listening.",
+    "audio": true
+  },
+  {
+    "k": "cosmonauts",
+    "t": "cosmonauts",
+    "kind": "word",
+    "forms": [
+      "cosmonauts"
+    ],
+    "text": "Cosmonauts are astronauts from Russia.",
+    "audio": true
+  },
+  {
+    "k": "graduation",
+    "t": "graduation",
+    "kind": "word",
+    "forms": [
+      "graduation"
+    ],
+    "text": "Graduation is when you finish a school or course.",
+    "audio": true
+  },
+  {
+    "k": "astronaut-corps",
+    "t": "astronaut corps",
+    "kind": "phrase",
+    "forms": [
+      "astronaut corps"
+    ],
+    "text": "The astronaut corps is the whole team of NASA astronauts.",
+    "audio": true
+  },
+  {
+    "k": "iss",
+    "t": "International Space Station",
+    "kind": "name",
+    "forms": [
+      "International Space Station"
+    ],
+    "text": "This is a big science lab that circles Earth. Astronauts live and work there.",
+    "audio": true
+  },
+  {
+    "k": "mars",
+    "t": "Mars",
+    "kind": "name",
+    "forms": [
+      "Mars"
+    ],
+    "text": "Mars is the red planet, next to Earth.",
+    "audio": true
+  },
+  {
+    "k": "soaring",
+    "t": "soaring",
+    "kind": "word",
+    "forms": [
+      "soaring"
+    ],
+    "text": "Soaring means flying high and smoothly.",
+    "audio": true
+  },
+  {
+    "k": "stem",
+    "t": "STEM",
+    "kind": "word",
+    "forms": [
+      "STEM"
+    ],
+    "text": "STEM means science, technology, engineering and math.",
+    "audio": true
+  },
+  {
+    "k": "masters",
+    "t": "master’s degree",
+    "kind": "phrase",
+    "forms": [
+      "master’s degree"
+    ],
+    "text": "A master's degree is a high level of college study. It takes extra years after college.",
+    "audio": true
+  },
+  {
+    "k": "engineering",
+    "t": "engineering",
+    "kind": "word",
+    "forms": [
+      "engineering"
+    ],
+    "text": "Engineering is using science and math to design and build things.",
+    "audio": true
+  },
+  {
+    "k": "professional-experience",
+    "t": "professional experience",
+    "kind": "phrase",
+    "forms": [
+      "professional experience"
+    ],
+    "text": "Professional experience means time spent doing a real job.",
+    "audio": true
+  },
+  {
+    "k": "leadership",
+    "t": "leadership",
+    "kind": "word",
+    "forms": [
+      "leadership"
+    ],
+    "text": "Leadership is being good at guiding a group.",
+    "audio": true
+  }
+]
