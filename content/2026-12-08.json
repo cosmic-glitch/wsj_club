@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-08",
+  "title": "China is opening up to the world, 30 days at a time",
+  "articleUrl": "https://www.economist.com/china/2026/12/07/china-is-opening-up-to-the-world-30-days-at-a-time",
+  "articlePageUrl": "/articles/2026-12-08.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "aplomb",
+      "partOfSpeech": "noun",
+      "pronunciation": "uh-PLOM",
+      "articleQuote": "Norbert Klaus Feuerbach, a 66-year-old from Frankfurt, handled himself with aplomb.",
+      "meaning": "Aplomb is calm, confident self-assurance, especially when you are under pressure or in an awkward spot. An actor who keeps going smoothly after forgetting a line is acting with aplomb. Here a tired traveller, ambushed by reporters and officials the moment he landed, stayed relaxed and gracious instead of flustered.",
+      "examples": [
+        "She gave her speech with aplomb, even though the microphone cut out twice.",
+        "The waiter handled the spilled soup with such aplomb that most diners never noticed."
+      ]
+    },
+    {
+      "word": "cadres",
+      "partOfSpeech": "noun",
+      "pronunciation": "KAD-rayz",
+      "articleQuote": "Little wonder Chinese cadres are celebrating.",
+      "meaning": "A cadre is a member of a small, committed group that leads or organises something, and in China the word means an official of the Communist Party or the state. It comes from the French word for a frame, since these officials form the framework that holds the system up. Here the Economist is using it for the party officials who run the country and who are pleased by the tourism numbers.",
+      "examples": [
+        "Party cadres from every province gathered in the capital for the annual meeting.",
+        "A small cadre of volunteers trained the new members of the club."
+      ]
+    },
+    {
+      "word": "meagre",
+      "partOfSpeech": "adjective",
+      "pronunciation": "MEE-gur",
+      "articleQuote": "old farmers who trek downtown to eke out a meagre existence selling vegetables.",
+      "meaning": "Meagre (spelled meager in American English) means too small in amount or too poor in quality to be satisfying. A meagre meal leaves you hungry, and a meagre salary barely covers the bills. Here the Economist uses it to describe farmers in Chongqing who scrape together a bare living, a reminder that the glittering city in the influencers' videos is not the whole picture.",
+      "examples": [
+        "After the drought, the farm produced only a meagre harvest.",
+        "He sent a meagre tip, hardly enough to cover the cost of the delivery."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Soft power vs. hard power",
+      "articleQuote": "Mr Xi wants other countries to defer to China’s growing hard power. That diminishes its soft-power potency.",
+      "meaning": "Countries can get what they want in two broad ways. **Hard power** is force or pressure: armies, sanctions, threats, or money used as a lever. **Soft power** is attraction: people and governments cooperate or approve of you because they like your culture, your values or your way of life. Think of a school. A bully gets his way by threat, while a popular student gets a following because others admire her. The first is hard power, the second soft power.\n\nChina's government is betting that visitors will fall for the high-speed trains, glowing skylines and safe streets and go home as fans, which is why a former official calls visa-free travel a \"nuclear weapon\" for soft power. But the two kinds of power can work against each other. The article's warning example is Japan: its citizens could enter China visa-free for 17 years, yet their opinion of China soured because of Chinese intrusions into Japanese waters and airspace. Flexing hard power can cancel out the goodwill that soft power builds. When you read about a country's \"charm offensive\", ask what its other behaviour is saying at the same time."
+    },
+    {
+      "name": "Measuring opinion with sentiment analysis",
+      "articleQuote": "The “net positivity” (the share classified as positive minus the negative) rose from 7 percentage points before covid to 17 today.",
+      "meaning": "How do you measure whether people feel better about something, when the evidence is thousands of casual comments? One answer is **sentiment analysis**: reading each text and labelling it positive, negative or neutral, which is now often done by an AI model because no human could read tens of thousands of posts. The labels are then boiled into one number, such as **net positivity**: the share of positive posts minus the share of negative ones. If 40% of posts are positive and 30% negative, net positivity is 10 percentage points.\n\nThe Economist's Chaguan columnist applied this to 51,000 posts on a Reddit forum about travel to China and found net positivity rising from 7 to 17 points, while the number of posts grew from about 100 to 2,000 a month. That is useful evidence that visitors are enjoying themselves, but treat it with care: the people who post on a travel forum are those who chose to go, so they may already be friendly to the idea. A clever measure is a clue, not proof."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the main reason China's number of foreign visitors has grown so much?",
+      "options": [
+        "China has expanded visa-free entry for citizens of 50 countries for stays of up to 30 days",
+        "China has cut the price of flights from Europe",
+        "China has banned its own citizens from travelling abroad",
+        "America has started sending tourists in large groups"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says the biggest reason for the growth is the government's rapid expansion of visa-free entry, and about four in five visitors now come that way."
+    },
+    {
+      "question": "What does “aplomb” mean in the sentence about Norbert Klaus Feuerbach?",
+      "options": [
+        "Calm, confident self-assurance",
+        "Complete exhaustion",
+        "Angry frustration",
+        "A feeling of being lost"
+      ],
+      "answerIndex": 0,
+      "explanation": "Despite a ten-hour flight, he calmly handled the reporters and officials who greeted him."
+    },
+    {
+      "question": "According to the article, how big is tourism's boost to China's economy?",
+      "options": [
+        "Real but small: under 0.3% of GDP, versus 1-2% in most developed countries",
+        "Huge: more than 10% of GDP",
+        "It is zero, because visitors do not spend money",
+        "Larger than in most developed countries"
+      ],
+      "answerIndex": 0,
+      "explanation": "Visitors spent about $55bn last year, which is real money but far below the usual 1-2% share of GDP in developed economies."
+    },
+    {
+      "question": "Why does the article say visa-free entry should not be confused with “laxity”?",
+      "options": [
+        "Visitors must show passports often, are watched by cameras, and some have been turned away",
+        "Visitors must pay a large fee at the border",
+        "Visitors may only stay for one day",
+        "Visitors are not allowed to leave their hotels"
+      ],
+      "answerIndex": 0,
+      "explanation": "Looser borders are feasible because the authorities are so confident of their control inside the country."
+    },
+    {
+      "question": "What does the example of Japan suggest about tourism and soft power?",
+      "options": [
+        "Easy travel does not guarantee better opinions if a country's hard-power behaviour upsets people",
+        "Japanese tourists love China more every year",
+        "Visa-free travel always makes a country more popular",
+        "Japan has never allowed Chinese visitors"
+      ],
+      "answerIndex": 0,
+      "explanation": "Japanese citizens enjoyed visa-free entry from 2003 until 2020, yet their views of China soured, partly because of China's intrusions in Japanese waters and airspace."
+    }
+  ]
+}
