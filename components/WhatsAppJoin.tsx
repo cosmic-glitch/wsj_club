@@ -64,8 +64,8 @@ export function WhatsAppBanner() {
   if (!ready || !user || !hasWhatsApp || dismissed) return null;
 
   return (
-    <div className="flex min-h-[36px] flex-wrap items-center gap-x-2.5 gap-y-1.5 border-[3px] border-[#0a0a0a] bg-[#fffbd6] px-3 py-1.5 min-[900px]:flex-nowrap">
-      <p className="min-w-0 flex-1 font-sans text-[13.5px] font-bold leading-snug text-[#0a0a0a] min-[900px]:flex-none min-[900px]:whitespace-nowrap">
+    <div className="flex min-h-[36px] flex-wrap items-center gap-x-2.5 gap-y-1.5 border-[3px] border-[#0a0a0a] bg-[#fffbd6] px-3 py-1.5 min-[960px]:flex-nowrap">
+      <p className="min-w-0 flex-1 font-sans text-[13.5px] font-bold leading-snug text-[#0a0a0a] min-[960px]:flex-none min-[960px]:whitespace-nowrap">
         Want a ping when new articles are published?
       </p>
       <div className="flex items-center gap-1.5">

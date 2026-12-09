@@ -118,8 +118,8 @@ function ArchiveRow({ r, track }: { r: Reading; track: Track }) {
     <li className="group grid grid-cols-1 gap-y-[6px] border-b-2 border-[#0a0a0a] px-3.5 py-3 last:border-b-0 hover:bg-[#0a0a0a] hover:text-white min-[681px]:grid-cols-[112px_1fr_max-content] min-[681px]:items-center min-[681px]:gap-4 min-[681px]:px-4">
       <span className="whitespace-nowrap text-xs font-bold uppercase tracking-[.06em] max-[680px]:flex max-[680px]:items-center">
         {dateTag(r.date)}
-        {/* The viewer's medal for the day (🥉/🥈/🥇) — the same state the
-            streak ribbon's square shows; nothing for logged-out visitors. */}
+        {/* The viewer's medal for the day (🥉/🥈/🥇); nothing for logged-out
+            visitors. */}
         <RowMedal date={r.date} className="ml-2 text-[13px]" />
       </span>
       {/* Title in the readable sans — the label/button layer stays mono. */}
@@ -221,7 +221,7 @@ export default function LandingIndex({
             stay above the fold on phones) paired with the dismissible WhatsApp
             ping banner on wide screens. When WhatsApp is dismissed or logged
             out, the deck naturally fills the full width. */}
-        <div className="mt-3 flex animate-brutal-stamp-delayed flex-col gap-2.5 motion-reduce:animate-none min-[681px]:mt-[17px] min-[900px]:flex-row min-[900px]:items-start min-[900px]:gap-3">
+        <div className="mt-3 flex animate-brutal-stamp-delayed flex-col gap-2.5 motion-reduce:animate-none min-[681px]:mt-[17px] min-[960px]:flex-row min-[960px]:items-start min-[960px]:gap-3">
           <details className="group/deck min-w-0 flex-1 border-[3px] border-[#0a0a0a] open:shadow-[6px_6px_0_#ffe600,6px_6px_0_3px_#0a0a0a]">
             <summary className="flex min-h-[36px] cursor-pointer list-none items-center gap-3 px-3 py-1.5 hover:bg-[#ffe600] [&::-webkit-details-marker]:hidden">
               <span className="min-w-0 flex-1 font-sans text-[13.5px] font-bold leading-snug text-[#0a0a0a]">

@@ -23,22 +23,21 @@ import {
 /**
  * The logged-in viewer's daily medals for one track — one fetch of
  * /api/medals on mount, shared by every leaf on the page that shows a medal
- * (the streak ribbon, the index rows' medal, the handout's finish box), the
- * AuthProvider lesson: never a fetch per row. Every login earns
+ * (the masthead medal stamp, the index rows' medal, the handout's finish box),
+ * the AuthProvider lesson: never a fetch per row. Every login earns
  * medals (parents read too); a logged-out visitor gets an empty context (no
  * fetch — the API would 401).
  *
  * `mark(date, level)` records an attestation and swaps in the server's fresh
- * map + streak, so the ribbon ticks up the moment the student marks a day.
+ * map + counts, so the stamp ticks up the moment the student marks a day.
  * Gold arrives from the voice quiz, which is saved elsewhere: VoiceQuiz
  * dispatches MEDAL_EVENT on the window after a graded save and the provider
- * refetches, so the row and ribbon update without a reload.
+ * refetches, so the row and stamp update without a reload.
  *
  * The last answer is cached in localStorage per (user, track), the
- * AuthProvider recipe: restored before the first paint, so the streak
- * ribbon (a bar under the masthead) and the row medals paint in place
- * instead of pushing the page down when the fetch lands. The fetch then
- * corrects the copy.
+ * AuthProvider recipe: restored before the first paint, so the masthead medal
+ * stamp and the row medals paint in place instead of pushing the page down
+ * when the fetch lands. The fetch then corrects the copy.
  */
 
 export const MEDAL_EVENT = "rc:medal";

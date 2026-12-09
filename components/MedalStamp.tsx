@@ -21,13 +21,12 @@ export default function MedalStamp() {
     : [];
 
   const breakdown =
-    rungs.length > 0 ? (
+    counts && rungs.length > 0 ? (
       <span className="inline-flex flex-wrap items-center justify-end gap-x-2 gap-y-0.5 text-[10.5px] font-bold tracking-[.06em] text-stone-600">
         {rungs.map((m, i) => (
           <span
             key={m}
-            title={`${counts![m]} ${m} — ${MEDAL_LABEL[m]}`}
-            aria-label={`${counts![m]} ${m}`}
+            title={`${counts[m]} ${m} — ${MEDAL_LABEL[m]}`}
             className="inline-flex items-center gap-1 whitespace-nowrap"
           >
             {i > 0 && (
@@ -38,7 +37,8 @@ export default function MedalStamp() {
             <span aria-hidden="true" className="text-[11px] leading-none">
               {MEDAL_ICON[m]}
             </span>
-            <span className="text-[#0a0a0a]">{counts![m]}</span>
+            <span className="text-[#0a0a0a]">{counts[m]}</span>
+            <span className="sr-only"> {m}</span>
           </span>
         ))}
       </span>
@@ -46,24 +46,29 @@ export default function MedalStamp() {
 
   // Placeholder before /api/medals answers on a brand-new login (returning
   // visitors paint from MedalsProvider's localStorage cache on the very first
-  // frame).
+  // frame). Mirrors the loaded stamp's typography so mobile/desktop heights match.
   if (!state) {
     return (
       <div
         aria-hidden="true"
-        className="mb-2.5 inline-flex items-center gap-2 border-2 border-stone-200 bg-stone-50 px-2.5 py-1 text-[11px] font-bold uppercase tracking-[.1em] text-transparent min-[681px]:mb-3 min-[681px]:block min-[681px]:border-[3px] min-[681px]:px-3.5 min-[681px]:py-2"
+        className="mb-2.5 inline-flex shrink-0 items-center gap-x-2.5 border-2 border-stone-200 bg-stone-50 px-2.5 py-1 font-mono text-transparent min-[681px]:mb-3 min-[681px]:flex min-[681px]:flex-col min-[681px]:items-end min-[681px]:gap-1.5 min-[681px]:border-[3px] min-[681px]:px-3.5 min-[681px]:py-2"
       >
-        <span>00 medals</span>
+        <div className="flex items-baseline gap-1.5 whitespace-nowrap leading-none">
+          <span className="text-[13px] font-bold min-[681px]:text-[20px]">00</span>
+          <span className="text-[10.5px] font-bold uppercase tracking-[.12em] min-[681px]:text-[11px] min-[681px]:tracking-[.14em]">
+            medals
+          </span>
+        </div>
+        <span className="hidden text-[10.5px] font-bold leading-none min-[681px]:inline">
+          00
+        </span>
       </div>
     );
   }
 
   return (
-    <div
-      aria-label={`${total} ${total === 1 ? "medal" : "medals"} earned`}
-      className="mb-2.5 inline-flex flex-wrap items-center gap-x-2.5 gap-y-1 border-2 border-[#0a0a0a] bg-stone-50 px-2.5 py-1 font-mono min-[681px]:mb-3 min-[681px]:flex min-[681px]:flex-col min-[681px]:items-end min-[681px]:gap-1.5 min-[681px]:border-[3px] min-[681px]:px-3.5 min-[681px]:py-2 min-[681px]:text-right"
-    >
-      <div className="flex items-baseline gap-1.5 leading-none">
+    <div className="mb-2.5 inline-flex shrink-0 flex-wrap items-center gap-x-2.5 gap-y-1 border-2 border-[#0a0a0a] bg-stone-50 px-2.5 py-1 font-mono min-[681px]:mb-3 min-[681px]:flex min-[681px]:flex-col min-[681px]:items-end min-[681px]:gap-1.5 min-[681px]:border-[3px] min-[681px]:px-3.5 min-[681px]:py-2 min-[681px]:text-right">
+      <div className="flex items-baseline gap-1.5 whitespace-nowrap leading-none">
         <span className="text-[13px] font-bold tracking-[.03em] text-[#0a0a0a] min-[681px]:text-[20px]">
           {total}
         </span>
