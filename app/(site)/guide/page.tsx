@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { WhatsAppGuideNote } from "@/components/WhatsAppJoin";
 
 export const metadata: Metadata = {
   title: "How it works · Daily Reading Club",
@@ -64,9 +65,17 @@ function Step({
 }
 
 /** One entry in the "also good to know" grid. */
-function Extra({ title, children }: { title: string; children: React.ReactNode }) {
+function Extra({
+  title,
+  className = "",
+  children,
+}: {
+  title: string;
+  className?: string;
+  children: React.ReactNode;
+}) {
   return (
-    <div className="border-2 border-[#0a0a0a] p-4">
+    <div className={`border-2 border-[#0a0a0a] p-4 ${className}`}>
       <p className="font-mono text-[11px] font-bold uppercase tracking-[.14em] text-[#0a0a0a]">
         {title}
       </p>
@@ -226,6 +235,10 @@ export default function GuidePage() {
             The <strong>Reports</strong> page shows every attempt and report
             card from your kids, including quizzes still in progress, plus a
             grid of their daily medals.
+          </Extra>
+          <Extra title="Daily announcements" className="min-[500px]:col-span-2">
+            Each day&rsquo;s readings are announced in our WhatsApp group.
+            <WhatsAppGuideNote />
           </Extra>
         </div>
       </section>

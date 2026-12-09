@@ -81,6 +81,7 @@ export default function HomeAuthBar() {
             isAdmin: Boolean(me.isAdmin),
             isOwner: Boolean(me.isOwner),
             role: me.role ?? null,
+            hasWhatsApp: Boolean(me.hasWhatsApp),
           });
         }
       } catch {

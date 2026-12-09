@@ -47,7 +47,11 @@ export default function JoinClub({ className }: { className: string }) {
   const [kids, setKids] = useState<Kid[]>([{ username: "", password: "" }]);
   const [pending, setPending] = useState(false);
   const [error, setError] = useState<string | null>(null);
-  const [done, setDone] = useState<{ username: string; kids: string[] } | null>(null);
+  const [done, setDone] = useState<{
+    username: string;
+    kids: string[];
+    hasWhatsApp: boolean;
+  } | null>(null);
 
   // Esc closes; body scroll locks while open.
   useEffect(() => {
@@ -113,20 +117,23 @@ export default function JoinClub({ className }: { className: string }) {
       }
       // Prime the auth cache so the post-join reload paints the logged-in bar
       // immediately (the login flow's recipe).
+      let hasWhatsApp = Boolean(d.hasWhatsApp);
       try {
         const me = await fetch("/api/me").then((r) => r.json());
         if (me.username) {
+          hasWhatsApp = Boolean(me.hasWhatsApp);
           writeAuthCache({
             user: me.username,
             isAdmin: Boolean(me.isAdmin),
             isOwner: Boolean(me.isOwner),
             role: me.role ?? null,
+            hasWhatsApp,
           });
         }
       } catch {
         // Best-effort — worst case the reload shows a one-time flash.
       }
-      setDone({ username: d.username, kids: d.children ?? [] });
+      setDone({ username: d.username, kids: d.children ?? [], hasWhatsApp });
       setStep("done");
     } catch {
       setError("Could not create your account. Please try again.");
@@ -328,6 +335,21 @@ export default function JoinClub({ className }: { className: string }) {
                     </>
                   )}
                 </p>
+                {done.hasWhatsApp && (
+                  <div className="mt-4 border-2 border-[#0a0a0a] bg-[#fffbd6] p-3.5">
+                    <p className="font-sans text-[13px] leading-snug text-[#0a0a0a]">
+                      Daily readings are announced in our WhatsApp group.
+                    </p>
+                    <a
+                      href="/api/whatsapp"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={`mt-2.5 inline-block w-full text-center no-underline ${BTN_SECONDARY}`}
+                    >
+                      Join WhatsApp group →
+                    </a>
+                  </div>
+                )}
                 <div className="mt-5">
                   <button
                     type="button"

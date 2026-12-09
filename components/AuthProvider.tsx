@@ -29,6 +29,7 @@ type Auth = {
   isAdmin: boolean;
   isOwner: boolean;
   role: Role;
+  hasWhatsApp: boolean;
   ready: boolean; // false until the first /api/me has resolved
 };
 
@@ -37,6 +38,7 @@ const AuthContext = createContext<Auth>({
   isAdmin: false,
   isOwner: false,
   role: null,
+  hasWhatsApp: false,
   ready: false,
 });
 
@@ -63,6 +65,7 @@ function readAuthCache(): AuthSnapshot | null {
       isAdmin: Boolean(d.isAdmin),
       isOwner: Boolean(d.isOwner),
       role: d.role === "parent" || d.role === "student" ? d.role : null,
+      hasWhatsApp: Boolean(d.hasWhatsApp),
     };
   } catch {
     return null;
@@ -92,6 +95,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
     isAdmin: false,
     isOwner: false,
     role: null,
+    hasWhatsApp: false,
     ready: false,
   });
 
@@ -113,6 +117,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           isAdmin: Boolean(d.isAdmin),
           isOwner: Boolean(d.isOwner),
           role: (d.role as Role) ?? null,
+          hasWhatsApp: Boolean(d.hasWhatsApp),
         };
         if (snap.user) writeAuthCache(snap);
         else clearAuthCache();

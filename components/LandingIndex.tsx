@@ -6,6 +6,7 @@ import StreakStrip from "@/components/StreakStrip";
 import TodayTag from "@/components/TodayTag";
 import VoiceQuizStep from "@/components/VoiceQuizStep";
 import LevelTabs from "@/components/LevelTabs";
+import { WhatsAppBanner, WhatsAppInlineLink } from "@/components/WhatsAppJoin";
 import { type Reading, type Track } from "@/lib/content";
 import { TRACKS, TRACK_LABEL, trackBase } from "@/lib/track";
 
@@ -250,7 +251,8 @@ export default function LandingIndex({
               className="ml-2 whitespace-nowrap font-mono text-[11.5px] font-bold uppercase tracking-[.08em] underline decoration-2 underline-offset-4 hover:bg-[#ffe600]"
             >
               How it works →
-            </Link>
+            </Link>{" "}
+            <WhatsAppInlineLink className="ml-2" />
           </p>
         </details>
 
@@ -268,6 +270,8 @@ export default function LandingIndex({
             </MedalsProvider>
           ))}
         </div>
+
+        <WhatsAppBanner />
 
         {/* ---- the archive, by level ---- */}
         <h2 className={sectionLabel}>Older readings</h2>

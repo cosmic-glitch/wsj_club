@@ -1,6 +1,7 @@
 import { getOwnerUsers, setSessionCookie } from "@/lib/auth";
 import { createUser, getUser, UserError } from "@/lib/users";
 import { recordLogin } from "@/lib/access";
+import { getWhatsAppInviteUrl } from "@/lib/whatsapp";
 
 /**
  * Self-serve signup — the topline "Join" button (no login required).
@@ -127,7 +128,12 @@ export async function POST(request: Request) {
     }
     await setSessionCookie(self.username);
     await recordLogin(request, self.username, "join");
-    return Response.json({ ok: true, username: self.username, role });
+    return Response.json({
+      ok: true,
+      username: self.username,
+      role,
+      hasWhatsApp: getWhatsAppInviteUrl() !== null,
+    });
   }
 
   // ----------------------------------------------------------------- parent
@@ -210,5 +216,11 @@ export async function POST(request: Request) {
     }
   }
 
-  return Response.json({ ok: true, username: self.username, role, children: created });
+  return Response.json({
+    ok: true,
+    username: self.username,
+    role,
+    children: created,
+    hasWhatsApp: getWhatsAppInviteUrl() !== null,
+  });
 }
