@@ -2,13 +2,12 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { WhatsAppBanner, WhatsAppInlineLink } from "./WhatsAppJoin";
+import { WhatsAppBanner } from "./WhatsAppJoin";
 
 /**
  * Unboxed editorial intro blurb directly beneath the home page masthead:
- * one direct reading line with an inline "More ▾" toggle, flowing straight
- * into the dismissible WhatsApp ping link for logged-in members. No borders
- * or card boxes so the yellow daily cards stay the primary visual focus.
+ * one direct reading line with an inline "More ▾" toggle, followed by a
+ * separate non-dismissible WhatsApp notification line for logged-in members.
  */
 export default function HomeBlurb() {
   const [open, setOpen] = useState(false);
@@ -25,8 +24,9 @@ export default function HomeBlurb() {
         >
           {open ? "Less ▴" : "More ▾"}
         </button>
-        <WhatsAppBanner />
       </p>
+
+      <WhatsAppBanner />
 
       {open && (
         <p className="mt-2 border-l-[3px] border-[#0a0a0a] pl-3 text-[13.5px] leading-relaxed text-stone-700">
@@ -39,8 +39,7 @@ export default function HomeBlurb() {
             className="ml-1 whitespace-nowrap font-mono text-[11px] font-bold uppercase tracking-[.08em] text-[#0a0a0a] underline decoration-2 underline-offset-4 hover:bg-[#ffe600]"
           >
             How it works →
-          </Link>{" "}
-          <WhatsAppInlineLink className="ml-1.5" />
+          </Link>
         </p>
       )}
     </div>
