@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-09",
+  "title": "K-Pop diplomacy: how Japan and South Korea are becoming friends",
+  "articleUrl": "https://www.economist.com/asia/2026/12/07/k-pop-diplomacy-how-japan-and-south-korea-are-becoming-friends",
+  "articlePageUrl": "/articles/junior/2026-12-09.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "precedent",
+      "partOfSpeech": "noun",
+      "pronunciation": "PRESS-ih-dunt",
+      "articleQuote": "is intended to remind people that friendship between the two has precedents",
+      "meaning": "A precedent is something that happened before and can be pointed to as an example for what happens now. If a teacher let one class go to recess early, that class is a precedent for letting another class do it. Here, the parade reminds people that Japan and Korea were friendly in the past, so being friends again is not brand new.",
+      "examples": [
+        "Our principal said that letting one team skip practice would set a precedent, and soon everyone would ask.",
+        "There was no precedent for a sixth grader winning the school chess title, so the whole school was surprised."
+      ]
+    },
+    {
+      "word": "reciprocal",
+      "partOfSpeech": "adjective",
+      "pronunciation": "rih-SIP-ruh-kul",
+      "articleQuote": "Reciprocal visits by defence ministers resumed in 2024-25 after more than a decade.",
+      "meaning": "Reciprocal means done by both sides in return. If you invite a friend to your house and then they invite you to theirs, those are reciprocal visits. Here, Japan's defence minister visits South Korea and South Korea's defence minister visits Japan.",
+      "examples": [
+        "Our two classes made a reciprocal deal: they helped us with math and we helped them with science.",
+        "Sharing snacks with a friend is reciprocal, because you each give and you each get."
+      ]
+    },
+    {
+      "word": "lofty",
+      "partOfSpeech": "adjective",
+      "pronunciation": "LOF-tee",
+      "articleQuote": "one way to ensure progress towards the lofty new ambitions",
+      "meaning": "Lofty means very high. It can describe something tall, like a lofty mountain, or a goal that is big and hard to reach. Here, the lofty ambitions are huge plans, like a trade union or a tunnel between two countries.",
+      "examples": [
+        "She set a lofty goal of reading one hundred books in a year.",
+        "From the lofty tower, we could see the whole town."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Free-trade agreement",
+      "articleQuote": "the two lack a bilateral free-trade agreement",
+      "meaning": "When a country sells you something, your government usually adds a fee when it crosses the border. That fee is called a **tariff**. A tariff makes the foreign product cost more, which helps local sellers. Economists call the opposite arrangement free trade.\n\nA **free-trade agreement** is a deal between countries to lower or remove those fees on most goods. Picture two schools that agree to let students swap lunch snacks with no fee at the door. Snacks from both schools get cheaper, and everyone has more to pick from. Now suppose the school cafeteria workers worry nobody will buy their food anymore. That is what happens with real deals: farmers or factories who fear new competition often push back. In the article, farm groups in Japan are one reason South Korea's plan to join a big trade pact has stalled.\n\n**Bilateral** means between two sides, so a bilateral deal is just one pair of countries. Takeaway: a free-trade agreement makes goods cheaper by removing border fees, but it creates winners and losers, which is why countries argue about them."
+    },
+    {
+      "name": "Colonialism",
+      "articleQuote": "stories of suffering under Japanese colonial rule remain central to South Korean identity",
+      "meaning": "Why would people still be upset about something that ended long ago? In this article, the answer is colonialism, which is a big part of why Japan and South Korea have a bitter history.\n\n**Colonialism** is when one country takes control of another country or region and rules it, usually for its own benefit. The people who live there are called the colonized. The ruling country often makes its own laws and language the official ones. Japan ruled Korea this way from 1910 until 1945, and many Koreans were forced to work for Japan, including in wartime factories.\n\nThink of a new kid who takes over your team and decides all the rules, even though it is your team. If it lasted for years, you would remember it for a long time, and so would your children when they heard the stories. That is why a country's schools and movies can keep telling a history like this one for generations. Takeaway: colonialism leaves memories that can outlast the rule itself, so old wounds can shape how countries treat each other today."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the article, what has helped push Japan and South Korea closer together?",
+      "options": [
+        "Worries about America, China and North Korea, plus changing attitudes among younger people",
+        "A new language that both countries now share",
+        "A war between Japan and South Korea that ended in 2023",
+        "A law that forces them to hold summits"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article names American unreliability, Chinese and North Korean threats, and generational change as the pushes."
+    },
+    {
+      "question": "What did the Tsushima procession in the article remind people of?",
+      "options": [
+        "A battle between Japan and Korea in the 16th century",
+        "Goodwill missions that Korea sent to Japan between the 17th and 19th centuries",
+        "The opening of a new tunnel",
+        "The start of a new K-pop band"
+      ],
+      "answerIndex": 1,
+      "explanation": "The re-enactment shows that friendship between the two countries has happened before."
+    },
+    {
+      "question": "Which is one thing that still separates the two countries?",
+      "options": [
+        "Neither country has any tourists",
+        "They have no way of talking to each other",
+        "They have no bilateral free-trade agreement, and they disagree on how to deal with North Korea and China",
+        "They both refuse to meet with America"
+      ],
+      "answerIndex": 2,
+      "explanation": "The article lists the missing trade deal, different priorities on threats, and differing views of history as gaps."
+    },
+    {
+      "question": "If a country joins a free-trade agreement, what usually happens to the fees on goods crossing the border?",
+      "options": [
+        "They are lowered or removed",
+        "They are doubled",
+        "They are kept secret",
+        "They are paid only by tourists"
+      ],
+      "answerIndex": 0,
+      "explanation": "A free-trade agreement lowers or removes tariffs, the border fees on goods."
+    },
+    {
+      "question": "Reciprocal visits between two defence ministers means that...",
+      "options": [
+        "Only one minister travels",
+        "Each minister visits the other's country",
+        "The ministers never meet",
+        "A third country hosts them"
+      ],
+      "answerIndex": 1,
+      "explanation": "Reciprocal means done by both sides in return, so each visits the other."
+    }
+  ]
+}
