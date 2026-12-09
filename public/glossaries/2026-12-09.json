@@ -1,0 +1,488 @@
+[
+  {
+    "k": "shrewd",
+    "t": "shrewd",
+    "kind": "vocab",
+    "pron": "SHROOD",
+    "forms": [
+      "shrewd"
+    ],
+    "text": "Shrewd means sharp and practical in judging a situation. Here Coca-Cola's president showed it by backing down fast once customers revolted against New Coke.",
+    "audio": true
+  },
+  {
+    "k": "froth",
+    "t": "froth",
+    "kind": "vocab",
+    "pron": "FRAWTH",
+    "forms": [
+      "froth"
+    ],
+    "text": "Froth is the foam on a drink. In markets it means excitement that pushes prices above what businesses are worth, impressive on top but thin underneath.",
+    "audio": true
+  },
+  {
+    "k": "disciples",
+    "t": "disciples",
+    "kind": "vocab",
+    "pron": "dih-SY-pulz",
+    "forms": [
+      "disciples"
+    ],
+    "text": "A disciple is a follower who learns from a teacher and carries on the teacher's method. Here they are investors who copied Buffett's value approach.",
+    "audio": true
+  },
+  {
+    "k": "compounds",
+    "t": "compounds",
+    "kind": "word",
+    "forms": [
+      "compounds",
+      "compounding"
+    ],
+    "text": "To compound is to grow on your own growth: each year's gains earn gains of their own. Buffett said kindness works this way too, and the article credits compounding for Berkshire's huge lead over the S&P 500.",
+    "audio": true
+  },
+  {
+    "k": "holding-company",
+    "t": "holding company",
+    "kind": "phrase",
+    "forms": [
+      "holding company"
+    ],
+    "text": "A holding company owns shares in other businesses rather than making products itself. Berkshire Hathaway owns around 200 businesses, from insurers to railroads.",
+    "audio": true
+  },
+  {
+    "k": "s-p-500",
+    "t": "S&P 500",
+    "kind": "name",
+    "forms": [
+      "S&P 500"
+    ],
+    "text": "The S&P 500 is an index of about 500 large American companies, widely used as the yardstick for how the stock market is doing. Beating it consistently is very hard.",
+    "audio": true
+  },
+  {
+    "k": "equity",
+    "t": "equity",
+    "kind": "word",
+    "forms": [
+      "equity"
+    ],
+    "text": "Equity means ownership. Here an equity index tracks the prices of shares, the small slices of companies that investors own.",
+    "audio": true
+  },
+  {
+    "k": "benchmark",
+    "t": "benchmark",
+    "kind": "word",
+    "forms": [
+      "benchmark"
+    ],
+    "text": "A benchmark is a standard to measure against. A fund manager is judged by whether they beat the benchmark index.",
+    "audio": true
+  },
+  {
+    "k": "information-ratio",
+    "t": "information ratio",
+    "kind": "phrase",
+    "forms": [
+      "information ratio"
+    ],
+    "text": "The information ratio measures how much an investor beat the market compared with how bumpy the ride was. A high ratio means strong, steady outperformance rather than lucky swings.",
+    "audio": true
+  },
+  {
+    "k": "volatility",
+    "t": "volatility",
+    "kind": "word",
+    "forms": [
+      "volatility"
+    ],
+    "text": "Volatility is how sharply a price swings up and down. Two investors with equal returns are not equal if one endured wilder swings.",
+    "audio": true
+  },
+  {
+    "k": "mutual-fund",
+    "t": "mutual fund",
+    "kind": "phrase",
+    "forms": [
+      "mutual fund"
+    ],
+    "text": "A mutual fund pools money from many savers and invests it in a basket of stocks or bonds chosen by a manager.",
+    "audio": true
+  },
+  {
+    "k": "stock-picker",
+    "t": "stock-picker",
+    "kind": "word",
+    "forms": [
+      "stock-picker"
+    ],
+    "text": "A stock-picker tries to choose individual shares that will beat the market, rather than just buying the whole market.",
+    "audio": true
+  },
+  {
+    "k": "mused",
+    "t": "mused",
+    "kind": "word",
+    "forms": [
+      "mused"
+    ],
+    "text": "To muse is to think aloud in a thoughtful, wandering way. Buffett mused about coin-flipping orangutans to make a point about luck.",
+    "audio": true
+  },
+  {
+    "k": "orangutans",
+    "t": "orangutans",
+    "kind": "word",
+    "forms": [
+      "orangutans"
+    ],
+    "text": "Orangutans are large red-haired apes from Southeast Asia. Buffett's imaginary flipping apes were a joke to show how a cluster of winners hints at a cause, not chance.",
+    "audio": true
+  },
+  {
+    "k": "cigar-butts",
+    "t": "cigar butts",
+    "kind": "phrase",
+    "forms": [
+      "cigar butts"
+    ],
+    "text": "Cigar butts are the discarded stubs of cigars. Buffett used the phrase for shabby companies priced so cheaply that they still offered one last free puff of profit.",
+    "audio": true
+  },
+  {
+    "k": "puff",
+    "t": "puff",
+    "kind": "word",
+    "forms": [
+      "puff"
+    ],
+    "text": "A puff is one short draw on a cigar. In Buffett's image, each cheap company had one good puff of value left in it.",
+    "audio": true
+  },
+  {
+    "k": "book-value",
+    "t": "book value",
+    "kind": "phrase",
+    "forms": [
+      "book value"
+    ],
+    "text": "Book value is what a company's assets are worth according to its accounts, minus what it owes. Comparing it with the stock price helps spot bargains.",
+    "audio": true
+  },
+  {
+    "k": "market-capitalisation",
+    "t": "market capitalisation",
+    "kind": "phrase",
+    "forms": [
+      "market capitalisation",
+      "market value"
+    ],
+    "text": "Market capitalisation is the stock market's price tag for a whole company: share price times number of shares. Berkshire's is about $1.2trn.",
+    "audio": true
+  },
+  {
+    "k": "replicated",
+    "t": "replicated",
+    "kind": "word",
+    "forms": [
+      "replicated"
+    ],
+    "text": "To replicate is to copy exactly. Researchers argued that Buffett's results could be copied by simple mechanical rules plus borrowed money.",
+    "audio": true
+  },
+  {
+    "k": "aqr",
+    "t": "AQR",
+    "kind": "name",
+    "forms": [
+      "AQR"
+    ],
+    "text": "AQR is an investment firm known for research on systematic strategies. Its researchers helped argue that Buffett's record was replicable.",
+    "audio": true
+  },
+  {
+    "k": "trillion",
+    "t": "$1trn",
+    "kind": "word",
+    "forms": [
+      "$1trn"
+    ],
+    "text": "Trn is the Economist's abbreviation for trillion, a thousand billion. Few non-technology firms are worth that much.",
+    "audio": true
+  },
+  {
+    "k": "property-and-liability-insurer",
+    "t": "property-and-liability insurer",
+    "kind": "phrase",
+    "forms": [
+      "property-and-liability insurer"
+    ],
+    "text": "This kind of insurer covers damage to things, like cars and buildings, and legal responsibility for harm to others.",
+    "audio": true
+  },
+  {
+    "k": "perverse",
+    "t": "perverse",
+    "kind": "word",
+    "forms": [
+      "perverse"
+    ],
+    "text": "Perverse means contrary to what is sensible or expected. Buffett said people perversely like to make easy things difficult, which left simple value investing open for him.",
+    "audio": true
+  },
+  {
+    "k": "underperformed",
+    "t": "underperformed",
+    "kind": "word",
+    "forms": [
+      "underperformed"
+    ],
+    "text": "To underperform is to do worse than a comparison, here the overall market. Value strategies have done so for about fifteen years, unusual in a century.",
+    "audio": true
+  },
+  {
+    "k": "digested",
+    "t": "digested",
+    "kind": "word",
+    "forms": [
+      "digested"
+    ],
+    "text": "Digest here means to take in and make sense of information, like food. A computer can now digest a financial statement in seconds.",
+    "audio": true
+  },
+  {
+    "k": "leverage",
+    "t": "leverage",
+    "kind": "word",
+    "forms": [
+      "Leverage",
+      "levered"
+    ],
+    "text": "Leverage means using borrowed money to invest more than you own. It magnifies both gains and losses.",
+    "audio": true
+  },
+  {
+    "k": "brokers",
+    "t": "brokers",
+    "kind": "word",
+    "forms": [
+      "brokers"
+    ],
+    "text": "Brokers are firms or people who buy and sell securities for clients, and who may also lend money for trades.",
+    "audio": true
+  },
+  {
+    "k": "float",
+    "t": "float",
+    "kind": "word",
+    "forms": [
+      "float"
+    ],
+    "text": "Float is the pile of premiums an insurer holds before claims are paid, money it can invest in the meantime. It is cheap funding if policies are priced well.",
+    "audio": true
+  },
+  {
+    "k": "premiums",
+    "t": "premiums",
+    "kind": "word",
+    "forms": [
+      "premiums"
+    ],
+    "text": "A premium is the regular payment a customer makes to an insurer for coverage.",
+    "audio": true
+  },
+  {
+    "k": "private-equity",
+    "t": "private-equity",
+    "kind": "phrase",
+    "forms": [
+      "private-equity"
+    ],
+    "text": "Private-equity firms buy companies with a mix of investors' money and borrowed money, then try to improve and resell them.",
+    "audio": true
+  },
+  {
+    "k": "apollo",
+    "t": "Apollo",
+    "kind": "name",
+    "forms": [
+      "Apollo"
+    ],
+    "text": "Apollo is a huge American private-equity firm that also owns insurers, copying Berkshire's use of float.",
+    "audio": true
+  },
+  {
+    "k": "behemoths",
+    "t": "behemoths",
+    "kind": "word",
+    "forms": [
+      "behemoths"
+    ],
+    "text": "A behemoth is something enormous. The word comes from a giant beast in the Bible.",
+    "audio": true
+  },
+  {
+    "k": "competitive-advantage",
+    "t": "competitive advantage",
+    "kind": "phrase",
+    "forms": [
+      "competitive advantage"
+    ],
+    "text": "A competitive advantage is something that lets a business beat rivals year after year, such as a beloved brand or low costs.",
+    "audio": true
+  },
+  {
+    "k": "coca-cola",
+    "t": "Coca-Cola",
+    "kind": "name",
+    "forms": [
+      "Coca-Cola"
+    ],
+    "text": "Coca-Cola is the world's best-known soft-drink maker and long a Berkshire holding. Buffett believed its leadership could not be taken away, even with $100bn.",
+    "audio": true
+  },
+  {
+    "k": "cherry-coke-was-his-poison",
+    "t": "Cherry Coke was his poison",
+    "kind": "phrase",
+    "forms": [
+      "Cherry Coke was his poison"
+    ],
+    "text": "Your poison is your favourite drink or indulgence, said jokingly. Buffett's was Cherry Coke.",
+    "audio": true
+  },
+  {
+    "k": "new-coke",
+    "t": "New Coke",
+    "kind": "name",
+    "forms": [
+      "New Coke"
+    ],
+    "text": "New Coke was a reformulated Coca-Cola launched in 1985 that customers disliked. The company soon brought back the original recipe.",
+    "audio": true
+  },
+  {
+    "k": "divisively",
+    "t": "divisively",
+    "kind": "word",
+    "forms": [
+      "divisively"
+    ],
+    "text": "Divisively means in a way that splits opinion and angers people. Changing the recipe divided Coke's customers.",
+    "audio": true
+  },
+  {
+    "k": "keough",
+    "t": "Don Keough",
+    "kind": "name",
+    "forms": [
+      "Don Keough"
+    ],
+    "text": "Don Keough was president of Coca-Cola in the 1980s, praised by Buffett for admitting the New Coke mistake quickly.",
+    "audio": true
+  },
+  {
+    "k": "supreme-idiot",
+    "t": "Supreme Idiot",
+    "kind": "phrase",
+    "forms": [
+      "Supreme Idiot"
+    ],
+    "text": "A joke from Buffett's story: angry customers addressed their letters to Keough as the Supreme Idiot, a sign it was time to back down.",
+    "audio": true
+  },
+  {
+    "k": "global-financial-crisis",
+    "t": "global financial crisis",
+    "kind": "phrase",
+    "forms": [
+      "global financial crisis"
+    ],
+    "text": "The global financial crisis of 2007-09 began with bad American mortgages and nearly broke the banking system. Cash-rich buyers could pick up bargains.",
+    "audio": true
+  },
+  {
+    "k": "goldman-sachs",
+    "t": "Goldman Sachs",
+    "kind": "name",
+    "forms": [
+      "Goldman Sachs"
+    ],
+    "text": "Goldman Sachs is a major Wall Street bank. Buffett's 2008 investment in it, on favourable terms, earned Berkshire a fortune.",
+    "audio": true
+  },
+  {
+    "k": "dotcom-bubble",
+    "t": "dotcom bubble",
+    "kind": "phrase",
+    "forms": [
+      "dotcom bubble"
+    ],
+    "text": "The dotcom bubble was the late-1990s frenzy over internet companies, whose prices crashed in 2000.",
+    "audio": true
+  },
+  {
+    "k": "thumping",
+    "t": "thumping",
+    "kind": "word",
+    "forms": [
+      "thumping"
+    ],
+    "text": "A thumping here means a heavy beating, the big losses Berkshire avoided by shunning tech stocks.",
+    "audio": true
+  },
+  {
+    "k": "alphabet",
+    "t": "Alphabet",
+    "kind": "name",
+    "forms": [
+      "Alphabet"
+    ],
+    "text": "Alphabet is the parent company of Google. Berkshire's late bet on it was a rare dip into AI-linked technology.",
+    "audio": true
+  },
+  {
+    "k": "ample",
+    "t": "ample",
+    "kind": "word",
+    "forms": [
+      "ample"
+    ],
+    "text": "Ample means more than enough. Berkshire's cash pile gives it ample room to buy if markets fall.",
+    "audio": true
+  },
+  {
+    "k": "abel",
+    "t": "Greg Abel",
+    "kind": "name",
+    "forms": [
+      "Greg Abel"
+    ],
+    "text": "Greg Abel is Buffett's successor as head of Berkshire Hathaway.",
+    "audio": true
+  },
+  {
+    "k": "obviates",
+    "t": "obviates",
+    "kind": "word",
+    "forms": [
+      "obviates"
+    ],
+    "text": "To obviate something is to make it unnecessary. If AI makes old gauges unnecessary, the article says, Buffett's core ideas will still endure.",
+    "audio": true
+  },
+  {
+    "k": "superintelligence",
+    "t": "superintelligence",
+    "kind": "word",
+    "forms": [
+      "superintelligence"
+    ],
+    "text": "Superintelligence is imagined AI far smarter than any human. The article asks which businesses would survive if it let anyone copy a rival.",
+    "audio": true
+  }
+]

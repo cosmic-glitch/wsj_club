@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-09",
+  "title": "Unpacking Warren Buffett’s remarkable record",
+  "articleUrl": "https://www.economist.com/finance-and-economics/2026/12/02/unpacking-warren-buffetts-remarkable-record",
+  "articlePageUrl": "/articles/2026-12-09.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "shrewd",
+      "partOfSpeech": "adjective",
+      "pronunciation": "SHROOD",
+      "articleQuote": "who made a shrewd retreat after divisively changing the recipe to “New Coke”.",
+      "meaning": "Shrewd describes someone who judges situations sharply and makes smart, practical choices, often about money or people. It suggests street smarts more than book smarts: a shrewd negotiator notices what the other side really wants. Here Coca-Cola's president showed shrewdness by backing down quickly, once angry customer letters made it clear that the new recipe was a mistake.",
+      "examples": [
+        "Her shrewd decision to sell the house before prices fell saved the family thousands.",
+        "He was a shrewd chess player who could see his opponent's plan three moves ahead."
+      ]
+    },
+    {
+      "word": "froth",
+      "partOfSpeech": "noun",
+      "pronunciation": "FRAWTH",
+      "articleQuote": "Mr Buffett liked to gauge market froth by comparing the value of listed equities with annual economic output.",
+      "meaning": "Froth is the light bubbly foam on top of a drink, like the head on a root beer. Investors borrow the word for excitement in a market that has pushed prices higher than the underlying businesses justify, because the foam looks impressive but has little substance underneath. Here Buffett used a simple ratio to measure how frothy the whole stock market had become.",
+      "examples": [
+        "Some economists worried that the surge in house prices was mostly froth.",
+        "She skimmed the froth off the hot chocolate before taking a sip."
+      ]
+    },
+    {
+      "word": "disciples",
+      "partOfSpeech": "noun",
+      "pronunciation": "dih-SY-pulz",
+      "articleQuote": "a clutch of value disciples achieved spectacular returns in the second half of the 20th century",
+      "meaning": "A disciple is a follower who learns from a teacher and spreads or practises that teacher's ideas. The word began in religion, for the followers of a faith's founder, but now covers anyone devoted to a thinker's method. Here the disciples are investors who copied the value-investing approach of their mentors and, like Buffett, did very well with it.",
+      "examples": [
+        "The famous coach's disciples went on to lead teams all over the country.",
+        "Disciples of the minimalist designer filled their homes with almost nothing but white walls."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Value investing (and why it got harder)",
+      "articleQuote": "picking up “cigar butts”, companies that may not have been all that impressive, but had one good “puff” left in them.",
+      "meaning": "Imagine a shop where a good pair of shoes is on sale for half what the shoemaker would charge. You would buy, then wait to sell them for the proper price. **Value investing** is the same idea for company shares. The investor works out what a business is really worth from its assets and profits, buys when the market price is far lower, and waits for the market to agree. Buffett called such bargains “cigar butts”: scruffy, discarded stubs that still have one free puff left.\n\nThe cheapness is often measured by comparing a company's **book value** (what its assets are worth on paper) with its **market capitalisation** (what the stock market says the whole company is worth). A high book-to-market ratio means a bargain. The article's twist is that the edge has faded. Researchers showed that Buffett's record could be copied by cheap mechanical rules plus borrowed money, and computers now read financial statements in seconds, so bargains vanish quickly. When one clever method becomes common knowledge, it stops working so well."
+    },
+    {
+      "name": "Insurance float and leverage",
+      "articleQuote": "Later he bought up insurers, whose “premiums now, claims later” business model offered a source of cheap capital",
+      "meaning": "Leverage means investing with borrowed money. It magnifies results in both directions: borrow to buy $1,000 of stock with $500 of your own, and a 10% rise earns you 20% on your own money, but a 10% fall costs you 20%. Buffett used leverage carefully, never more than 1¼ times his fund.\n\nHis cleverest source of borrowed-like money was **insurance float**. An insurer collects premiums today and pays claims later, sometimes years later. In between, it holds a large pile of other people's money that it can invest. If the insurer prices its policies well enough that claims cost less than the premiums brought in, that float is almost free funding, or in Buffett's words “wonderful—if it doesn't come at a high price”. Berkshire bought insurers to get it, and the article notes that private-equity firms such as Apollo now copy the strategy. Float explains why Berkshire could outperform even when its stock picks were ordinary."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why does the article describe Buffett's record as unlikely to be pure luck, using the coin-flipping orangutans?",
+      "options": [
+        "If many of the top performers came from one place, you would suspect a shared method rather than chance",
+        "Orangutans are better at investing than people",
+        "Coin flips can be predicted with enough practice",
+        "Berkshire's returns were exactly the same as the S&P 500's"
+      ],
+      "answerIndex": 0,
+      "explanation": "Buffett argued that if 40 of the top orangutan flippers came from one Omaha zoo, you would ask the zookeeper what he was feeding them, as the cluster points to a method."
+    },
+    {
+      "question": "What does “froth” mean in the phrase “market froth”?",
+      "options": [
+        "Excitement that pushes prices higher than the underlying businesses justify",
+        "A steady, healthy rise in profits",
+        "A sudden ban on trading shares",
+        "The cost of borrowing from a bank"
+      ],
+      "answerIndex": 0,
+      "explanation": "Like foam on a drink, froth looks substantial but has little behind it; Buffett measured it by comparing stock-market value with economic output."
+    },
+    {
+      "question": "According to the article, why has value investing become harder to profit from?",
+      "options": [
+        "Its methods can be copied cheaply, and computers can digest financial statements in seconds",
+        "Governments have made it illegal",
+        "Companies stopped publishing financial statements",
+        "Value stocks have beaten the market for a century"
+      ],
+      "answerIndex": 0,
+      "explanation": "Researchers showed the strategy could be replicated mechanically, and over the past decade and a half value strategies have underperformed the market."
+    },
+    {
+      "question": "What is insurance “float”?",
+      "options": [
+        "Money an insurer holds between collecting premiums and paying claims, which it can invest",
+        "A fee charged to customers who file many claims",
+        "The share price of an insurance company",
+        "A loan from the government to an insurer"
+      ],
+      "answerIndex": 0,
+      "explanation": "Because “premiums now, claims later” leaves the insurer holding a large pool of cash, float works as cheap capital as long as policies are priced well."
+    },
+    {
+      "question": "Why does the article suggest Berkshire's large cash pile could be useful now?",
+      "options": [
+        "If the AI-driven market sours, Berkshire would have money to buy bargains",
+        "Berkshire must hand the cash to shareholders next year",
+        "The cash earns more than any stock could",
+        "Buffett's successor plans to retire"
+      ],
+      "answerIndex": 0,
+      "explanation": "Berkshire's cash is about a third of its value; as in the 2007-09 crisis, when it invested in Goldman Sachs, cash lets it buy when others are forced to sell."
+    }
+  ]
+}
