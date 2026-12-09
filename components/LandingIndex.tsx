@@ -1,12 +1,12 @@
 import Link from "next/link";
 import HomeAuthBar from "@/components/HomeAuthBar";
+import HomeBlurb from "@/components/HomeBlurb";
 import { MedalsProvider, RowMedal } from "@/components/Medals";
 import MedalStamp from "@/components/MedalStamp";
 import MoreReadings from "@/components/MoreReadings";
 import TodayTag from "@/components/TodayTag";
 import VoiceQuizStep from "@/components/VoiceQuizStep";
 import LevelTabs from "@/components/LevelTabs";
-import { WhatsAppBanner, WhatsAppInlineLink } from "@/components/WhatsAppJoin";
 import { type Reading, type Track } from "@/lib/content";
 import { TRACKS, TRACK_LABEL, trackBase } from "@/lib/track";
 
@@ -182,7 +182,7 @@ export default function LandingIndex({
 
   // Tighter on phones, where every pixel above the day's cards counts.
   const sectionLabel =
-    "mt-4 mb-2 min-[681px]:mt-[30px] min-[681px]:mb-2.5 flex items-center font-mono text-[12px] font-bold uppercase tracking-[.2em] text-[#0a0a0a]";
+    "mt-3 mb-2 min-[681px]:mt-[26px] min-[681px]:mb-2.5 flex items-center font-mono text-[12px] font-bold uppercase tracking-[.2em] text-[#0a0a0a]";
 
   return (
     // Full-bleed breakout of the site-wide max-w-3xl column (the same
@@ -201,10 +201,10 @@ export default function LandingIndex({
         </div>
       </div>
 
-      {/* ---- masthead + personal medal stamp (logged in) ---- */}
-      <header className="animate-brutal-stamp border-b-[5px] border-[#0a0a0a] motion-reduce:animate-none">
-        <div className="mx-auto max-w-[980px] px-[18px] min-[681px]:flex min-[681px]:items-end min-[681px]:justify-between min-[681px]:gap-4">
-          <h1 className="pt-2 pb-1 font-display text-[clamp(44px,11.5vw,124px)] min-[681px]:pt-4 min-[681px]:pb-2 font-normal uppercase leading-[.95] tracking-[.01em]">
+      {/* ---- masthead + unboxed personal medal tally (logged in) ---- */}
+      <header className="animate-brutal-stamp border-b-[4px] border-[#0a0a0a] motion-reduce:animate-none min-[681px]:border-b-[5px]">
+        <div className="mx-auto flex max-w-[980px] items-end justify-between gap-2 px-[18px] min-[681px]:gap-4">
+          <h1 className="pt-1.5 pb-1 font-display text-[clamp(38px,10.8vw,124px)] font-normal uppercase leading-[.95] tracking-[.01em] min-[681px]:pt-4 min-[681px]:pb-2">
             READING{" "}
             <span className="text-transparent [-webkit-text-stroke:2px_#0a0a0a]">
               CLUB
@@ -217,41 +217,7 @@ export default function LandingIndex({
       </header>
 
       <div className="mx-auto max-w-[980px] px-[18px]">
-        {/* Utility row: the one-line deck (closed by default so today's cards
-            stay above the fold on phones) paired with the dismissible WhatsApp
-            ping banner on wide screens. When WhatsApp is dismissed or logged
-            out, the deck naturally fills the full width. */}
-        <div className="mt-3 flex animate-brutal-stamp-delayed flex-col gap-2.5 motion-reduce:animate-none min-[681px]:mt-[17px] min-[960px]:flex-row min-[960px]:items-start min-[960px]:gap-3">
-          <details className="group/deck min-w-0 flex-1 border-[3px] border-[#0a0a0a] open:shadow-[6px_6px_0_#ffe600,6px_6px_0_3px_#0a0a0a]">
-            <summary className="flex min-h-[36px] cursor-pointer list-none items-center gap-3 px-3 py-1.5 hover:bg-[#ffe600] [&::-webkit-details-marker]:hidden">
-              <span className="min-w-0 flex-1 font-sans text-[13.5px] font-bold leading-snug text-[#0a0a0a]">
-                Pick your level—article, handout, then AI quiz.
-              </span>
-              <span className="flex-none font-mono text-[10.5px] font-bold uppercase tracking-[.1em] text-[#0a0a0a]">
-                <span className="group-open/deck:hidden">More</span>
-                <span className="hidden group-open/deck:inline">Less</span>
-                <span aria-hidden className="ml-1 inline-block transition-transform group-open/deck:rotate-180">
-                  ▾
-                </span>
-              </span>
-            </summary>
-            <p className="border-t-2 border-[#0a0a0a] px-4 pb-4 pt-3 font-sans text-[14px] leading-relaxed text-[#0a0a0a]">
-              You get one fresh article each day for High School, Middle School,
-              and Elementary. Earn bronze 🥉 for reading the article, silver 🥈
-              for finishing the handout, and gold 🥇 for explaining it to the AI
-              tutor.{" "}
-              <Link
-                href="/guide"
-                className="ml-2 whitespace-nowrap font-mono text-[11.5px] font-bold uppercase tracking-[.08em] underline decoration-2 underline-offset-4 hover:bg-[#ffe600]"
-              >
-                How it works →
-              </Link>{" "}
-              <WhatsAppInlineLink className="ml-2" />
-            </p>
-          </details>
-
-          <WhatsAppBanner />
-        </div>
+        <HomeBlurb />
 
         {/* ---- the newest day, every level: the date said once ---- */}
         {latest && (

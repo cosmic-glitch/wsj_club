@@ -48,8 +48,8 @@ function setDismissedFor(user: string) {
 }
 
 /**
- * Dismissible strip on the home page (paired beside the intro box above today's
- * three level cards), shown to every logged-in member (student or parent) when
+ * Dismissible inline prompt flowing inside the home page's unboxed intro blurb
+ * (HomeBlurb), shown to every logged-in member (student or parent) when
  * `WHATSAPP_INVITE_URL` is configured. Dismissal is scoped per username so
  * family members sharing a browser each see it until they dismiss it themselves.
  */
@@ -64,29 +64,30 @@ export function WhatsAppBanner() {
   if (!ready || !user || !hasWhatsApp || dismissed) return null;
 
   return (
-    <div className="flex min-h-[36px] flex-wrap items-center gap-x-2.5 gap-y-1.5 border-[3px] border-[#0a0a0a] bg-[#fffbd6] px-3 py-1.5 min-[960px]:flex-nowrap">
-      <p className="min-w-0 flex-1 font-sans text-[13.5px] font-bold leading-snug text-[#0a0a0a] min-[960px]:flex-none min-[960px]:whitespace-nowrap">
-        Want a ping when new articles are published?
-      </p>
-      <div className="flex items-center gap-1.5">
-        <a
-          href="/api/whatsapp"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="inline-block whitespace-nowrap border-2 border-[#0a0a0a] bg-[#0a0a0a] px-2.5 py-0.5 font-mono text-[10.5px] font-bold uppercase leading-normal tracking-[.08em] text-[#ffe600] no-underline transition hover:bg-[#ffe600] hover:text-[#0a0a0a]"
-        >
-          Join WhatsApp →
-        </a>
-        <button
-          type="button"
-          onClick={() => setDismissedFor(user)}
-          aria-label="Dismiss WhatsApp invite"
-          className="cursor-pointer px-1 py-0.5 font-mono text-xs font-bold text-stone-500 transition hover:bg-[#0a0a0a] hover:text-[#ffe600]"
-        >
-          ✕
-        </button>
-      </div>
-    </div>
+    <>
+      <span aria-hidden="true" className="mx-1.5 text-stone-300">
+        ·
+      </span>
+      <span className="text-stone-600">
+        Want a ping when new articles publish?
+      </span>{" "}
+      <a
+        href="/api/whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        className="whitespace-nowrap bg-[linear-gradient(transparent_55%,#ffe600_55%)] px-0.5 font-mono text-[10.5px] font-bold uppercase tracking-[.08em] text-[#0a0a0a] no-underline transition hover:bg-[#ffe600]"
+      >
+        Join WhatsApp →
+      </a>
+      <button
+        type="button"
+        onClick={() => setDismissedFor(user)}
+        aria-label="Dismiss WhatsApp invite"
+        className="ml-0.5 cursor-pointer px-1 font-mono text-[11px] font-bold text-stone-400 transition hover:text-[#0a0a0a]"
+      >
+        ✕
+      </button>
+    </>
   );
 }
 
