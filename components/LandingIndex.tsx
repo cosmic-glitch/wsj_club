@@ -1,8 +1,8 @@
 import Link from "next/link";
 import HomeAuthBar from "@/components/HomeAuthBar";
 import { MedalsProvider, RowMedal } from "@/components/Medals";
+import MedalStamp from "@/components/MedalStamp";
 import MoreReadings from "@/components/MoreReadings";
-import StreakStrip from "@/components/StreakStrip";
 import TodayTag from "@/components/TodayTag";
 import VoiceQuizStep from "@/components/VoiceQuizStep";
 import LevelTabs from "@/components/LevelTabs";
@@ -134,14 +134,15 @@ function ArchiveRow({ r, track }: { r: Reading; track: Track }) {
 /**
  * The home page — ONE page for all three levels (High School, Middle School,
  * Elementary), at "/" (the old per-level URLs redirect here). Top to bottom:
- * the topline (auth links), the Anton masthead, the viewer's ONE streak
- * ribbon (logged in), the deck, then the newest day — its date said once,
- * then a compact card per level — then OLDER READINGS, the per-level archive
- * behind LevelTabs (each level's newest reading lives only in its card).
+ * the topline (auth links), the Anton masthead with the viewer's medal stamp
+ * (logged in), the utility row (direct intro deck + dismissible WhatsApp
+ * ping box), then the newest day — its date said once, then a compact card
+ * per level — then OLDER READINGS, the per-level archive behind LevelTabs
+ * (each level's newest reading lives only in its card).
  *
  * Medals: every MedalsProvider of a level shares one /api/medals request
- * (Medals.tsx), and the streak ribbon rides the High School one (the streak
- * is the same in every level's response).
+ * (Medals.tsx), and the masthead medal stamp rides the High School one (the
+ * total + per-rung counts are the same cross-level numbers in every response).
  */
 export default function LandingIndex({
   readings,
@@ -150,10 +151,6 @@ export default function LandingIndex({
 }) {
   // The newest date any level has published — the one date the cards share.
   const latest = TRACKS.map((t) => readings[t][0]?.date ?? "").sort().reverse()[0] ?? "";
-  // The club days, newest first: the streak ribbon's squares.
-  const clubDays = [...new Set(TRACKS.flatMap((t) => readings[t].map((r) => r.date)))]
-    .sort()
-    .reverse();
 
   const panel = (t: Track) => {
     const list = readings[t].slice(1); // the newest is in its card above
@@ -204,57 +201,57 @@ export default function LandingIndex({
         </div>
       </div>
 
-      {/* ---- masthead ---- */}
+      {/* ---- masthead + personal medal stamp (logged in) ---- */}
       <header className="animate-brutal-stamp border-b-[5px] border-[#0a0a0a] motion-reduce:animate-none">
-        <div className="mx-auto max-w-[980px] px-[18px]">
-          <h1 className="pt-2 pb-1 font-display text-[clamp(44px,12.5vw,128px)] min-[681px]:pt-4 min-[681px]:pb-2 font-normal uppercase leading-[.95] tracking-[.01em]">
+        <div className="mx-auto max-w-[980px] px-[18px] min-[681px]:flex min-[681px]:items-end min-[681px]:justify-between min-[681px]:gap-4">
+          <h1 className="pt-2 pb-1 font-display text-[clamp(44px,11.5vw,124px)] min-[681px]:pt-4 min-[681px]:pb-2 font-normal uppercase leading-[.95] tracking-[.01em]">
             READING{" "}
             <span className="text-transparent [-webkit-text-stroke:2px_#0a0a0a]">
               CLUB
             </span>
           </h1>
+          <MedalsProvider track="senior">
+            <MedalStamp />
+          </MedalsProvider>
         </div>
       </header>
 
-      {/* ---- the viewer's one streak, across every level (nothing logged out) ---- */}
-      <MedalsProvider track="senior">
-        <StreakStrip dates={clubDays} />
-      </MedalsProvider>
-
       <div className="mx-auto max-w-[980px] px-[18px]">
-        {/* The deck: what this is — ONE line, closed by default (owner's
-            rule: on a phone the day's three cards must show on launch, and
-            the open paragraph pushed them below the fold). A native
-            <details>, so the page stays static and needs no JS; closed it
-            drops the yellow offset shadow and reads as a quiet strip. */}
-        <details className="group/deck mt-3 animate-brutal-stamp-delayed border-[3px] border-[#0a0a0a] open:shadow-[6px_6px_0_#ffe600,6px_6px_0_3px_#0a0a0a] motion-reduce:animate-none min-[681px]:mt-[17px]">
-          <summary className="flex cursor-pointer list-none items-center gap-3 px-3 py-2 hover:bg-[#ffe600] [&::-webkit-details-marker]:hidden">
-            <span className="min-w-0 flex-1 font-sans text-[14px] font-bold leading-snug text-[#0a0a0a]">
-              One article a day, three levels
-            </span>
-            <span className="flex-none font-mono text-[10.5px] font-bold uppercase tracking-[.1em] text-[#0a0a0a]">
-              <span className="group-open/deck:hidden">More</span>
-              <span className="hidden group-open/deck:inline">Less</span>
-              <span aria-hidden className="ml-1 inline-block transition-transform group-open/deck:rotate-180">
-                ▾
+        {/* Utility row: the one-line deck (closed by default so today's cards
+            stay above the fold on phones) paired with the dismissible WhatsApp
+            ping banner on wide screens. When WhatsApp is dismissed or logged
+            out, the deck naturally fills the full width. */}
+        <div className="mt-3 flex animate-brutal-stamp-delayed flex-col gap-2.5 motion-reduce:animate-none min-[681px]:mt-[17px] min-[900px]:flex-row min-[900px]:items-start min-[900px]:gap-3">
+          <details className="group/deck min-w-0 flex-1 border-[3px] border-[#0a0a0a] open:shadow-[6px_6px_0_#ffe600,6px_6px_0_3px_#0a0a0a]">
+            <summary className="flex min-h-[36px] cursor-pointer list-none items-center gap-3 px-3 py-1.5 hover:bg-[#ffe600] [&::-webkit-details-marker]:hidden">
+              <span className="min-w-0 flex-1 font-sans text-[13.5px] font-bold leading-snug text-[#0a0a0a]">
+                Pick your level—article, handout, then AI quiz.
               </span>
-            </span>
-          </summary>
-          <p className="border-t-2 border-[#0a0a0a] px-4 pb-4 pt-3 font-sans text-[14.5px] leading-relaxed text-[#0a0a0a]">
-            One hand-picked article a day for high schoolers, middle schoolers
-            and elementary schoolers. Every day you read earns a medal: bronze
-            🥉 for reading the article, silver 🥈 for reading the handout, gold
-            🥇 for explaining it to an AI tutor. A medal on any level keeps
-            your streak alive.{" "}
-            <Link
-              href="/guide"
-              className="ml-2 whitespace-nowrap font-mono text-[11.5px] font-bold uppercase tracking-[.08em] underline decoration-2 underline-offset-4 hover:bg-[#ffe600]"
-            >
-              How it works →
-            </Link>{" "}
-            <WhatsAppInlineLink className="ml-2" />
-          </p>
-        </details>
+              <span className="flex-none font-mono text-[10.5px] font-bold uppercase tracking-[.1em] text-[#0a0a0a]">
+                <span className="group-open/deck:hidden">More</span>
+                <span className="hidden group-open/deck:inline">Less</span>
+                <span aria-hidden className="ml-1 inline-block transition-transform group-open/deck:rotate-180">
+                  ▾
+                </span>
+              </span>
+            </summary>
+            <p className="border-t-2 border-[#0a0a0a] px-4 pb-4 pt-3 font-sans text-[14px] leading-relaxed text-[#0a0a0a]">
+              You get one fresh article each day for High School, Middle School,
+              and Elementary. Earn bronze 🥉 for reading the article, silver 🥈
+              for finishing the handout, and gold 🥇 for explaining it to the AI
+              tutor.{" "}
+              <Link
+                href="/guide"
+                className="ml-2 whitespace-nowrap font-mono text-[11.5px] font-bold uppercase tracking-[.08em] underline decoration-2 underline-offset-4 hover:bg-[#ffe600]"
+              >
+                How it works →
+              </Link>{" "}
+              <WhatsAppInlineLink className="ml-2" />
+            </p>
+          </details>
+
+          <WhatsAppBanner />
+        </div>
 
         {/* ---- the newest day, every level: the date said once ---- */}
         {latest && (
@@ -270,8 +267,6 @@ export default function LandingIndex({
             </MedalsProvider>
           ))}
         </div>
-
-        <WhatsAppBanner />
 
         {/* ---- the archive, by level ---- */}
         <h2 className={sectionLabel}>Older readings</h2>

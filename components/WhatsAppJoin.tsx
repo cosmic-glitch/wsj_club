@@ -48,10 +48,10 @@ function setDismissedFor(user: string) {
 }
 
 /**
- * Dismissible slim strip on the home page (below today's three level cards),
- * shown to every logged-in member (student or parent) when `WHATSAPP_INVITE_URL`
- * is configured. Dismissal is scoped per username so family members sharing a
- * browser each see it until they dismiss it themselves.
+ * Dismissible strip on the home page (paired beside the intro box above today's
+ * three level cards), shown to every logged-in member (student or parent) when
+ * `WHATSAPP_INVITE_URL` is configured. Dismissal is scoped per username so
+ * family members sharing a browser each see it until they dismiss it themselves.
  */
 export function WhatsAppBanner() {
   const { user, hasWhatsApp, ready } = useAuth();
@@ -64,16 +64,16 @@ export function WhatsAppBanner() {
   if (!ready || !user || !hasWhatsApp || dismissed) return null;
 
   return (
-    <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2 border-2 border-[#0a0a0a] bg-[#fffbd6] px-3 py-2">
-      <p className="min-w-0 flex-1 font-sans text-[13px] font-bold leading-snug text-[#0a0a0a]">
-        Daily readings are announced in our WhatsApp group.
+    <div className="flex min-h-[36px] flex-wrap items-center gap-x-2.5 gap-y-1.5 border-[3px] border-[#0a0a0a] bg-[#fffbd6] px-3 py-1.5 min-[900px]:flex-nowrap">
+      <p className="min-w-0 flex-1 font-sans text-[13.5px] font-bold leading-snug text-[#0a0a0a] min-[900px]:flex-none min-[900px]:whitespace-nowrap">
+        Want a ping when new articles are published?
       </p>
-      <div className="flex items-center gap-2">
+      <div className="flex items-center gap-1.5">
         <a
           href="/api/whatsapp"
           target="_blank"
           rel="noopener noreferrer"
-          className="inline-block border-2 border-[#0a0a0a] bg-[#0a0a0a] px-2.5 py-1 font-mono text-[10.5px] font-bold uppercase leading-normal tracking-[.08em] text-[#ffe600] no-underline transition hover:bg-[#ffe600] hover:text-[#0a0a0a]"
+          className="inline-block whitespace-nowrap border-2 border-[#0a0a0a] bg-[#0a0a0a] px-2.5 py-0.5 font-mono text-[10.5px] font-bold uppercase leading-normal tracking-[.08em] text-[#ffe600] no-underline transition hover:bg-[#ffe600] hover:text-[#0a0a0a]"
         >
           Join WhatsApp →
         </a>
@@ -81,7 +81,7 @@ export function WhatsAppBanner() {
           type="button"
           onClick={() => setDismissedFor(user)}
           aria-label="Dismiss WhatsApp invite"
-          className="cursor-pointer px-1.5 py-0.5 font-mono text-xs font-bold text-stone-500 transition hover:bg-[#0a0a0a] hover:text-[#ffe600]"
+          className="cursor-pointer px-1 py-0.5 font-mono text-xs font-bold text-stone-500 transition hover:bg-[#0a0a0a] hover:text-[#ffe600]"
         >
           ✕
         </button>
