@@ -3,8 +3,8 @@
 import { useAuth } from "./AuthProvider";
 
 /**
- * Permanent single-line WhatsApp notification prompt under the home page's
- * intro line (HomeBlurb), shown to every logged-in member (student or parent)
+ * Permanent WhatsApp notification prompt beside (or, on a narrow screen,
+ * under) the home page's intro line — a flex item in HomeBlurb's wrapping row, shown to every logged-in member (student or parent)
  * when `WHATSAPP_INVITE_URL` is configured.
  */
 export function WhatsAppBanner() {
@@ -12,7 +12,7 @@ export function WhatsAppBanner() {
   if (!ready || !user || !hasWhatsApp) return null;
 
   return (
-    <p className="mt-0.5 text-stone-600">
+    <p className="text-stone-600">
       Get notified on new articles.{" "}
       <a
         href="/api/whatsapp"
