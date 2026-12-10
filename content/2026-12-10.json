@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-10",
+  "title": "How Putin’s war is wrecking Russia",
+  "articleUrl": "https://www.economist.com/leaders/2026/12/10/how-putins-war-is-wrecking-russia",
+  "articlePageUrl": "/articles/2026-12-10.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "calamitous",
+      "partOfSpeech": "adjective",
+      "pronunciation": "kuh-LAM-ih-tus",
+      "articleQuote": "A war that started with one man’s calamitous miscalculation continues because he is terrified to admit he was wrong.",
+      "meaning": "Calamitous describes something that brings disaster or great suffering, far worse than an ordinary mistake. It comes from calamity, a terrible event such as a flood, a famine or a collapse. Here the writer uses it for Putin's decision to invade Ukraine, which has cost hundreds of thousands of lives and damaged Russia itself.",
+      "examples": [
+        "Building the town on a floodplain turned out to be a calamitous choice.",
+        "The coach's calamitous decision to rest every star player cost the team the championship."
+      ]
+    },
+    {
+      "word": "floundering",
+      "partOfSpeech": "verb (present participle)",
+      "pronunciation": "FLOWN-der-ing",
+      "articleQuote": "He is targeting cities because his army is floundering in the field.",
+      "meaning": "To flounder is to struggle clumsily without making progress, like a person thrashing around in deep mud or water. It can describe a body, a business or a plan that keeps failing to get anywhere. Here it means Russia's army is stuck on the front line, unable to advance without being spotted and hit by Ukrainian drones. (Do not confuse it with founder, which means to sink or fail completely.)",
+      "examples": [
+        "The new company kept floundering because it had no clear idea what customers wanted.",
+        "Floundering in the deep end, the beginner swimmer grabbed for the rope."
+      ]
+    },
+    {
+      "word": "supplicant",
+      "partOfSpeech": "noun",
+      "pronunciation": "SUP-lih-kunt",
+      "articleQuote": "He has alienated the rich, benign democracies of Europe and become a supplicant to China.",
+      "meaning": "A supplicant is a person who asks humbly for help or favours from someone more powerful, often by begging. The word began in religion, for someone praying for mercy. Calling Putin a supplicant to China means that Russia, once a proud superpower, now needs China's money and trade more than China needs Russia, so it must ask on China's terms.",
+      "examples": [
+        "The small kingdom sent a supplicant to the emperor's court, asking for grain during the famine.",
+        "Having lost his job, he felt like a supplicant every time he asked his relatives for a loan."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "The sunk-cost trap",
+      "articleQuote": "A war that started with one man’s calamitous miscalculation continues because he is terrified to admit he was wrong.",
+      "meaning": "Suppose you have paid $20 for a movie ticket, and ten minutes in you realise the film is awful. Do you stay? Many people do, because \"I already paid.\" But the $20 is gone either way; the only real question is whether the next two hours are worth spending. That is the **sunk-cost trap**: letting money, time or lives already spent push you to keep going, when you should judge only what lies ahead.\n\nThe trap gets far deadlier when the thing being spent is human lives and a leader's pride. The article says perhaps 700,000 Russians have died for a tiny gain in territory, and that the war goes on because Putin fears admitting his error. Stopping would mean saying all those deaths were for nothing, so he spends more to avoid that admission. Ordinary rational choice would count only future costs and benefits. In a dictatorship, with no free press or voters to force a rethink, nobody can make the leader walk out of the theatre."
+    },
+    {
+      "name": "A war economy",
+      "articleQuote": "Industries that supply kit to kill Ukrainians are booming. Companies whose products make life pleasant are struggling.",
+      "meaning": "A country's economy is its total output of goods and services, measured as **GDP**. A **war economy** is one where the government steers a big share of that output, and of its workers and tax money, toward fighting. Factories that make drones, shells and tanks get orders and hire, while shops, restaurants and builders lose workers and customers.\n\nThe article shows how this can look healthy on paper and still hurt. The economy is \"still growing\", because weapons count in GDP, yet many regions are in recession. About 2.5% of GDP goes just to paying soldiers and death payouts, so local governments cut schools and health care. Taxes rise, petrol is rationed by queues, and the army gets first pick of supplies. Growth that comes from making things that get blown up does not make people better off: a tank is counted as output, but it never improves anyone's daily life."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the article, why does the war continue?",
+      "options": [
+        "Putin is terrified to admit he was wrong to start it",
+        "Russia is winning quickly on the battlefield",
+        "Ukraine has refused every offer of talks",
+        "Russia's economy is booming everywhere"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article opens by saying a war that began with a calamitous miscalculation goes on because Putin fears admitting his error."
+    },
+    {
+      "question": "What does it mean that Russia's army is “floundering in the field”?",
+      "options": [
+        "It is struggling clumsily and making no progress",
+        "It is advancing rapidly",
+        "It is being rested behind the lines",
+        "It is guarding Russian cities from attack"
+      ],
+      "answerIndex": 0,
+      "explanation": "Russian soldiers who try to advance are quickly spotted and killed by Ukrainian drones, so they are stuck."
+    },
+    {
+      "question": "Why does the article say Mr Putin has “become a supplicant to China”?",
+      "options": [
+        "Having alienated Europe, Russia depends on China and must ask on China's terms",
+        "China has invaded Russia",
+        "Russia has become richer than China",
+        "China refuses to trade with Russia at all"
+      ],
+      "answerIndex": 0,
+      "explanation": "A supplicant asks humbly for help; the article says Putin's war cost Russia its ties with Europe's rich democracies and left it leaning on China."
+    },
+    {
+      "question": "Which description best fits the sunk-cost trap as it applies to Putin?",
+      "options": [
+        "Continuing because of what has already been lost, rather than judging future costs and benefits",
+        "Selling assets to pay for the war",
+        "Refusing to spend any money on soldiers",
+        "Changing tactics every month"
+      ],
+      "answerIndex": 0,
+      "explanation": "Stopping would mean admitting the huge losses were for nothing, so he keeps spending more instead of weighing what lies ahead."
+    },
+    {
+      "question": "How has the war distorted Russia's economy, according to the article?",
+      "options": [
+        "Arms-related industries boom while companies making pleasant consumer goods struggle, and many regions are in recession",
+        "Every industry and region is growing equally fast",
+        "Taxes have been cut to help ordinary Russians",
+        "Petrol is cheaper and easier to find than ever"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says industries supplying the war are booming, taxes are up, people queue for petrol, and an unusually high share of regions are in recession."
+    }
+  ]
+}
