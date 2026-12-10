@@ -1,0 +1,461 @@
+[
+  {
+    "k": "milestone",
+    "t": "milestone",
+    "kind": "vocab",
+    "pron": "MILE-stone",
+    "forms": [
+      "milestone"
+    ],
+    "text": "A milestone is a big step or special moment on a long trip. Voyager 1 reached one when it got one light-day from Earth.",
+    "audio": true
+  },
+  {
+    "k": "creative",
+    "t": "creative",
+    "kind": "vocab",
+    "pron": "kree-AY-tiv",
+    "forms": [
+      "creative"
+    ],
+    "text": "Creative means coming up with new ideas. The engineers found clever ways to keep the spacecraft working.",
+    "audio": true
+  },
+  {
+    "k": "drift",
+    "t": "drifting",
+    "kind": "vocab",
+    "pron": "DRIFT",
+    "forms": [
+      "drifting"
+    ],
+    "text": "To drift is to move slowly without being steered. The Voyagers will keep drifting through space.",
+    "audio": true
+  },
+  {
+    "k": "voyager-1",
+    "t": "Voyager 1",
+    "kind": "name",
+    "forms": [
+      "Voyager 1"
+    ],
+    "text": "Voyager 1 is a spacecraft that NASA sent into space in 1977. It is farther from Earth than any other human-made thing.",
+    "audio": true
+  },
+  {
+    "k": "voyager-2",
+    "t": "Voyager 2",
+    "kind": "name",
+    "forms": [
+      "Voyager 2"
+    ],
+    "text": "Voyager 2 is the twin of Voyager 1. It visited Uranus and Neptune.",
+    "audio": true
+  },
+  {
+    "k": "space-probe",
+    "t": "space probe",
+    "kind": "phrase",
+    "forms": [
+      "space probe",
+      "probes",
+      "probe"
+    ],
+    "text": "A space probe is a machine with no people inside. It flies through space to study it and sends news back to Earth.",
+    "audio": true
+  },
+  {
+    "k": "spacecraft",
+    "t": "spacecraft",
+    "kind": "word",
+    "forms": [
+      "spacecraft"
+    ],
+    "text": "A spacecraft is a vehicle that travels in space.",
+    "audio": true
+  },
+  {
+    "k": "science-fiction",
+    "t": "science fiction",
+    "kind": "phrase",
+    "forms": [
+      "science fiction"
+    ],
+    "text": "Science fiction is make-believe stories about space, robots, and the future.",
+    "audio": true
+  },
+  {
+    "k": "human-made",
+    "t": "human-made",
+    "kind": "word",
+    "forms": [
+      "human-made"
+    ],
+    "text": "Human-made means built by people, not by nature.",
+    "audio": true
+  },
+  {
+    "k": "light-day",
+    "t": "light-day",
+    "kind": "phrase",
+    "forms": [
+      "light-day",
+      "“light-day”",
+      "light day"
+    ],
+    "text": "A light-day is how far light travels in one whole day. It is a very, very long way.",
+    "audio": true
+  },
+  {
+    "k": "light",
+    "t": "light",
+    "kind": "word",
+    "forms": [
+      "light"
+    ],
+    "text": "Light is the fastest thing in the universe. It zooms from the sun to Earth in about 8 minutes.",
+    "audio": true
+  },
+  {
+    "k": "nasa",
+    "t": "NASA",
+    "kind": "name",
+    "forms": [
+      "NASA"
+    ],
+    "text": "NASA is the group in the United States that explores space.",
+    "audio": true
+  },
+  {
+    "k": "cape-canaveral",
+    "t": "Cape Canaveral",
+    "kind": "name",
+    "forms": [
+      "Cape Canaveral"
+    ],
+    "text": "Cape Canaveral is a place in Florida where rockets blast off into space.",
+    "audio": true
+  },
+  {
+    "k": "florida",
+    "t": "Florida",
+    "kind": "name",
+    "forms": [
+      "Florida"
+    ],
+    "text": "Florida is a warm state in the southeast of the United States.",
+    "audio": true
+  },
+  {
+    "k": "jupiter",
+    "t": "Jupiter",
+    "kind": "name",
+    "forms": [
+      "Jupiter"
+    ],
+    "text": "Jupiter is the biggest planet in our solar system. It is a giant ball of gas.",
+    "audio": true
+  },
+  {
+    "k": "saturn",
+    "t": "Saturn",
+    "kind": "name",
+    "forms": [
+      "Saturn"
+    ],
+    "text": "Saturn is a planet with big, bright rings around it.",
+    "audio": true
+  },
+  {
+    "k": "uranus",
+    "t": "Uranus",
+    "kind": "name",
+    "forms": [
+      "Uranus"
+    ],
+    "text": "Uranus is a cold, faraway planet. It is the seventh planet from the sun.",
+    "audio": true
+  },
+  {
+    "k": "neptune",
+    "t": "Neptune",
+    "kind": "name",
+    "forms": [
+      "Neptune"
+    ],
+    "text": "Neptune is the eighth planet from the sun. It is dark, cold, and windy.",
+    "audio": true
+  },
+  {
+    "k": "titan",
+    "t": "Titan",
+    "kind": "name",
+    "forms": [
+      "Titan"
+    ],
+    "text": "Titan is the biggest moon of Saturn. It has thick orange air around it.",
+    "audio": true
+  },
+  {
+    "k": "moons",
+    "t": "moons",
+    "kind": "word",
+    "forms": [
+      "moons",
+      "moon"
+    ],
+    "text": "A moon is a round rock that travels around a planet.",
+    "audio": true
+  },
+  {
+    "k": "rings",
+    "t": "rings",
+    "kind": "word",
+    "forms": [
+      "rings"
+    ],
+    "text": "Saturn's rings are made of ice and rocks. They circle the planet like a giant hoop.",
+    "audio": true
+  },
+  {
+    "k": "magnetic-fields",
+    "t": "magnetic fields",
+    "kind": "phrase",
+    "forms": [
+      "magnetic fields"
+    ],
+    "text": "A magnetic field is the invisible pull around something, like the pull of a magnet.",
+    "audio": true
+  },
+  {
+    "k": "solar-system",
+    "t": "solar system",
+    "kind": "phrase",
+    "forms": [
+      "solar system"
+    ],
+    "text": "Our solar system is the sun and everything that travels around it, like the planets and moons.",
+    "audio": true
+  },
+  {
+    "k": "solar-wind",
+    "t": "solar wind",
+    "kind": "phrase",
+    "forms": [
+      "solar wind"
+    ],
+    "text": "The solar wind is a stream of tiny bits that flows out from the sun. It is not wind like on Earth.",
+    "audio": true
+  },
+  {
+    "k": "gigantic",
+    "t": "gigantic",
+    "kind": "word",
+    "forms": [
+      "gigantic"
+    ],
+    "text": "Gigantic means super big.",
+    "audio": true
+  },
+  {
+    "k": "milestone-huge",
+    "t": "huge",
+    "kind": "word",
+    "forms": [
+      "huge"
+    ],
+    "text": "Huge means very, very big.",
+    "audio": true
+  },
+  {
+    "k": "countless",
+    "t": "countless",
+    "kind": "word",
+    "forms": [
+      "countless"
+    ],
+    "text": "Countless means too many to count.",
+    "audio": true
+  },
+  {
+    "k": "kilometers",
+    "t": "kilometers",
+    "kind": "word",
+    "forms": [
+      "kilometers"
+    ],
+    "text": "A kilometer is a way to measure distance. It is a little more than half a mile.",
+    "audio": true
+  },
+  {
+    "k": "billion",
+    "t": "billion",
+    "kind": "word",
+    "forms": [
+      "billion"
+    ],
+    "text": "A billion is a thousand millions. It is a number with nine zeros.",
+    "audio": true
+  },
+  {
+    "k": "signal",
+    "t": "signal",
+    "kind": "word",
+    "forms": [
+      "signal"
+    ],
+    "text": "A signal is a message sent through the air or space, like a radio message.",
+    "audio": true
+  },
+  {
+    "k": "universe",
+    "t": "universe",
+    "kind": "word",
+    "forms": [
+      "universe"
+    ],
+    "text": "The universe is everything there is, all the stars, planets, and space.",
+    "audio": true
+  },
+  {
+    "k": "project-manager",
+    "t": "project manager",
+    "kind": "phrase",
+    "forms": [
+      "project manager",
+      "manager"
+    ],
+    "text": "A project manager is the person in charge of a big job.",
+    "audio": true
+  },
+  {
+    "k": "suzanne-dodd",
+    "t": "Suzanne Dodd",
+    "kind": "name",
+    "forms": [
+      "Suzanne Dodd"
+    ],
+    "text": "Suzanne Dodd is the NASA leader of the Voyager project.",
+    "audio": true
+  },
+  {
+    "k": "kareem-badaruddin",
+    "t": "Kareem Badaruddin",
+    "kind": "name",
+    "forms": [
+      "Kareem Badaruddin"
+    ],
+    "text": "Kareem Badaruddin is a NASA manager who works on the Voyager project.",
+    "audio": true
+  },
+  {
+    "k": "challenge",
+    "t": "challenge",
+    "kind": "word",
+    "forms": [
+      "challenge"
+    ],
+    "text": "A challenge is something hard to do.",
+    "audio": true
+  },
+  {
+    "k": "plutonium",
+    "t": "plutonium",
+    "kind": "word",
+    "forms": [
+      "plutonium"
+    ],
+    "text": "Plutonium is a special metal that gives off heat. The Voyagers turn that heat into power.",
+    "audio": true
+  },
+  {
+    "k": "radioactive",
+    "t": "radioactive",
+    "kind": "word",
+    "forms": [
+      "radioactive"
+    ],
+    "text": "Radioactive means giving off a kind of energy that you cannot see. It is only handled by experts.",
+    "audio": true
+  },
+  {
+    "k": "fuel",
+    "t": "fuel",
+    "kind": "word",
+    "forms": [
+      "fuel"
+    ],
+    "text": "Fuel is what a machine uses to make power, like gas for a car.",
+    "audio": true
+  },
+  {
+    "k": "magnetometer",
+    "t": "magnetometer",
+    "kind": "word",
+    "forms": [
+      "magnetometer"
+    ],
+    "text": "A magnetometer is a tool that measures magnetic fields.",
+    "audio": true
+  },
+  {
+    "k": "particles",
+    "t": "particles",
+    "kind": "word",
+    "forms": [
+      "particles"
+    ],
+    "text": "Particles are tiny, tiny bits of something.",
+    "audio": true
+  },
+  {
+    "k": "engineers",
+    "t": "engineers",
+    "kind": "word",
+    "forms": [
+      "engineers"
+    ],
+    "text": "Engineers are people who design and fix machines.",
+    "audio": true
+  },
+  {
+    "k": "galaxy",
+    "t": "galaxy",
+    "kind": "word",
+    "forms": [
+      "galaxy"
+    ],
+    "text": "A galaxy is a giant group of billions of stars. We live in one called the Milky Way.",
+    "audio": true
+  },
+  {
+    "k": "golden-record",
+    "t": "Golden Record",
+    "kind": "name",
+    "forms": [
+      "Golden Record"
+    ],
+    "text": "The Golden Record is a gold-plated disc on each Voyager. It holds pictures and sounds from Earth.",
+    "audio": true
+  },
+  {
+    "k": "gold-plated",
+    "t": "gold-plated",
+    "kind": "word",
+    "forms": [
+      "gold-plated"
+    ],
+    "text": "Gold-plated means covered with a thin layer of gold.",
+    "audio": true
+  },
+  {
+    "k": "aliens",
+    "t": "aliens",
+    "kind": "word",
+    "forms": [
+      "aliens"
+    ],
+    "text": "Aliens are make-believe beings from other planets.",
+    "audio": true
+  }
+]

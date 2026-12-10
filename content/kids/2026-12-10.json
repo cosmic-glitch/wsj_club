@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-10",
+  "title": "A spacecraft is now one light-day from Earth",
+  "articleUrl": "https://newsforkids.net/articles/2026/11/25/voyager-1-spacecraft-is-one-light-day-from-earth/",
+  "articlePageUrl": "/articles/kids/2026-12-10.html",
+  "voiceQuiz": true,
+  "source": "News for Kids",
+  "vocab": [
+    {
+      "word": "milestone",
+      "partOfSpeech": "noun",
+      "pronunciation": "MILE-stone",
+      "articleQuote": "Voyager 1 reached a milestone that sounds like something out of a science fiction movie.",
+      "meaning": "A milestone is a big step or a special moment on a long trip. It shows how far you have come. In the article, the milestone is Voyager 1 getting one light-day away from Earth.",
+      "examples": [
+        "Losing my first tooth was a big milestone for me.",
+        "Learning to ride a bike without help was a milestone for my sister."
+      ]
+    },
+    {
+      "word": "creative",
+      "partOfSpeech": "adjective",
+      "pronunciation": "kree-AY-tiv",
+      "articleQuote": "So far, NASA’s engineers have been very creative at keeping both Voyager spacecraft running.",
+      "meaning": "Being creative means coming up with new ideas to make or fix things. A creative person thinks in a fresh way. In the article, the engineers found clever new ways to keep the old spacecraft working.",
+      "examples": [
+        "My brother was creative and built a fort out of boxes and blankets.",
+        "She made a creative card using leaves and glitter."
+      ]
+    },
+    {
+      "word": "drift",
+      "partOfSpeech": "verb",
+      "pronunciation": "DRIFT",
+      "articleQuote": "Even when the power finally fails, the Voyager spacecraft will keep drifting through the galaxy.",
+      "meaning": "To drift is to move slowly, without being pushed or steered. A boat can drift on a lake when nobody is rowing. In the article, the Voyagers will drift through space even after their power runs out.",
+      "examples": [
+        "The balloon let go of my hand and began to drift up into the sky.",
+        "Our little paper boat drifted across the pond."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "The solar system",
+      "articleQuote": "the giant magnetic fields and 48 of the moons around the four planets farthest out in our solar system",
+      "meaning": "The article says Voyager flew past the edge of our solar system. So what is a solar system?\n\nA solar system is a star and everything that travels around it. Our star is the sun. Eight planets circle the sun, and Earth is one of them. Many moons, rocks, and bits of ice travel around it too. Think of the sun as the middle of a big playground, with everything else going around it.\n\nThe solar system is huge. The planets are very far apart from each other. Voyager 1 left Earth in 1977, and it took many years just to leave the solar system.\n\nBeyond the solar system is open space with countless other stars. Each star may have its own planets, too."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What milestone did Voyager 1 reach?",
+      "options": [
+        "It landed on Saturn",
+        "It was one light-day away from Earth",
+        "It came back home",
+        "It found aliens"
+      ],
+      "answerIndex": 1,
+      "explanation": "Voyager 1 is so far away that light takes a whole day to reach it."
+    },
+    {
+      "question": "When did NASA launch the Voyager probes?",
+      "options": [
+        "In 2012",
+        "In 2035",
+        "In 1977",
+        "Last Wednesday"
+      ],
+      "answerIndex": 2,
+      "explanation": "NASA launched Voyager 1 and Voyager 2 in 1977."
+    },
+    {
+      "question": "Why is NASA turning off tools on Voyager 1?",
+      "options": [
+        "The tools were too heavy",
+        "The tools were broken on purpose",
+        "The power is running out, so it saves energy",
+        "Aliens asked them to"
+      ],
+      "answerIndex": 2,
+      "explanation": "The probes run on a fuel that is running out, so NASA keeps only two tools on."
+    },
+    {
+      "question": "The engineers were \"creative.\" What does that mean?",
+      "options": [
+        "They found clever new ways to fix problems",
+        "They were very sleepy",
+        "They drew pictures of space",
+        "They gave up"
+      ],
+      "answerIndex": 0,
+      "explanation": "Creative means coming up with new ideas."
+    },
+    {
+      "question": "What is the Golden Record?",
+      "options": [
+        "A gold medal for NASA",
+        "A very fast race car",
+        "A gold-plated record with pictures, sounds, and greetings from Earth",
+        "A big gold planet"
+      ],
+      "answerIndex": 2,
+      "explanation": "Each Voyager carries a Golden Record so aliens could learn about life on Earth."
+    }
+  ]
+}
