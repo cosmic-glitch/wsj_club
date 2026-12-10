@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-10",
+  "title": "NASA’s new pictures are as important as they are beautiful",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/09/nasas-new-pictures-are-as-important-as-they-are-beautiful",
+  "articlePageUrl": "/articles/junior/2026-12-10.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "monumental",
+      "partOfSpeech": "adjective",
+      "pronunciation": "mon-yuh-MEN-tul",
+      "articleQuote": "combines monumental scale and extraordinary detail",
+      "meaning": "Monumental means extremely big or important, like a monument. It can describe a huge size or a huge task. Here, the pictures show something of monumental scale: enormous parts of space, yet with every tiny detail still sharp.",
+      "examples": [
+        "Cleaning the whole school gym by ourselves was a monumental job.",
+        "Winning the state spelling bee was a monumental moment for her."
+      ]
+    },
+    {
+      "word": "enraptured",
+      "partOfSpeech": "adjective",
+      "pronunciation": "en-RAP-churd",
+      "articleQuote": "took the enraptured audience deep into levels of detail",
+      "meaning": "Enraptured means so delighted by something that you can think of nothing else. If you are watching a magic trick and cannot look away, you are enraptured. Here, the people at the meeting were spellbound by the slow zooms into space pictures.",
+      "examples": [
+        "The little kids sat enraptured as the storyteller acted out the dragon.",
+        "He was enraptured by the fireworks and forgot to eat his popcorn."
+      ]
+    },
+    {
+      "word": "singular",
+      "partOfSpeech": "adjective",
+      "pronunciation": "SING-gyuh-lur",
+      "articleQuote": "A sense of their singular scale",
+      "meaning": "You may know singular as the opposite of plural, meaning just one. It also means unusual and remarkable, as if there is nothing else quite like it. Here, the pictures have a singular scale: a size so unusual that it is hard to compare to anything else.",
+      "examples": [
+        "The soccer star had a singular talent that no coach had seen before.",
+        "Seeing a rainbow on both sides of the sky was a singular sight."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Light-year",
+      "articleQuote": "a galaxy 65m light-years away",
+      "meaning": "How far away is far? Space is so big that kilometres stop being useful, so astronomers use a different ruler: the **light-year**.\n\nA light-year is **a distance, not a time**. It is how far light travels in one year. Light is the fastest thing there is, zooming about 300,000 kilometres every single second. In a year, that adds up to roughly 9.5 trillion kilometres.\n\nImagine a friend lives so far away that a text message takes a whole year to arrive, even at top speed. You would not say the friend lives \"a year\" away in miles; you would say one light-year. In the article, the galaxy Fornax A is 65m (65 million) light-years away. That means the light the telescope catches left that galaxy 65 million years ago, long before people existed. Looking far away in space is also looking back in time. Takeaway: a light-year measures distance, and the farther away something is, the older the light we see from it."
+    },
+    {
+      "name": "Supernova",
+      "articleQuote": "tens of thousands of supernovae",
+      "meaning": "Why does a telescope hunt for **supernovae**? Because these giant explosions help scientists measure space itself.\n\nA **supernova** is the explosion of a star at the end of its life. Some stars blow up when they run out of fuel and collapse. For a short time, the explosion shines as bright as a whole galaxy of billions of stars, then it fades over weeks or months.\n\nThink of a camera flash going off in a dark gym: for a moment you can see everything, then it is gone. Because some kinds of supernova always flash with about the same brightness, a dimmer one must be farther away, like a light bulb of known strength seen from across a field. That lets astronomers work out how far away it is and how fast space is stretching. In the article, tens of thousands of supernovae will help scientists check how fast the universe is expanding. Takeaway: a supernova is a star's final explosion, and its glow works as a cosmic ruler."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What makes the Roman Space Telescope special, according to the article?",
+      "options": [
+        "It is the largest telescope on Earth",
+        "It combines clear views from space with detailed pictures of big chunks of the sky",
+        "It only photographs the Moon",
+        "It was built to look at the Sun"
+      ],
+      "answerIndex": 1,
+      "explanation": "It is the first large telescope to combine the clarity of space with detailed pictures of big patches of sky."
+    },
+    {
+      "question": "How did the pictures appear at the presentation in San Francisco?",
+      "options": [
+        "As printed posters",
+        "As still photos on small screens",
+        "As videos with long, slow zooms",
+        "As a recording of sounds"
+      ],
+      "answerIndex": 2,
+      "explanation": "The images were shown as videos with slow zooms into detail, then pulling back."
+    },
+    {
+      "question": "How will the telescope find planets, according to the article?",
+      "options": [
+        "By landing a spacecraft on them",
+        "By catching them passing in front of background stars, where their gravity magnifies the starlight",
+        "By listening for radio signals from them",
+        "By measuring their shadows on the Moon"
+      ],
+      "answerIndex": 1,
+      "explanation": "A planet's gravity acts as a lens, briefly magnifying the starlight behind it."
+    },
+    {
+      "question": "A galaxy is 65 million light-years away. What does that tell you?",
+      "options": [
+        "It takes 65 million years to fly there by rocket",
+        "Light from it travels for 65 million years before reaching us",
+        "It is 65 million kilometres away",
+        "It is 65 million years old exactly"
+      ],
+      "answerIndex": 1,
+      "explanation": "A light-year is a distance: how far light travels in a year, so the light has travelled for 65 million years."
+    },
+    {
+      "question": "Why do scientists want to find many supernovae?",
+      "options": [
+        "Because they help estimate how fast the universe is expanding",
+        "Because they make new planets",
+        "Because they are the only way to take space pictures",
+        "Because they keep stars from exploding"
+      ],
+      "answerIndex": 0,
+      "explanation": "Supernovae add rigour to estimates of the rate at which the universe is expanding."
+    }
+  ]
+}
