@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-11",
+  "title": "Chinese officials are taking a swing at golf",
+  "articleUrl": "https://www.economist.com/china/2026/12/10/chinese-officials-are-taking-a-swing-at-golf",
+  "articlePageUrl": "/articles/junior/2026-12-11.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "hapless",
+      "partOfSpeech": "adjective",
+      "pronunciation": "HAP-less",
+      "articleQuote": "a hapless imperial caddie is trying to get it",
+      "meaning": "Hapless means unlucky, in a way that makes you feel a little sorry for the person. A hapless person is always the one things go wrong for. Here, the caddie has to chase after the emperor's lost ball, and the painting makes him look unlucky and nervous.",
+      "examples": [
+        "The hapless goalie dropped the ball, tripped, and then fell into the net.",
+        "Our hapless teacher spilled juice on his notes right before the test."
+      ]
+    },
+    {
+      "word": "terse",
+      "partOfSpeech": "adjective",
+      "pronunciation": "TURSS",
+      "articleQuote": "Some terse notices from operators cite discussions with officials",
+      "meaning": "Terse means using very few words, often in a way that sounds short or a bit cold. A terse message tells you the bare facts and nothing more. Here, the golf courses put up very short notices that say little and explain nothing.",
+      "examples": [
+        "When I asked why he was late, his terse answer was just, \"Traffic.\"",
+        "Mom left a terse note on the fridge: \"Clean your room.\""
+      ]
+    },
+    {
+      "word": "bourgeois",
+      "partOfSpeech": "adjective",
+      "pronunciation": "boozh-WAH",
+      "articleQuote": "The sport may be too bourgeois for the Communist Party",
+      "meaning": "Bourgeois describes things linked to the comfortable, well-off middle and upper classes. It is often used to say something is a bit fancy or showy about money. Here, the Communist Party worries that golf looks like a rich person's hobby, which does not fit its message about equality.",
+      "examples": [
+        "Some people think eating at expensive restaurants every week is a bit bourgeois.",
+        "The club's rule about wearing blazers felt bourgeois to the kids who just wanted to play."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Communist Party",
+      "articleQuote": "too bourgeois for the Communist Party",
+      "meaning": "Why does one group get to close a golf course just because it doesn't like the sport? In China, that group is the **Communist Party**.\n\nThe Communist Party of China is the one political party that runs the country. In many countries, several parties compete in elections, and voters can pick a different one. In China, the Party is in charge of the government, and no other party is allowed to challenge it. Its leaders can order a business to close, and that is much more power than a leader has in a country where courts and voters can say no.\n\nThink of a school where one student council is in charge of every rule, every club, and every activity, and no other group can ever run instead. If the council decides a game is a waste of time, that game is gone. That is why golf courses can be shut so fast, and why officials worry about being seen playing. In the article, the Party's leaders want people to \"struggle\" and live simply, so a rich person's sport looks out of place. Takeaway: the Communist Party is China's one ruling party, so its tastes can quickly become the country's rules."
+    },
+    {
+      "name": "Middle class",
+      "articleQuote": "market reforms created a middle class with enough time and money for the game",
+      "meaning": "Why did golf take off in China only in the 1980s and later? Because of a growing **middle class**.\n\nThe **middle class** is the large group of families in the middle of a country's money ladder: not very poor and not super rich. They earn enough for rent or a home, food, and school, and still have some money and free time left over for fun, like trips, hobbies, and sports. When a country's economy grows, more families climb into this group.\n\nPicture a town where most families can only afford food and rent. Nobody buys a new skateboard, joins a paid soccer league, or books a vacation. Now suppose factories open and parents get better jobs. Suddenly families can afford the league fees, new sneakers, and weekend trips. That is a middle class at work. In the article, China opened up to the West and its economy grew, so many people finally had enough time and money to try golf, and the number of players reached 5.4m. Takeaway: a middle class is people with money to spare, and what they spend it on can change a whole country's businesses."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What was chuiwan, the game shown in the old scroll?",
+      "options": [
+        "A kind of tea ceremony",
+        "A Chinese game of hitting balls that looked like golf",
+        "A type of horse race",
+        "A board game for the emperor's children"
+      ],
+      "answerIndex": 1,
+      "explanation": "The scroll shows the game chuiwan (\"hitting balls\"), which was popular for centuries before it disappeared under the Qing dynasty."
+    },
+    {
+      "question": "Why did golf grow in China starting in the 1980s?",
+      "options": [
+        "The emperor brought it back",
+        "Golf became free for everyone",
+        "The country opened to the West and a middle class with time and money appeared",
+        "Schools began requiring it"
+      ],
+      "answerIndex": 2,
+      "explanation": "Golf emerged as China opened to the West, and market reforms created a middle class that could afford the game."
+    },
+    {
+      "question": "Which reason did the article give for earlier golf course closures?",
+      "options": [
+        "Too few players showed up",
+        "Courses were built illegally on farmland or used scarce groundwater",
+        "The courses were too small",
+        "Players preferred soccer"
+      ],
+      "answerIndex": 1,
+      "explanation": "Many courses were closed because they were built illegally on land reserved for farming or used scarce groundwater."
+    },
+    {
+      "question": "Why is the latest wave of closures called \"more mysterious\"?",
+      "options": [
+        "Most courses have given no reason at all",
+        "No courses have actually closed",
+        "The closures were announced on television",
+        "Players are happy about them"
+      ],
+      "answerIndex": 0,
+      "explanation": "Only a few operators gave terse notices about land use; most courses offered no reason."
+    },
+    {
+      "question": "What do some social media commenters say about closing golf clubs?",
+      "options": [
+        "It will help save water",
+        "It will make golf cheaper",
+        "It will not encourage people to spend more, and it hurts jobs",
+        "It will make officials more popular"
+      ],
+      "answerIndex": 2,
+      "explanation": "They argue golf helps rich people spend and poor people get jobs, and that closing clubs does not fit the push for more spending."
+    }
+  ]
+}
