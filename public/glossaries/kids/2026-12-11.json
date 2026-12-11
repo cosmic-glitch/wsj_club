@@ -1,0 +1,512 @@
+[
+  {
+    "k": "artifact",
+    "t": "artifacts",
+    "kind": "vocab",
+    "pron": "AR-tuh-fakt",
+    "forms": [
+      "artifacts"
+    ],
+    "text": "An artifact is an old object made by people long ago, like a pot or a statue. This museum has more than 100,000 of them.",
+    "audio": true
+  },
+  {
+    "k": "spectacular",
+    "t": "spectacular",
+    "kind": "vocab",
+    "pron": "spek-TAK-yuh-lur",
+    "forms": [
+      "spectacular"
+    ],
+    "text": "Spectacular means amazing to see. It makes you say, \"Wow!\"",
+    "audio": true
+  },
+  {
+    "k": "inspired",
+    "t": "inspired",
+    "kind": "vocab",
+    "pron": "in-SPY-urd",
+    "forms": [
+      "inspired"
+    ],
+    "text": "Inspired by something means that thing gave someone the idea. The builders got ideas for the museum from Egypt's history.",
+    "audio": true
+  },
+  {
+    "k": "journey",
+    "t": "Journey",
+    "kind": "word",
+    "forms": [
+      "Journey"
+    ],
+    "text": "To journey is to travel to a faraway place. Here it means you can feel like you are traveling to ancient Egypt.",
+    "audio": true
+  },
+  {
+    "k": "ancient",
+    "t": "ancient",
+    "kind": "word",
+    "forms": [
+      "ancient"
+    ],
+    "text": "Ancient means very, very old, from thousands of years ago.",
+    "audio": true
+  },
+  {
+    "k": "rulers",
+    "t": "rulers",
+    "kind": "word",
+    "forms": [
+      "rulers"
+    ],
+    "text": "Rulers are the people in charge of a country, like kings and queens.",
+    "audio": true
+  },
+  {
+    "k": "wonders",
+    "t": "wonders",
+    "kind": "word",
+    "forms": [
+      "wonders"
+    ],
+    "text": "Wonders are amazing things that make you say \"Wow!\"",
+    "audio": true
+  },
+  {
+    "k": "great-pyramid-of-giza",
+    "t": "Great Pyramid of Giza",
+    "kind": "name",
+    "forms": [
+      "Great Pyramid of Giza"
+    ],
+    "text": "The Great Pyramid is a huge stone building in Egypt. It was built long ago as a tomb for a king.",
+    "audio": true
+  },
+  {
+    "k": "giza",
+    "t": "Giza",
+    "kind": "name",
+    "forms": [
+      "Giza"
+    ],
+    "text": "Giza is a city in Egypt. The famous pyramids are right next to it.",
+    "audio": true
+  },
+  {
+    "k": "egypt",
+    "t": "Egypt",
+    "kind": "name",
+    "forms": [
+      "Egypt"
+    ],
+    "text": "Egypt is a country in Africa. It is known for its pyramids and its very long history.",
+    "audio": true
+  },
+  {
+    "k": "grand-egyptian-museum",
+    "t": "Grand Egyptian Museum",
+    "kind": "name",
+    "forms": [
+      "Grand Egyptian Museum",
+      "GEM"
+    ],
+    "text": "The Grand Egyptian Museum is a giant museum in Egypt. It is also called the GEM.",
+    "audio": true
+  },
+  {
+    "k": "museum",
+    "t": "museum",
+    "kind": "word",
+    "forms": [
+      "museum",
+      "museums"
+    ],
+    "text": "A museum is a building where people look at old or special things to learn about them.",
+    "audio": true
+  },
+  {
+    "k": "collection",
+    "t": "collection",
+    "kind": "word",
+    "forms": [
+      "collection"
+    ],
+    "text": "A collection is a group of things gathered together in one place.",
+    "audio": true
+  },
+  {
+    "k": "foundation",
+    "t": "foundation",
+    "kind": "word",
+    "forms": [
+      "foundation"
+    ],
+    "text": "A foundation is the strong base at the bottom of a building. It holds the building up.",
+    "audio": true
+  },
+  {
+    "k": "laid",
+    "t": "laid",
+    "kind": "phrase",
+    "forms": [
+      "foundation was laid"
+    ],
+    "text": "\"Its foundation was laid\" means the builders put down the base of the building. That is how building starts.",
+    "audio": true
+  },
+  {
+    "k": "finally",
+    "t": "finally",
+    "kind": "word",
+    "forms": [
+      "finally"
+    ],
+    "text": "Finally means at the very end, after a long wait.",
+    "audio": true
+  },
+  {
+    "k": "abdel-fattah-el-sisi",
+    "t": "Abdel Fattah el-Sisi",
+    "kind": "name",
+    "forms": [
+      "Abdel Fattah el-Sisi"
+    ],
+    "text": "Abdel Fattah el-Sisi is the leader of Egypt right now.",
+    "audio": true
+  },
+  {
+    "k": "president",
+    "t": "president",
+    "kind": "word",
+    "forms": [
+      "president"
+    ],
+    "text": "A president is the leader of a country.",
+    "audio": true
+  },
+  {
+    "k": "ceremony",
+    "t": "ceremony",
+    "kind": "word",
+    "forms": [
+      "ceremony"
+    ],
+    "text": "A ceremony is a special event to celebrate something important.",
+    "audio": true
+  },
+  {
+    "k": "platform-for-dialogue",
+    "t": "platform for dialogue",
+    "kind": "phrase",
+    "forms": [
+      "platform for dialogue"
+    ],
+    "text": "He means a place where people from many countries can talk and share ideas.",
+    "audio": true
+  },
+  {
+    "k": "forum",
+    "t": "forum",
+    "kind": "word",
+    "forms": [
+      "forum"
+    ],
+    "text": "A forum is a place where people meet to talk and share ideas.",
+    "audio": true
+  },
+  {
+    "k": "humanity",
+    "t": "humanity",
+    "kind": "word",
+    "forms": [
+      "humanity"
+    ],
+    "text": "Humanity means all the people in the world.",
+    "audio": true
+  },
+  {
+    "k": "pharaoh",
+    "t": "pharaoh",
+    "kind": "word",
+    "forms": [
+      "pharaoh",
+      "Pharaoh"
+    ],
+    "text": "A pharaoh was a king or queen of ancient Egypt.",
+    "audio": true
+  },
+  {
+    "k": "jewelry",
+    "t": "jewelry",
+    "kind": "word",
+    "forms": [
+      "jewelry"
+    ],
+    "text": "Jewelry is things people wear to look nice, like rings and necklaces.",
+    "audio": true
+  },
+  {
+    "k": "pottery",
+    "t": "pottery",
+    "kind": "word",
+    "forms": [
+      "pottery"
+    ],
+    "text": "Pottery is pots and bowls made out of clay.",
+    "audio": true
+  },
+  {
+    "k": "mummified",
+    "t": "mummified",
+    "kind": "word",
+    "forms": [
+      "mummified"
+    ],
+    "text": "Mummified means a body was kept safe so it could last a very long time.",
+    "audio": true
+  },
+  {
+    "k": "virtual-reality",
+    "t": "virtual-reality",
+    "kind": "phrase",
+    "forms": [
+      "virtual-reality"
+    ],
+    "text": "Virtual reality uses a special headset to make you feel like you are in another place.",
+    "audio": true
+  },
+  {
+    "k": "exhibit",
+    "t": "exhibit",
+    "kind": "word",
+    "forms": [
+      "exhibit",
+      "exhibits"
+    ],
+    "text": "An exhibit is a display of things for people to look at in a museum.",
+    "audio": true
+  },
+  {
+    "k": "adventurers",
+    "t": "adventurers",
+    "kind": "word",
+    "forms": [
+      "adventurers"
+    ],
+    "text": "Adventurers are people who love exciting new trips and discoveries.",
+    "audio": true
+  },
+  {
+    "k": "king-tutankhamen",
+    "t": "King Tutankhamen",
+    "kind": "name",
+    "forms": [
+      "King Tutankhamen",
+      "King Tut",
+      "Tut"
+    ],
+    "text": "King Tutankhamen, or King Tut, was a young king of ancient Egypt. He lived more than 3,300 years ago.",
+    "audio": true
+  },
+  {
+    "k": "tomb",
+    "t": "tomb",
+    "kind": "word",
+    "forms": [
+      "tomb"
+    ],
+    "text": "A tomb is a place where a dead person is buried.",
+    "audio": true
+  },
+  {
+    "k": "archaeologists",
+    "t": "Archaeologists",
+    "kind": "word",
+    "forms": [
+      "Archaeologists"
+    ],
+    "text": "Archaeologists are scientists who dig up old things to learn about the past.",
+    "audio": true
+  },
+  {
+    "k": "luxor",
+    "t": "Luxor",
+    "kind": "name",
+    "forms": [
+      "Luxor"
+    ],
+    "text": "Luxor is a city in Egypt. It has many ancient places.",
+    "audio": true
+  },
+  {
+    "k": "egyptologist",
+    "t": "Egyptologist",
+    "kind": "word",
+    "forms": [
+      "Egyptologist"
+    ],
+    "text": "An Egyptologist is a scientist who studies ancient Egypt.",
+    "audio": true
+  },
+  {
+    "k": "harvard-university",
+    "t": "Harvard University",
+    "kind": "name",
+    "forms": [
+      "Harvard University"
+    ],
+    "text": "Harvard University is a famous college in Massachusetts.",
+    "audio": true
+  },
+  {
+    "k": "tremendous",
+    "t": "tremendous",
+    "kind": "word",
+    "forms": [
+      "tremendous"
+    ],
+    "text": "Tremendous means very big or very great.",
+    "audio": true
+  },
+  {
+    "k": "opportunity",
+    "t": "opportunity",
+    "kind": "word",
+    "forms": [
+      "opportunity"
+    ],
+    "text": "An opportunity is a chance to do something.",
+    "audio": true
+  },
+  {
+    "k": "pyramids-of-giza",
+    "t": "Pyramids of Giza",
+    "kind": "name",
+    "forms": [
+      "Pyramids of Giza"
+    ],
+    "text": "The Pyramids of Giza are giant stone tombs for kings. They are about 4,500 years old.",
+    "audio": true
+  },
+  {
+    "k": "bce",
+    "t": "BCE",
+    "kind": "phrase",
+    "forms": [
+      "BCE"
+    ],
+    "text": "BCE means \"before the common era.\" Years with BCE are from a very long time ago.",
+    "audio": true
+  },
+  {
+    "k": "finalized",
+    "t": "finalized",
+    "kind": "word",
+    "forms": [
+      "finalized"
+    ],
+    "text": "Finalized means finished and made ready.",
+    "audio": true
+  },
+  {
+    "k": "stroll",
+    "t": "stroll",
+    "kind": "word",
+    "forms": [
+      "stroll"
+    ],
+    "text": "To stroll is to walk slowly and happily.",
+    "audio": true
+  },
+  {
+    "k": "architecture",
+    "t": "architecture",
+    "kind": "word",
+    "forms": [
+      "architecture"
+    ],
+    "text": "Architecture is the way a building is designed and built.",
+    "audio": true
+  },
+  {
+    "k": "obelisk",
+    "t": "obelisk",
+    "kind": "word",
+    "forms": [
+      "obelisk"
+    ],
+    "text": "An obelisk is a tall, thin stone pillar with a pointed top.",
+    "audio": true
+  },
+  {
+    "k": "monument",
+    "t": "monument",
+    "kind": "word",
+    "forms": [
+      "monument"
+    ],
+    "text": "A monument is a big building or statue that helps people remember something.",
+    "audio": true
+  },
+  {
+    "k": "ramses-ii",
+    "t": "Ramses II",
+    "kind": "name",
+    "forms": [
+      "Ramses II"
+    ],
+    "text": "Ramses II was a famous pharaoh of ancient Egypt who ruled for a very long time.",
+    "audio": true
+  },
+  {
+    "k": "architect",
+    "t": "Architect",
+    "kind": "word",
+    "forms": [
+      "Architect"
+    ],
+    "text": "An architect is a person who designs buildings.",
+    "audio": true
+  },
+  {
+    "k": "mummies",
+    "t": "mummies",
+    "kind": "word",
+    "forms": [
+      "mummies",
+      "mummy"
+    ],
+    "text": "A mummy is a body that was kept safe so it would last a very long time.",
+    "audio": true
+  },
+  {
+    "k": "mummification",
+    "t": "mummification",
+    "kind": "word",
+    "forms": [
+      "mummification"
+    ],
+    "text": "Mummification is how the Egyptians kept a body safe after death.",
+    "audio": true
+  },
+  {
+    "k": "preserved",
+    "t": "preserved",
+    "kind": "word",
+    "forms": [
+      "preserved"
+    ],
+    "text": "Preserved means kept safe so it does not rot or fall apart.",
+    "audio": true
+  },
+  {
+    "k": "afterlife",
+    "t": "afterlife",
+    "kind": "word",
+    "forms": [
+      "afterlife"
+    ],
+    "text": "The afterlife is a life people believed they would have after they died.",
+    "audio": true
+  }
+]
