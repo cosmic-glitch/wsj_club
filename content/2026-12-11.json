@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-11",
+  "title": "On a winter’s night 100 years ago, Agatha Christie vanished. Why?",
+  "articleUrl": "https://www.economist.com/christmas-specials/2026/12/11/on-a-winters-night-100-years-ago-agatha-christie-vanished-why",
+  "articlePageUrl": "/articles/2026-12-11.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "temerity",
+      "partOfSpeech": "noun",
+      "pronunciation": "tuh-MEH-rih-tee",
+      "articleQuote": "Christie’s temerity in being famous while female coloured the backlash.",
+      "meaning": "Temerity is reckless boldness: the nerve to do something that others think you have no right, or no good reason, to do. It usually carries disapproval, as in \"he had the temerity to argue with the judge.\" Here the writer says that many people were angry at Christie partly because a famous woman in 1926 was seen as having overstepped, so the public punished her for her daring.",
+      "examples": [
+        "She had the temerity to correct the professor in front of the whole class.",
+        "It took real temerity for the new intern to criticise the boss's plan on her first day."
+      ]
+    },
+    {
+      "word": "ruse",
+      "partOfSpeech": "noun",
+      "pronunciation": "ROOZ",
+      "articleQuote": "rumours swirled that she had adopted a disguise—a natural ruse, argued the Daily News, “in view of the fact that she was a writer of detective stories”.",
+      "meaning": "A ruse is a clever trick or scheme used to fool someone, often to escape or to get something. It is smaller than a grand conspiracy: think of a fake name, a disguise or a false excuse. Here the newspaper suggested that a detective writer would naturally know how to hide by disguising herself, so a disguise was a ruse she could easily have used.",
+      "examples": [
+        "The spy used the ruse of a broken-down car to get close to the guard.",
+        "He pretended to be sick as a ruse to skip the test."
+      ]
+    },
+    {
+      "word": "omerta",
+      "partOfSpeech": "noun",
+      "pronunciation": "oh-MAIR-tah",
+      "articleQuote": "Like the enigmatic letters, this supposed omerta enhances the aura of mystery.",
+      "meaning": "Omerta is a code of silence: a firm rule, spoken or unspoken, that members of a group will never talk about certain things to outsiders. The word comes from Italian and was first used for the Mafia's vow never to tell the police. Writers now use it for any wall of silence, as here, where the legend says Christie and her family never spoke of her disappearance. The writer says \"supposed\" because it turns out she did talk about it once.",
+      "examples": [
+        "An omerta among the players meant no one would tell the coach who broke the window.",
+        "The company's omerta about the accident ended when one worker finally spoke to reporters."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Dissociative fugue",
+      "articleQuote": "a “dissociative fugue”, a rare condition in which, under extreme stress, people can forget who they are",
+      "meaning": "The mind has a way of protecting itself from pain it cannot bear. Usually that means pushing a memory away. In a **dissociative fugue**, the escape is far bigger: a person under overwhelming stress suddenly loses their sense of who they are, forgets their name and past, and may travel somewhere new and even live as someone else. Hours, days or months later, the memory returns, often with the old pain attached. The word *fugue* comes from the Latin for \"flight\": it is a flight of the mind, not just the body.\n\nIt is rare, and doctors still debate how it works. The article uses it to explain one reading of the Christie mystery. In 1926 she had lost her mother, her husband was leaving her, and her writing was stuck. If she really entered a fugue, then \"Mrs Neele\" who danced the Charleston in Harrogate was not an act. But the article also shows why people doubt it: a fugue-struck woman picking her husband's lover's surname and spelling it perfectly is hard to believe. A real case can look suspiciously like a lie, and that is why the mystery is still open."
+    },
+    {
+      "name": "The media frenzy",
+      "articleQuote": "If the line between news and entertainment is now blurry, it was fuzzier then.",
+      "meaning": "A **media frenzy** happens when newspapers, TV and websites all pile onto one story at once, each trying to outdo the others, until the coverage becomes bigger than the facts. Because stories that thrill sell copies, the pressure is to be dramatic and first rather than careful. That mix of news and show business is called **sensationalism**.\n\nThe article shows it working in 1926. Christie's vanishing was treated like one of her own plots: rewards, rumoured sightings, disguises, thousands of volunteers and bloodhounds. One reporter even faked evidence by spreading powder on a cabin floor and getting a barmaid to leave a footprint. When she turned up alive, the frenzy turned into anger, with an MP calling it a \"cruel hoax.\" The lesson is to ask of any dramatic news story: who gains from making it exciting, and what is actually known?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Agatha Christie’s car being found at Newlands Corner make the police suspicious or the press excited?",
+      "options": [
+        "It was abandoned near a quarry with her coat, suitcase and licence inside, as if staged like a clue-filled scene",
+        "It was found in London with a ransom note",
+        "It was found at the Harrogate hotel",
+        "It had been stolen by a rival author"
+      ],
+      "answerIndex": 0,
+      "explanation": "The car was perched near the quarry edge with headlights on and belongings inside, which to some felt \"stagey\" like a scene from her novels."
+    },
+    {
+      "question": "What does \"ruse\" mean in the article’s line about Christie possibly wearing a disguise?",
+      "options": [
+        "A clever trick to fool people",
+        "A type of hat",
+        "A legal document",
+        "A kind of car"
+      ],
+      "answerIndex": 0,
+      "explanation": "A ruse is a clever trick; the newspaper said a disguise would be a natural one for a detective writer."
+    },
+    {
+      "question": "What was the \"omerta\" the article says is partly a myth?",
+      "options": [
+        "The legend that Christie never spoke about the disappearance",
+        "A secret society of mystery writers",
+        "A police code for missing persons",
+        "A law forbidding reporters from covering the case"
+      ],
+      "answerIndex": 0,
+      "explanation": "Omerta means a code of silence. Folklore says Christie never spoke of it, but she gave an account to the Daily Mail in 1928."
+    },
+    {
+      "question": "What is a dissociative fugue, as the article describes it?",
+      "options": [
+        "A rare condition in which, under extreme stress, people forget who they are",
+        "A kind of piano music Christie played",
+        "A police search method",
+        "A sulphur-water cure in Harrogate"
+      ],
+      "answerIndex": 0,
+      "explanation": "Lucy Worsley suggests Christie may have had one, which would explain why she believed herself to be \"Mrs Neele\"."
+    },
+    {
+      "question": "Which example best shows the 1926 media frenzy?",
+      "options": [
+        "A reporter spread powder on a cabin floor and had a barmaid step in it to fake a footprint",
+        "Police quietly checked every spa in Yorkshire",
+        "Archie refused to pay for the search",
+        "Christie wrote to the Daily Mail in 1928"
+      ],
+      "answerIndex": 0,
+      "explanation": "The faked footprint shows journalists inventing evidence to feed a sensational story."
+    }
+  ]
+}
