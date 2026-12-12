@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-12",
+  "title": "A 9-year-old makes signs to save turtles",
+  "articleUrl": "https://www.timeforkids.com/g34/service-stars-turtle-champion-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-12.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "vulnerable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "VUL-ner-uh-bul",
+      "articleQuote": "The IUCN lists this turtle as vulnerable.",
+      "meaning": "Vulnerable means easy to hurt and in need of care. A baby bird in a nest is vulnerable. In the article, vulnerable means there are fewer terrapins every year, so they could be in danger.",
+      "examples": [
+        "A tiny puppy is vulnerable, so we keep it safe inside.",
+        "The baby turtles were vulnerable when they walked to the water."
+      ]
+    },
+    {
+      "word": "threat",
+      "partOfSpeech": "noun",
+      "pronunciation": "THRET",
+      "articleQuote": "Cars and boats are two big threats to terrapins, Turner explained.",
+      "meaning": "A threat is something that could hurt or harm someone. A storm cloud is a threat to a picnic. In the article, cars and boats are threats because they can hit turtles.",
+      "examples": [
+        "A busy road is a threat to a duck family crossing it.",
+        "Too much sun can be a threat to a plant in a small pot."
+      ]
+    },
+    {
+      "word": "honored",
+      "partOfSpeech": "verb",
+      "pronunciation": "ON-erd",
+      "articleQuote": "Saladino honored Gia for her “creativity, dedication, and hard work.”",
+      "meaning": "To honor someone means to show that you are proud of them. You may give them a prize or say thank you in front of people. In the article, the town leader honored Gia for her good work.",
+      "examples": [
+        "Our school honored the helpful bus driver with a card and a cake.",
+        "The team honored their coach with a big cheer."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Conservation",
+      "articleQuote": "Gia interviewed experts to find out how to protect terrapins.",
+      "meaning": "Gia wanted to keep terrapins safe. That is called conservation. Conservation means taking care of animals, plants, and nature so they do not disappear.\n\nThink about a pet cat at home. You feed it and give it a safe bed. Conservation is like that, but for wild animals and the places they live. People can build safe homes for them, make rules to keep them from harm, or put up signs.\n\nFirst you learn what is hurting the animal. Gia learned that cars and boats hurt terrapins. Then you pick a fix. Her fix was signs that tell people to go slow.\n\nSo conservation is helping wild things stay safe. Even a kid can do it."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does a diamondback terrapin have on its shell?",
+      "options": [
+        "A heart pattern",
+        "A diamond pattern",
+        "Bright stripes",
+        "A tiny flag"
+      ],
+      "answerIndex": 1,
+      "explanation": "The turtle gets its name from the diamond pattern on its shell."
+    },
+    {
+      "question": "What did Gia make to help terrapins?",
+      "options": [
+        "A turtle toy",
+        "A big pond",
+        "A song",
+        "Turtle awareness signs"
+      ],
+      "answerIndex": 3,
+      "explanation": "Gia designed signs. They are now at two parks on Long Island."
+    },
+    {
+      "question": "Which two things are big threats to terrapins?",
+      "options": [
+        "Cars and boats",
+        "Rain and snow",
+        "Fish and birds",
+        "Kites and balloons"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cars and boats can hit terrapins, so Gia's signs ask people to slow down."
+    },
+    {
+      "question": "What does the sign say?",
+      "options": [
+        "Turtles are fun",
+        "Stay out of the water",
+        "Go slow, terrapins below",
+        "Please feed the turtles"
+      ],
+      "answerIndex": 2,
+      "explanation": "Gia wanted a short, catchy slogan that would catch people's eyes."
+    },
+    {
+      "question": "The article says terrapins are vulnerable. What does that mean?",
+      "options": [
+        "They are very fast",
+        "They are easy to hurt and there are fewer of them",
+        "They live far away",
+        "They are very big"
+      ],
+      "answerIndex": 1,
+      "explanation": "Vulnerable means easy to hurt. Terrapin numbers are going down, so they need help."
+    }
+  ]
+}

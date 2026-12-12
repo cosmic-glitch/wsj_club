@@ -1,0 +1,438 @@
+[
+  {
+    "k": "vulnerable",
+    "t": "vulnerable",
+    "kind": "vocab",
+    "pron": "VUL-ner-uh-bul",
+    "forms": [
+      "vulnerable"
+    ],
+    "text": "Vulnerable means easy to hurt and in need of care. Terrapins are getting fewer, so they could be in danger.",
+    "audio": true
+  },
+  {
+    "k": "threat",
+    "t": "threats",
+    "kind": "vocab",
+    "pron": "THRET",
+    "forms": [
+      "threats",
+      "threat"
+    ],
+    "text": "A threat is something that could hurt or harm someone. Cars and boats are threats to terrapins.",
+    "audio": true
+  },
+  {
+    "k": "honor",
+    "t": "honored",
+    "kind": "vocab",
+    "pron": "ON-erd",
+    "forms": [
+      "honored"
+    ],
+    "text": "To honor someone means to show you are proud of them. The town leader honored Gia for her good work.",
+    "audio": true
+  },
+  {
+    "k": "diamondback-terrapin",
+    "t": "diamondback terrapin",
+    "kind": "phrase",
+    "forms": [
+      "diamondback terrapin"
+    ],
+    "text": "A diamondback terrapin is a small turtle. It has a diamond pattern on its shell.",
+    "audio": true
+  },
+  {
+    "k": "terrapin",
+    "t": "terrapins",
+    "kind": "word",
+    "forms": [
+      "terrapins",
+      "terrapin"
+    ],
+    "text": "A terrapin is a kind of turtle that lives near the water.",
+    "audio": true
+  },
+  {
+    "k": "pattern",
+    "t": "pattern",
+    "kind": "word",
+    "forms": [
+      "pattern"
+    ],
+    "text": "A pattern is shapes or lines that repeat, like stripes.",
+    "audio": true
+  },
+  {
+    "k": "shell",
+    "t": "shell",
+    "kind": "word",
+    "forms": [
+      "shell"
+    ],
+    "text": "A shell is the hard cover on a turtle's back.",
+    "audio": true
+  },
+  {
+    "k": "species",
+    "t": "species",
+    "kind": "word",
+    "forms": [
+      "species"
+    ],
+    "text": "A species is one kind of animal or plant.",
+    "audio": true
+  },
+  {
+    "k": "north-america",
+    "t": "North America",
+    "kind": "name",
+    "forms": [
+      "North America"
+    ],
+    "text": "North America is the big land where the United States is.",
+    "audio": true
+  },
+  {
+    "k": "brackish",
+    "t": "brackish",
+    "kind": "word",
+    "forms": [
+      "brackish"
+    ],
+    "text": "Brackish water is a mix of salty water and water that is not salty.",
+    "audio": true
+  },
+  {
+    "k": "saltwater",
+    "t": "saltwater",
+    "kind": "word",
+    "forms": [
+      "saltwater"
+    ],
+    "text": "Saltwater is water with salt in it, like the ocean.",
+    "audio": true
+  },
+  {
+    "k": "freshwater",
+    "t": "freshwater",
+    "kind": "word",
+    "forms": [
+      "freshwater"
+    ],
+    "text": "Freshwater has no salt, like water in a pond.",
+    "audio": true
+  },
+  {
+    "k": "ashore",
+    "t": "ashore",
+    "kind": "word",
+    "forms": [
+      "ashore"
+    ],
+    "text": "Ashore means onto the land from the water.",
+    "audio": true
+  },
+  {
+    "k": "lay-eggs",
+    "t": "lay eggs",
+    "kind": "phrase",
+    "forms": [
+      "lay eggs"
+    ],
+    "text": "When an animal lays eggs, it puts them out so babies can grow inside.",
+    "audio": true
+  },
+  {
+    "k": "massapequa",
+    "t": "Massapequa",
+    "kind": "name",
+    "forms": [
+      "Massapequa"
+    ],
+    "text": "Massapequa is a town in New York where Gia lives.",
+    "audio": true
+  },
+  {
+    "k": "new-york",
+    "t": "New York",
+    "kind": "name",
+    "forms": [
+      "New York"
+    ],
+    "text": "New York is a state in the northeast of the United States.",
+    "audio": true
+  },
+  {
+    "k": "oyster-bay",
+    "t": "Oyster Bay",
+    "kind": "name",
+    "forms": [
+      "Oyster Bay"
+    ],
+    "text": "Oyster Bay is a town on Long Island.",
+    "audio": true
+  },
+  {
+    "k": "long-island",
+    "t": "Long Island",
+    "kind": "name",
+    "forms": [
+      "Long Island"
+    ],
+    "text": "Long Island is a long island next to New York City.",
+    "audio": true
+  },
+  {
+    "k": "awareness",
+    "t": "awareness",
+    "kind": "word",
+    "forms": [
+      "awareness"
+    ],
+    "text": "Awareness means knowing about something. Signs can help people know about turtles.",
+    "audio": true
+  },
+  {
+    "k": "designed",
+    "t": "designed",
+    "kind": "word",
+    "forms": [
+      "designed"
+    ],
+    "text": "To design something is to plan how it will look and then make the plan.",
+    "audio": true
+  },
+  {
+    "k": "gloria-barron-prize",
+    "t": "Gloria Barron Prize for Young Heroes",
+    "kind": "phrase",
+    "forms": [
+      "Gloria Barron Prize for Young Heroes"
+    ],
+    "text": "This is a prize for kids who do good things to help others.",
+    "audio": true
+  },
+  {
+    "k": "awarded",
+    "t": "awarded",
+    "kind": "word",
+    "forms": [
+      "awarded"
+    ],
+    "text": "To be awarded something is to be given a prize.",
+    "audio": true
+  },
+  {
+    "k": "difference",
+    "t": "making a difference",
+    "kind": "phrase",
+    "forms": [
+      "making a difference"
+    ],
+    "text": "Making a difference means doing something that helps and changes things for the better.",
+    "audio": true
+  },
+  {
+    "k": "east-coast",
+    "t": "East Coast",
+    "kind": "name",
+    "forms": [
+      "East Coast"
+    ],
+    "text": "The East Coast is the land next to the Atlantic Ocean on the east side of the United States.",
+    "audio": true
+  },
+  {
+    "k": "decreasing",
+    "t": "decreasing",
+    "kind": "word",
+    "forms": [
+      "decreasing"
+    ],
+    "text": "Decreasing means getting smaller or fewer.",
+    "audio": true
+  },
+  {
+    "k": "iucn",
+    "t": "International Union for the Conservation of Nature",
+    "kind": "phrase",
+    "forms": [
+      "International Union for the Conservation of Nature",
+      "IUCN"
+    ],
+    "text": "This is a group of experts. They keep a list of animals that need help.",
+    "audio": true
+  },
+  {
+    "k": "endangered",
+    "t": "endangered",
+    "kind": "word",
+    "forms": [
+      "endangered"
+    ],
+    "text": "Endangered means in great danger of disappearing forever.",
+    "audio": true
+  },
+  {
+    "k": "interviewed",
+    "t": "interviewed",
+    "kind": "word",
+    "forms": [
+      "interviewed"
+    ],
+    "text": "To interview someone is to ask them questions to learn from them.",
+    "audio": true
+  },
+  {
+    "k": "experts",
+    "t": "experts",
+    "kind": "word",
+    "forms": [
+      "experts"
+    ],
+    "text": "Experts are people who know a lot about one thing.",
+    "audio": true
+  },
+  {
+    "k": "conservation",
+    "t": "conservation",
+    "kind": "word",
+    "forms": [
+      "conservation"
+    ],
+    "text": "Conservation means taking care of animals and nature so they do not disappear.",
+    "audio": true
+  },
+  {
+    "k": "advocate",
+    "t": "advocate",
+    "kind": "word",
+    "forms": [
+      "advocate"
+    ],
+    "text": "An advocate is a person who speaks up to help something.",
+    "audio": true
+  },
+  {
+    "k": "seatuck",
+    "t": "Seatuck Environmental Association",
+    "kind": "phrase",
+    "forms": [
+      "Seatuck Environmental Association"
+    ],
+    "text": "This is a group that helps protect wildlife on Long Island.",
+    "audio": true
+  },
+  {
+    "k": "wildlife",
+    "t": "wildlife",
+    "kind": "word",
+    "forms": [
+      "wildlife"
+    ],
+    "text": "Wildlife means animals that live in nature, not at home.",
+    "audio": true
+  },
+  {
+    "k": "slogan",
+    "t": "slogan",
+    "kind": "word",
+    "forms": [
+      "slogan"
+    ],
+    "text": "A slogan is a short, catchy saying that people remember.",
+    "audio": true
+  },
+  {
+    "k": "catchy",
+    "t": "catchy",
+    "kind": "word",
+    "forms": [
+      "catchy"
+    ],
+    "text": "Catchy means easy to remember and fun to say.",
+    "audio": true
+  },
+  {
+    "k": "science-fair",
+    "t": "science fair",
+    "kind": "phrase",
+    "forms": [
+      "science fair"
+    ],
+    "text": "A science fair is an event where kids show projects they made.",
+    "audio": true
+  },
+  {
+    "k": "officials",
+    "t": "officials",
+    "kind": "word",
+    "forms": [
+      "officials"
+    ],
+    "text": "Officials are leaders who help run a town.",
+    "audio": true
+  },
+  {
+    "k": "unveiling",
+    "t": "unveiling",
+    "kind": "word",
+    "forms": [
+      "unveiling"
+    ],
+    "text": "An unveiling is when something new is shown to people for the first time.",
+    "audio": true
+  },
+  {
+    "k": "supervisor",
+    "t": "supervisor",
+    "kind": "word",
+    "forms": [
+      "supervisor"
+    ],
+    "text": "A supervisor is the leader of a group. Here, it is the leader of the town.",
+    "audio": true
+  },
+  {
+    "k": "creativity",
+    "t": "creativity",
+    "kind": "word",
+    "forms": [
+      "creativity"
+    ],
+    "text": "Creativity means coming up with new and clever ideas.",
+    "audio": true
+  },
+  {
+    "k": "dedication",
+    "t": "dedication",
+    "kind": "word",
+    "forms": [
+      "dedication"
+    ],
+    "text": "Dedication means working hard on something and not giving up.",
+    "audio": true
+  },
+  {
+    "k": "community",
+    "t": "community",
+    "kind": "word",
+    "forms": [
+      "community"
+    ],
+    "text": "Your community is the people and places near where you live.",
+    "audio": true
+  },
+  {
+    "k": "welfare",
+    "t": "animal welfare",
+    "kind": "phrase",
+    "forms": [
+      "animal welfare"
+    ],
+    "text": "Animal welfare means making sure animals are safe, healthy, and cared for.",
+    "audio": true
+  }
+]
