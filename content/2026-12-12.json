@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-12",
+  "title": "How to stave off a cryptographic crisis",
+  "articleUrl": "https://www.economist.com/leaders/2026/12/10/how-to-stave-off-a-cryptographic-crisis",
+  "articlePageUrl": "/articles/2026-12-12.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "conjecture",
+      "partOfSpeech": "noun",
+      "pronunciation": "kun-JEK-chur",
+      "articleQuote": "refuting a 27-year-old conjecture about the difficulty of computing",
+      "meaning": "A conjecture is a statement that looks true and that people believe, but that nobody has yet proved. In mathematics it is a famous kind of open question: mathematicians may check millions of cases without finding an exception and still call it a conjecture until a proof is found. Outside maths, it means a guess based on incomplete evidence. Here the writer says AI has knocked down a long-standing conjecture, meaning it showed the belief was wrong.",
+      "examples": [
+        "Her conjecture that the bakery would sell out by noon turned out to be right.",
+        "For years it was only a conjecture that the old bridge was unsafe, until engineers measured the cracks."
+      ]
+    },
+    {
+      "word": "adversary",
+      "partOfSpeech": "noun",
+      "pronunciation": "AD-ver-sair-ee",
+      "articleQuote": "including adversaries wielding open-weight models which anyone can download and modify",
+      "meaning": "An adversary is an opponent: a person, group or country that is working against you, often in a contest or conflict. It is stronger than a rival in a friendly race, and it is common in security and military writing. Here the adversaries are hostile states or hackers who could use freely available AI models to find the same weaknesses in encryption that America's spies might hope to keep secret.",
+      "examples": [
+        "The chess champion studied videos of her adversary before the final.",
+        "Countries guard their secrets carefully so that an adversary cannot use them."
+      ]
+    },
+    {
+      "word": "legacy",
+      "partOfSpeech": "adjective",
+      "pronunciation": "LEG-uh-see",
+      "articleQuote": "to secure legacy systems today",
+      "meaning": "As an adjective in technology, legacy describes old software, machines or methods that are still in use even though newer ones exist. They are often hard to replace because other things depend on them. As a noun, a legacy is something handed down from the past, such as money or a reputation. Here, legacy systems are the older computers and devices still running outdated encryption.",
+      "examples": [
+        "The hospital still runs on a legacy computer system from the 1990s.",
+        "Replacing the legacy software will take years because every department relies on it."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Public-key cryptography and one-way maths",
+      "articleQuote": "depends on maths that is easy to do in one direction but enormously hard to do in the other",
+      "meaning": "When you send a card number to a shop online, strangers could read the message on the way. **Encryption** scrambles it so only the right person can unscramble it. **Public-key cryptography** lets two computers that have never met do this safely, using a lock that anyone can close but only the owner can open.\n\nThe trick is a **one-way calculation**: easy forwards, brutally hard backwards. Multiplying 1,987 by 3,001 takes seconds; starting from 5,962,987 and finding those two prime numbers by hand is a headache. The \"RSA\" method uses numbers hundreds of digits long, so undoing it would take billions of years of computer time, and elliptic-curve cryptography relies on a different hard-to-reverse calculation.\n\nThe security rests on an assumption: that nobody finds a shortcut. Nobody can prove that none exists. The article's worry is that AI, now better than human mathematicians, may find shortcuts that humans missed for decades, so a lock thought unbreakable might only take years, or less."
+    },
+    {
+      "name": "Changing the locks: post-quantum cryptography and upgrading",
+      "articleQuote": "the world must prepare to change the locks frequently, and fast",
+      "meaning": "A **quantum computer** works by different physical rules from an ordinary one, and in theory it could factor huge numbers quickly, which would break RSA. So engineers have been building **post-quantum** methods that rely on other kinds of hard maths. Those are not known to be broken, but they are new and have not been tested by human attackers for long, so AI might break them too.\n\nThe lesson is that no lock lasts forever, so the real skill is being able to swap it. The article compares it to replacing a boiler rather than patching a pipe: encryption is built into browsers, servers and old devices, and some cannot be updated at all. That is why it suggests swapping encryption at a single central point, making companies liable if they ignore standards, and having big sites refuse to talk to old devices. There is also a catch for today: data stolen and stored now could be read later, once the lock fails."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why is it easy to check that 1,987 × 3,001 gives 5,962,987 but hard to find those two numbers starting from 5,962,987?",
+      "options": [
+        "Multiplying is quick, but working backwards to find the prime factors is enormously harder",
+        "Because 5,962,987 is not a real number",
+        "Because computers cannot multiply",
+        "Because the answer is always secret"
+      ],
+      "answerIndex": 0,
+      "explanation": "Public-key cryptography depends on maths that is easy in one direction and enormously hard in the other."
+    },
+    {
+      "question": "What does \"conjecture\" mean in the article's line about a 27-year-old conjecture?",
+      "options": [
+        "A belief thought to be true that has not been proved",
+        "A court ruling",
+        "A type of computer chip",
+        "A secret code"
+      ],
+      "answerIndex": 0,
+      "explanation": "A conjecture is an unproved statement; AI refuted this one, showing it was wrong."
+    },
+    {
+      "question": "Why does the article say the world must be able to change its encryption \"frequently, and fast\"?",
+      "options": [
+        "AI may keep finding weaknesses, so no algorithm can be assumed safe forever",
+        "Because encryption is expensive to buy",
+        "Because browsers stop working after a year",
+        "Because quantum computers already exist everywhere"
+      ],
+      "answerIndex": 0,
+      "explanation": "Nobody knows which algorithms AI will crack next, so the lesson is to be able to swap them quickly."
+    },
+    {
+      "question": "Why does the article compare changing an algorithm to replacing a boiler instead of patching a leaky pipe?",
+      "options": [
+        "It is a bigger, more disruptive job than fixing a bit of code",
+        "Because boilers are made of code",
+        "Because pipes are never repaired",
+        "Because it is cheap and quick"
+      ],
+      "answerIndex": 0,
+      "explanation": "Encryption is built deep into many systems, so replacing it is a much larger task than a software patch."
+    },
+    {
+      "question": "According to the article, why is a leaked cryptographic weakness dangerous even if a government wants to keep it for spying?",
+      "options": [
+        "Others, including adversaries with open-weight AI models, will soon find it too",
+        "Because it deletes all data",
+        "Because only one country can use it",
+        "Because it makes the internet faster"
+      ],
+      "answerIndex": 0,
+      "explanation": "An AI-discovered vulnerability will soon be found by others, so keeping it open leaves everyone exposed."
+    }
+  ]
+}

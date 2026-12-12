@@ -1,0 +1,508 @@
+[
+  {
+    "k": "conjecture",
+    "t": "conjecture",
+    "kind": "vocab",
+    "pron": "kun-JEK-chur",
+    "forms": [
+      "conjecture"
+    ],
+    "text": "A conjecture is a statement that people believe is true but nobody has proved. Here AI showed that one long-held belief about how hard computing problems are was actually wrong.",
+    "audio": true
+  },
+  {
+    "k": "adversary",
+    "t": "adversary",
+    "kind": "vocab",
+    "pron": "AD-ver-sair-ee",
+    "forms": [
+      "adversaries"
+    ],
+    "text": "An adversary is an opponent working against you. Here it means hostile states or hackers who could use freely downloadable AI models to find the same weaknesses.",
+    "audio": true
+  },
+  {
+    "k": "legacy",
+    "t": "legacy",
+    "kind": "vocab",
+    "pron": "LEG-uh-see",
+    "forms": [
+      "legacy"
+    ],
+    "text": "In technology, legacy describes old systems still in use even though newer ones exist. They are hard to replace because other things depend on them.",
+    "audio": true
+  },
+  {
+    "k": "encryption",
+    "t": "encryption",
+    "kind": "word",
+    "forms": [
+      "encryption"
+    ],
+    "text": "Encryption scrambles information so only someone with the right key can read it. It protects online shopping, banking and chat messages.",
+    "audio": true
+  },
+  {
+    "k": "algorithm",
+    "t": "algorithm",
+    "kind": "word",
+    "forms": [
+      "algorithms",
+      "algorithm"
+    ],
+    "text": "An algorithm is a step-by-step method for solving a problem, like a recipe a computer follows. Encryption algorithms are the recipes that scramble and unscramble messages.",
+    "audio": true
+  },
+  {
+    "k": "cryptographic",
+    "t": "cryptographic",
+    "kind": "word",
+    "forms": [
+      "cryptographic",
+      "cryptography"
+    ],
+    "text": "Cryptography is the science of secret codes. Cryptographic tools turn readable messages into scrambled ones that outsiders cannot understand.",
+    "audio": true
+  },
+  {
+    "k": "all-encompassing",
+    "t": "all-encompassing",
+    "kind": "word",
+    "forms": [
+      "all-encompassing"
+    ],
+    "text": "All-encompassing means including everything. The digital world touches nearly every part of life, so it feels all-encompassing.",
+    "audio": true
+  },
+  {
+    "k": "battle-tested",
+    "t": "battle-tested",
+    "kind": "phrase",
+    "forms": [
+      "battle-tested"
+    ],
+    "text": "Battle-tested means proven by being used under real pressure, like a soldier who has been in a fight. These algorithms have survived years of attacks by clever people.",
+    "audio": true
+  },
+  {
+    "k": "national-security-agency",
+    "t": "National Security Agency",
+    "kind": "name",
+    "forms": [
+      "National Security Agency"
+    ],
+    "text": "The National Security Agency is the American government agency that gathers foreign intelligence and protects government communications. It is often called the NSA.",
+    "audio": true
+  },
+  {
+    "k": "national-security-systems",
+    "t": "national-security systems",
+    "kind": "phrase",
+    "forms": [
+      "national-security systems"
+    ],
+    "text": "These are the computer networks the government uses for defence, intelligence and other secret work. Their operators must be extra careful with encryption.",
+    "audio": true
+  },
+  {
+    "k": "accelerate",
+    "t": "accelerate",
+    "kind": "word",
+    "forms": [
+      "accelerate"
+    ],
+    "text": "To accelerate is to speed up. The agency told operators to move to new tools sooner than planned.",
+    "audio": true
+  },
+  {
+    "k": "unreleased",
+    "t": "unreleased",
+    "kind": "word",
+    "forms": [
+      "unreleased"
+    ],
+    "text": "Unreleased means not yet offered to the public. These AI models were still private, inside the companies that built them.",
+    "audio": true
+  },
+  {
+    "k": "hair-raising",
+    "t": "hair-raising",
+    "kind": "phrase",
+    "forms": [
+      "hair-raising"
+    ],
+    "text": "Hair-raising means so frightening that it seems to make your hair stand on end. The writer uses it to say the news is alarming.",
+    "audio": true
+  },
+  {
+    "k": "imminent",
+    "t": "imminent",
+    "kind": "word",
+    "forms": [
+      "imminent"
+    ],
+    "text": "Imminent means about to happen very soon. The writer says a sudden collapse of cryptography is not imminent.",
+    "audio": true
+  },
+  {
+    "k": "legacy-systems",
+    "t": "legacy systems",
+    "kind": "phrase",
+    "forms": [
+      "legacy systems"
+    ],
+    "text": "Legacy systems are older computers and software that still run important jobs. They often use outdated encryption that is hard to upgrade.",
+    "audio": true
+  },
+  {
+    "k": "changing-the-locks",
+    "t": "changing the locks",
+    "kind": "phrase",
+    "forms": [
+      "changing the locks"
+    ],
+    "text": "The writer uses locks as a picture for encryption: if a lock can be picked, you replace it. The idea is to be ready to swap encryption again and again.",
+    "audio": true
+  },
+  {
+    "k": "public-key-cryptography",
+    "t": "Public-key cryptography",
+    "kind": "phrase",
+    "forms": [
+      "Public-key cryptography"
+    ],
+    "text": "Public-key cryptography lets two computers that have never met send secrets safely, using a lock anyone can close but only the owner can open. Much of the internet relies on it.",
+    "audio": true
+  },
+  {
+    "k": "enormously",
+    "t": "enormously",
+    "kind": "word",
+    "forms": [
+      "enormously"
+    ],
+    "text": "Enormously means to a very great degree. Here it stresses how much harder the backward calculation is.",
+    "audio": true
+  },
+  {
+    "k": "prime-numbers",
+    "t": "prime numbers",
+    "kind": "phrase",
+    "forms": [
+      "prime numbers"
+    ],
+    "text": "A prime number can only be divided evenly by 1 and itself, like 7 or 13. Multiplying two big primes is easy, but finding them again from the answer is very hard.",
+    "audio": true
+  },
+  {
+    "k": "throbbing-headache",
+    "t": "throbbing headache",
+    "kind": "phrase",
+    "forms": [
+      "throbbing headache"
+    ],
+    "text": "A throbbing headache is a painful one that pulses. The writer jokes that factoring a big number by hand would be that unpleasant.",
+    "audio": true
+  },
+  {
+    "k": "rsa",
+    "t": "RSA",
+    "kind": "name",
+    "forms": [
+      "RSA"
+    ],
+    "text": "RSA is a famous encryption method named after the initials of its three inventors. Its security depends on how hard it is to split a huge number into its prime factors.",
+    "audio": true
+  },
+  {
+    "k": "factorise",
+    "t": "factorise",
+    "kind": "word",
+    "forms": [
+      "factorise"
+    ],
+    "text": "To factorise a number is to break it into smaller numbers that multiply to make it. Doing this for huge numbers is what protects RSA.",
+    "audio": true
+  },
+  {
+    "k": "constituent",
+    "t": "constituent",
+    "kind": "word",
+    "forms": [
+      "constituent"
+    ],
+    "text": "Constituent means being one of the parts that make up a whole. Here, the constituent primes are the primes that multiply to make the big number.",
+    "audio": true
+  },
+  {
+    "k": "elliptic-curve-cryptography",
+    "t": "elliptic-curve cryptography",
+    "kind": "phrase",
+    "forms": [
+      "elliptic-curve cryptography"
+    ],
+    "text": "This is a modern encryption method based on the maths of a certain curved shape. Like RSA, it relies on a calculation that seems nearly impossible to reverse.",
+    "audio": true
+  },
+  {
+    "k": "classical",
+    "t": "classical",
+    "kind": "word",
+    "forms": [
+      "classical"
+    ],
+    "text": "Here classical means the traditional methods that run on ordinary computers, as opposed to the new quantum kind.",
+    "audio": true
+  },
+  {
+    "k": "workable-shortcut",
+    "t": "workable shortcut",
+    "kind": "phrase",
+    "forms": [
+      "workable shortcut"
+    ],
+    "text": "A shortcut that actually works. A mathematician finding one would let attackers break the code far faster than brute force.",
+    "audio": true
+  },
+  {
+    "k": "quantum-computers",
+    "t": "quantum computers",
+    "kind": "phrase",
+    "forms": [
+      "quantum computers"
+    ],
+    "text": "Quantum computers use the strange rules of tiny particles to do some calculations far faster than ordinary computers. In theory they could crack RSA quickly.",
+    "audio": true
+  },
+  {
+    "k": "quantum-resistant",
+    "t": "quantum-resistant",
+    "kind": "phrase",
+    "forms": [
+      "quantum-resistant"
+    ],
+    "text": "Quantum-resistant methods are designed so that even a quantum computer should not be able to break them. They are also called post-quantum.",
+    "audio": true
+  },
+  {
+    "k": "hoovered-up",
+    "t": "hoovered up",
+    "kind": "phrase",
+    "forms": [
+      "hoovered up"
+    ],
+    "text": "Hoovered up means collected in huge amounts, like a vacuum cleaner sucking up dust. The worry is that spies store scrambled data now and read it once they can crack it.",
+    "audio": true
+  },
+  {
+    "k": "surpassed",
+    "t": "surpassed",
+    "kind": "word",
+    "forms": [
+      "surpassed"
+    ],
+    "text": "To surpass is to do better than. The writer says the best AI models now beat human mathematicians.",
+    "audio": true
+  },
+  {
+    "k": "toppled",
+    "t": "toppled",
+    "kind": "word",
+    "forms": [
+      "toppled"
+    ],
+    "text": "To topple is to knock something over. Here AI has solved problems that humans failed at for years.",
+    "audio": true
+  },
+  {
+    "k": "refuting",
+    "t": "refuting",
+    "kind": "word",
+    "forms": [
+      "refuting"
+    ],
+    "text": "To refute is to prove something wrong. The AI showed a long-held belief was false.",
+    "audio": true
+  },
+  {
+    "k": "riemann-hypothesis",
+    "t": "Riemann hypothesis",
+    "kind": "phrase",
+    "forms": [
+      "Riemann hypothesis"
+    ],
+    "text": "The Riemann hypothesis is one of the most famous unsolved questions in mathematics, about the pattern of prime numbers. It had stood unsolved for almost two centuries.",
+    "audio": true
+  },
+  {
+    "k": "terence-tao",
+    "t": "Terence Tao",
+    "kind": "name",
+    "forms": [
+      "Terence Tao"
+    ],
+    "text": "Terence Tao is a leading mathematician. His earlier prediction that the proof was far off shows how quickly AI progress surprised even experts.",
+    "audio": true
+  },
+  {
+    "k": "under-wraps",
+    "t": "under wraps",
+    "kind": "phrase",
+    "forms": [
+      "under wraps"
+    ],
+    "text": "Under wraps means kept secret. The details of the discovered weaknesses have not been shared publicly.",
+    "audio": true
+  },
+  {
+    "k": "vulnerability",
+    "t": "vulnerability",
+    "kind": "word",
+    "forms": [
+      "vulnerability",
+      "vulnerabilities"
+    ],
+    "text": "A vulnerability is a weak spot that an attacker could use. It is not the same as an attack, because someone still has to exploit it.",
+    "audio": true
+  },
+  {
+    "k": "data-centre",
+    "t": "data-centre",
+    "kind": "phrase",
+    "forms": [
+      "data-centre"
+    ],
+    "text": "A data centre is a large building full of computers. Time there is measured in computing power, so decades of it would be very costly.",
+    "audio": true
+  },
+  {
+    "k": "post-quantum-cryptography",
+    "t": "post-quantum cryptography",
+    "kind": "phrase",
+    "forms": [
+      "post-quantum cryptography"
+    ],
+    "text": "Post-quantum cryptography means encryption designed to resist quantum computers. It is newer, so humans have not tried to break it for long.",
+    "audio": true
+  },
+  {
+    "k": "pathogen",
+    "t": "pathogen",
+    "kind": "word",
+    "forms": [
+      "pathogen"
+    ],
+    "text": "A pathogen is a germ that causes disease. The writer compares a leaked cryptographic weakness to a dangerous germ escaping a laboratory.",
+    "audio": true
+  },
+  {
+    "k": "sanctioned",
+    "t": "sanctioned",
+    "kind": "word",
+    "forms": [
+      "sanctioned"
+    ],
+    "text": "Here sanctioned means officially approved. The writer wants this research only in places approved and watched by governments. (Sanction can also mean a punishment, so context matters.)",
+    "audio": true
+  },
+  {
+    "k": "spooks",
+    "t": "spooks",
+    "kind": "phrase",
+    "forms": [
+      "spooks"
+    ],
+    "text": "Spooks is slang for spies. America's spies have sometimes kept flaws secret so they could use them to gather intelligence.",
+    "audio": true
+  },
+  {
+    "k": "nobody-but-us",
+    "t": "nobody but us",
+    "kind": "phrase",
+    "forms": [
+      "nobody but us"
+    ],
+    "text": "A policy in which an agency keeps a weakness secret hoping only it can use it. The writer says this fails because others will soon find it too.",
+    "audio": true
+  },
+  {
+    "k": "open-weight-models",
+    "t": "open-weight models",
+    "kind": "phrase",
+    "forms": [
+      "open-weight models"
+    ],
+    "text": "An open-weight model is an AI whose inner settings are published so anyone can download and change it. That means rivals can use it too.",
+    "audio": true
+  },
+  {
+    "k": "akin",
+    "t": "akin",
+    "kind": "word",
+    "forms": [
+      "akin"
+    ],
+    "text": "Akin means similar. The writer says changing encryption is akin to replacing a boiler instead of patching a pipe.",
+    "audio": true
+  },
+  {
+    "k": "long-tail",
+    "t": "long tail",
+    "kind": "phrase",
+    "forms": [
+      "long tail"
+    ],
+    "text": "The long tail means the many small, less common cases beyond the big famous ones. Here it is the many small web servers that are slow to upgrade.",
+    "audio": true
+  },
+  {
+    "k": "obsolete",
+    "t": "obsolete",
+    "kind": "word",
+    "forms": [
+      "obsolete"
+    ],
+    "text": "Obsolete means no longer used because something better exists. Obsolete encryption methods can linger in forgotten corners of big companies.",
+    "audio": true
+  },
+  {
+    "k": "liable",
+    "t": "liable",
+    "kind": "word",
+    "forms": [
+      "liable"
+    ],
+    "text": "Liable means legally responsible. Making companies liable would give them a financial reason to upgrade.",
+    "audio": true
+  },
+  {
+    "k": "evolve",
+    "t": "evolve",
+    "kind": "word",
+    "forms": [
+      "evolve"
+    ],
+    "text": "To evolve is to change gradually into something different. Techniques evolve as new attacks appear.",
+    "audio": true
+  },
+  {
+    "k": "suspect",
+    "t": "suspect",
+    "kind": "word",
+    "forms": [
+      "suspect"
+    ],
+    "text": "Here suspect is an adjective meaning thought to be unsafe or unreliable. Chrome will warn people away from sites using suspect algorithms.",
+    "audio": true
+  },
+  {
+    "k": "chrome",
+    "t": "Chrome",
+    "kind": "name",
+    "forms": [
+      "Chrome"
+    ],
+    "text": "Chrome is Google's web browser, one of the most used in the world. Its warnings can push website owners to update.",
+    "audio": true
+  }
+]
