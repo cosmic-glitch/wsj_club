@@ -1,0 +1,377 @@
+[
+  {
+    "k": "inevitable",
+    "t": "vocab",
+    "kind": "vocab",
+    "pron": "in-EV-ih-tuh-bul",
+    "forms": [
+      "inevitable"
+    ],
+    "text": "Inevitable means certain to happen, with no way to stop it. The writer jokes that a third bottle of wine always shows up at a long Christmas dinner.",
+    "audio": true
+  },
+  {
+    "k": "dormant",
+    "t": "vocab",
+    "kind": "vocab",
+    "pron": "DOR-munt",
+    "forms": [
+      "dormant"
+    ],
+    "text": "Dormant means inactive for now but still alive and able to wake up later. Spores are dormant until the conditions are right again.",
+    "audio": true
+  },
+  {
+    "k": "linger",
+    "t": "vocab",
+    "kind": "vocab",
+    "pron": "LING-ger",
+    "forms": [
+      "linger"
+    ],
+    "text": "To linger is to stay around longer than expected. Even after bacteria die, their toxins stay in the food.",
+    "audio": true
+  },
+  {
+    "k": "festive",
+    "t": "festive",
+    "kind": "word",
+    "forms": [
+      "festive"
+    ],
+    "text": "Festive means joyful and connected to a celebration, like a holiday.",
+    "audio": true
+  },
+  {
+    "k": "brew",
+    "t": "brew",
+    "kind": "word",
+    "forms": [
+      "brew"
+    ],
+    "text": "Here, trouble can brew means it can slowly build up, like a storm getting ready. Brew also means to make tea or beer.",
+    "audio": true
+  },
+  {
+    "k": "foodborne-illness",
+    "t": "foodborne illness",
+    "kind": "phrase",
+    "forms": [
+      "foodborne illness"
+    ],
+    "text": "Foodborne illness is sickness you get from eating food with harmful germs in it. People often call it food poisoning.",
+    "audio": true
+  },
+  {
+    "k": "pathogen",
+    "t": "pathogens",
+    "kind": "word",
+    "forms": [
+      "pathogens",
+      "pathogenic"
+    ],
+    "text": "A pathogen is a germ, like a certain bacterium or virus, that can make people sick.",
+    "audio": true
+  },
+  {
+    "k": "salmonella",
+    "t": "Salmonella",
+    "kind": "name",
+    "forms": [
+      "Salmonella"
+    ],
+    "text": "Salmonella is a kind of bacteria that can make people sick. The article says it likes eggs.",
+    "audio": true
+  },
+  {
+    "k": "listeria",
+    "t": "Listeria",
+    "kind": "name",
+    "forms": [
+      "Listeria"
+    ],
+    "text": "Listeria is a kind of harmful bacteria. The article links it to dairy foods like milk and cheese.",
+    "audio": true
+  },
+  {
+    "k": "e-coli",
+    "t": "E. coli",
+    "kind": "name",
+    "forms": [
+      "E. coli"
+    ],
+    "text": "E. coli is a kind of bacteria. Some types live harmlessly in our bodies, but others can make us very sick.",
+    "audio": true
+  },
+  {
+    "k": "spores",
+    "t": "spores",
+    "kind": "word",
+    "forms": [
+      "spores",
+      "Spores"
+    ],
+    "text": "Spores are tiny tough-shelled forms that some bacteria turn into when life gets hard. They can survive heat and wake up later.",
+    "audio": true
+  },
+  {
+    "k": "germinate",
+    "t": "germinate",
+    "kind": "word",
+    "forms": [
+      "germinate"
+    ],
+    "text": "To germinate is to start to grow, like a seed sprouting. Here, spores wake up and turn back into active bacteria.",
+    "audio": true
+  },
+  {
+    "k": "resistant",
+    "t": "resistant",
+    "kind": "word",
+    "forms": [
+      "resistant"
+    ],
+    "text": "Resistant means able to stand up to something. Spores are resistant to high heat, so cooking does not kill them.",
+    "audio": true
+  },
+  {
+    "k": "harsh",
+    "t": "harsh",
+    "kind": "word",
+    "forms": [
+      "harsh"
+    ],
+    "text": "Harsh means rough or too tough to live in. Bacteria turn into spores when conditions are too harsh to grow.",
+    "audio": true
+  },
+  {
+    "k": "thermometer",
+    "t": "thermometer",
+    "kind": "word",
+    "forms": [
+      "thermometer"
+    ],
+    "text": "A thermometer is a tool that measures how hot or cold something is.",
+    "audio": true
+  },
+  {
+    "k": "rule-of-thumb",
+    "t": "rule of thumb",
+    "kind": "phrase",
+    "forms": [
+      "rule of thumb"
+    ],
+    "text": "A rule of thumb is a simple guideline that works well most of the time, even if it is not exact.",
+    "audio": true
+  },
+  {
+    "k": "handy",
+    "t": "handy",
+    "kind": "word",
+    "forms": [
+      "handy"
+    ],
+    "text": "Handy means useful and easy to use.",
+    "audio": true
+  },
+  {
+    "k": "itching",
+    "t": "itching",
+    "kind": "word",
+    "forms": [
+      "itching"
+    ],
+    "text": "Here, itching to do something means wanting to do it very much, so it is hard to wait.",
+    "audio": true
+  },
+  {
+    "k": "teeming",
+    "t": "teeming",
+    "kind": "word",
+    "forms": [
+      "teeming"
+    ],
+    "text": "Teeming means full of, with lots of tiny things moving around. Food can be teeming with bacteria and still look fine.",
+    "audio": true
+  },
+  {
+    "k": "hassle",
+    "t": "hassle",
+    "kind": "word",
+    "forms": [
+      "hassle"
+    ],
+    "text": "A hassle is something annoying that takes extra effort.",
+    "audio": true
+  },
+  {
+    "k": "refill",
+    "t": "refill",
+    "kind": "word",
+    "forms": [
+      "refill"
+    ],
+    "text": "To refill is to fill something up again. Here, you bring out more food when the dish is empty.",
+    "audio": true
+  },
+  {
+    "k": "toxins",
+    "t": "toxins",
+    "kind": "word",
+    "forms": [
+      "toxins"
+    ],
+    "text": "Toxins are poisons made by living things, like bacteria. Heat may kill the bacteria, but the toxins can stay.",
+    "audio": true
+  },
+  {
+    "k": "junk-it",
+    "t": "Junk it",
+    "kind": "phrase",
+    "forms": [
+      "Junk it"
+    ],
+    "text": "Junk it means throw it away. The article says to throw out food that sat out too long.",
+    "audio": true
+  },
+  {
+    "k": "in-the-bin",
+    "t": "in the bin",
+    "kind": "word",
+    "forms": [
+      "bin"
+    ],
+    "text": "In British English, the bin is the trash can. The Economist is a British magazine, so it uses British words.",
+    "audio": true
+  },
+  {
+    "k": "acidity",
+    "t": "acidity",
+    "kind": "word",
+    "forms": [
+      "Acidity"
+    ],
+    "text": "Acidity is how sour something is. Sour foods, like lemon juice or vinegar, make it harder for bacteria to grow.",
+    "audio": true
+  },
+  {
+    "k": "condiments",
+    "t": "condiments",
+    "kind": "word",
+    "forms": [
+      "condiments"
+    ],
+    "text": "Condiments are sauces and flavorings you add to food, like ketchup, mustard, or cranberry sauce.",
+    "audio": true
+  },
+  {
+    "k": "cranberry-sauce",
+    "t": "cranberry sauce",
+    "kind": "phrase",
+    "forms": [
+      "cranberry sauce"
+    ],
+    "text": "Cranberry sauce is a sweet, tart sauce made from cranberries. It is often served with turkey at holiday dinners.",
+    "audio": true
+  },
+  {
+    "k": "guest-list",
+    "t": "guest list",
+    "kind": "phrase",
+    "forms": [
+      "guest list"
+    ],
+    "text": "A guest list is the list of people invited to an event.",
+    "audio": true
+  },
+  {
+    "k": "ingest",
+    "t": "ingest",
+    "kind": "word",
+    "forms": [
+      "ingest"
+    ],
+    "text": "To ingest is to take something into your body, usually by eating or drinking.",
+    "audio": true
+  },
+  {
+    "k": "immune-system",
+    "t": "immune systems",
+    "kind": "phrase",
+    "forms": [
+      "immune systems"
+    ],
+    "text": "The immune system is your body's defence team. It finds germs and destroys them.",
+    "audio": true
+  },
+  {
+    "k": "vulnerable",
+    "t": "vulnerable",
+    "kind": "word",
+    "forms": [
+      "vulnerable"
+    ],
+    "text": "Vulnerable means easier to hurt. People with weaker immune systems are more vulnerable to germs.",
+    "audio": true
+  },
+  {
+    "k": "pregnant",
+    "t": "pregnant",
+    "kind": "word",
+    "forms": [
+      "pregnant"
+    ],
+    "text": "Pregnant means a woman has a baby growing inside her. Pregnancy changes the immune system, so germs can be riskier.",
+    "audio": true
+  },
+  {
+    "k": "diabetes",
+    "t": "diabetes",
+    "kind": "word",
+    "forms": [
+      "diabetes"
+    ],
+    "text": "Diabetes is a long-lasting illness in which the body has trouble handling sugar in the blood.",
+    "audio": true
+  },
+  {
+    "k": "boxing-day",
+    "t": "Boxing Day",
+    "kind": "name",
+    "forms": [
+      "Boxing Day"
+    ],
+    "text": "Boxing Day is December 26, the day after Christmas. It is a holiday in Britain and some other countries.",
+    "audio": true
+  },
+  {
+    "k": "pay-the-price",
+    "t": "pay the price",
+    "kind": "phrase",
+    "forms": [
+      "pay the price"
+    ],
+    "text": "To pay the price means to face a bad result because of a choice. Here, vulnerable guests could get sick.",
+    "audio": true
+  },
+  {
+    "k": "danger-zone",
+    "t": "danger zone",
+    "kind": "phrase",
+    "forms": [
+      "danger zone"
+    ],
+    "text": "The danger zone is the range of temperatures, about 5°C to 60°C (41°F to 140°F), where bacteria grow fast.",
+    "audio": true
+  },
+  {
+    "k": "johns-hopkins",
+    "t": "Johns Hopkins University",
+    "kind": "name",
+    "forms": [
+      "Johns Hopkins University"
+    ],
+    "text": "Johns Hopkins University is a well-known research university in Baltimore, Maryland.",
+    "audio": true
+  }
+]

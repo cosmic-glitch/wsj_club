@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-12",
+  "title": "How long should you leave food on the table?",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/11/how-long-should-you-leave-food-on-the-table",
+  "articlePageUrl": "/articles/junior/2026-12-12.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "inevitable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-EV-ih-tuh-bul",
+      "articleQuote": "that inevitable third bottle of wine",
+      "meaning": "Inevitable means certain to happen, with no way to stop it. If something is inevitable, you can bet on it. Here, the writer jokes that at a long Christmas dinner, a third bottle of wine always shows up.",
+      "examples": [
+        "When you forget your umbrella, rain feels inevitable.",
+        "With so many players on the field, a few muddy shoes were inevitable."
+      ]
+    },
+    {
+      "word": "dormant",
+      "partOfSpeech": "adjective",
+      "pronunciation": "DOR-munt",
+      "articleQuote": "remain dormant until favourable conditions return",
+      "meaning": "Dormant means asleep or not active for now, but still alive and able to wake up later. A bear in winter or a seed in dry soil is dormant. Here, bacteria spores sit quietly and do nothing until the conditions are right again.",
+      "examples": [
+        "The tulip bulbs stayed dormant under the snow all winter.",
+        "My old video game console sat dormant in the closet until my cousin asked to play it."
+      ]
+    },
+    {
+      "word": "linger",
+      "partOfSpeech": "verb",
+      "pronunciation": "LING-ger",
+      "articleQuote": "the toxins they leave behind would linger",
+      "meaning": "To linger is to stay somewhere or keep going for longer than expected. A smell, a feeling, or a person can linger. Here, even after reheating kills the bacteria, their poison stays in the food.",
+      "examples": [
+        "The smell of popcorn lingered in the hallway long after the movie night ended.",
+        "A few kids lingered after the bell to finish their game."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Bacteria",
+      "articleQuote": "can double in number every six to ten minutes",
+      "meaning": "How can a dinner that looks fine be dangerous? Because the trouble is made of living things too small to see.\n\n**Bacteria** are single-celled living things, studied in biology. One bacterium is a single tiny cell. Most are harmless or even helpful, like the ones in your stomach that help you digest food. A few kinds, called **pathogens**, can make people sick. A bacterium makes more of itself by splitting in two, and then each half splits again. That means the numbers double, over and over, so a few cells can become millions in hours when it is warm and there is food to eat.\n\nPicture one bacterium landing on a warm plate of gravy. After ten minutes there are two, then four, then eight. Cold slows the splitting down, and high heat kills most of them. That is why the article says to keep cold food cold and hot food hot.\n\nTakeaway: bacteria are tiny living cells that double again and again, so warm, tasty food gives them a fast start."
+    },
+    {
+      "name": "Immune system",
+      "articleQuote": "those with weaker immune systems",
+      "meaning": "Why can one guest eat the turkey and feel fine while another gets sick? The difference is often the **immune system**.\n\nThe immune system, a body system studied in biology, is your body's defence team. It is made of special cells and proteins that find germs, stick to them, and destroy them. It also remembers some germs, so it can fight them faster next time. A few germs on food usually get destroyed before you notice anything.\n\nBut some bodies have a weaker defence. Young children have immune systems that are still learning. Older people's can slow down with age, and illnesses like cancer or diabetes can make them weaker. For these people, a small number of germs can be enough to make them sick.\n\nThink of a soccer team with a few players missing. The same shots on goal are much harder to stop. Takeaway: the same food can be safe for one person and risky for another, so a host should play it safe."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the 'danger zone' for food, according to the article?",
+      "options": [
+        "Any temperature above 100°C",
+        "Temperatures between a fridge's 5°C and an oven's 60°C",
+        "Any food left in a freezer",
+        "Temperatures below 0°C"
+      ],
+      "answerIndex": 1,
+      "explanation": "Between about 5°C and 60°C, bacteria can double in number every six to ten minutes."
+    },
+    {
+      "question": "What is a handy rule of thumb for food left at room temperature?",
+      "options": [
+        "Put it away within two hours",
+        "Leave it out all evening",
+        "Put it away within ten minutes",
+        "Wait until it smells bad"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says not to leave food at room temperature for more than two hours."
+    },
+    {
+      "question": "Why does reheating food that sat out too long not fix the problem?",
+      "options": [
+        "Reheating makes bacteria grow faster",
+        "The toxins the bacteria left behind would stay in the food",
+        "Reheated food loses all its taste",
+        "The fridge has already cleaned it"
+      ],
+      "answerIndex": 1,
+      "explanation": "The bacteria might die, but their toxins linger, so the food should be thrown out."
+    },
+    {
+      "question": "What does 'dormant' mean when spores are described as dormant?",
+      "options": [
+        "Growing fast",
+        "Dead for good",
+        "Inactive for now but able to wake up later",
+        "Poisonous"
+      ],
+      "answerIndex": 2,
+      "explanation": "Dormant spores stay quiet until good conditions return, then can turn back into active bacteria."
+    },
+    {
+      "question": "Why might a host need to be extra careful with food at a family gathering?",
+      "options": [
+        "Everyone has the same strong immune system",
+        "Some guests, like young children or the elderly, are more vulnerable",
+        "Cold salads are always dangerous",
+        "Cranberry sauce spoils in minutes"
+      ],
+      "answerIndex": 1,
+      "explanation": "People with weaker immune systems, including young children and older people, can get sick more easily."
+    }
+  ]
+}
