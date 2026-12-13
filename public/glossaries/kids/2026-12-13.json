@@ -1,0 +1,469 @@
+[
+  {
+    "k": "marine",
+    "t": "marine",
+    "kind": "vocab",
+    "pron": "muh-REEN",
+    "forms": [
+      "marine"
+    ],
+    "text": "Marine means having to do with the sea. Whales, squid, and fish are marine animals.",
+    "audio": true
+  },
+  {
+    "k": "prey",
+    "t": "prey",
+    "kind": "vocab",
+    "pron": "PRAY",
+    "forms": [
+      "prey"
+    ],
+    "text": "Prey is an animal that another animal hunts for food. Squid are prey for deep-diving whales.",
+    "audio": true
+  },
+  {
+    "k": "pollution",
+    "t": "pollution",
+    "kind": "vocab",
+    "pron": "puh-LOO-shun",
+    "forms": [
+      "pollution"
+    ],
+    "text": "Pollution is trash or dirty stuff that harms the air, water, or land. Plastic in the sea is pollution.",
+    "audio": true
+  },
+  {
+    "k": "plastic",
+    "t": "plastic",
+    "kind": "word",
+    "forms": [
+      "plastic"
+    ],
+    "text": "Plastic is a light material used to make things like bottles and bags. It does not break down easily.",
+    "audio": true
+  },
+  {
+    "k": "trillion",
+    "t": "trillion",
+    "kind": "word",
+    "forms": [
+      "trillion"
+    ],
+    "text": "A trillion is a number so big it has twelve zeros. It means a huge, huge amount.",
+    "audio": true
+  },
+  {
+    "k": "study",
+    "t": "study",
+    "kind": "word",
+    "forms": [
+      "study"
+    ],
+    "text": "A study is careful work scientists do to find something out.",
+    "audio": true
+  },
+  {
+    "k": "journal",
+    "t": "journal",
+    "kind": "word",
+    "forms": [
+      "journal"
+    ],
+    "text": "A journal is a magazine where scientists share what they learned.",
+    "audio": true
+  },
+  {
+    "k": "plos-one",
+    "t": "PLOS One",
+    "kind": "name",
+    "forms": [
+      "PLOS One"
+    ],
+    "text": "PLOS One is the name of a science journal.",
+    "audio": true
+  },
+  {
+    "k": "deep-diving",
+    "t": "deep-diving",
+    "kind": "word",
+    "forms": [
+      "deep-diving"
+    ],
+    "text": "Deep-diving means swimming down very far under the water.",
+    "audio": true
+  },
+  {
+    "k": "whale",
+    "t": "whales",
+    "kind": "word",
+    "forms": [
+      "whales",
+      "whale",
+      "whale’s"
+    ],
+    "text": "A whale is a huge animal that lives in the sea. It breathes air, like you do.",
+    "audio": true
+  },
+  {
+    "k": "mistake",
+    "t": "mistake",
+    "kind": "word",
+    "forms": [
+      "mistake"
+    ],
+    "text": "To mistake one thing for another means to think it is something it is not.",
+    "audio": true
+  },
+  {
+    "k": "mix-up",
+    "t": "mix up",
+    "kind": "phrase",
+    "forms": [
+      "mix up"
+    ],
+    "text": "To mix up two things means to think they are the same.",
+    "audio": true
+  },
+  {
+    "k": "team",
+    "t": "team",
+    "kind": "word",
+    "forms": [
+      "team"
+    ],
+    "text": "A team is a group of people who work together.",
+    "audio": true
+  },
+  {
+    "k": "duke-university",
+    "t": "Duke University",
+    "kind": "name",
+    "forms": [
+      "Duke University"
+    ],
+    "text": "Duke University is a college in North Carolina. Scientists work there.",
+    "audio": true
+  },
+  {
+    "k": "marine-lab",
+    "t": "Marine Lab",
+    "kind": "phrase",
+    "forms": [
+      "Marine Lab"
+    ],
+    "text": "A marine lab is a place where scientists study sea life.",
+    "audio": true
+  },
+  {
+    "k": "beaufort",
+    "t": "Beaufort",
+    "kind": "name",
+    "forms": [
+      "Beaufort"
+    ],
+    "text": "Beaufort is a small town by the sea in North Carolina.",
+    "audio": true
+  },
+  {
+    "k": "north-carolina",
+    "t": "North Carolina",
+    "kind": "name",
+    "forms": [
+      "North Carolina"
+    ],
+    "text": "North Carolina is a state on the east coast of the United States.",
+    "audio": true
+  },
+  {
+    "k": "research",
+    "t": "research",
+    "kind": "word",
+    "forms": [
+      "research"
+    ],
+    "text": "Research is careful work to learn new things.",
+    "audio": true
+  },
+  {
+    "k": "process",
+    "t": "process",
+    "kind": "word",
+    "forms": [
+      "process"
+    ],
+    "text": "A process is the steps that something goes through to happen.",
+    "audio": true
+  },
+  {
+    "k": "echolocation",
+    "t": "echolocation",
+    "kind": "word",
+    "forms": [
+      "echolocation"
+    ],
+    "text": "Echolocation is finding things by making a sound and listening for the echo. Whales and bats do it.",
+    "audio": true
+  },
+  {
+    "k": "sperm-whales",
+    "t": "sperm whales",
+    "kind": "phrase",
+    "forms": [
+      "sperm whales"
+    ],
+    "text": "Sperm whales are big whales that dive very deep to hunt squid.",
+    "audio": true
+  },
+  {
+    "k": "beaked-whales",
+    "t": "beaked whales",
+    "kind": "phrase",
+    "forms": [
+      "beaked whales"
+    ],
+    "text": "Beaked whales are whales with a long mouth like a beak. They dive deep for food.",
+    "audio": true
+  },
+  {
+    "k": "surroundings",
+    "t": "surroundings",
+    "kind": "word",
+    "forms": [
+      "surroundings"
+    ],
+    "text": "Your surroundings are everything around you.",
+    "audio": true
+  },
+  {
+    "k": "echoes",
+    "t": "echoes",
+    "kind": "word",
+    "forms": [
+      "echoes",
+      "echo"
+    ],
+    "text": "An echo is a sound that bounces off something and comes back to you.",
+    "audio": true
+  },
+  {
+    "k": "bouncing",
+    "t": "bouncing",
+    "kind": "word",
+    "forms": [
+      "bouncing",
+      "bounce"
+    ],
+    "text": "To bounce means to hit something and spring back.",
+    "audio": true
+  },
+  {
+    "k": "squid",
+    "t": "squid",
+    "kind": "word",
+    "forms": [
+      "squid"
+    ],
+    "text": "A squid is a sea animal with a soft body and long arms.",
+    "audio": true
+  },
+  {
+    "k": "edible",
+    "t": "edible",
+    "kind": "word",
+    "forms": [
+      "edible"
+    ],
+    "text": "Edible means safe to eat.",
+    "audio": true
+  },
+  {
+    "k": "garbage",
+    "t": "garbage",
+    "kind": "word",
+    "forms": [
+      "garbage"
+    ],
+    "text": "Garbage is trash that people throw away.",
+    "audio": true
+  },
+  {
+    "k": "frequencies",
+    "t": "frequencies",
+    "kind": "word",
+    "forms": [
+      "frequencies"
+    ],
+    "text": "A frequency is how high or low a sound is.",
+    "audio": true
+  },
+  {
+    "k": "stomachs",
+    "t": "stomachs",
+    "kind": "word",
+    "forms": [
+      "stomachs"
+    ],
+    "text": "A stomach is the part of the body where food goes after you swallow it.",
+    "audio": true
+  },
+  {
+    "k": "measured",
+    "t": "measured",
+    "kind": "word",
+    "forms": [
+      "measured"
+    ],
+    "text": "To measure is to find out how big or strong something is.",
+    "audio": true
+  },
+  {
+    "k": "biologist",
+    "t": "biologist",
+    "kind": "word",
+    "forms": [
+      "biologist"
+    ],
+    "text": "A biologist is a scientist who studies living things.",
+    "audio": true
+  },
+  {
+    "k": "unsurprised",
+    "t": "unsurprised",
+    "kind": "word",
+    "forms": [
+      "unsurprised"
+    ],
+    "text": "Unsurprised means not surprised. He expected it.",
+    "audio": true
+  },
+  {
+    "k": "tfk",
+    "t": "TFK",
+    "kind": "name",
+    "forms": [
+      "TFK"
+    ],
+    "text": "TFK is short for TIME for Kids, the magazine this story came from.",
+    "audio": true
+  },
+  {
+    "k": "build-up",
+    "t": "build up",
+    "kind": "phrase",
+    "forms": [
+      "build up"
+    ],
+    "text": "To build up means to slowly collect in one place until there is a lot.",
+    "audio": true
+  },
+  {
+    "k": "advocate",
+    "t": "advocate",
+    "kind": "word",
+    "forms": [
+      "advocate"
+    ],
+    "text": "To advocate means to speak up for something you believe in.",
+    "audio": true
+  },
+  {
+    "k": "sustainable",
+    "t": "sustainable",
+    "kind": "word",
+    "forms": [
+      "sustainable"
+    ],
+    "text": "Sustainable means good for the Earth and able to keep going for a long time.",
+    "audio": true
+  },
+  {
+    "k": "passionate",
+    "t": "passionate",
+    "kind": "word",
+    "forms": [
+      "passionate"
+    ],
+    "text": "Passionate means loving something very much.",
+    "audio": true
+  },
+  {
+    "k": "wildlife",
+    "t": "wildlife",
+    "kind": "word",
+    "forms": [
+      "wildlife"
+    ],
+    "text": "Wildlife means animals that live in nature.",
+    "audio": true
+  },
+  {
+    "k": "litter",
+    "t": "litter",
+    "kind": "word",
+    "forms": [
+      "litter"
+    ],
+    "text": "To litter is to drop trash on the ground instead of in a bin.",
+    "audio": true
+  },
+  {
+    "k": "lunge-feeding",
+    "t": "lunge feeding",
+    "kind": "phrase",
+    "forms": [
+      "lunge feeding"
+    ],
+    "text": "Lunge feeding is when a whale swims fast with its mouth wide open to scoop up food.",
+    "audio": true
+  },
+  {
+    "k": "humpback-whale",
+    "t": "humpback whale",
+    "kind": "phrase",
+    "forms": [
+      "humpback whale"
+    ],
+    "text": "A humpback whale is a big whale that sings and jumps out of the water.",
+    "audio": true
+  },
+  {
+    "k": "krill",
+    "t": "krill",
+    "kind": "word",
+    "forms": [
+      "krill"
+    ],
+    "text": "Krill are tiny sea animals like little shrimp. Whales eat them.",
+    "audio": true
+  },
+  {
+    "k": "witness",
+    "t": "witness",
+    "kind": "word",
+    "forms": [
+      "witness"
+    ],
+    "text": "To witness something is to see it happen.",
+    "audio": true
+  },
+  {
+    "k": "vertical",
+    "t": "vertical",
+    "kind": "word",
+    "forms": [
+      "vertical"
+    ],
+    "text": "Vertical means going straight up and down.",
+    "audio": true
+  },
+  {
+    "k": "surface",
+    "t": "surface",
+    "kind": "word",
+    "forms": [
+      "surface"
+    ],
+    "text": "The surface is the top of the water.",
+    "audio": true
+  }
+]

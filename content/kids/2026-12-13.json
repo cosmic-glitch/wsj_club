@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-13",
+  "title": "Whales mix up plastic trash and food",
+  "articleUrl": "https://www.timeforkids.com/g34/deep-sea-danger-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-13.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "marine",
+      "partOfSpeech": "adjective",
+      "pronunciation": "muh-REEN",
+      "articleQuote": "This is bad news for marine animals, such as deep-diving whales.",
+      "meaning": "Marine means having to do with the sea. A marine animal is one that lives in the ocean. In the article, whales, squid, and fish are all marine animals.",
+      "examples": [
+        "My sister wants to be a marine biologist and study sharks.",
+        "We saw a marine park with dolphins and sea lions."
+      ]
+    },
+    {
+      "word": "prey",
+      "partOfSpeech": "noun",
+      "pronunciation": "PRAY",
+      "articleQuote": "How do whales mix up plastic and prey?",
+      "meaning": "Prey is an animal that another animal hunts for food. A mouse is prey for an owl. In the article, squid are prey for the deep-diving whales.",
+      "examples": [
+        "The cat crouched low and watched its prey, a little bird.",
+        "A fish can be prey for a big bear at the river."
+      ]
+    },
+    {
+      "word": "pollution",
+      "partOfSpeech": "noun",
+      "pronunciation": "puh-LOO-shun",
+      "articleQuote": "Everyone can play a part in reducing plastic pollution.",
+      "meaning": "Pollution is trash or dirty stuff that harms the air, water, or land. You might notice it as litter on the ground. In the article, plastic pollution in the sea hurts whales.",
+      "examples": [
+        "Our class picked up litter to stop pollution at the park.",
+        "Smoke from a factory can cause air pollution."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Echolocation",
+      "articleQuote": "They use echolocation to swim through their surroundings.",
+      "meaning": "Deep in the ocean, it is too dark to see. So some whales use sound to find their way. This is called echolocation.\n\nYou have heard an echo if you ever shouted in a tunnel. Your voice bounces off the wall and comes back to you. A whale does the same thing. It makes a sound. The sound bounces off something and comes back as an echo.\n\nThe whale listens to the echo. It can tell how far away something is, and what size it is. That is how a whale finds a squid to eat in the dark. Bats use echolocation too.\n\nEcholocation means finding things by listening to echoes of your own sounds."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What do some whales mistake plastic for?",
+      "options": [
+        "A friend",
+        "Food",
+        "A boat",
+        "A rock"
+      ],
+      "answerIndex": 1,
+      "explanation": "Plastic can make echoes like the echoes of prey animals, so whales may eat it."
+    },
+    {
+      "question": "What does a whale do when it uses echolocation?",
+      "options": [
+        "It sings to its babies",
+        "It looks for light",
+        "It makes a sound and listens for the echo",
+        "It digs in the sand"
+      ],
+      "answerIndex": 2,
+      "explanation": "Echoes bounce off objects and tell the whale what is nearby."
+    },
+    {
+      "question": "Why do sperm whales and beaked whales use sound to hunt?",
+      "options": [
+        "It is too dark to see where they hunt",
+        "They have no ears",
+        "They like loud noise",
+        "They hunt on land"
+      ],
+      "answerIndex": 0,
+      "explanation": "There is little light deep in the sea, so the whales listen instead."
+    },
+    {
+      "question": "In the article, what is an example of prey?",
+      "options": [
+        "A plastic bottle",
+        "A scientist",
+        "A humpback whale",
+        "A squid"
+      ],
+      "answerIndex": 3,
+      "explanation": "Squid are prey animals that whales hunt, and their echoes are like the echoes of trash."
+    },
+    {
+      "question": "What advice does Freddie Slater-Reynolds give?",
+      "options": [
+        "Swim far away from whales",
+        "Don't litter",
+        "Never go to the beach",
+        "Feed plastic to fish"
+      ],
+      "answerIndex": 1,
+      "explanation": "Freddie says to throw trash in the garbage bin."
+    }
+  ]
+}
