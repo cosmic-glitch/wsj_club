@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-13",
+  "title": "A series of sordid scandals discredits American sports betting",
+  "articleUrl": "https://www.economist.com/united-states/2026/12/12/a-series-of-sordid-scandals-discredits-american-sports-betting",
+  "articlePageUrl": "/articles/2026-12-13.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "sordid",
+      "partOfSpeech": "adjective",
+      "pronunciation": "SOR-did",
+      "articleQuote": "The sordid sagas of Messrs Beasley and Porter",
+      "meaning": "Sordid describes something morally dirty, shameful or greedy, the kind of story that makes people feel a bit sick when the details come out. It is often used for scandals involving money, lies or betrayal. Here the writer uses it for the stories of two basketball players who secretly fixed their own performances to win bets and pay off debts.",
+      "examples": [
+        "The newspaper printed every sordid detail of the mayor's secret deals.",
+        "She was shocked by the sordid truth behind the charity's missing money."
+      ]
+    },
+    {
+      "word": "scrupulous",
+      "partOfSpeech": "adjective",
+      "pronunciation": "SKROO-pyuh-lus",
+      "articleQuote": "cutting off its most profitable customers would only send them to less scrupulous competitors",
+      "meaning": "Scrupulous means careful to do the right thing, honest even when cheating would be easy or profitable. Its opposite, unscrupulous, describes people who will do anything to win. Here the writer says that if one betting company turned away its heaviest gamblers, those gamblers would simply go to rivals with fewer moral limits, so good behaviour by one firm cannot fix the problem.",
+      "examples": [
+        "A scrupulous shopkeeper will tell you when the change he gave you is too much.",
+        "The judge was known as a scrupulous person who never accepted gifts."
+      ]
+    },
+    {
+      "word": "fester",
+      "partOfSpeech": "verb",
+      "pronunciation": "FES-ter",
+      "articleQuote": "the political cost of letting the problem fester",
+      "meaning": "To fester literally means that a wound or sore gets infected and grows worse because it was left untreated. Figuratively, a problem festers when it is ignored and slowly becomes bigger, nastier and harder to fix. Here the writer warns that if politicians do nothing about gambling harm, voters' anger will grow and the problem will cost them more later.",
+      "examples": [
+        "If you ignore the argument between them, it will only fester.",
+        "The splinter was left in his finger and began to fester."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Conflict of interest and self-regulation",
+      "articleQuote": "Even this system still leaves foxes in charge of the henhouse: decisions on raising those limits remain in the hands of gambling companies.",
+      "meaning": "Economics and ethics both care about a simple problem: a **conflict of interest** exists when the person who decides something also gains from the answer. Imagine letting a student grade their own exam, or asking a candy shop to decide how much candy you may eat. Even an honest person is pulled two ways, and everyone else has reason to doubt the result.\n\nThat is why the article says Germany leaves \"foxes in charge of the henhouse\". Germany caps how much a person may deposit, but the gambling companies themselves decide who can have a higher cap, and a company earns more from a customer who bets more. Self-regulation, where an industry polices itself, tends to be weakest exactly where rules would cost the industry money.\n\nThe usual fix is to move the decision to someone with nothing to gain, such as an independent regulator. Uzbekistan's approach does this: a government body sets each person's limit from their finances, at most 10% of income. The article admits America may find that too heavy-handed, which shows the trade-off: independence protects people, but it means giving up some freedom and some tax revenue."
+    },
+    {
+      "name": "Match-fixing and prop bets",
+      "articleQuote": "manipulating particular pitches so that bettors would win wagers on them",
+      "meaning": "A **bet** used to mean picking which team wins. Today betting apps also offer **proposition bets**, or \"props\": wagers on small details such as how many points one player scores or whether a single pitch is a ball or a strike. They are popular because there are thousands of them every night.\n\nThat creates a weakness. To rig a whole game you would need many people to cheat, but a single player can change his own numbers, and the money at stake on that one small detail may be far smaller than the player's pay, so it is easy to hide. **Match-fixing** means deliberately altering a result or performance so that people who knew in advance win their bets. It destroys what makes sport worth watching, which is that nobody knows the ending, and that is the \"doubt\" the former baseball commissioner feared in the article.\n\nThe article links this to **problem gambling**: both players it describes were in debt from betting, which made a bribe tempting. Someone who owes money to illegal bookmakers has a reason to sell out his own game, so the two risks feed each other."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Bud Selig warn about gambling in 2012?",
+      "options": [
+        "That it will never be legal",
+        "That it creates doubt and destroys a sport",
+        "That it makes sports more popular",
+        "That it only affects players"
+      ],
+      "answerIndex": 1,
+      "explanation": "Selig's warning was about doubt: if fans suspect games are fixed, they stop believing in them."
+    },
+    {
+      "question": "What does \"sordid\" mean in the phrase \"the sordid sagas\"?",
+      "options": [
+        "Quietly sad",
+        "Shameful and morally dirty",
+        "Exciting and unusual",
+        "Very long"
+      ],
+      "answerIndex": 1,
+      "explanation": "'Sordid' means shameful and dirty, used for scandals involving greed or betrayal."
+    },
+    {
+      "question": "Why do prop bets make cheating easier than rigging a whole game?",
+      "options": [
+        "They are never recorded",
+        "One player can change his own numbers without many accomplices",
+        "They are illegal to place",
+        "They involve only the referees"
+      ],
+      "answerIndex": 1,
+      "explanation": "A single player can alter his own stats alone, so little cheating of others is needed."
+    },
+    {
+      "question": "What does the phrase \"foxes in charge of the henhouse\" suggest about Germany's system?",
+      "options": [
+        "Nobody follows the rules",
+        "Limits are set by the government",
+        "The companies that profit from betting decide the limits",
+        "Farmers regulate gambling"
+      ],
+      "answerIndex": 2,
+      "explanation": "Germany lets gambling firms decide who may exceed deposit limits, which is a conflict of interest."
+    },
+    {
+      "question": "According to the article, why would a single scrupulous bookmaker not fix the problem?",
+      "options": [
+        "Regulators forbid it",
+        "It would earn too much money",
+        "Its heaviest gamblers would move to less scrupulous rivals",
+        "Customers like fewer bets"
+      ],
+      "answerIndex": 2,
+      "explanation": "Cutting off big spenders would just send them to competitors with fewer scruples."
+    }
+  ]
+}
