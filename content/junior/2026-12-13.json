@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-13",
+  "title": "To escape wartime angst, Ukrainians go mushroom-picking",
+  "articleUrl": "https://www.economist.com/europe/2026/12/10/to-escape-wartime-angst-ukrainians-go-mushroom-picking",
+  "articlePageUrl": "/articles/junior/2026-12-13.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "respite",
+      "partOfSpeech": "noun",
+      "pronunciation": "RES-pit",
+      "articleQuote": "The calm of the woods offers respite from the blitz",
+      "meaning": "A respite is a short break from something hard or unpleasant. It is not the end of the trouble, just a rest from it. Here, a walk in the quiet forest gives people a pause from the bombing in their cities.",
+      "examples": [
+        "The cool shade was a welcome respite from the hot afternoon sun.",
+        "Recess gave the class a respite from a long day of tests."
+      ]
+    },
+    {
+      "word": "pastime",
+      "partOfSpeech": "noun",
+      "pronunciation": "PAST-time",
+      "articleQuote": "Hunting mushrooms is a national pastime.",
+      "meaning": "A pastime is something you do for fun in your free time. Hobbies like fishing, drawing, or playing cards are pastimes. Here, the writer says picking mushrooms is something a huge number of Ukrainians love to do.",
+      "examples": [
+        "Collecting rocks is my brother's favourite pastime.",
+        "Baseball is called America's pastime because so many people love to play and watch it."
+      ]
+    },
+    {
+      "word": "sodden",
+      "partOfSpeech": "adjective",
+      "pronunciation": "SOD-en",
+      "articleQuote": "pine needles clinging to his trousers and his boots sodden",
+      "meaning": "Sodden means soaked all the way through with water, so it is heavy and dripping. A sponge left in the sink or a field after days of rain can be sodden. Here, a man's boots are soaked from walking through the wet forest.",
+      "examples": [
+        "After the water-balloon fight, our sodden shirts stuck to us.",
+        "The soccer field was too sodden to play on after the storm."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Fungi",
+      "articleQuote": "This wild mushroom season in Ukraine was one to remember.",
+      "meaning": "A mushroom looks like a little plant, but it is not a plant at all. So what is it?\n\n**Fungi** are a kingdom of living things in biology, separate from plants and animals. Yeast and mould are fungi too. Plants make food from sunlight. Fungi cannot, so they feed on dead leaves, wood, and other living things, breaking them down. Most of a fungus is a web of tiny threads hidden under the ground or inside wood. The mushroom is only the part that pops up to spread tiny seeds called spores.\n\nPicture a huge underground web in a forest. After warm weather and lots of rain, the web sends up mushrooms all at once, like fruit on a tree. That is why the article says a warm, rainy year made a spectacular crop.\n\nTakeaway: a mushroom is just the visible part of a mostly hidden fungus, and fungi help forests by breaking down dead things."
+    },
+    {
+      "name": "Power grid",
+      "articleQuote": "Blackouts are routine.",
+      "meaning": "Why does a whole town lose its lights, water, and internet at the same moment? Because they all depend on one shared system.\n\nA **power grid** is the network of power plants, wires, and switches that carries electricity to homes, schools, and businesses. It is studied in science and engineering. Electricity is made in a few big places and sent out along wires, and the amount made has to match the amount used. If a power plant or a major wire breaks, the people connected to it can lose electricity. That is a **blackout**.\n\nThink of the grid like the water pipes under your street. If a main pipe is broken, every house on that street loses water. Water pumps, phone towers, and internet boxes also need electricity, so one broken part can switch off many things at once.\n\nTakeaway: the power grid is a shared network, so damage to one part can leave many people without light, water, or internet."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did so many Ukrainians go mushroom-picking this autumn?",
+      "options": [
+        "The government made it a rule",
+        "A great crop and a way to escape the stress of war",
+        "Mushrooms were the only food left",
+        "A school contest was held"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article says a spectacular crop and the war both played a part: the woods became an escape."
+    },
+    {
+      "question": "What helped power this year's spectacular mushroom crop?",
+      "options": [
+        "Cold, dry weather",
+        "Warm weather and plenty of rain",
+        "Fewer forests",
+        "Snow in October"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article credits warm weather and plenty of rain."
+    },
+    {
+      "question": "Why are many forests near Kyiv off-limits?",
+      "options": [
+        "They are private farms",
+        "They are too wet to walk in",
+        "Unexploded ordnance may still be there",
+        "Bears live in them"
+      ],
+      "answerIndex": 2,
+      "explanation": "Unexploded ordnance, a legacy of Russia's failed advance, makes them dangerous."
+    },
+    {
+      "question": "What does 'respite' mean?",
+      "options": [
+        "A short break from something hard",
+        "A loud argument",
+        "A kind of mushroom",
+        "A long trip"
+      ],
+      "answerIndex": 0,
+      "explanation": "The woods give people a respite, a short break, from the bombing."
+    },
+    {
+      "question": "Which best describes a mushroom?",
+      "options": [
+        "A small plant that makes food from sunlight",
+        "A kind of animal that lives underground",
+        "The visible part of a fungus that spreads spores",
+        "A type of tree seed"
+      ],
+      "answerIndex": 2,
+      "explanation": "Most of a fungus is hidden threads; the mushroom is the part that pops up to spread spores."
+    }
+  ]
+}
