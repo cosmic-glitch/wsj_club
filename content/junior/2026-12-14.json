@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-14",
+  "title": "How Taiwan built a submarine from scratch",
+  "articleUrl": "https://www.economist.com/asia/2026/12/14/how-taiwan-built-a-submarine-from-scratch",
+  "articlePageUrl": "/articles/junior/2026-12-14.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "obstructed",
+      "partOfSpeech": "verb",
+      "pronunciation": "ub-STRUK-tid",
+      "articleQuote": "foreign help was obstructed by China",
+      "meaning": "To obstruct something is to block it or get in its way so it cannot move forward. You can obstruct a hallway with a pile of backpacks. Here, China stood in the way of other countries that wanted to help Taiwan.",
+      "examples": [
+        "A fallen tree obstructed the road, so the bus had to turn around.",
+        "Tall kids standing in front obstructed my view of the stage."
+      ]
+    },
+    {
+      "word": "reluctant",
+      "partOfSpeech": "adjective",
+      "pronunciation": "rih-LUK-tunt",
+      "articleQuote": "were reluctant to help because of pressure from China",
+      "meaning": "Reluctant means not really willing to do something, so you hold back. You might be able to do it, but you do not want to. Here, other countries could have helped Taiwan, but they hesitated because they feared China's anger.",
+      "examples": [
+        "I was reluctant to jump into the cold pool, so I stood at the edge.",
+        "She was reluctant to share her snack because it was the last one."
+      ]
+    },
+    {
+      "word": "Herculean",
+      "partOfSpeech": "adjective",
+      "pronunciation": "her-KYOO-lee-un",
+      "articleQuote": "Completing the rest on time would be Herculean.",
+      "meaning": "Herculean describes a job that takes enormous strength or effort. It comes from Hercules, a hero in Greek myths who had to do twelve almost impossible tasks. Here, the writer means building the other seven submarines on time will be extremely hard.",
+      "examples": [
+        "Moving all the furniture up three flights of stairs was a Herculean job.",
+        "Cleaning the whole messy garage in one afternoon was a Herculean effort."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Chokepoint",
+      "articleQuote": "the chokepoints off northern and southern Taiwan",
+      "meaning": "Why would an army or navy care so much about one narrow patch of water? Because everything has to squeeze through it.\n\nA **chokepoint** is a narrow place that ships, people, or traffic must pass through to get from one area to another. It is an idea from geography and military planning. Think of a bottleneck: lots of water in the bottle, but only a small opening to pour it out. Straits, canals, and narrow sea channels are chokepoints.\n\nPicture your school at the end of the day. Hundreds of kids want to leave, but there is only one hallway to the front doors. Whoever stands in that hallway controls how fast everyone gets out, and can see who goes by. That hallway is the school's chokepoint.\n\nIn the article, the waters north and south of Taiwan are chokepoints because they are the fastest way for China's ships to reach the sea east of the island. Whoever can watch or block them has a big advantage.\n\nTakeaway: a chokepoint is a narrow passage everything must pass through, so controlling it gives great power."
+    },
+    {
+      "name": "Deterrence",
+      "articleQuote": "even a single sub can deter several surface vessels",
+      "meaning": "Can you stop a fight without ever fighting? Often yes, if the other side thinks it will lose.\n\n**Deterrence** means keeping someone from doing something by making them afraid of the cost. It is a big idea in how countries think about defence. The goal is not to win a battle but to make the other side decide not to start one.\n\nThink of a soccer team with a very strong goalkeeper. The other team may not even try long shots, because they expect to be stopped. The goalkeeper does not have to make a save to matter, because the team stays away on its own.\n\nIn the article, supporters say Taiwan's submarines are hard to find, so enemy ships would worry about being sunk. That worry could make China think twice before attacking.\n\nTakeaway: deterrence works by making the other side expect a price so high that they choose not to act."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why was it hard for Taiwan to get help building its submarine?",
+      "options": [
+        "Submarines are illegal to build",
+        "China pressured other countries not to help",
+        "Taiwan had no money at all",
+        "No one knew how to build submarines"
+      ],
+      "answerIndex": 1,
+      "explanation": "China claims Taiwan as its territory and penalises countries that give it military help, so many were reluctant."
+    },
+    {
+      "question": "What is the Hai Kun, or Narwhal?",
+      "options": [
+        "A Chinese warship",
+        "Taiwan's first homegrown submarine",
+        "A type of torpedo",
+        "A Dutch submarine from 1981"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Narwhal is the first diesel-electric submarine Taiwan built itself."
+    },
+    {
+      "question": "Why do the chokepoints near Taiwan matter?",
+      "options": [
+        "They hold the island's biggest harbours",
+        "They are the fastest route for Chinese ships to the waters east of Taiwan",
+        "They are where fish are caught",
+        "They are always frozen"
+      ],
+      "answerIndex": 1,
+      "explanation": "Control of those narrow waters could be decisive in a war over Taiwan."
+    },
+    {
+      "question": "What does 'reluctant' mean?",
+      "options": [
+        "Eager and excited",
+        "Not really willing to do something",
+        "Very tired",
+        "Extremely fast"
+      ],
+      "answerIndex": 1,
+      "explanation": "Reluctant means holding back because you do not want to do it, as the foreign companies did."
+    },
+    {
+      "question": "What is deterrence?",
+      "options": [
+        "Winning a battle quickly",
+        "Building a bigger navy than everyone",
+        "Keeping others from acting by making the cost seem too high",
+        "Hiding a secret plan"
+      ],
+      "answerIndex": 2,
+      "explanation": "Deterrence works by making the other side expect a price so high that they choose not to act."
+    }
+  ]
+}
