@@ -1,0 +1,614 @@
+[
+  {
+    "k": "redacted",
+    "t": "redacted",
+    "kind": "vocab",
+    "pron": "ri-DAK-tid",
+    "forms": [
+      "redacted"
+    ],
+    "text": "Redacted means partly blacked out or removed before a document is shared. Here the most convincing evidence of AI speeding up its own progress was hidden from the public report.",
+    "audio": true
+  },
+  {
+    "k": "immune",
+    "t": "immune",
+    "kind": "vocab",
+    "pron": "ih-MYOON",
+    "forms": [
+      "immune"
+    ],
+    "text": "Immune means protected so that something cannot affect you, as a vaccinated body resists a disease. Here it asks whether some jobs will always be safe from being automated.",
+    "audio": true
+  },
+  {
+    "k": "exhilarating",
+    "t": "exhilarating",
+    "kind": "vocab",
+    "pron": "ig-ZIL-uh-ray-ting",
+    "forms": [
+      "exhilarating"
+    ],
+    "text": "Exhilarating means thrilling and energising, like a fast ride. Here the idea of self-improving AI is both frightening and thrilling to researchers.",
+    "audio": true
+  },
+  {
+    "k": "neurips",
+    "t": "NeurIPS",
+    "kind": "word",
+    "forms": [
+      "NeurIPS"
+    ],
+    "text": "NeurIPS is the short name for the Annual Conference on Neural Information Processing Systems, the biggest yearly meeting of machine-learning researchers. Breakthroughs shown there often shape the field soon after.",
+    "audio": true
+  },
+  {
+    "k": "machine-learning",
+    "t": "machine learning",
+    "kind": "phrase",
+    "forms": [
+      "machine learning",
+      "Machine-learning",
+      "machine-learning"
+    ],
+    "text": "Machine learning is a way of building software that learns patterns from many examples instead of following rules a programmer wrote by hand. Modern AI is built this way.",
+    "audio": true
+  },
+  {
+    "k": "recursive",
+    "t": "recursive",
+    "kind": "word",
+    "forms": [
+      "recursive",
+      "recursively"
+    ],
+    "text": "Recursive describes a process that feeds its own results back into itself, so each round builds on the last. In the headline it means AI improving itself again and again.",
+    "audio": true
+  },
+  {
+    "k": "successors",
+    "t": "successors",
+    "kind": "word",
+    "forms": [
+      "successors"
+    ],
+    "text": "A successor is something that comes after and takes the place of an earlier thing. Here it means the next, more powerful generation of AI models.",
+    "audio": true
+  },
+  {
+    "k": "handcrafted",
+    "t": "handcrafted",
+    "kind": "word",
+    "forms": [
+      "handcrafted"
+    ],
+    "text": "Handcrafted means made carefully by a person rather than produced automatically. Early image software relied on rules handcrafted by researchers, while AlexNet learned from examples.",
+    "audio": true
+  },
+  {
+    "k": "alexnet",
+    "t": "AlexNet",
+    "kind": "word",
+    "forms": [
+      "AlexNet"
+    ],
+    "text": "AlexNet was a neural network from 2012 that recognised images far better than older systems. It is often seen as the start of the modern era of machine learning.",
+    "audio": true
+  },
+  {
+    "k": "neural-network",
+    "t": "neural network",
+    "kind": "phrase",
+    "forms": [
+      "neural network",
+      "neural networks"
+    ],
+    "text": "A neural network is a computer program loosely inspired by the brain, made of many simple connected units that adjust as they learn. Most modern AI uses them.",
+    "audio": true
+  },
+  {
+    "k": "transformer",
+    "t": "transformer",
+    "kind": "word",
+    "forms": [
+      "transformer"
+    ],
+    "text": "Here a transformer is not an electrical device but a design for neural networks introduced in 2017. It made large language models possible.",
+    "audio": true
+  },
+  {
+    "k": "large-language-models",
+    "t": "large language models",
+    "kind": "phrase",
+    "forms": [
+      "large language models",
+      "LLMs",
+      "LLM"
+    ],
+    "text": "A large language model is an AI trained on huge amounts of text to predict the next word, which lets it write, answer questions and code. LLM is the abbreviation.",
+    "audio": true
+  },
+  {
+    "k": "scant",
+    "t": "scant",
+    "kind": "word",
+    "forms": [
+      "scant"
+    ],
+    "text": "Scant means barely any, hardly enough. Here the writer says official talk of recursive self-improvement at the conference was very limited.",
+    "audio": true
+  },
+  {
+    "k": "lag",
+    "t": "lag",
+    "kind": "word",
+    "forms": [
+      "lag"
+    ],
+    "text": "To lag is to fall behind. Papers written months before the conference lag the frontier because research moves faster than publishing.",
+    "audio": true
+  },
+  {
+    "k": "frontier",
+    "t": "frontier",
+    "kind": "word",
+    "forms": [
+      "frontier"
+    ],
+    "text": "A frontier is the farthest edge of what is known or possible. The AI frontier means the newest, most advanced work.",
+    "audio": true
+  },
+  {
+    "k": "accelerating",
+    "t": "accelerating",
+    "kind": "word",
+    "forms": [
+      "accelerating",
+      "accelerated"
+    ],
+    "text": "To accelerate is to speed up. Here it describes AI research that is getting faster over time.",
+    "audio": true
+  },
+  {
+    "k": "poster-sessions",
+    "t": "poster sessions",
+    "kind": "phrase",
+    "forms": [
+      "poster sessions"
+    ],
+    "text": "At science conferences a poster session is where researchers display their work on large posters and chat with passers-by. It is a normal part of an academic meeting.",
+    "audio": true
+  },
+  {
+    "k": "avalanche",
+    "t": "avalanche",
+    "kind": "word",
+    "forms": [
+      "avalanche"
+    ],
+    "text": "An avalanche is a mass of snow sliding down a mountain; figuratively, a sudden huge flood of something. Here it means a rush of breakthroughs.",
+    "audio": true
+  },
+  {
+    "k": "terrifying",
+    "t": "terrifying",
+    "kind": "word",
+    "forms": [
+      "terrifying"
+    ],
+    "text": "Terrifying means causing great fear. The writer says the prospect of self-improving AI is frightening to many.",
+    "audio": true
+  },
+  {
+    "k": "equilibrium",
+    "t": "equilibrium",
+    "kind": "word",
+    "forms": [
+      "equilibrium"
+    ],
+    "text": "An equilibrium is a stable state where forces balance and things settle. Here one possible settled outcome of the AI race is a disastrous one.",
+    "audio": true
+  },
+  {
+    "k": "catastrophic",
+    "t": "catastrophic",
+    "kind": "word",
+    "forms": [
+      "catastrophic"
+    ],
+    "text": "Catastrophic means causing enormous harm or disaster. Anthropic rates how likely such harm is from automating AI research.",
+    "audio": true
+  },
+  {
+    "k": "reassuring",
+    "t": "reassuring",
+    "kind": "word",
+    "forms": [
+      "reassuring"
+    ],
+    "text": "Reassuring means calming, giving you less reason to worry. Here the earlier rating of risk as low was comforting.",
+    "audio": true
+  },
+  {
+    "k": "counting-the-cash",
+    "t": "counting the cash",
+    "kind": "phrase",
+    "forms": [
+      "counting the cash"
+    ],
+    "text": "Counting the cash means eagerly imagining the money you will make. The researcher was already picturing profits from self-improving AI.",
+    "audio": true
+  },
+  {
+    "k": "agents",
+    "t": "agents",
+    "kind": "word",
+    "forms": [
+      "agents"
+    ],
+    "text": "In AI, an agent is a program that can take actions and carry out tasks on its own rather than only answering questions.",
+    "audio": true
+  },
+  {
+    "k": "straw-poll",
+    "t": "straw poll",
+    "kind": "phrase",
+    "forms": [
+      "straw poll"
+    ],
+    "text": "A straw poll is an informal vote to get a rough sense of opinion. The article calls it unscientific because the sample is not carefully chosen.",
+    "audio": true
+  },
+  {
+    "k": "breakneck",
+    "t": "breakneck",
+    "kind": "word",
+    "forms": [
+      "breakneck"
+    ],
+    "text": "Breakneck means dangerously fast. Here it describes a speed of progress that is almost too quick to follow.",
+    "audio": true
+  },
+  {
+    "k": "olympiads",
+    "t": "olympiads",
+    "kind": "word",
+    "forms": [
+      "olympiads"
+    ],
+    "text": "A maths olympiad is a hard international competition for high-school students. AI beating them was a milestone.",
+    "audio": true
+  },
+  {
+    "k": "riemann-hypothesis",
+    "t": "Riemann hypothesis",
+    "kind": "phrase",
+    "forms": [
+      "Riemann hypothesis"
+    ],
+    "text": "The Riemann hypothesis is one of the most famous unsolved problems in mathematics, about the pattern of prime numbers. The article reports AI producing a proof.",
+    "audio": true
+  },
+  {
+    "k": "encryption",
+    "t": "encryption",
+    "kind": "word",
+    "forms": [
+      "encryption"
+    ],
+    "text": "Encryption scrambles information so only someone with the right key can read it. It protects messages and payments on the internet.",
+    "audio": true
+  },
+  {
+    "k": "underpin",
+    "t": "underpin",
+    "kind": "word",
+    "forms": [
+      "underpin"
+    ],
+    "text": "To underpin is to support from underneath, like a foundation. Encryption systems underpin the internet's security.",
+    "audio": true
+  },
+  {
+    "k": "tinkering",
+    "t": "tinkering",
+    "kind": "word",
+    "forms": [
+      "tinkering"
+    ],
+    "text": "Tinkering means making small adjustments to see what works, often playfully. AI models are doing this on other AI models.",
+    "audio": true
+  },
+  {
+    "k": "well-defined",
+    "t": "well-defined",
+    "kind": "word",
+    "forms": [
+      "well-defined"
+    ],
+    "text": "Well-defined means clearly specified, with no confusion about what counts as a right answer. Maths problems are like this.",
+    "audio": true
+  },
+  {
+    "k": "metrics",
+    "t": "metrics",
+    "kind": "word",
+    "forms": [
+      "metrics",
+      "measure"
+    ],
+    "text": "A metric is a number used to measure progress, such as speed or accuracy. Picking the right ones is hard.",
+    "audio": true
+  },
+  {
+    "k": "benchmark",
+    "t": "benchmark",
+    "kind": "word",
+    "forms": [
+      "benchmark"
+    ],
+    "text": "A benchmark is a standard test used to compare systems. AlexNet smashed the record on an image-recognition benchmark.",
+    "audio": true
+  },
+  {
+    "k": "generalises",
+    "t": "generalises",
+    "kind": "word",
+    "forms": [
+      "generalises"
+    ],
+    "text": "To generalise is to apply what was learned to new situations. A model that generalises well can handle things it has never seen.",
+    "audio": true
+  },
+  {
+    "k": "godfathers",
+    "t": "godfathers",
+    "kind": "word",
+    "forms": [
+      "godfathers"
+    ],
+    "text": "Calling someone a godfather of a field means they are a founding, deeply respected figure. Yoshua Bengio is one of AI's godfathers.",
+    "audio": true
+  },
+  {
+    "k": "optimise",
+    "t": "Optimise",
+    "kind": "word",
+    "forms": [
+      "Optimise"
+    ],
+    "text": "To optimise is to make something as good as possible by pushing one measure. The article warns that over-pushing a measure stops helping.",
+    "audio": true
+  },
+  {
+    "k": "attainable",
+    "t": "attainable",
+    "kind": "word",
+    "forms": [
+      "attainable"
+    ],
+    "text": "Attainable means possible to reach or achieve. A measure you can actually calculate may miss what really matters.",
+    "audio": true
+  },
+  {
+    "k": "intuition",
+    "t": "intuition",
+    "kind": "word",
+    "forms": [
+      "intuition"
+    ],
+    "text": "Intuition is a sense of what is right without working it out step by step. Human researchers rely on it to keep adjusting goals.",
+    "audio": true
+  },
+  {
+    "k": "verified",
+    "t": "verified",
+    "kind": "word",
+    "forms": [
+      "verified",
+      "verifying"
+    ],
+    "text": "To verify is to check that something is true or correct. The article stresses how much cheaper it is to verify maths than AI ideas.",
+    "audio": true
+  },
+  {
+    "k": "lean",
+    "t": "Lean",
+    "kind": "word",
+    "forms": [
+      "Lean"
+    ],
+    "text": "Lean is a special programming language in which a computer can check a mathematical proof step by step.",
+    "audio": true
+  },
+  {
+    "k": "frontier-models",
+    "t": "frontier models",
+    "kind": "phrase",
+    "forms": [
+      "frontier models"
+    ],
+    "text": "Frontier models are the largest, most capable AI systems at a given time. Training them is extremely expensive.",
+    "audio": true
+  },
+  {
+    "k": "run-out-of-funds",
+    "t": "run out of funds",
+    "kind": "phrase",
+    "forms": [
+      "run out of funds"
+    ],
+    "text": "To run out of funds means to use up all your money. Even rich companies could, if every test needs a huge model.",
+    "audio": true
+  },
+  {
+    "k": "superhuman",
+    "t": "superhuman",
+    "kind": "word",
+    "forms": [
+      "superhuman"
+    ],
+    "text": "Superhuman means better than any human can manage. Here it applies to AI's skill at some research tasks.",
+    "audio": true
+  },
+  {
+    "k": "surpassed",
+    "t": "surpassed",
+    "kind": "word",
+    "forms": [
+      "surpassed"
+    ],
+    "text": "To surpass is to do better than. AI has surpassed human engineers at some coding.",
+    "audio": true
+  },
+  {
+    "k": "delegating",
+    "t": "delegating",
+    "kind": "word",
+    "forms": [
+      "delegating"
+    ],
+    "text": "To delegate is to hand a task to someone else. Humans are handing more of their work to AIs.",
+    "audio": true
+  },
+  {
+    "k": "pretraining-loss",
+    "t": "pretraining loss",
+    "kind": "phrase",
+    "forms": [
+      "pretraining loss"
+    ],
+    "text": "Pretraining loss is a number showing how wrong a model's predictions are while it is first trained; a lower loss means a better model.",
+    "audio": true
+  },
+  {
+    "k": "well-specified",
+    "t": "well-specified",
+    "kind": "word",
+    "forms": [
+      "well-specified"
+    ],
+    "text": "Well-specified means described clearly and precisely. Such tasks are easier for AI to be assisted on.",
+    "audio": true
+  },
+  {
+    "k": "tasks",
+    "t": "tasks",
+    "kind": "word",
+    "forms": [
+      "tasks"
+    ],
+    "text": "A task is a specific piece of work. The report measured AI's help on clearly described tasks.",
+    "audio": true
+  },
+  {
+    "k": "telling",
+    "t": "telling",
+    "kind": "word",
+    "forms": [
+      "telling"
+    ],
+    "text": "Telling here means revealing and significant, evidence that says a lot. It does not mean speaking.",
+    "audio": true
+  },
+  {
+    "k": "presumably",
+    "t": "presumably",
+    "kind": "word",
+    "forms": [
+      "presumably"
+    ],
+    "text": "Presumably means 'it is reasonable to assume' without being certain.",
+    "audio": true
+  },
+  {
+    "k": "automated",
+    "t": "automated",
+    "kind": "word",
+    "forms": [
+      "automated"
+    ],
+    "text": "To automate is to make a machine do work people did. Fully automated AI research would need no humans.",
+    "audio": true
+  },
+  {
+    "k": "from-scratch",
+    "t": "from scratch",
+    "kind": "phrase",
+    "forms": [
+      "from scratch"
+    ],
+    "text": "From scratch means starting at the very beginning with nothing ready-made.",
+    "audio": true
+  },
+  {
+    "k": "production",
+    "t": "production",
+    "kind": "word",
+    "forms": [
+      "production"
+    ],
+    "text": "In technology, production means the real, live version used by customers, as opposed to a test version.",
+    "audio": true
+  },
+  {
+    "k": "opaque",
+    "t": "opaque",
+    "kind": "word",
+    "forms": [
+      "opaque"
+    ],
+    "text": "Opaque literally means not see-through. Figuratively, hard to understand or find out, as when companies keep research secret.",
+    "audio": true
+  },
+  {
+    "k": "sponsorship",
+    "t": "sponsorship",
+    "kind": "word",
+    "forms": [
+      "sponsorship"
+    ],
+    "text": "Sponsorship is paying to support an event in return for publicity. Platinum and bronze are tiers of it, from top to lower.",
+    "audio": true
+  },
+  {
+    "k": "arms-race",
+    "t": "arms race",
+    "kind": "phrase",
+    "forms": [
+      "arms race"
+    ],
+    "text": "An arms race is a contest where rivals keep building more powerful tools to stay ahead. Here companies race to build the strongest AI.",
+    "audio": true
+  },
+  {
+    "k": "mournfully",
+    "t": "mournfully",
+    "kind": "word",
+    "forms": [
+      "mournfully"
+    ],
+    "text": "Mournfully means in a sad, sorrowful way. The attendee sadly missed the lavish food.",
+    "audio": true
+  },
+  {
+    "k": "existential",
+    "t": "existential",
+    "kind": "word",
+    "forms": [
+      "existential"
+    ],
+    "text": "Existential means concerning existence itself. An existential technology could threaten whether humanity survives.",
+    "audio": true
+  },
+  {
+    "k": "quant-firm",
+    "t": "quant-firm-sponsored",
+    "kind": "phrase",
+    "forms": [
+      "quant-firm-sponsored"
+    ],
+    "text": "A quant firm is a finance company that uses maths and computer models to trade. Such firms sponsor AI conferences to recruit talent.",
+    "audio": true
+  }
+]

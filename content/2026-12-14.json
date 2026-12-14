@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-14",
+  "title": "When will AI start improving itself recursively?",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/13/when-will-ai-start-improving-itself-recursively",
+  "articlePageUrl": "/articles/2026-12-14.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "redacted",
+      "partOfSpeech": "adjective",
+      "pronunciation": "ri-DAK-tid",
+      "articleQuote": "The most telling evidence, it noted, had been redacted by Anthropic",
+      "meaning": "Redacted describes a document from which sensitive parts have been blacked out or removed before it is shared. The verb is to redact. Governments, courts and companies do this to hide secrets, names or private details while still releasing the rest. Here the writer says the most convincing proof of AI speeding up its own progress was hidden from the public version of a report.",
+      "examples": [
+        "The released court papers were heavily redacted, with whole lines covered in black.",
+        "Before publishing the memo, the lawyers redacted the names of the witnesses."
+      ]
+    },
+    {
+      "word": "immune",
+      "partOfSpeech": "adjective",
+      "pronunciation": "ih-MYOON",
+      "articleQuote": "Would some tasks always remain immune to automation?",
+      "meaning": "Immune means protected from something, so that it cannot harm or affect you. In medicine, an immune person will not catch a disease because the body can fight it off. Figuratively, something is immune to criticism, change or pressure when it simply cannot be touched by it. Here the writer asks whether some kinds of work will always be safe from being taken over by machines.",
+      "examples": [
+        "After chickenpox, most children are immune to it for life.",
+        "The senator seemed immune to criticism, no matter how loudly voters complained."
+      ]
+    },
+    {
+      "word": "exhilarating",
+      "partOfSpeech": "adjective",
+      "pronunciation": "ig-ZIL-uh-ray-ting",
+      "articleQuote": "RSI is terrifying and exhilarating in equal measure.",
+      "meaning": "Exhilarating describes something that makes you feel thrilled, excited and full of energy, like a fast roller coaster or a surprising victory. The feeling is stronger than simply being pleased, and it can come mixed with fear. Here the writer says the idea of AI improving itself is both frightening and thrilling to the people who study it, depending on whether they think about the risks or the rewards.",
+      "examples": [
+        "Skiing down the steep mountain was terrifying and exhilarating at the same time.",
+        "Her first solo flight was an exhilarating experience she never forgot."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Recursive self-improvement",
+      "articleQuote": "the process whereby artificial-intelligence models help design ever more powerful successors",
+      "meaning": "**Recursive** means that the output of a process becomes the input for the next round, like two mirrors facing each other. **Recursive self-improvement (RSI)** is that idea applied to AI: an AI helps build a better AI, which is then better at building the next one, and so on.\n\nThink of a student who studies with a tutor. Now imagine the tutor can also redesign how the student learns, and each improved student becomes a better tutor. Each round is faster than the last. Today, human researchers do most of this work and need years to learn which designs and training settings work best. An AI can try millions of variations without sleeping, so researchers expect the pace to jump once it takes over more of the work.\n\nThe article calls the final stage \"closing the loop\": humans are no longer needed in the cycle. That is why people feel both excitement and dread. If progress feeds on itself, it may be very fast and hard to steer or predict. The article reports that Anthropic says its AI already leads some of its own research, but has not yet fully automated it."
+    },
+    {
+      "name": "Verification: why some problems are easier to improve at",
+      "articleQuote": "A mathematical proof can be verified for a tenth of a cent in computing power",
+      "meaning": "To **verify** is to check whether an answer is correct. A crucial fact about learning, human or machine, is that you improve fastest where checking is **cheap and clear**. A maths proof can be checked by a program in a fraction of a cent. A chess move can be judged by who wins. So AI can try countless attempts and quickly learn which worked.\n\nMachine-learning ideas are harder. To test whether a new design is better, you must actually train a new model, which can cost a few cents for a small one but hundreds of millions of dollars for the largest. Even the richest company cannot run unlimited experiments at that price.\n\nThere is a second trap: a **metric**, or number used to score progress, can stop being useful once you chase it too hard. The article says pushing a measure higher may first help but eventually ceases to make a model better overall. Exam scores work the same way: studying only for the test can raise your score without raising your understanding. So the article's experts expect AI to race ahead on cheap-to-check jobs like coding, while hard-to-check judgments, such as choosing which research directions to bet on, may stay with humans longer."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does \"recursive self-improvement\" (RSI) describe?",
+      "options": [
+        "Humans improving their own schooling",
+        "AI models helping to design more powerful successors",
+        "Companies sharing their research openly",
+        "Computers getting cheaper every year"
+      ],
+      "answerIndex": 1,
+      "explanation": "RSI is the process whereby AI models help design ever more powerful successors, which can then do the same."
+    },
+    {
+      "question": "Why is checking a machine-learning idea more expensive than checking a maths proof?",
+      "options": [
+        "Maths proofs are never wrong",
+        "Machine-learning ideas must be tested by actually training a new model",
+        "There are no researchers who can check them",
+        "Maths needs larger computers"
+      ],
+      "answerIndex": 1,
+      "explanation": "A proof can be verified cheaply by a program, but testing a new model design means training it, which can cost up to hundreds of millions of dollars."
+    },
+    {
+      "question": "What does it mean that the evidence in the METR report had been \"redacted\"?",
+      "options": [
+        "It was proved false",
+        "It was made louder",
+        "It was hidden or removed from the public version",
+        "It was translated"
+      ],
+      "answerIndex": 2,
+      "explanation": "To redact is to remove or black out sensitive parts of a document before releasing it."
+    },
+    {
+      "question": "According to the article, which parts of AI research might stay in human hands longer?",
+      "options": [
+        "Writing code",
+        "Parts that are hard to verify, like choosing metrics or long-term research directions",
+        "Running the computers",
+        "Parts that cost very little to check"
+      ],
+      "answerIndex": 1,
+      "explanation": "Models may become superhuman at cheap-to-verify parts such as coding, while hard-to-verify judgments could remain human."
+    },
+    {
+      "question": "Why does the article say that optimising a single measure of AI performance can fail?",
+      "options": [
+        "Pushing it higher eventually stops making the model better overall",
+        "Measures are always secret",
+        "AI models cannot read numbers",
+        "Humans ban the measures"
+      ],
+      "answerIndex": 0,
+      "explanation": "Chasing any attainable measure may help at first, but eventually ceases to improve the model overall."
+    }
+  ]
+}
