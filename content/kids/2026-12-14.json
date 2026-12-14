@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-14",
+  "title": "Scientists use seabirds to find hidden fishing boats",
+  "articleUrl": "https://newsforkids.net/articles/2026/12/10/using-seabirds-to-track-hidden-boats/",
+  "articlePageUrl": "/articles/kids/2026-12-14.html",
+  "voiceQuiz": true,
+  "source": "News for Kids",
+  "vocab": [
+    {
+      "word": "protect",
+      "partOfSpeech": "verb",
+      "pronunciation": "pruh-TEKT",
+      "articleQuote": "Scientists are using seabirds as long-distance spies to help protect the ocean.",
+      "meaning": "To protect something means to keep it safe from harm. You guard it so nothing bad happens to it. In the article, scientists want to protect the ocean and the animals that live in it.",
+      "examples": [
+        "I wear a helmet to protect my head when I ride my bike.",
+        "The mother bird sat on her nest to protect her eggs."
+      ]
+    },
+    {
+      "word": "illegally",
+      "partOfSpeech": "adverb",
+      "pronunciation": "ih-LEE-guh-lee",
+      "articleQuote": "But some boats that are fishing illegally may turn it off, so they can’t be tracked or identified.",
+      "meaning": "Doing something illegally means doing it in a way that breaks the law. Laws are rules that everyone must follow. In the article, some boats fish in places where the rules say fishing is not allowed.",
+      "examples": [
+        "It is against the law to park illegally in front of the school.",
+        "The man was in trouble because he was selling things illegally."
+      ]
+    },
+    {
+      "word": "valuable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "VAL-yuh-bul",
+      "articleQuote": "Knowing where the boats are is valuable information.",
+      "meaning": "Something valuable is very useful or worth a lot. People want to keep it and take care of it. In the article, knowing where the boats are is valuable because it helps scientists protect the ocean.",
+      "examples": [
+        "My grandmother keeps her gold ring in a box because it is valuable.",
+        "A map is valuable when you are lost in the park."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "GPS",
+      "articleQuote": "They attached small GPS trackers and recording devices to the tail feathers of three different types of seabirds",
+      "meaning": "The scientists put tiny GPS trackers on seabirds. That is how they learned where the birds flew each day.\n\nGPS is a way to find where something is on Earth. Satellites high up in space send signals down. A small GPS device listens to those signals. Then it figures out exactly where it is, like a dot on a map.\n\nYou may have seen GPS in a family car. It shows the car as a dot on a map and tells the driver where to turn. A GPS tracker on a bird works the same way, but it saves the dots so scientists can see the whole trip.\n\nSo GPS helps us find where things are, even far out over the ocean."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did scientists put on the seabirds?",
+      "options": [
+        "Tiny hats",
+        "Small GPS trackers and recording devices",
+        "Bright paint",
+        "Heavy metal rings"
+      ],
+      "answerIndex": 1,
+      "explanation": "The trackers showed where the birds went. The devices recorded sounds."
+    },
+    {
+      "question": "Why do seabirds follow fishing boats?",
+      "options": [
+        "They like the loud engines",
+        "They want to ride on the boats",
+        "They have learned there are usually fish near the boats",
+        "They are lost"
+      ],
+      "answerIndex": 2,
+      "explanation": "Crews often throw leftover bait and unwanted fish into the water, so the birds get a meal."
+    },
+    {
+      "question": "How did scientists know a boat was near a bird?",
+      "options": [
+        "They heard boat engine sounds on the bird's recording",
+        "The bird sent a text message",
+        "A crew member told them",
+        "They saw it on TV"
+      ],
+      "answerIndex": 0,
+      "explanation": "A computer program found the deep sounds of engines in the recordings. Then scientists matched them to the GPS."
+    },
+    {
+      "question": "What does it mean to fish \"illegally\"?",
+      "options": [
+        "To fish very slowly",
+        "To fish at night",
+        "To fish with a friend",
+        "To fish in a way that breaks the law"
+      ],
+      "answerIndex": 3,
+      "explanation": "Illegally means breaking the law. Some boats fish where the rules say they must not."
+    },
+    {
+      "question": "What does GPS help people do?",
+      "options": [
+        "Find where something is on Earth",
+        "Catch more fish",
+        "Make boats go faster",
+        "Keep birds warm"
+      ],
+      "answerIndex": 0,
+      "explanation": "GPS uses signals from satellites to show where a thing is, like a dot on a map."
+    }
+  ]
+}

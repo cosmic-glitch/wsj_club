@@ -1,0 +1,453 @@
+[
+  {
+    "k": "protect",
+    "t": "protect",
+    "kind": "vocab",
+    "pron": "pruh-TEKT",
+    "forms": [
+      "protect",
+      "protected"
+    ],
+    "text": "To protect something is to keep it safe from harm. Scientists want to protect the ocean.",
+    "audio": true
+  },
+  {
+    "k": "illegally",
+    "t": "illegally",
+    "kind": "vocab",
+    "pron": "ih-LEE-guh-lee",
+    "forms": [
+      "illegally"
+    ],
+    "text": "Illegally means in a way that breaks the law. Some boats fish where the rules say they must not.",
+    "audio": true
+  },
+  {
+    "k": "valuable",
+    "t": "valuable",
+    "kind": "vocab",
+    "pron": "VAL-yuh-bul",
+    "forms": [
+      "valuable"
+    ],
+    "text": "Something valuable is very useful or worth a lot. Knowing where boats are is valuable to scientists.",
+    "audio": true
+  },
+  {
+    "k": "seabird",
+    "t": "seabirds",
+    "kind": "word",
+    "forms": [
+      "seabirds",
+      "seabird"
+    ],
+    "text": "Seabirds are birds that live near the ocean and find their food in it.",
+    "audio": true
+  },
+  {
+    "k": "long-distance",
+    "t": "long-distance",
+    "kind": "phrase",
+    "forms": [
+      "long-distance"
+    ],
+    "text": "Long-distance means going a long way. These birds fly far over the ocean.",
+    "audio": true
+  },
+  {
+    "k": "spies",
+    "t": "spies",
+    "kind": "word",
+    "forms": [
+      "spies"
+    ],
+    "text": "A spy secretly watches to learn things. Here, the birds are like spies because they find boats without anyone sending them.",
+    "audio": true
+  },
+  {
+    "k": "hidden",
+    "t": "hidden",
+    "kind": "word",
+    "forms": [
+      "hidden"
+    ],
+    "text": "Hidden means hard to see or find.",
+    "audio": true
+  },
+  {
+    "k": "fishing-boats",
+    "t": "fishing boats",
+    "kind": "phrase",
+    "forms": [
+      "fishing boats",
+      "fishing boat"
+    ],
+    "text": "Fishing boats are ships that go out on the sea to catch fish.",
+    "audio": true
+  },
+  {
+    "k": "standard",
+    "t": "standard",
+    "kind": "word",
+    "forms": [
+      "standard"
+    ],
+    "text": "Standard means the usual way that most people do something.",
+    "audio": true
+  },
+  {
+    "k": "tracking",
+    "t": "tracking",
+    "kind": "word",
+    "forms": [
+      "tracking"
+    ],
+    "text": "Tracking means following where something goes.",
+    "audio": true
+  },
+  {
+    "k": "signals",
+    "t": "signals",
+    "kind": "word",
+    "forms": [
+      "signals",
+      "signal"
+    ],
+    "text": "A signal is a message sent through the air, like a radio wave. Boats send signals to show where they are.",
+    "audio": true
+  },
+  {
+    "k": "protected-areas",
+    "t": "protected areas",
+    "kind": "phrase",
+    "forms": [
+      "protected areas"
+    ],
+    "text": "Protected areas are places where rules keep nature safe. Fishing is not allowed in some of them.",
+    "audio": true
+  },
+  {
+    "k": "radar",
+    "t": "radar",
+    "kind": "word",
+    "forms": [
+      "radar"
+    ],
+    "text": "Radar uses radio waves to find where things are, even far away.",
+    "audio": true
+  },
+  {
+    "k": "identifies",
+    "t": "identifies",
+    "kind": "word",
+    "forms": [
+      "identifies",
+      "identified"
+    ],
+    "text": "To identify something is to tell who or what it is.",
+    "audio": true
+  },
+  {
+    "k": "global",
+    "t": "global",
+    "kind": "word",
+    "forms": [
+      "global"
+    ],
+    "text": "Global means all around the world.",
+    "audio": true
+  },
+  {
+    "k": "law",
+    "t": "law",
+    "kind": "word",
+    "forms": [
+      "law"
+    ],
+    "text": "A law is a rule that everyone in a country must follow.",
+    "audio": true
+  },
+  {
+    "k": "tackle",
+    "t": "tackle",
+    "kind": "word",
+    "forms": [
+      "tackle"
+    ],
+    "text": "To tackle a problem is to try hard to fix it.",
+    "audio": true
+  },
+  {
+    "k": "researchers",
+    "t": "researchers",
+    "kind": "word",
+    "forms": [
+      "researchers"
+    ],
+    "text": "Researchers are scientists who study something to learn new things.",
+    "audio": true
+  },
+  {
+    "k": "university-of-oxford",
+    "t": "University of Oxford",
+    "kind": "name",
+    "forms": [
+      "University of Oxford"
+    ],
+    "text": "The University of Oxford is a very old school for grown-ups in England.",
+    "audio": true
+  },
+  {
+    "k": "unusual",
+    "t": "unusual",
+    "kind": "word",
+    "forms": [
+      "unusual"
+    ],
+    "text": "Unusual means different from what you expect.",
+    "audio": true
+  },
+  {
+    "k": "gps",
+    "t": "GPS",
+    "kind": "name",
+    "forms": [
+      "GPS"
+    ],
+    "text": "GPS is a way to find where something is, using signals from satellites in space.",
+    "audio": true
+  },
+  {
+    "k": "trackers",
+    "t": "trackers",
+    "kind": "word",
+    "forms": [
+      "trackers"
+    ],
+    "text": "A tracker is a small device that shows where something goes.",
+    "audio": true
+  },
+  {
+    "k": "devices",
+    "t": "devices",
+    "kind": "word",
+    "forms": [
+      "devices"
+    ],
+    "text": "Devices are small machines that do a job.",
+    "audio": true
+  },
+  {
+    "k": "tail-feathers",
+    "t": "tail feathers",
+    "kind": "phrase",
+    "forms": [
+      "tail feathers"
+    ],
+    "text": "Tail feathers are the long feathers at the back of a bird.",
+    "audio": true
+  },
+  {
+    "k": "northern-gannets",
+    "t": "northern gannets",
+    "kind": "name",
+    "forms": [
+      "northern gannets",
+      "gannets"
+    ],
+    "text": "Northern gannets are large white seabirds. They dive into the sea to catch fish.",
+    "audio": true
+  },
+  {
+    "k": "north-atlantic",
+    "t": "North Atlantic",
+    "kind": "name",
+    "forms": [
+      "North Atlantic"
+    ],
+    "text": "The North Atlantic is the northern part of the big ocean between America and Europe.",
+    "audio": true
+  },
+  {
+    "k": "balearic-shearwaters",
+    "t": "Balearic shearwaters",
+    "kind": "name",
+    "forms": [
+      "Balearic shearwaters",
+      "shearwaters"
+    ],
+    "text": "Balearic shearwaters are brown and white seabirds. They are very rare.",
+    "audio": true
+  },
+  {
+    "k": "mediterranean-sea",
+    "t": "Mediterranean Sea",
+    "kind": "name",
+    "forms": [
+      "Mediterranean Sea"
+    ],
+    "text": "The Mediterranean Sea is a big sea with Europe, Africa, and Asia around it.",
+    "audio": true
+  },
+  {
+    "k": "westland-petrels",
+    "t": "Westland petrels",
+    "kind": "name",
+    "forms": [
+      "Westland petrels"
+    ],
+    "text": "Westland petrels are big dark seabirds. They live near New Zealand.",
+    "audio": true
+  },
+  {
+    "k": "new-zealand",
+    "t": "New Zealand",
+    "kind": "name",
+    "forms": [
+      "New Zealand"
+    ],
+    "text": "New Zealand is a country made of islands in the Pacific Ocean.",
+    "audio": true
+  },
+  {
+    "k": "stress",
+    "t": "stress",
+    "kind": "word",
+    "forms": [
+      "stress"
+    ],
+    "text": "Stress is a worried, upset feeling.",
+    "audio": true
+  },
+  {
+    "k": "batteries",
+    "t": "batteries",
+    "kind": "word",
+    "forms": [
+      "batteries"
+    ],
+    "text": "Batteries store power so a device can work.",
+    "audio": true
+  },
+  {
+    "k": "crews",
+    "t": "crews",
+    "kind": "word",
+    "forms": [
+      "crews"
+    ],
+    "text": "A crew is the group of people who work on a boat.",
+    "audio": true
+  },
+  {
+    "k": "bait",
+    "t": "bait",
+    "kind": "word",
+    "forms": [
+      "bait"
+    ],
+    "text": "Bait is food used to attract fish so they can be caught.",
+    "audio": true
+  },
+  {
+    "k": "recordings",
+    "t": "recordings",
+    "kind": "word",
+    "forms": [
+      "recordings"
+    ],
+    "text": "A recording is a saved sound or video.",
+    "audio": true
+  },
+  {
+    "k": "computer-program",
+    "t": "computer program",
+    "kind": "phrase",
+    "forms": [
+      "computer program"
+    ],
+    "text": "A computer program is a set of steps that tells a computer what to do.",
+    "audio": true
+  },
+  {
+    "k": "engines",
+    "t": "engines",
+    "kind": "word",
+    "forms": [
+      "engines"
+    ],
+    "text": "An engine is the machine that makes a boat or car go.",
+    "audio": true
+  },
+  {
+    "k": "endangered",
+    "t": "endangered",
+    "kind": "word",
+    "forms": [
+      "endangered"
+    ],
+    "text": "Endangered means in danger of dying out forever.",
+    "audio": true
+  },
+  {
+    "k": "rarest",
+    "t": "rarest",
+    "kind": "word",
+    "forms": [
+      "rarest"
+    ],
+    "text": "Rarest means there are fewer of them than any other kind.",
+    "audio": true
+  },
+  {
+    "k": "long-lines",
+    "t": "long lines",
+    "kind": "phrase",
+    "forms": [
+      "long lines"
+    ],
+    "text": "Long lines are very long fishing ropes with many hooks on them.",
+    "audio": true
+  },
+  {
+    "k": "hooks",
+    "t": "hooks",
+    "kind": "word",
+    "forms": [
+      "hooks",
+      "hooked"
+    ],
+    "text": "A hook is a bent, sharp piece of metal used to catch fish.",
+    "audio": true
+  },
+  {
+    "k": "nets",
+    "t": "nets",
+    "kind": "word",
+    "forms": [
+      "nets"
+    ],
+    "text": "A net is a bag made of rope with holes. Fishers use it to catch fish.",
+    "audio": true
+  },
+  {
+    "k": "open-ocean",
+    "t": "open ocean",
+    "kind": "phrase",
+    "forms": [
+      "open ocean"
+    ],
+    "text": "The open ocean is the wide sea far from land.",
+    "audio": true
+  },
+  {
+    "k": "albatrosses",
+    "t": "albatrosses",
+    "kind": "name",
+    "forms": [
+      "albatrosses"
+    ],
+    "text": "Albatrosses are huge seabirds with very long wings. They can fly for days.",
+    "audio": true
+  }
+]
