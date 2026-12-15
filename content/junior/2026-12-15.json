@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-15",
+  "title": "America’s packaging giant is back in its box",
+  "articleUrl": "https://www.economist.com/business/2026/12/09/americas-packaging-giant-is-back-in-its-box",
+  "articlePageUrl": "/articles/junior/2026-12-15.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "orchestrated",
+      "partOfSpeech": "verb",
+      "pronunciation": "OR-kuh-stray-tid",
+      "articleQuote": "the deal orchestrated by his predecessor",
+      "meaning": "To orchestrate something is to plan it and organise all its parts, the way a conductor leads an orchestra so every instrument plays at the right time. Here, the old boss arranged the whole deal to buy another company.",
+      "examples": [
+        "My big sister orchestrated the surprise party, from the cake to the hiding spot.",
+        "The coach orchestrated a clever play, and every player knew exactly where to run."
+      ]
+    },
+    {
+      "word": "sluggish",
+      "partOfSpeech": "adjective",
+      "pronunciation": "SLUG-ish",
+      "articleQuote": "Demand for containerboard has been sluggish every year",
+      "meaning": "Sluggish means slow and lacking energy, like a slug. A sluggish person, machine, or business moves along more slowly than it should. Here, the number of people wanting to buy boxes has grown only slowly.",
+      "examples": [
+        "I felt sluggish on Monday morning after staying up too late.",
+        "The old computer was so sluggish that it took a minute to open a game."
+      ]
+    },
+    {
+      "word": "gush",
+      "partOfSpeech": "verb",
+      "pronunciation": "GUSH",
+      "articleQuote": "gushes Michael Roxland, who covers the industry",
+      "meaning": "To gush is to talk about something with a lot of excited praise, as if the words are pouring out like water from a pipe. Here, an expert is very enthusiastic about how interesting cardboard has become.",
+      "examples": [
+        "My friend gushed about the new movie for the whole bus ride.",
+        "Grandma gushed over my drawing and hung it on the fridge."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Merger",
+      "articleQuote": "In January 2025 the company acquired DS Smith, a British packaging firm",
+      "meaning": "What happens when one company buys another? Sometimes two become one, and sometimes that goes badly.\n\nA **merger** is when two companies join together into one bigger company. Often one company buys the other, which is called an acquisition. Companies do it to get more customers, save money, or grow faster. If it does not work out, the company can do a **spin-off**, which means setting the other business free to be its own company again.\n\nPicture two school clubs deciding to combine into one big club. They hope to share supplies and have more members. But if one club likes quiet board games and the other loves loud sports, they may argue all the time. After a year, they might split back into two clubs.\n\nIn the article, International Paper bought a British company, DS Smith, but the two sides turned out to be too different to work well together. So the company spun DS Smith back out.\n\nTakeaway: a merger joins two companies into one, but it only works if the two can really fit together."
+    },
+    {
+      "name": "Profit margin",
+      "articleQuote": "giving a boost to margins",
+      "meaning": "Two lemonade stands each sell 100 cups. Does that mean they earn the same? Not always.\n\nA **profit margin** is how much money a business keeps from each dollar it sells, after paying its costs. If it sells a cup for $1 and spends 85 cents making it, it keeps 15 cents, which is a 15% margin. A bigger margin means the business is better at turning sales into profit.\n\nSay you sell lemonade for $1 a cup. Lemons and sugar cost you 85 cents a cup. Your friend's stand sells for $1 too, but her costs are only 60 cents. She keeps 40 cents, so her margin is much bigger, even though you both sold the same number of cups.\n\nIn the article, prices for boxes rose faster than the cost of making them, so the box-makers kept more of each dollar. One smaller company even had a higher margin than its bigger rivals.\n\nTakeaway: profit margin tells you how much of each dollar sold a business gets to keep."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did International Paper spin DS Smith back out?",
+      "options": [
+        "The two companies were hard to combine and it was not as profitable as hoped",
+        "DS Smith stopped making boxes",
+        "The British government banned the deal",
+        "International Paper ran out of cardboard"
+      ],
+      "answerIndex": 0,
+      "explanation": "Europe and North America had different markets, which made it hard to save money, so the deal was reversed."
+    },
+    {
+      "question": "How did closing old mills help box prices go up?",
+      "options": [
+        "It made boxes cost less to ship",
+        "It cut the supply of boxes, so the market got tighter",
+        "It made people want smaller boxes",
+        "It forced customers to buy from Europe"
+      ],
+      "answerIndex": 1,
+      "explanation": "Total supply fell by roughly 10%, so prices rose faster than the box-makers' costs."
+    },
+    {
+      "question": "What does 'sluggish' mean?",
+      "options": [
+        "Very fast",
+        "Slow and lacking energy",
+        "Loud and angry",
+        "Cheap and plentiful"
+      ],
+      "answerIndex": 1,
+      "explanation": "Demand for boxes has grown only slowly, so it is called sluggish."
+    },
+    {
+      "question": "What is a merger?",
+      "options": [
+        "When a company closes a factory",
+        "When two companies join together into one",
+        "When a company raises its prices",
+        "When a company changes its name"
+      ],
+      "answerIndex": 1,
+      "explanation": "International Paper's purchase of DS Smith was a merger, and later it was undone."
+    },
+    {
+      "question": "A shop sells a toy for $10 and spends $8 to make it. What is its profit margin?",
+      "options": [
+        "8%",
+        "20%",
+        "80%",
+        "2%"
+      ],
+      "answerIndex": 1,
+      "explanation": "It keeps $2 of each $10 sold, which is 20%."
+    }
+  ]
+}
