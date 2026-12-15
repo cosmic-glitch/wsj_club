@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-15",
+  "title": "The era of internet anonymity is over",
+  "articleUrl": "https://www.economist.com/business/2026/12/14/the-era-of-internet-anonymity-is-over",
+  "articlePageUrl": "/articles/2026-12-15.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "pseudonymity",
+      "partOfSpeech": "noun",
+      "pronunciation": "soo-doh-NIM-ih-tee",
+      "articleQuote": "Social-media sites where pseudonymity is expected",
+      "meaning": "Pseudonymity is the state of using a made-up name instead of your real one. It is different from complete anonymity: a pseudonym is a consistent fake identity, such as a username, that people can recognise and follow over time, even though it is not tied to your legal name. The word comes from the Greek for \"false name\". Here the writer means websites where users are expected to hide behind nicknames, so forcing real identities would drive them away.",
+      "examples": [
+        "On the gaming forum, her pseudonymity let her argue freely without her teachers ever finding out.",
+        "Writers who publish under a pen name enjoy a kind of pseudonymity that protects their private lives."
+      ]
+    },
+    {
+      "word": "eschewing",
+      "partOfSpeech": "verb",
+      "pronunciation": "es-CHOO-ing",
+      "articleQuote": "Eschewing real names has allowed the internet’s denizens to join online political movements",
+      "meaning": "To eschew something is to deliberately avoid it or keep away from it, usually on principle or by choice. \"Eschewing\" is the -ing form. It is a formal word you will meet in serious writing, and it is often used about giving up something that most people accept. Here the writer says that choosing not to use real names online let people take part in politics and other activities without being exposed.",
+      "examples": [
+        "The monk eschewed expensive clothes and lived in a plain wool robe.",
+        "Eschewing sugary drinks, she drank only water during the whole season."
+      ]
+    },
+    {
+      "word": "hone",
+      "partOfSpeech": "verb",
+      "pronunciation": "HOHN",
+      "articleQuote": "will be able to hone their analytics yet further with AI tools",
+      "meaning": "To hone something is to sharpen or perfect it over time, making it more precise and effective. It began as a word for sharpening a blade on a stone, and it is now used for skills, plans and tools. Do not confuse it with \"home in on\", which means to move toward a target. Here the writer says that big advertising companies will use AI to make their analysis of users even more exact.",
+      "examples": [
+        "She spent the summer honing her serve before the tennis tournament.",
+        "The chef honed the recipe over many months until every flavour was just right."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Re-identification: how a crowd of clues becomes one person",
+      "articleQuote": "it would take just 31 pieces of information to identify one person from the world’s then 2bn websurfers",
+      "meaning": "**Anonymity** means nobody knows who you are. But being unnamed is not the same as being unfindable. **Re-identification** (or de-anonymisation) is the trick of working out who someone is by combining many small clues, none of which names them.\n\nHere is the maths. Suppose a clue is true of about half of all people, like whether you own a dog. Each such clue cuts the pool of possible people in half: 8 billion, then 4 billion, then 2 billion, and so on. After only about 33 clues, you reach one person. The mathematician Terence Tao worked out in 2012 that 31 pieces of information were enough for the 2bn people then online. Even common facts, such as gender or pet ownership, quickly become a rare combination once they pile up. It is like a game of twenty questions where the answer is you.\n\nWhy does the article say this matters now? Connecting scattered clues across websites used to be slow and costly, so it was done only for important targets. The article reports a study in which AI agents matched professional investigators' results at one-eighteenth of the cost, for about $100 a profile. When something gets that cheap, it can be done to everyone, so anonymity that relied on being too much work to break begins to fail."
+    },
+    {
+      "name": "Revealed preference: what people do versus what they say",
+      "articleQuote": "internet users’ revealed preference has been for convenience over privacy",
+      "meaning": "**Revealed preference** is an idea from economics: to learn what people truly value, watch what they choose, not what they say. Ask people and most will say privacy matters a lot. But if they click \"accept all cookies\" without reading, because it is quicker, their actions reveal that they value convenience more.\n\nThe idea is useful because words are cheap and choices cost something. A person who says they love healthy food but buys candy every day has revealed a different preference. Economists, companies and governments often trust choices over surveys for exactly this reason.\n\nIn the article, the writer uses it to explain why privacy has been so easy to lose. The article notes that few people are diligent about rejecting cookies on every site, so for decades people traded away privacy for ease. The writer suggests that mass identification might make people rethink, which would be a change in preference. But the article also warns that, for now, most people can't or won't disappear."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the difference between pseudonymity and complete anonymity?",
+      "options": [
+        "Pseudonymity means using a consistent made-up name; anonymity means no name at all",
+        "They mean exactly the same thing",
+        "Pseudonymity means using your real name",
+        "Anonymity means being famous"
+      ],
+      "answerIndex": 0,
+      "explanation": "A pseudonym is a made-up name people can recognise over time, while anonymity means no identity is attached at all."
+    },
+    {
+      "question": "According to the article, why does AI make online anonymity harder to protect?",
+      "options": [
+        "It deletes all websites",
+        "It can connect scattered clues about a person quickly and cheaply",
+        "It makes passwords longer",
+        "It stops people using the internet"
+      ],
+      "answerIndex": 1,
+      "explanation": "AI agents matched professional investigators' results at one-eighteenth of the cost, so piecing clues together can now be done at scale."
+    },
+    {
+      "question": "If each clue about a person cuts the pool of candidates roughly in half, why do only a few dozen clues identify someone?",
+      "options": [
+        "Because halving over and over shrinks billions of people to one very quickly",
+        "Because everyone has the same clues",
+        "Because clues are always secret",
+        "Because the internet has only 31 users"
+      ],
+      "answerIndex": 0,
+      "explanation": "Terence Tao noted that 31 pieces of information were enough to single out one person among 2bn websurfers, since each clue halves the pool."
+    },
+    {
+      "question": "What happened to visitors of sites where porn might be found after Britain's age-gating law took effect?",
+      "options": [
+        "Their number rose by 37%",
+        "Their number dropped by 37%",
+        "Nothing changed",
+        "The sites closed"
+      ],
+      "answerIndex": 1,
+      "explanation": "Ofcom notes that visitors dropped by 37% since the law came into effect in July 2025, though some of this may be due to other factors."
+    },
+    {
+      "question": "What does \"revealed preference\" suggest about internet users and privacy?",
+      "options": [
+        "People always choose privacy over convenience",
+        "What people actually do, such as ignoring cookie choices, shows they have valued convenience more",
+        "People never use the internet",
+        "Companies decide what users prefer"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article says users' revealed preference has been for convenience over privacy, as few bother to reject cookies on every site."
+    }
+  ]
+}
