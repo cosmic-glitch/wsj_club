@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-15",
+  "title": "Drones drop mosquitoes to save Hawaii's birds",
+  "articleUrl": "https://www.timeforkids.com/g34/birds-in-trouble-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-15.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "technique",
+      "partOfSpeech": "noun",
+      "pronunciation": "tek-NEEK",
+      "articleQuote": "“This technique uses mosquitoes to fight mosquitoes,” says scientist Christa Seidl.",
+      "meaning": "A technique is a way of doing something. It is a method that people try and get better at. In the article, the technique is a new way to protect birds, by using mosquitoes to fight mosquitoes.",
+      "examples": [
+        "My dad showed me a new technique for tying my shoes.",
+        "The art teacher taught us a technique for painting clouds."
+      ]
+    },
+    {
+      "word": "committed",
+      "partOfSpeech": "adjective",
+      "pronunciation": "kuh-MIT-id",
+      "articleQuote": "“Everyone is so committed and works so hard because we understand that it is our responsibility, our kuleana, to save these birds,” Farmer says.",
+      "meaning": "If you are committed, you care a lot and you do not give up. You keep working until the job is done. In the article, the people saving the birds are committed to helping them.",
+      "examples": [
+        "My sister is committed to learning piano, so she practices every day.",
+        "The whole class was committed to keeping the playground clean."
+      ]
+    },
+    {
+      "word": "thrive",
+      "partOfSpeech": "verb",
+      "pronunciation": "THRYV",
+      "articleQuote": "In English, it translates to “So the forest birds thrive.”",
+      "meaning": "To thrive means to grow well and be healthy and strong. A plant thrives when it gets sun and water. In the article, the hope is that the forest birds will thrive again.",
+      "examples": [
+        "Our garden thrived after a week of sunny days and gentle rain.",
+        "My puppy thrives when he gets lots of food, play, and hugs."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Native species",
+      "articleQuote": "Mosquitoes are not native to Hawaii.",
+      "meaning": "The article says mosquitoes are not native to Hawaii. That means they did not start out there. People brought them by accident, long ago.\n\nA native species is a kind of plant or animal that belongs in a place. It has lived there for a very long time. Honeycreepers are native to Hawaii. You will not find them living wild anywhere else. A squirrel in your park is native to your area, but a parrot from far away is not.\n\nWhen a new kind of animal arrives, it can cause trouble. The native animals have never met it before. Honeycreepers never met mosquitoes, so they were not ready for the sickness mosquitoes carry.\n\nSo native means a living thing that belongs in a place, and a newcomer can hurt the ones that were there first."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does Adam Knox do twice a week?",
+      "options": [
+        "He flies a drone that drops mosquitoes in a forest",
+        "He counts birds on the beach",
+        "He builds nests for birds",
+        "He catches mosquitoes with a net"
+      ],
+      "answerIndex": 0,
+      "explanation": "Knox is a drone pilot. He drops pods of mosquitoes into the forest."
+    },
+    {
+      "question": "Why are honeycreepers in danger?",
+      "options": [
+        "They cannot find water",
+        "A sickness spread by mosquitoes can kill them",
+        "Drones scare them away",
+        "There is too much snow"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mosquitoes spread a bird disease called avian malaria, and one bite can kill a honeycreeper."
+    },
+    {
+      "question": "Why do the dropped mosquitoes help?",
+      "options": [
+        "They eat the other mosquitoes",
+        "They make nests for the birds",
+        "They are all males, and their eggs with wild mosquitoes will not hatch",
+        "They sing to the birds"
+      ],
+      "answerIndex": 2,
+      "explanation": "The eggs do not hatch, so over time there are fewer mosquitoes."
+    },
+    {
+      "question": "What does \"native\" mean?",
+      "options": [
+        "Very big",
+        "Very fast",
+        "Very loud",
+        "Belonging in a place from long ago"
+      ],
+      "answerIndex": 3,
+      "explanation": "A native species has lived in a place for a very long time. Mosquitoes are not native to Hawaii."
+    },
+    {
+      "question": "Why did the team switch from helicopters to drones?",
+      "options": [
+        "Drones are quieter and cost less",
+        "Helicopters were lost",
+        "Drones are bigger",
+        "The birds like drones"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says drones are quieter, cost less, and let the team choose the timing."
+    }
+  ]
+}
