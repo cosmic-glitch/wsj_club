@@ -1,0 +1,642 @@
+[
+  {
+    "k": "dawdles",
+    "t": "dawdles",
+    "kind": "vocab",
+    "pron": "DAW-dulz",
+    "forms": [
+      "dawdles"
+    ],
+    "text": "To dawdle is to move slowly and waste time instead of getting on with things. Here a family that lingers after the park gates open pays for it later: Len Testa reckons each minute lost costs about two more in queues.",
+    "audio": true
+  },
+  {
+    "k": "bewildering",
+    "t": "bewildering",
+    "kind": "vocab",
+    "pron": "bih-WIL-der-ing",
+    "forms": [
+      "bewildering"
+    ],
+    "text": "Bewildering means so confusing, with so many parts or choices, that you feel lost. The writer uses it for Disney World's tangle of passes, return times and booking windows.",
+    "audio": true
+  },
+  {
+    "k": "angst",
+    "t": "angst",
+    "kind": "vocab",
+    "pron": "AHNGKST",
+    "forms": [
+      "angst"
+    ],
+    "text": "Angst is a vague, deep feeling of unease or anxiety, borrowed from the German word for fear. Here it is the gloomy mood of visitors, and of Americans generally, that does not match the facts.",
+    "audio": true
+  },
+  {
+    "k": "lightning-lanes",
+    "t": "Lightning Lanes",
+    "kind": "name",
+    "forms": [
+      "Lightning Lanes",
+      "Lightning Lane"
+    ],
+    "text": "Lightning Lanes are Disney World's paid fast passes: you pay extra to return to a ride at a set time and join a shorter line. Anyone who does not pay waits in the free standby line.",
+    "audio": true
+  },
+  {
+    "k": "return-times",
+    "t": "return times",
+    "kind": "name",
+    "forms": [
+      "return times"
+    ],
+    "text": "A return time is the slot, such as 2:15pm, when a pre-booked guest may come back to a ride and use the shorter line instead of waiting at the start.",
+    "audio": true
+  },
+  {
+    "k": "standby",
+    "t": "standby",
+    "kind": "word",
+    "forms": [
+      "Standby",
+      "standby"
+    ],
+    "text": "Standby means waiting in reserve, ready to be used if needed, as with a standby flight ticket. At Disney it is the ordinary free queue for guests who have not paid or booked ahead.",
+    "audio": true
+  },
+  {
+    "k": "jump-the-queue",
+    "t": "jump the queue",
+    "kind": "phrase",
+    "forms": [
+      "jump the queue"
+    ],
+    "text": "To jump the queue is to get ahead of people who were waiting before you, often by paying or by cheating. Here it is legal: guests pay for passes that let them skip the standby line.",
+    "audio": true
+  },
+  {
+    "k": "heatmap",
+    "t": "heatmap-style",
+    "kind": "word",
+    "forms": [
+      "heatmap-style"
+    ],
+    "text": "A heatmap is a chart that uses colour to show how big values are, with hotter colours for higher numbers. Thrill Data uses such charts to show when ride return times tend to be open.",
+    "audio": true
+  },
+  {
+    "k": "tap-in",
+    "t": "tapping in",
+    "kind": "phrase",
+    "forms": [
+      "tapping in",
+      "tap into",
+      "tapped in"
+    ],
+    "text": "To tap in is to touch your phone or wristband to a reader to register your entry. At Disney, tapping in for one ride lets you book the next.",
+    "audio": true
+  },
+  {
+    "k": "humbler-fare",
+    "t": "humbler fare",
+    "kind": "phrase",
+    "forms": [
+      "humbler fare"
+    ],
+    "text": "Fare here is not a ticket price but the kind of thing on offer, as in 'simple fare'. Humbler fare means plainer, less popular rides such as Dumbo or the teacups.",
+    "audio": true
+  },
+  {
+    "k": "navigate",
+    "t": "navigate",
+    "kind": "word",
+    "forms": [
+      "navigate",
+      "navigate."
+    ],
+    "text": "To navigate is to find your way through something, such as a place or a complicated system. Here guests must find a path through Disney's maze of rules and bookings.",
+    "audio": true
+  },
+  {
+    "k": "sprung-up",
+    "t": "sprung up",
+    "kind": "phrase",
+    "forms": [
+      "has sprung up",
+      "sprung up"
+    ],
+    "text": "To spring up means to appear suddenly and in large numbers. A small army of third-party helpers has sprung up around Disney's complicated systems.",
+    "audio": true
+  },
+  {
+    "k": "third-parties",
+    "t": "third parties",
+    "kind": "name",
+    "forms": [
+      "third parties"
+    ],
+    "text": "A third party is someone outside the two main sides of a deal. Here the two sides are Disney and its guests, and the third parties are independent websites that sell help.",
+    "audio": true
+  },
+  {
+    "k": "hellscape",
+    "t": "hellscape",
+    "kind": "word",
+    "forms": [
+      "hellscape"
+    ],
+    "text": "A hellscape is a place or situation that feels like a nightmare. The mother's phrase is an exaggeration, mixing frustration with a joking tone.",
+    "audio": true
+  },
+  {
+    "k": "dystopian",
+    "t": "dystopian",
+    "kind": "word",
+    "forms": [
+      "dystopian"
+    ],
+    "text": "Dystopian describes a society that is grim, unfair or controlled, the opposite of a utopia. The mother used it playfully to complain about the planning process.",
+    "audio": true
+  },
+  {
+    "k": "logistical",
+    "t": "logistical",
+    "kind": "word",
+    "forms": [
+      "logistical"
+    ],
+    "text": "Logistics means organising the details of moving people or things, such as timing, transport and bookings. A logistical hassle is trouble with arrangements, not with the fun itself.",
+    "audio": true
+  },
+  {
+    "k": "dining-reservations",
+    "t": "dining reservations",
+    "kind": "name",
+    "forms": [
+      "dining reservations"
+    ],
+    "text": "A reservation is a table held in advance. At Disney World these open 60 days ahead at 6am Eastern time, so planners must be ready early.",
+    "audio": true
+  },
+  {
+    "k": "checkable",
+    "t": "checkable measures",
+    "kind": "phrase",
+    "forms": [
+      "checkable measures"
+    ],
+    "text": "Checkable measures are facts that can be verified with data, such as attendance and queue lengths, in contrast to a feeling that the park is worse.",
+    "audio": true
+  },
+  {
+    "k": "attendance",
+    "t": "attendance",
+    "kind": "word",
+    "forms": [
+      "attendance"
+    ],
+    "text": "Attendance is the number of people who show up. Here it is the count of visitors to Disney World's parks, which in 2025 was about a sixth lower than in 2019.",
+    "audio": true
+  },
+  {
+    "k": "themed-entertainment-association",
+    "t": "Themed Entertainment Association",
+    "kind": "name",
+    "forms": [
+      "Themed Entertainment Association",
+      "TEA"
+    ],
+    "text": "The Themed Entertainment Association is an industry group for theme-park and attraction businesses. It publishes the attendance estimates the article relies on.",
+    "audio": true
+  },
+  {
+    "k": "upshot",
+    "t": "upshot",
+    "kind": "word",
+    "forms": [
+      "upshot"
+    ],
+    "text": "The upshot is the final result or main takeaway of a situation. Here the result is that standby queues got shorter even as people believe the place is more crowded.",
+    "audio": true
+  },
+  {
+    "k": "pandemic",
+    "t": "the pandemic",
+    "kind": "name",
+    "forms": [
+      "the pandemic"
+    ],
+    "text": "The pandemic here is Covid-19, which closed many attractions in 2020. Comparisons use 2019 as the last normal year before it.",
+    "audio": true
+  },
+  {
+    "k": "perception",
+    "t": "perception",
+    "kind": "word",
+    "forms": [
+      "perception"
+    ],
+    "text": "Perception is how something seems to you, which can differ from the facts. The article's paradox is that perceptions of Disney, like those of the economy, are worse than the numbers.",
+    "audio": true
+  },
+  {
+    "k": "chief-executive",
+    "t": "chief executive",
+    "kind": "name",
+    "forms": [
+      "chief executive"
+    ],
+    "text": "A chief executive, or CEO, is the top manager of a company. Josh D'Amaro took over that job at Disney in March.",
+    "audio": true
+  },
+  {
+    "k": "investors",
+    "t": "investors",
+    "kind": "word",
+    "forms": [
+      "investors"
+    ],
+    "text": "Investors are people and funds who put money into a company hoping to profit. A chief executive speaks to them regularly about how the business is doing.",
+    "audio": true
+  },
+  {
+    "k": "attractions",
+    "t": "attractions",
+    "kind": "word",
+    "forms": [
+      "attractions"
+    ],
+    "text": "Attractions are things that draw visitors, such as rides, shows and exhibits.",
+    "audio": true
+  },
+  {
+    "k": "spectaculars",
+    "t": "spectaculars",
+    "kind": "word",
+    "forms": [
+      "spectaculars"
+    ],
+    "text": "A spectacular is a big, dazzling show, here the night-time displays like fireworks and light shows.",
+    "audio": true
+  },
+  {
+    "k": "single-site-employer",
+    "t": "single-site employer",
+    "kind": "phrase",
+    "forms": [
+      "single-site employer"
+    ],
+    "text": "A single-site employer is a company that employs many people in one location. With about 80,000 workers, Disney World is the largest in America.",
+    "audio": true
+  },
+  {
+    "k": "monorail",
+    "t": "monorail",
+    "kind": "word",
+    "forms": [
+      "monorail"
+    ],
+    "text": "A monorail is a train that runs on one rail, usually raised above the ground.",
+    "audio": true
+  },
+  {
+    "k": "aerial-gondola",
+    "t": "aerial-gondola",
+    "kind": "word",
+    "forms": [
+      "aerial-gondola"
+    ],
+    "text": "An aerial gondola is a cabin that hangs from a cable and carries passengers through the air, like a ski lift.",
+    "audio": true
+  },
+  {
+    "k": "shuttles",
+    "t": "shuttles",
+    "kind": "word",
+    "forms": [
+      "shuttles"
+    ],
+    "text": "To shuttle is to travel back and forth between places. The fleet of buses shuttles guests between hotels, parks and shops.",
+    "audio": true
+  },
+  {
+    "k": "funnelled",
+    "t": "funnelled",
+    "kind": "word",
+    "forms": [
+      "funnelled"
+    ],
+    "text": "To be funnelled is to be squeezed into a narrow channel, like liquid through a funnel. Most guests are directed into a small part of the huge site.",
+    "audio": true
+  },
+  {
+    "k": "acres",
+    "t": "acres",
+    "kind": "word",
+    "forms": [
+      "acres"
+    ],
+    "text": "An acre is a unit of land area, a bit smaller than a football field including its end zones. The article uses it to show how small Magic Kingdom is.",
+    "audio": true
+  },
+  {
+    "k": "gates",
+    "t": "gates",
+    "kind": "word",
+    "forms": [
+      "gates"
+    ],
+    "text": "Here the gates are the park's entrance, so passing through the gates means entering the park.",
+    "audio": true
+  },
+  {
+    "k": "inevitable",
+    "t": "inevitable",
+    "kind": "word",
+    "forms": [
+      "inevitable"
+    ],
+    "text": "Inevitable means certain to happen and impossible to avoid. With 50,000 people a day, queues cannot be avoided.",
+    "audio": true
+  },
+  {
+    "k": "schemes",
+    "t": "schemes",
+    "kind": "word",
+    "forms": [
+      "schemes"
+    ],
+    "text": "A scheme is a plan or system for achieving something, here ways to beat the lines.",
+    "audio": true
+  },
+  {
+    "k": "thesis",
+    "t": "master’s thesis",
+    "kind": "name",
+    "forms": [
+      "master’s thesis"
+    ],
+    "text": "A thesis is a long research paper written to earn a university degree. Len Testa’s master’s thesis was on dodging queues.",
+    "audio": true
+  },
+  {
+    "k": "enduring",
+    "t": "enduring",
+    "kind": "word",
+    "forms": [
+      "enduring"
+    ],
+    "text": "To endure is to put up with something unpleasant. Enduring a two-hour wait is what set Mr Testa on his path.",
+    "audio": true
+  },
+  {
+    "k": "minimise",
+    "t": "minimise",
+    "kind": "word",
+    "forms": [
+      "minimise"
+    ],
+    "text": "To minimise is to make as small as possible, here waiting time.",
+    "audio": true
+  },
+  {
+    "k": "conundrum",
+    "t": "conundrum",
+    "kind": "word",
+    "forms": [
+      "conundrum"
+    ],
+    "text": "A conundrum is a confusing problem with no easy answer. The travelling-salesman problem is a notorious one in computer science.",
+    "audio": true
+  },
+  {
+    "k": "notorious",
+    "t": "notorious",
+    "kind": "word",
+    "forms": [
+      "notorious"
+    ],
+    "text": "Notorious means widely known, usually for something bad. A notorious puzzle is famous for being hard.",
+    "audio": true
+  },
+  {
+    "k": "ebb-and-flow",
+    "t": "ebb and flow",
+    "kind": "phrase",
+    "forms": [
+      "ebb and flow"
+    ],
+    "text": "To ebb and flow is to rise and fall like the tide. Queues are short, then long, depending on the hour, so the best route keeps changing.",
+    "audio": true
+  },
+  {
+    "k": "explodes",
+    "t": "explodes",
+    "kind": "word",
+    "forms": [
+      "explodes"
+    ],
+    "text": "To explode here means to grow extremely fast, not to blow up. The number of possible routes balloons with each added stop.",
+    "audio": true
+  },
+  {
+    "k": "trn",
+    "t": "1.3trn",
+    "kind": "name",
+    "forms": [
+      "1.3trn"
+    ],
+    "text": "Trn is the Economist's short form for trillion, a thousand billion. About 1.3trn means roughly 1,300,000,000,000.",
+    "audio": true
+  },
+  {
+    "k": "dotted",
+    "t": "dotted",
+    "kind": "word",
+    "forms": [
+      "dotted"
+    ],
+    "text": "Dotted with something means scattered with it here and there. The safari landscape is dotted with real animals.",
+    "audio": true
+  },
+  {
+    "k": "splurge",
+    "t": "splurge",
+    "kind": "word",
+    "forms": [
+      "splurge"
+    ],
+    "text": "A splurge is an indulgent burst of spending on something special. A once-in-a-lifetime splurge is a trip where a couple spends a lot.",
+    "audio": true
+  },
+  {
+    "k": "annual-passholders",
+    "t": "annual passholders",
+    "kind": "name",
+    "forms": [
+      "annual passholders"
+    ],
+    "text": "Annual passholders pay once for a pass that lets them visit all year, so they drop in often.",
+    "audio": true
+  },
+  {
+    "k": "price-discrimination",
+    "t": "price discrimination",
+    "kind": "name",
+    "forms": [
+      "price discrimination"
+    ],
+    "text": "Price discrimination means charging different customers different prices for nearly the same thing, based on what each will pay. It is not about unfair treatment, only about telling buyers apart.",
+    "audio": true
+  },
+  {
+    "k": "exemplifies",
+    "t": "exemplifies",
+    "kind": "word",
+    "forms": [
+      "exemplifies"
+    ],
+    "text": "To exemplify something is to be a clear example of it. Disney's tiered pricing is a textbook example of price discrimination.",
+    "audio": true
+  },
+  {
+    "k": "tiered",
+    "t": "tiered",
+    "kind": "word",
+    "forms": [
+      "tiered"
+    ],
+    "text": "Tiered means arranged in levels, like layers of a cake. Disney's Lightning Lanes come in single-ride and multi-ride levels at different prices.",
+    "audio": true
+  },
+  {
+    "k": "bear",
+    "t": "what they will bear",
+    "kind": "phrase",
+    "forms": [
+      "what they will bear"
+    ],
+    "text": "Here to bear means to put up with or afford. Customers are charged what they will bear, meaning as much as each is willing to pay.",
+    "audio": true
+  },
+  {
+    "k": "inflation",
+    "t": "inflation",
+    "kind": "word",
+    "forms": [
+      "inflation"
+    ],
+    "text": "Inflation is the general rise in prices over time, which makes each dollar buy less. Prices rising by less than inflation means a ticket became cheaper in real terms.",
+    "audio": true
+  },
+  {
+    "k": "front-of-the-plane",
+    "t": "towards the front of the plane",
+    "kind": "phrase",
+    "forms": [
+      "towards the front of the plane"
+    ],
+    "text": "Airlines earn much of their growth from first-class and business seats, the premium customers, which is the same pattern Disney follows.",
+    "audio": true
+  },
+  {
+    "k": "villains",
+    "t": "screen villains",
+    "kind": "phrase",
+    "forms": [
+      "screen villains"
+    ],
+    "text": "Disney's films famously feature villains. The joke is that charging so much makes the company look like a bad guy from its own movies.",
+    "audio": true
+  },
+  {
+    "k": "capital-spending",
+    "t": "capital spending",
+    "kind": "name",
+    "forms": [
+      "capital spending"
+    ],
+    "text": "Capital spending is money spent on long-lasting assets, such as new rides, hotels and ships, rather than day-to-day costs.",
+    "audio": true
+  },
+  {
+    "k": "utilisation",
+    "t": "utilisation",
+    "kind": "word",
+    "forms": [
+      "utilisation"
+    ],
+    "text": "Utilisation is how fully something is used. Filling every seat on a ride raises utilisation.",
+    "audio": true
+  },
+  {
+    "k": "operating-profit",
+    "t": "operating profit",
+    "kind": "name",
+    "forms": [
+      "operating profit"
+    ],
+    "text": "Operating profit is what a business earns from its main activities after paying running costs, but before things like corporate overhead.",
+    "audio": true
+  },
+  {
+    "k": "margins",
+    "t": "margins",
+    "kind": "name",
+    "forms": [
+      "margins"
+    ],
+    "text": "A margin is the share of revenue that remains as profit. If margins double, the company keeps twice as many cents from each dollar of sales.",
+    "audio": true
+  },
+  {
+    "k": "explicit",
+    "t": "explicit",
+    "kind": "word",
+    "forms": [
+      "explicit"
+    ],
+    "text": "Explicit means stated clearly and openly. Promoting a parks boss to chief executive made it obvious that Disney now depends on its parks.",
+    "audio": true
+  },
+  {
+    "k": "faithful",
+    "t": "the Disney faithful",
+    "kind": "phrase",
+    "forms": [
+      "the Disney faithful"
+    ],
+    "text": "The faithful are devoted followers. Here they are the fans who love Disney so much they enjoy even the planning.",
+    "audio": true
+  },
+  {
+    "k": "homework",
+    "t": "homework",
+    "kind": "word",
+    "forms": [
+      "homework"
+    ],
+    "text": "Here homework is joking shorthand for the research and planning that visitors must do before a trip.",
+    "audio": true
+  },
+  {
+    "k": "comparison-thief",
+    "t": "Comparison is the thief of joy",
+    "kind": "phrase",
+    "forms": [
+      "Comparison is the thief of joy"
+    ],
+    "text": "This is a well-known saying, often credited to Theodore Roosevelt, meaning that measuring yourself against others steals your happiness. It sums up the article's explanation for the angst.",
+    "audio": true
+  },
+  {
+    "k": "air-rage",
+    "t": "air rage",
+    "kind": "name",
+    "forms": [
+      "air rage"
+    ],
+    "text": "Air rage is angry, aggressive behaviour by passengers on a flight. A 2016 study found more of it on planes that have first-class cabins, where economy passengers can see what others have.",
+    "audio": true
+  }
+]

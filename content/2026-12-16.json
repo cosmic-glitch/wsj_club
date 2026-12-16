@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-16",
+  "title": "Disney World and the paradox at the heart of America’s economy",
+  "articleUrl": "https://www.economist.com/business/2026/12/15/disney-world-and-the-paradox-at-the-heart-of-americas-economy",
+  "articlePageUrl": "/articles/2026-12-16.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "dawdles",
+      "partOfSpeech": "verb",
+      "pronunciation": "DAW-dulz",
+      "articleQuote": "every minute a family dawdles after the gates open",
+      "meaning": "To dawdle is to move or act slowly, wasting time when you could be getting on with things. It usually suggests a little laziness or distraction rather than a real obstacle, like a person who stops to look at everything on the way to the bus. Here the writer uses it for a family that lingers after the park opens, and the point is that each minute lost early snowballs into more minutes standing in line later.",
+      "examples": [
+        "If you dawdle over breakfast, you will miss the school bus again.",
+        "She dawdled at her locker, chatting, until the hallway was empty and the bell rang."
+      ]
+    },
+    {
+      "word": "bewildering",
+      "partOfSpeech": "adjective",
+      "pronunciation": "bih-WIL-der-ing",
+      "articleQuote": "this bewildering mouse maze",
+      "meaning": "Something bewildering is so confusing, with so many parts or choices, that you feel lost and cannot tell what to do next. The word comes from an old idea of being led into the wild, with no clear path. Here the writer applies it to Disney World's tangle of passes, booking windows and return times, which is so complicated that outside firms now sell help to navigate it.",
+      "examples": [
+        "The school's new schedule was so bewildering that half the ninth graders showed up to the wrong rooms.",
+        "A bewildering menu with ninety items made it hard for him to pick anything."
+      ]
+    },
+    {
+      "word": "angst",
+      "partOfSpeech": "noun",
+      "pronunciation": "AHNGKST",
+      "articleQuote": "Why, then, the angst?",
+      "meaning": "Angst is a feeling of deep unease or anxiety, often vague and without one clear cause. It is borrowed from German, where it means fear, and it is often used for the worried mood of a whole group of people, as in teenage angst. Here the writer asks why visitors, and Americans in general, feel so gloomy about things that are, by many measures, no worse than before.",
+      "examples": [
+        "There was plenty of angst in the room as students waited for their exam scores.",
+        "His angst about the tryouts kept him awake the night before."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Price discrimination",
+      "articleQuote": "what economists call price discrimination, charging different customers different prices according to what they will bear",
+      "meaning": "Here is the puzzle the article opens with: Disney World's cheapest tickets have risen by less than inflation over a decade, yet spending per guest at its American parks rose 59% between 2019 and 2025, while consumer prices rose 26%. How can both be true? The economics idea behind it is **price discrimination**: selling the same basic thing to different customers at different prices, based on how much each is willing to pay. Here \"discrimination\" does not mean unfair treatment; it just means telling customers apart.\n\nThink of a lemonade stand outside a stadium. Some people only buy if it costs a dollar. Others are thirsty and late, and would happily pay five. If you charge everyone one price, you either lose the thirsty people's extra money or lose the bargain hunters. If you can charge each group its own price, you keep both. Disney does this with date-based ticket prices, early entry for hotel guests, and Lightning Lanes, which cost $13-25 for a single ride or up to $45 for a pass. A family on a budget waits in the free standby line; a family on a once-in-a-lifetime trip pays to skip ahead. Airlines do the same with economy and first class.\n\nIt only works when the seller can separate the groups and the buyers cannot easily resell. Whenever two people pay different prices for almost the same thing, ask what the seller is using to tell them apart."
+    },
+    {
+      "name": "The travelling-salesman problem",
+      "articleQuote": "Choosing which spots to visit, and in which order, in the least time is a version of the travelling-salesman problem",
+      "meaning": "Why is planning a day at a theme park so hard that a university offers a course on it? Because of a famous puzzle in computer science and mathematics called the **travelling-salesman problem**: given a list of stops, find the shortest route that visits each one. The name comes from a salesman who must visit several towns and wants to drive as little as possible.\n\nThe difficulty is how fast the options multiply. With 3 stops there are 6 possible orders (3 x 2 x 1). With 5 stops there are 120. With 10 there are about 3.6 million. The article says that with 15 stops there are about 1.3 trillion possible routes. Each new stop multiplies the total rather than adding to it, so a computer cannot just check every route once the list grows.\n\nDisney adds a twist: waits change through the day, so the best order at 9am is not the best at noon, which means the puzzle keeps shifting. Real planners use rules of thumb instead, such as arriving when the gates open. The same puzzle sits behind delivery trucks, school bus routes and ride-sharing apps. When a problem's options multiply at every step, searching all of them is hopeless, and a good rule of thumb is the practical answer."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the article, how does Disney World's real experience compare with how visitors perceive it?",
+      "options": [
+        "Attendance is higher and queues are longer than before the pandemic",
+        "Attendance is lower and standby queues are shorter than before the pandemic, yet many visitors think it is busier and pricier",
+        "Visitors correctly judge it to be much worse than before",
+        "Queues are the same but prices have fallen"
+      ],
+      "answerIndex": 1,
+      "explanation": "Attendance in 2025 was about a sixth below 2019 and standby queues were shorter, yet visitors feel it is busier, pricier and less fun."
+    },
+    {
+      "question": "What is price discrimination?",
+      "options": [
+        "Refusing to sell to some customers",
+        "Charging every customer exactly the same price",
+        "Charging different customers different prices according to what they will bear",
+        "Raising prices only when inflation is high"
+      ],
+      "answerIndex": 2,
+      "explanation": "The article defines it as charging different customers different prices according to what they will bear, as with Lightning Lanes and airline cabins."
+    },
+    {
+      "question": "Why does the number of possible routes through a park grow so fast as you add stops?",
+      "options": [
+        "Each new stop multiplies the number of orders instead of adding to it",
+        "Parks add new rides every day",
+        "Every stop is the same distance apart",
+        "Queues always get longer after noon"
+      ],
+      "answerIndex": 0,
+      "explanation": "With 15 stops there are about 1.3 trillion routes, because each added stop multiplies the possibilities."
+    },
+    {
+      "question": "Which sentence uses \"dawdle\" correctly?",
+      "options": [
+        "The sprinter dawdled across the finish line in record time.",
+        "He dawdled on the way to school and arrived after the bell.",
+        "She dawdled the whole room into a fierce argument.",
+        "The storm dawdled the roof off the house."
+      ],
+      "answerIndex": 1,
+      "explanation": "To dawdle is to move slowly and waste time, so only the student walking slowly to school fits."
+    },
+    {
+      "question": "What explanation does the writer offer for why people feel gloomy even when things are not worse?",
+      "options": [
+        "Prices at Disney have fallen sharply",
+        "More choice brings a nagging feeling of missing out, and seeing others pay for something better can make your own queue feel worse",
+        "Disney has closed most of its rides",
+        "Visitors are no longer allowed to use phones"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article suggests the sheer amount of choice and the sight of others paying for something better may explain the angst, citing a study of air rage on planes with first-class cabins."
+    }
+  ]
+}
