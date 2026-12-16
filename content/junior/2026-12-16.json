@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-16",
+  "title": "People prefer films that mirror their personalities",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/09/people-prefer-films-that-mirror-their-personalities",
+  "articlePageUrl": "/articles/junior/2026-12-16.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "vexed",
+      "partOfSpeech": "verb",
+      "pronunciation": "VEKST",
+      "articleQuote": "has long vexed executives",
+      "meaning": "To vex someone is to bother or puzzle them for a long time, so that they feel annoyed and stuck. Here, movie bosses have never been able to figure out which films people will pay to see, and that question keeps troubling them.",
+      "examples": [
+        "The tricky math problem vexed me all evening until my dad showed me a trick.",
+        "It vexed the team that they kept losing by just one point."
+      ]
+    },
+    {
+      "word": "trawled",
+      "partOfSpeech": "verb",
+      "pronunciation": "TRAWLD",
+      "articleQuote": "the researchers trawled IMDb",
+      "meaning": "To trawl is to search through a huge amount of stuff to find what you need. It comes from fishing boats that drag a big net through the sea to catch fish. Here, the scientists searched through a giant movie website to collect words describing each film's story.",
+      "examples": [
+        "I trawled through my whole closet to find my lost soccer sock.",
+        "She trawled the library shelves for a book about sharks."
+      ]
+    },
+    {
+      "word": "fiasco",
+      "partOfSpeech": "noun",
+      "pronunciation": "fee-AS-koh",
+      "articleQuote": "fiascos occur nonetheless",
+      "meaning": "A fiasco is a plan or event that goes completely wrong, in a way that is a little embarrassing. Here, a fiasco is a movie that studios expected to be a hit but that hardly anyone went to see.",
+      "examples": [
+        "The class picnic was a fiasco when it rained and the sandwiches got soaked.",
+        "Our school play turned into a fiasco when the lights went out."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Personality traits",
+      "articleQuote": "scored on their “Big Five” personality traits",
+      "meaning": "Why is one friend always up for a party while another would rather read at home?\n\nA **personality trait** is a steady way a person tends to think, feel, and act. Scientists who study this often use five big ones, called the \"Big Five\": **openness** (liking new ideas), **conscientiousness** (being careful and organised), **extraversion** (getting energy from being with people), **agreeableness** (being kind and cooperative), and **neuroticism** (worrying and feeling stressed easily). Everyone has some of each, just in different amounts.\n\nImagine two kids on the first day of camp. One walks up to a stranger and says hi right away. That kid is probably high in extraversion. The other watches quietly first and joins in later. That kid may be lower in extraversion. Neither one is better. They are just different.\n\nIn the article, the scientists gave people a quiz that gave them a score on each of the five traits. Then they checked which films each kind of person liked.\n\nTakeaway: personality traits are steady habits of how we think and act, and scientists measure them with scores."
+    },
+    {
+      "name": "Machine learning",
+      "articleQuote": "fed all of this information into machine-learning models",
+      "meaning": "How could a computer guess which movie you will like without anyone telling it the rules?\n\n**Machine learning** is a way of teaching a computer by showing it lots of examples instead of giving it step-by-step rules. The computer looks for patterns in the examples, and then uses those patterns to make a guess about something new. The more good examples it sees, the better its guesses can get.\n\nThink about learning to spot a ripe banana. Nobody gives you a rulebook. You see lots of green, yellow, and brown bananas, and soon you can tell which ones are ready to eat. A machine-learning program learns in a similar way, only it studies thousands or millions of examples very fast.\n\nIn the article, the scientists showed a computer program the film plot words and the personality scores of the people who liked each film. The program found a pattern and could then guess what kind of people would enjoy a film.\n\nTakeaway: machine learning lets a computer find patterns in many examples and use them to make smart guesses."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did the researchers find about plot keywords and personality?",
+      "options": [
+        "Plot keywords could help predict the personalities of people who liked a film",
+        "Plot keywords had nothing to do with who liked a film",
+        "Only the actors in a film mattered",
+        "People always prefer films that are the opposite of themselves"
+      ],
+      "answerIndex": 0,
+      "explanation": "The computer models found a tight link between a film's plot keywords and the personalities of its fans."
+    },
+    {
+      "question": "Which films did people high in extraversion tend to enjoy?",
+      "options": [
+        "Films with lots of social interaction, like dating and best friends",
+        "Films about being alone",
+        "Films with no talking",
+        "Only films about time travel"
+      ],
+      "answerIndex": 0,
+      "explanation": "Extraverts liked films rich in social interaction, with keywords like \"dating\" and \"best friend\"."
+    },
+    {
+      "question": "What does 'trawled' mean in this article?",
+      "options": [
+        "Searched through a huge amount of material",
+        "Quickly deleted",
+        "Paid money for",
+        "Wrote a long story about"
+      ],
+      "answerIndex": 0,
+      "explanation": "The researchers searched through a giant film website to collect plot keywords."
+    },
+    {
+      "question": "Which is one of the 'Big Five' personality traits?",
+      "options": [
+        "Agreeableness",
+        "Laziness",
+        "Height",
+        "Bravery"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Big Five are openness, conscientiousness, extraversion, neuroticism and agreeableness."
+    },
+    {
+      "question": "How does machine learning help a computer make guesses?",
+      "options": [
+        "It finds patterns in many examples",
+        "It follows a rulebook written for every case",
+        "It asks a person each time",
+        "It flips a coin"
+      ],
+      "answerIndex": 0,
+      "explanation": "A machine-learning program studies lots of examples, spots patterns, and uses them to guess about something new."
+    }
+  ]
+}

@@ -1,0 +1,397 @@
+[
+  {
+    "k": "vexed",
+    "t": "vexed",
+    "kind": "vocab",
+    "pron": "VEKST",
+    "forms": [
+      "vexed"
+    ],
+    "text": "To vex someone is to bother or puzzle them for a long time. Movie bosses have never been able to figure out which films people will pay to see.",
+    "audio": true
+  },
+  {
+    "k": "trawled",
+    "t": "trawled",
+    "kind": "vocab",
+    "pron": "TRAWLD",
+    "forms": [
+      "trawled"
+    ],
+    "text": "To trawl is to search through a huge amount of stuff to find what you need. It comes from fishing boats that drag a big net through the sea. The scientists searched a giant movie website for plot words.",
+    "audio": true
+  },
+  {
+    "k": "fiasco",
+    "t": "fiascos",
+    "kind": "vocab",
+    "pron": "fee-AS-koh",
+    "forms": [
+      "fiascos"
+    ],
+    "text": "A fiasco is a plan or event that goes completely wrong, in a way that is a little embarrassing. Here it means a movie that was expected to be a hit but that hardly anyone went to see.",
+    "audio": true
+  },
+  {
+    "k": "executive",
+    "t": "executives",
+    "kind": "word",
+    "forms": [
+      "executives"
+    ],
+    "text": "An executive is a boss who makes big decisions for a company. Here they are the leaders of movie studios.",
+    "audio": true
+  },
+  {
+    "k": "studio",
+    "t": "studios",
+    "kind": "word",
+    "forms": [
+      "studios"
+    ],
+    "text": "A studio is a company that makes movies.",
+    "audio": true
+  },
+  {
+    "k": "focus-group",
+    "t": "focus groups",
+    "kind": "phrase",
+    "forms": [
+      "focus groups"
+    ],
+    "text": "A focus group is a small group of people who are asked what they think about something new, like a movie, before it comes out.",
+    "audio": true
+  },
+  {
+    "k": "preview-screening",
+    "t": "preview screenings",
+    "kind": "phrase",
+    "forms": [
+      "preview screenings"
+    ],
+    "text": "A preview screening is a showing of a film to a small audience before it opens everywhere, so the studio can see how people react.",
+    "audio": true
+  },
+  {
+    "k": "box-office",
+    "t": "box-office",
+    "kind": "phrase",
+    "forms": [
+      "box-office"
+    ],
+    "text": "Box office means the money a movie earns from selling tickets.",
+    "audio": true
+  },
+  {
+    "k": "predict",
+    "t": "predict",
+    "kind": "word",
+    "forms": [
+      "predict",
+      "predicted"
+    ],
+    "text": "To predict is to say what you think will happen before it happens.",
+    "audio": true
+  },
+  {
+    "k": "technique",
+    "t": "technique",
+    "kind": "word",
+    "forms": [
+      "technique"
+    ],
+    "text": "A technique is a particular way of doing something.",
+    "audio": true
+  },
+  {
+    "k": "wharton-school",
+    "t": "Wharton School of Business",
+    "kind": "name",
+    "forms": [
+      "Wharton School of Business"
+    ],
+    "text": "The Wharton School is the business school of the University of Pennsylvania, a famous university in the United States.",
+    "audio": true
+  },
+  {
+    "k": "psychology",
+    "t": "psychology",
+    "kind": "word",
+    "forms": [
+      "psychology"
+    ],
+    "text": "Psychology is the study of how people think, feel, and behave. Here it means a person’s mind and personality.",
+    "audio": true
+  },
+  {
+    "k": "psychological-science",
+    "t": "Psychological Science",
+    "kind": "name",
+    "forms": [
+      "Psychological Science"
+    ],
+    "text": "Psychological Science is a magazine where scientists publish their research about the mind and behaviour.",
+    "audio": true
+  },
+  {
+    "k": "questionnaire",
+    "t": "questionnaire",
+    "kind": "word",
+    "forms": [
+      "questionnaire"
+    ],
+    "text": "A questionnaire is a list of questions that people answer, often to help collect information for a study.",
+    "audio": true
+  },
+  {
+    "k": "robust",
+    "t": "robust",
+    "kind": "word",
+    "forms": [
+      "robust"
+    ],
+    "text": "Robust means strong and reliable. A scientifically robust questionnaire is one that researchers can trust.",
+    "audio": true
+  },
+  {
+    "k": "respondent",
+    "t": "respondents",
+    "kind": "word",
+    "forms": [
+      "respondents"
+    ],
+    "text": "Respondents are the people who answer a questionnaire.",
+    "audio": true
+  },
+  {
+    "k": "big-five",
+    "t": "Big Five",
+    "kind": "phrase",
+    "forms": [
+      "Big Five"
+    ],
+    "text": "The Big Five are five main parts of personality that scientists measure: openness, conscientiousness, extraversion, neuroticism, and agreeableness.",
+    "audio": true
+  },
+  {
+    "k": "openness",
+    "t": "openness",
+    "kind": "word",
+    "forms": [
+      "openness"
+    ],
+    "text": "Openness is a personality trait that means being curious and liking new ideas and experiences.",
+    "audio": true
+  },
+  {
+    "k": "conscientiousness",
+    "t": "conscientiousness",
+    "kind": "word",
+    "forms": [
+      "conscientiousness"
+    ],
+    "text": "Conscientiousness is a personality trait that means being careful, organised, and good at finishing jobs.",
+    "audio": true
+  },
+  {
+    "k": "extraversion",
+    "t": "extraversion",
+    "kind": "word",
+    "forms": [
+      "extraversion"
+    ],
+    "text": "Extraversion is a personality trait that means getting energy from being around other people. It is often spelled extroversion too.",
+    "audio": true
+  },
+  {
+    "k": "neuroticism",
+    "t": "neuroticism",
+    "kind": "word",
+    "forms": [
+      "neuroticism"
+    ],
+    "text": "Neuroticism is a personality trait that means worrying a lot and feeling stressed or upset easily.",
+    "audio": true
+  },
+  {
+    "k": "agreeableness",
+    "t": "agreeableness",
+    "kind": "word",
+    "forms": [
+      "agreeableness"
+    ],
+    "text": "Agreeableness is a personality trait that means being kind, friendly, and good at getting along with others.",
+    "audio": true
+  },
+  {
+    "k": "data-set",
+    "t": "data set",
+    "kind": "phrase",
+    "forms": [
+      "data set"
+    ],
+    "text": "A data set is a big collection of information that scientists study.",
+    "audio": true
+  },
+  {
+    "k": "imdb",
+    "t": "IMDb",
+    "kind": "name",
+    "forms": [
+      "IMDb"
+    ],
+    "text": "IMDb is a huge website about movies, with details about the cast, the story, and what viewers think.",
+    "audio": true
+  },
+  {
+    "k": "keyword",
+    "t": "keywords",
+    "kind": "word",
+    "forms": [
+      "keywords",
+      "keyword"
+    ],
+    "text": "A keyword is a word that sums up an important part of something, like a story.",
+    "audio": true
+  },
+  {
+    "k": "gamut",
+    "t": "gamut",
+    "kind": "phrase",
+    "forms": [
+      "running the gamut"
+    ],
+    "text": "To run the gamut means to cover the whole range of things, from one end to the other.",
+    "audio": true
+  },
+  {
+    "k": "sample",
+    "t": "sample",
+    "kind": "word",
+    "forms": [
+      "sample"
+    ],
+    "text": "A sample is a group of people chosen to stand for a bigger group in a study.",
+    "audio": true
+  },
+  {
+    "k": "machine-learning",
+    "t": "machine-learning",
+    "kind": "phrase",
+    "forms": [
+      "machine-learning"
+    ],
+    "text": "Machine learning is a way of teaching a computer by showing it lots of examples so it can find patterns and make guesses.",
+    "audio": true
+  },
+  {
+    "k": "model",
+    "t": "models",
+    "kind": "word",
+    "forms": [
+      "models"
+    ],
+    "text": "Here a model is a computer program that finds patterns in data and uses them to make predictions.",
+    "audio": true
+  },
+  {
+    "k": "correlation",
+    "t": "correlation",
+    "kind": "word",
+    "forms": [
+      "correlation"
+    ],
+    "text": "A correlation is a link between two things, such as when one goes up the other tends to go up too. A tight correlation means the link is strong.",
+    "audio": true
+  },
+  {
+    "k": "mirror",
+    "t": "mirror",
+    "kind": "word",
+    "forms": [
+      "mirror"
+    ],
+    "text": "To mirror something is to match it or reflect it, like a mirror shows your face.",
+    "audio": true
+  },
+  {
+    "k": "drawn-towards",
+    "t": "drawn towards",
+    "kind": "phrase",
+    "forms": [
+      "drawn towards"
+    ],
+    "text": "To be drawn towards something means to feel attracted to it.",
+    "audio": true
+  },
+  {
+    "k": "self-mutilation",
+    "t": "self-mutilation",
+    "kind": "word",
+    "forms": [
+      "self-mutilation"
+    ],
+    "text": "Self-mutilation means a person hurting their own body on purpose. It is a serious and sad subject that sometimes appears in dark films.",
+    "audio": true
+  },
+  {
+    "k": "social-interaction",
+    "t": "social interaction",
+    "kind": "phrase",
+    "forms": [
+      "social interaction"
+    ],
+    "text": "Social interaction means people talking and spending time together.",
+    "audio": true
+  },
+  {
+    "k": "crime-film",
+    "t": "crime films",
+    "kind": "phrase",
+    "forms": [
+      "crime films"
+    ],
+    "text": "A crime film is a movie about people who break the law and the people who try to catch them.",
+    "audio": true
+  },
+  {
+    "k": "criminal-behaviour",
+    "t": "criminal behaviour",
+    "kind": "phrase",
+    "forms": [
+      "criminal behaviour"
+    ],
+    "text": "Criminal behaviour means actions that break the law.",
+    "audio": true
+  },
+  {
+    "k": "limitation",
+    "t": "limitations",
+    "kind": "word",
+    "forms": [
+      "limitations"
+    ],
+    "text": "A limitation is something that makes a study less complete or less certain, such as asking only a certain kind of people.",
+    "audio": true
+  },
+  {
+    "k": "skewed",
+    "t": "skewed",
+    "kind": "word",
+    "forms": [
+      "skewed"
+    ],
+    "text": "If a group skews young, it has more young people in it than a fair mix would. Here the people in the study were mostly young and female, so the results may not fit everyone.",
+    "audio": true
+  },
+  {
+    "k": "curl-up",
+    "t": "curl up",
+    "kind": "phrase",
+    "forms": [
+      "curl up"
+    ],
+    "text": "To curl up is to sit or lie in a cozy, folded-up position, like on a sofa with a blanket.",
+    "audio": true
+  }
+]
