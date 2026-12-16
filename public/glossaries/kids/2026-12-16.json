@@ -1,0 +1,419 @@
+[
+  {
+    "k": "volunteer",
+    "t": "volunteer",
+    "kind": "vocab",
+    "pron": "vol-un-TEER",
+    "forms": [
+      "volunteer"
+    ],
+    "text": "A volunteer is a person who helps others and does not get paid. They help because they want to.",
+    "audio": true
+  },
+  {
+    "k": "temporary",
+    "t": "temporary",
+    "kind": "vocab",
+    "pron": "TEM-puh-rair-ee",
+    "forms": [
+      "temporary"
+    ],
+    "text": "Temporary means it lasts for a short time, not forever. The pig was only supposed to stay for a little while.",
+    "audio": true
+  },
+  {
+    "k": "adopted",
+    "t": "adopted",
+    "kind": "vocab",
+    "pron": "uh-DOP-ted",
+    "forms": [
+      "adopted"
+    ],
+    "text": "When a pet is adopted, a person takes it home to keep. It becomes part of the family.",
+    "audio": true
+  },
+  {
+    "k": "hayden-roland",
+    "t": "Hayden Roland",
+    "kind": "name",
+    "forms": [
+      "Hayden Roland",
+      "Hayden"
+    ],
+    "text": "Hayden is a 12-year-old boy who loves animals. He started a volunteer group.",
+    "audio": true
+  },
+  {
+    "k": "potbellied-pigs",
+    "t": "potbellied pigs",
+    "kind": "phrase",
+    "forms": [
+      "potbellied pigs"
+    ],
+    "text": "Potbellied pigs are small pigs with round bellies. Some people keep them as pets.",
+    "audio": true
+  },
+  {
+    "k": "foster",
+    "t": "foster",
+    "kind": "word",
+    "forms": [
+      "foster"
+    ],
+    "text": "A foster pet lives with a family for a short time. The family takes care of it until it has a forever home.",
+    "audio": true
+  },
+  {
+    "k": "attached",
+    "t": "attached",
+    "kind": "word",
+    "forms": [
+      "attached"
+    ],
+    "text": "Attached means you love someone and want to stay close to them. The family loved BunBun.",
+    "audio": true
+  },
+  {
+    "k": "purse-pigs",
+    "t": "purse pigs",
+    "kind": "phrase",
+    "forms": [
+      "purse pigs"
+    ],
+    "text": "Purse pigs is a name for tiny pigs. People think they stay small, but they grow big.",
+    "audio": true
+  },
+  {
+    "k": "great-dane",
+    "t": "Great Dane",
+    "kind": "name",
+    "forms": [
+      "Great Dane"
+    ],
+    "text": "A Great Dane is one of the biggest kinds of dogs. Ava the pig now weighs as much as one.",
+    "audio": true
+  },
+  {
+    "k": "temporary-stay",
+    "t": "stay",
+    "kind": "word",
+    "forms": [
+      "stay"
+    ],
+    "text": "Here, a stay means a time when someone lives in a place. Ava's stay was meant to be short.",
+    "audio": true
+  },
+  {
+    "k": "wagging-tails",
+    "t": "Wagging Tails",
+    "kind": "name",
+    "forms": [
+      "Wagging Tails"
+    ],
+    "text": "Wagging Tails is the name of Hayden's volunteer group. Dogs wag their tails when they are happy.",
+    "audio": true
+  },
+  {
+    "k": "youth",
+    "t": "youth",
+    "kind": "word",
+    "forms": [
+      "youth"
+    ],
+    "text": "Youth means young people. A youth group is made of kids and teens.",
+    "audio": true
+  },
+  {
+    "k": "maclean-cameron",
+    "t": "Maclean-Cameron Animal Adoption Center",
+    "kind": "name",
+    "forms": [
+      "Maclean-Cameron Animal Adoption Center",
+      "Maclean-Cameron"
+    ],
+    "text": "This is an animal shelter in Montana. It cares for pets until they find new homes.",
+    "audio": true
+  },
+  {
+    "k": "great-falls",
+    "t": "Great Falls, Montana",
+    "kind": "name",
+    "forms": [
+      "Great Falls, Montana",
+      "Great Falls"
+    ],
+    "text": "Great Falls is a city in Montana. Montana is a state in the northwest of the United States.",
+    "audio": true
+  },
+  {
+    "k": "anniversary",
+    "t": "anniversary",
+    "kind": "word",
+    "forms": [
+      "anniversary"
+    ],
+    "text": "An anniversary is a day that marks how long ago something began. This one was for one year.",
+    "audio": true
+  },
+  {
+    "k": "shelters",
+    "t": "shelters",
+    "kind": "word",
+    "forms": [
+      "shelters"
+    ],
+    "text": "A shelter is a safe place where animals stay until they find a home.",
+    "audio": true
+  },
+  {
+    "k": "rescue",
+    "t": "rescue",
+    "kind": "word",
+    "forms": [
+      "rescue"
+    ],
+    "text": "A rescue is a place that saves animals that are lost or hurt.",
+    "audio": true
+  },
+  {
+    "k": "facilities",
+    "t": "facilities",
+    "kind": "word",
+    "forms": [
+      "facilities"
+    ],
+    "text": "Facilities are buildings or places made for a purpose, like caring for animals.",
+    "audio": true
+  },
+  {
+    "k": "database",
+    "t": "database",
+    "kind": "word",
+    "forms": [
+      "database"
+    ],
+    "text": "A database is a big collection of facts kept on a computer.",
+    "audio": true
+  },
+  {
+    "k": "shelter-animals-count",
+    "t": "Shelter Animals Count",
+    "kind": "name",
+    "forms": [
+      "Shelter Animals Count"
+    ],
+    "text": "This is a group that counts how many animals are in shelters across the country.",
+    "audio": true
+  },
+  {
+    "k": "afford",
+    "t": "afford",
+    "kind": "word",
+    "forms": [
+      "afford"
+    ],
+    "text": "To afford something means to have enough money to pay for it.",
+    "audio": true
+  },
+  {
+    "k": "wind-up",
+    "t": "wind up",
+    "kind": "word",
+    "forms": [
+      "wind up"
+    ],
+    "text": "To wind up somewhere means to end up there, often by surprise.",
+    "audio": true
+  },
+  {
+    "k": "executive-director",
+    "t": "executive director",
+    "kind": "phrase",
+    "forms": [
+      "executive director"
+    ],
+    "text": "An executive director is the boss of a group. She helps decide how it is run.",
+    "audio": true
+  },
+  {
+    "k": "pam-volk",
+    "t": "Pam Volk",
+    "kind": "name",
+    "forms": [
+      "Pam Volk",
+      "Volk"
+    ],
+    "text": "Pam Volk runs the Maclean-Cameron animal center. She has known Hayden for years.",
+    "audio": true
+  },
+  {
+    "k": "longtime",
+    "t": "longtime",
+    "kind": "word",
+    "forms": [
+      "longtime"
+    ],
+    "text": "Longtime means for a long time. Hayden has helped at the center for years.",
+    "audio": true
+  },
+  {
+    "k": "honored",
+    "t": "honored",
+    "kind": "word",
+    "forms": [
+      "honored"
+    ],
+    "text": "To honor someone is to show that you think they did something great.",
+    "audio": true
+  },
+  {
+    "k": "annual",
+    "t": "annual",
+    "kind": "word",
+    "forms": [
+      "annual"
+    ],
+    "text": "Annual means once every year.",
+    "audio": true
+  },
+  {
+    "k": "fundraiser",
+    "t": "fundraiser",
+    "kind": "word",
+    "forms": [
+      "fundraiser"
+    ],
+    "text": "A fundraiser is an event that collects money for a good cause.",
+    "audio": true
+  },
+  {
+    "k": "fur-ball",
+    "t": "Fur Ball",
+    "kind": "name",
+    "forms": [
+      "Fur Ball"
+    ],
+    "text": "The Fur Ball is the animal center's yearly party. It raises money for the animals.",
+    "audio": true
+  },
+  {
+    "k": "youth-philanthropy-award",
+    "t": "Youth Philanthropy Award",
+    "kind": "name",
+    "forms": [
+      "Youth Philanthropy Award"
+    ],
+    "text": "This is a prize for a young person who helps others. Philanthropy means giving time or money to help.",
+    "audio": true
+  },
+  {
+    "k": "home-base",
+    "t": "home base",
+    "kind": "phrase",
+    "forms": [
+      "home base"
+    ],
+    "text": "A home base is the main place where a group meets.",
+    "audio": true
+  },
+  {
+    "k": "all-in",
+    "t": "all in",
+    "kind": "phrase",
+    "forms": [
+      "all in"
+    ],
+    "text": "Being all in means you are fully excited to help.",
+    "audio": true
+  },
+  {
+    "k": "passionate",
+    "t": "passionate",
+    "kind": "word",
+    "forms": [
+      "passionate"
+    ],
+    "text": "Passionate means you care about something very, very much.",
+    "audio": true
+  },
+  {
+    "k": "pet-food-pantry",
+    "t": "pet food pantry",
+    "kind": "phrase",
+    "forms": [
+      "pet food pantry"
+    ],
+    "text": "A pet food pantry gives free pet food to families who need it.",
+    "audio": true
+  },
+  {
+    "k": "stock",
+    "t": "stock",
+    "kind": "word",
+    "forms": [
+      "stock"
+    ],
+    "text": "To stock shelves means to fill them up with supplies.",
+    "audio": true
+  },
+  {
+    "k": "stray",
+    "t": "stray",
+    "kind": "word",
+    "forms": [
+      "stray"
+    ],
+    "text": "A stray cat has no home. It lives outside on its own.",
+    "audio": true
+  },
+  {
+    "k": "impress",
+    "t": "impress",
+    "kind": "word",
+    "forms": [
+      "impress"
+    ],
+    "text": "To impress someone means to make them think, wow, that is great.",
+    "audio": true
+  },
+  {
+    "k": "involved",
+    "t": "involved",
+    "kind": "word",
+    "forms": [
+      "involved"
+    ],
+    "text": "To get involved means to join in and help.",
+    "audio": true
+  },
+  {
+    "k": "furry-friends",
+    "t": "furry friends",
+    "kind": "phrase",
+    "forms": [
+      "furry friends"
+    ],
+    "text": "Furry friends means animals with fur, like dogs and cats.",
+    "audio": true
+  },
+  {
+    "k": "inspired",
+    "t": "inspired",
+    "kind": "word",
+    "forms": [
+      "Inspired"
+    ],
+    "text": "Inspired means you feel excited to do something good after seeing someone else do it.",
+    "audio": true
+  },
+  {
+    "k": "welfare",
+    "t": "animal welfare",
+    "kind": "phrase",
+    "forms": [
+      "animal welfare"
+    ],
+    "text": "Animal welfare means making sure animals are safe, healthy, and treated kindly.",
+    "audio": true
+  }
+]

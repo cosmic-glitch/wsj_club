@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-16",
+  "title": "A 12-year-old starts a club to help shelter pets",
+  "articleUrl": "https://www.timeforkids.com/g34/service-stars-pals-with-paws-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-16.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "volunteer",
+      "partOfSpeech": "noun",
+      "pronunciation": "vol-un-TEER",
+      "articleQuote": "It’s a youth volunteer group.",
+      "meaning": "A volunteer is a person who helps others and does not get paid. They help because they want to. In the article, the kids in Wagging Tails are volunteers at an animal center.",
+      "examples": [
+        "My big sister is a volunteer at the library.",
+        "The volunteers picked up trash at the park on Saturday."
+      ]
+    },
+    {
+      "word": "temporary",
+      "partOfSpeech": "adjective",
+      "pronunciation": "TEM-puh-rair-ee",
+      "articleQuote": "Her stay with Hayden’s family was supposed to be temporary, he explains.",
+      "meaning": "Temporary means it lasts for a short time, not forever. Then it ends. In the article, the pig was only supposed to stay with Hayden's family for a little while.",
+      "examples": [
+        "My umbrella was temporary, so I gave it back after the rain.",
+        "We had a temporary sign on the door until the new one came."
+      ]
+    },
+    {
+      "word": "adopted",
+      "partOfSpeech": "verb",
+      "pronunciation": "uh-DOP-ted",
+      "articleQuote": "Most of those animals were then adopted.",
+      "meaning": "When a pet is adopted, a person takes it home to keep and love. It becomes part of their family. In the article, most shelter animals were adopted and went to new homes.",
+      "examples": [
+        "Our family adopted a puppy from the shelter.",
+        "The little gray kitten was adopted last week."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Fundraiser",
+      "articleQuote": "In 2022, she honored him at the center’s annual Fur Ball fundraiser.",
+      "meaning": "The animal center holds a party each year called the Fur Ball. It is a fundraiser. A fundraiser is an event that helps a group collect money for a good cause.\n\nYou may have seen one before. A school might hold a bake sale. Kids might wash cars. People come, buy something or give a little, and the money adds up.\n\nA shelter needs money for pet food, beds, and doctor visits for the animals. A fundraiser helps pay for those things. Many small gifts can add up to a big help.\n\nSo a fundraiser is a fun event with a helpful goal: to collect money for a cause."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the name of the group Hayden started?",
+      "options": [
+        "Fur Ball",
+        "Wagging Tails",
+        "Pals with Paws",
+        "Great Falls Club"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hayden started a youth volunteer group called Wagging Tails."
+    },
+    {
+      "question": "Why did Hayden's family keep Ava the pig?",
+      "options": [
+        "She was a very small pig",
+        "She was a gift from a friend",
+        "They got attached to her, and she stayed forever",
+        "The shelter said she could not leave"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ava was only supposed to stay for a while. But the family got attached and kept her."
+    },
+    {
+      "question": "What does temporary mean?",
+      "options": [
+        "Lasting for a short time",
+        "Very big",
+        "Lasting forever",
+        "Very loud"
+      ],
+      "answerIndex": 0,
+      "explanation": "Temporary means it lasts a short time and then ends."
+    },
+    {
+      "question": "What do the Wagging Tails volunteers do at the center?",
+      "options": [
+        "They drive the animals to new homes",
+        "They do laundry, stock the pet food pantry, and walk dogs",
+        "They teach the dogs tricks for a show",
+        "They sell pets to visitors"
+      ],
+      "answerIndex": 1,
+      "explanation": "The kids do laundry, stock the pet food pantry, walk dogs, and made covered beds for stray cats."
+    },
+    {
+      "question": "What is a fundraiser?",
+      "options": [
+        "A race between dogs",
+        "A place where pets sleep",
+        "A doctor for animals",
+        "An event that collects money for a good cause"
+      ],
+      "answerIndex": 3,
+      "explanation": "A fundraiser helps a group collect money for something important, like caring for animals."
+    }
+  ]
+}
