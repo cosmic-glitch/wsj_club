@@ -1,0 +1,591 @@
+[
+  {
+    "k": "unassuming",
+    "t": "unassuming",
+    "kind": "vocab",
+    "pron": "un-uh-SOO-ming",
+    "forms": [
+      "unassuming"
+    ],
+    "text": "Something unassuming is plain and quiet. It does not show off. Mercury looks like a dusty gray rock, so nothing about it seems special at first.",
+    "audio": true
+  },
+  {
+    "k": "peculiarly",
+    "t": "peculiarly",
+    "kind": "vocab",
+    "pron": "pih-KYOOL-yer-lee",
+    "forms": [
+      "peculiarly"
+    ],
+    "text": "Peculiarly means in a strange or unusual way. Mercury's iron center is strangely big compared with the other planets.",
+    "audio": true
+  },
+  {
+    "k": "volatile",
+    "t": "volatile",
+    "kind": "vocab",
+    "pron": "VOL-uh-tul",
+    "forms": [
+      "volatile"
+    ],
+    "text": "A volatile substance turns into a gas very easily, like a puddle drying up on a hot day. Finding such things on a planet this close to the Sun is a surprise.",
+    "audio": true
+  },
+  {
+    "k": "spacecraft",
+    "t": "spacecraft",
+    "kind": "word",
+    "forms": [
+      "spacecraft"
+    ],
+    "text": "A spacecraft is a vehicle built to travel in space.",
+    "audio": true
+  },
+  {
+    "k": "probe",
+    "t": "probes",
+    "kind": "word",
+    "forms": [
+      "probes"
+    ],
+    "text": "A probe is a spacecraft without people on it. It collects information and sends it back to Earth.",
+    "audio": true
+  },
+  {
+    "k": "orbit",
+    "t": "orbiting",
+    "kind": "word",
+    "forms": [
+      "orbiting",
+      "orbit"
+    ],
+    "text": "To orbit is to travel in a curved path around a planet or star, over and over, held in place by gravity.",
+    "audio": true
+  },
+  {
+    "k": "orbiter",
+    "t": "orbiters",
+    "kind": "word",
+    "forms": [
+      "orbiters",
+      "orbiter"
+    ],
+    "text": "An orbiter is a spacecraft that circles a planet instead of landing on it.",
+    "audio": true
+  },
+  {
+    "k": "preprogrammed",
+    "t": "preprogrammed",
+    "kind": "word",
+    "forms": [
+      "preprogrammed"
+    ],
+    "text": "Preprogrammed means the instructions were put into the computer ahead of time, so it runs them on its own.",
+    "audio": true
+  },
+  {
+    "k": "manoeuvre",
+    "t": "manoeuvre",
+    "kind": "word",
+    "forms": [
+      "manoeuvre"
+    ],
+    "text": "A manoeuvre is a careful, planned move. Here it is a move to steer the spacecraft.",
+    "audio": true
+  },
+  {
+    "k": "anxiously",
+    "t": "anxiously",
+    "kind": "word",
+    "forms": [
+      "anxiously"
+    ],
+    "text": "Anxiously means in a nervous, worried way while waiting to find out what happens.",
+    "audio": true
+  },
+  {
+    "k": "erupted",
+    "t": "erupted",
+    "kind": "word",
+    "forms": [
+      "erupted"
+    ],
+    "text": "Erupted usually describes a volcano blasting out lava. Here the room suddenly burst into loud cheers.",
+    "audio": true
+  },
+  {
+    "k": "joint-venture",
+    "t": "joint venture",
+    "kind": "phrase",
+    "forms": [
+      "joint venture"
+    ],
+    "text": "A joint venture is a big project that two or more groups do together and share.",
+    "audio": true
+  },
+  {
+    "k": "japan-aerospace-exploration-agency",
+    "t": "Japan Aerospace Exploration Agency",
+    "kind": "name",
+    "forms": [
+      "Japan Aerospace Exploration Agency",
+      "JAXA"
+    ],
+    "text": "JAXA is Japan's space agency, like NASA in the United States.",
+    "audio": true
+  },
+  {
+    "k": "european-space-agency",
+    "t": "European Space Agency",
+    "kind": "name",
+    "forms": [
+      "European Space Agency",
+      "ESA"
+    ],
+    "text": "ESA is the space agency shared by many European countries.",
+    "audio": true
+  },
+  {
+    "k": "terrestrial-planet",
+    "t": "terrestrial",
+    "kind": "name",
+    "forms": [
+      "terrestrial"
+    ],
+    "text": "Terrestrial means earth-like. The terrestrial planets are Mercury, Venus, Earth and Mars, which are small and rocky.",
+    "audio": true
+  },
+  {
+    "k": "magnetic-field",
+    "t": "magnetic field",
+    "kind": "name",
+    "forms": [
+      "magnetic field"
+    ],
+    "text": "A magnetic field is the area around a magnet, or a planet's core, where its pushing and pulling force works.",
+    "audio": true
+  },
+  {
+    "k": "magnetosphere",
+    "t": "magnetosphere",
+    "kind": "name",
+    "forms": [
+      "magnetosphere"
+    ],
+    "text": "A magnetosphere is the invisible bubble around a planet where its own magnetic field is in charge. It helps push away the solar wind.",
+    "audio": true
+  },
+  {
+    "k": "diameter",
+    "t": "diameter",
+    "kind": "word",
+    "forms": [
+      "diameter"
+    ],
+    "text": "The diameter is the distance straight across a round object, through its middle.",
+    "audio": true
+  },
+  {
+    "k": "atmosphere",
+    "t": "atmosphere",
+    "kind": "word",
+    "forms": [
+      "atmosphere"
+    ],
+    "text": "An atmosphere is the layer of gas around a planet. Mercury has almost none, so it cannot hold in heat.",
+    "audio": true
+  },
+  {
+    "k": "mission",
+    "t": "mission",
+    "kind": "word",
+    "forms": [
+      "mission",
+      "missions"
+    ],
+    "text": "A mission is a special job or trip with a goal. A space mission sends spacecraft to explore.",
+    "audio": true
+  },
+  {
+    "k": "core",
+    "t": "core",
+    "kind": "word",
+    "forms": [
+      "core"
+    ],
+    "text": "The core is the center of a planet. Mercury's core is made mostly of iron.",
+    "audio": true
+  },
+  {
+    "k": "radius",
+    "t": "radius",
+    "kind": "word",
+    "forms": [
+      "radius"
+    ],
+    "text": "The radius is the distance from the center of a round object to its edge.",
+    "audio": true
+  },
+  {
+    "k": "concentration",
+    "t": "concentration",
+    "kind": "word",
+    "forms": [
+      "concentration"
+    ],
+    "text": "A concentration is how much of something is packed into a place. A high concentration means a lot.",
+    "audio": true
+  },
+  {
+    "k": "elements",
+    "t": "elements",
+    "kind": "word",
+    "forms": [
+      "elements"
+    ],
+    "text": "Elements here are basic materials, like sulphur or potassium, that everything is made from. They are not the same as weather.",
+    "audio": true
+  },
+  {
+    "k": "vaporise",
+    "t": "vaporise",
+    "kind": "word",
+    "forms": [
+      "vaporise"
+    ],
+    "text": "To vaporise is to turn from a solid or liquid into a gas.",
+    "audio": true
+  },
+  {
+    "k": "sulphur",
+    "t": "sulphur",
+    "kind": "word",
+    "forms": [
+      "sulphur"
+    ],
+    "text": "Sulphur is a yellow element that often smells like rotten eggs.",
+    "audio": true
+  },
+  {
+    "k": "potassium",
+    "t": "potassium",
+    "kind": "word",
+    "forms": [
+      "potassium"
+    ],
+    "text": "Potassium is a soft, silvery element. Bananas have a little of it.",
+    "audio": true
+  },
+  {
+    "k": "water-ice",
+    "t": "water ice",
+    "kind": "name",
+    "forms": [
+      "water ice"
+    ],
+    "text": "Water ice is frozen water. Deep craters at Mercury's poles never get sunlight, so ice can hide there.",
+    "audio": true
+  },
+  {
+    "k": "craters",
+    "t": "craters",
+    "kind": "word",
+    "forms": [
+      "craters"
+    ],
+    "text": "A crater is a bowl-shaped hole in the ground, usually made when a rock from space crashes into a planet.",
+    "audio": true
+  },
+  {
+    "k": "infrared",
+    "t": "infrared",
+    "kind": "name",
+    "forms": [
+      "infrared"
+    ],
+    "text": "Infrared is a kind of light our eyes can't see. Cameras can use it to sense heat.",
+    "audio": true
+  },
+  {
+    "k": "radiation",
+    "t": "radiation",
+    "kind": "word",
+    "forms": [
+      "radiation"
+    ],
+    "text": "Radiation is energy that travels in waves or tiny particles, like light.",
+    "audio": true
+  },
+  {
+    "k": "theories",
+    "t": "theories",
+    "kind": "word",
+    "forms": [
+      "theories"
+    ],
+    "text": "A theory is a careful idea that scientists use to explain something, and then test.",
+    "audio": true
+  },
+  {
+    "k": "collision",
+    "t": "collision",
+    "kind": "word",
+    "forms": [
+      "collision"
+    ],
+    "text": "A collision is when two things crash into each other.",
+    "audio": true
+  },
+  {
+    "k": "composition",
+    "t": "composition",
+    "kind": "word",
+    "forms": [
+      "composition"
+    ],
+    "text": "Composition means what something is made of.",
+    "audio": true
+  },
+  {
+    "k": "x-rays",
+    "t": "X-rays",
+    "kind": "name",
+    "forms": [
+      "X-rays"
+    ],
+    "text": "X-rays are a kind of invisible light with a lot of energy. The Sun gives them off.",
+    "audio": true
+  },
+  {
+    "k": "spectrometer",
+    "t": "spectrometer",
+    "kind": "name",
+    "forms": [
+      "Spectrometer"
+    ],
+    "text": "A spectrometer is a tool that studies light to figure out what something is made of.",
+    "audio": true
+  },
+  {
+    "k": "asteroid",
+    "t": "asteroid",
+    "kind": "word",
+    "forms": [
+      "asteroid"
+    ],
+    "text": "An asteroid is a rocky object, much smaller than a planet, that travels around the Sun.",
+    "audio": true
+  },
+  {
+    "k": "meteoroid",
+    "t": "meteoroid",
+    "kind": "word",
+    "forms": [
+      "meteoroid"
+    ],
+    "text": "A meteoroid is a small piece of rock or metal that flies through space.",
+    "audio": true
+  },
+  {
+    "k": "subsurface",
+    "t": "subsurface",
+    "kind": "word",
+    "forms": [
+      "subsurface"
+    ],
+    "text": "Subsurface means the part under the surface.",
+    "audio": true
+  },
+  {
+    "k": "proximity",
+    "t": "proximity",
+    "kind": "word",
+    "forms": [
+      "proximity"
+    ],
+    "text": "Proximity means being near to something.",
+    "audio": true
+  },
+  {
+    "k": "bombarded",
+    "t": "bombarded",
+    "kind": "word",
+    "forms": [
+      "bombarded"
+    ],
+    "text": "To be bombarded is to be hit again and again by lots of things.",
+    "audio": true
+  },
+  {
+    "k": "charged-particles",
+    "t": "charged particles",
+    "kind": "name",
+    "forms": [
+      "charged particles"
+    ],
+    "text": "Charged particles are tiny bits of matter that carry electricity.",
+    "audio": true
+  },
+  {
+    "k": "solar-wind",
+    "t": "solar wind",
+    "kind": "name",
+    "forms": [
+      "solar wind"
+    ],
+    "text": "The solar wind is a constant stream of tiny charged particles blowing out from the Sun.",
+    "audio": true
+  },
+  {
+    "k": "dynamic",
+    "t": "dynamic",
+    "kind": "word",
+    "forms": [
+      "dynamic"
+    ],
+    "text": "Dynamic means full of change and energy, not still.",
+    "audio": true
+  },
+  {
+    "k": "habitability",
+    "t": "habitability",
+    "kind": "word",
+    "forms": [
+      "habitability"
+    ],
+    "text": "Habitability is how well a place could support living things.",
+    "audio": true
+  },
+  {
+    "k": "exoplanets",
+    "t": "exoplanets",
+    "kind": "name",
+    "forms": [
+      "exoplanets"
+    ],
+    "text": "An exoplanet is a planet that circles a star other than our Sun.",
+    "audio": true
+  },
+  {
+    "k": "gravitational-well",
+    "t": "gravitational well",
+    "kind": "name",
+    "forms": [
+      "gravitational well"
+    ],
+    "text": "A gravitational well is the space around a heavy object, where its gravity pulls things in. A spacecraft falling in picks up speed, like a ball rolling down into a deep bowl.",
+    "audio": true
+  },
+  {
+    "k": "gravity",
+    "t": "gravity",
+    "kind": "word",
+    "forms": [
+      "gravity"
+    ],
+    "text": "Gravity is the pull between objects. Big objects, like the Sun, pull strongly.",
+    "audio": true
+  },
+  {
+    "k": "deceleration",
+    "t": "deceleration",
+    "kind": "word",
+    "forms": [
+      "deceleration"
+    ],
+    "text": "Deceleration is slowing down.",
+    "audio": true
+  },
+  {
+    "k": "elaborate",
+    "t": "elaborate",
+    "kind": "word",
+    "forms": [
+      "elaborate"
+    ],
+    "text": "Elaborate means having many careful, detailed steps.",
+    "audio": true
+  },
+  {
+    "k": "braking",
+    "t": "braking",
+    "kind": "word",
+    "forms": [
+      "braking"
+    ],
+    "text": "Braking means slowing down, like pressing the brakes on a bike.",
+    "audio": true
+  },
+  {
+    "k": "gravitational-slingshots",
+    "t": "gravitational slingshots",
+    "kind": "name",
+    "forms": [
+      "gravitational slingshots",
+      "slingshots"
+    ],
+    "text": "A gravitational slingshot is when a spacecraft flies close to a planet and uses its gravity to change speed or direction, without much fuel.",
+    "audio": true
+  },
+  {
+    "k": "harnesses",
+    "t": "harnesses",
+    "kind": "word",
+    "forms": [
+      "harnesses"
+    ],
+    "text": "To harness something is to put it to work. A harness for a horse is gear that lets it pull a cart. Here the spacecraft puts a planet's gravity to work.",
+    "audio": true
+  },
+  {
+    "k": "propulsion",
+    "t": "propulsion",
+    "kind": "word",
+    "forms": [
+      "propulsion"
+    ],
+    "text": "Propulsion is the power that pushes something forward.",
+    "audio": true
+  },
+  {
+    "k": "thrust",
+    "t": "thrust",
+    "kind": "word",
+    "forms": [
+      "thrust"
+    ],
+    "text": "Thrust is the push that makes a rocket or spacecraft move.",
+    "audio": true
+  },
+  {
+    "k": "detached",
+    "t": "detached",
+    "kind": "word",
+    "forms": [
+      "detached"
+    ],
+    "text": "Detached means came apart and separated.",
+    "audio": true
+  },
+  {
+    "k": "holding-our-breath",
+    "t": "holding our breath",
+    "kind": "phrase",
+    "forms": [
+      "holding our breath"
+    ],
+    "text": "Holding your breath here means waiting nervously to see if something works out.",
+    "audio": true
+  },
+  {
+    "k": "exhale",
+    "t": "exhale",
+    "kind": "word",
+    "forms": [
+      "exhale"
+    ],
+    "text": "To exhale is to breathe out. Here it means the team can finally relax.",
+    "audio": true
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-17",
+  "title": "BepiColombo will uncover the mysteries of Mercury",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/16/bepicolombo-will-uncover-the-mysteries-of-mercury",
+  "articlePageUrl": "/articles/junior/2026-12-17.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "unassuming",
+      "partOfSpeech": "adjective",
+      "pronunciation": "un-uh-SOO-ming",
+      "articleQuote": "Mercury is, at first glance, unassuming",
+      "meaning": "Something unassuming is plain and quiet. It does not show off or try to get attention. Here, Mercury looks like a dusty gray rock, so nothing about it seems special at first.",
+      "examples": [
+        "The new kid was unassuming, so nobody guessed he was the best chess player in school.",
+        "The restaurant looked unassuming from the street, but the pizza was amazing."
+      ]
+    },
+    {
+      "word": "peculiarly",
+      "partOfSpeech": "adverb",
+      "pronunciation": "pih-KYOOL-yer-lee",
+      "articleQuote": "a peculiarly large iron-rich core",
+      "meaning": "Peculiarly means in a strange or unusual way. Here, Mercury's iron center is strangely big compared with the centers of the other planets.",
+      "examples": [
+        "My cat was peculiarly quiet all morning, which made me wonder what she was up to.",
+        "The soup tasted peculiarly sweet because someone had used sugar instead of salt."
+      ]
+    },
+    {
+      "word": "volatile",
+      "partOfSpeech": "adjective",
+      "pronunciation": "VOL-uh-tul",
+      "articleQuote": "volatile elements (those which vaporise easily",
+      "meaning": "A volatile substance turns into a gas very easily. Think of a puddle drying up on a hot day. In the article, volatile elements are ones you would expect to boil away on a planet so close to the Sun, which is why finding them on Mercury is a surprise.",
+      "examples": [
+        "Nail polish remover is volatile, so it dries up in seconds if you leave the cap off.",
+        "The smell of perfume spreads across a room because it is volatile."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Gravitational slingshot",
+      "articleQuote": "gravitational slingshots",
+      "meaning": "How can a spaceship change its speed without burning much fuel?\n\nA **gravitational slingshot** is a trick where a spacecraft flies close to a planet and uses the planet's pull of **gravity** to change its speed or direction. The planet is moving around the Sun, and the spacecraft borrows a tiny bit of that motion. Space engineers also call it a gravity assist.\n\nPicture a merry-go-round spinning at the playground. If you run up and grab a bar as it zooms past, it tugs you along and you speed up. The merry-go-round hardly slows down, because it is so much bigger than you. A planet does the same thing to a spacecraft. It is so huge that giving up a little energy changes it by almost nothing, but the spacecraft feels a big change. A spacecraft can also be pulled in a way that makes it slow down.\n\nIn the article, Mercury is hard to reach because a spacecraft heading there keeps speeding up and would just zoom past. BepiColombo made nine slingshots, at Earth, Venus and Mercury, to slow itself down bit by bit until Mercury could catch it.\n\nTakeaway: a gravitational slingshot lets a spacecraft use a planet's gravity to change speed or direction without using much fuel."
+    },
+    {
+      "name": "Magnetosphere",
+      "articleQuote": "an invisible bubble known as a magnetosphere",
+      "meaning": "Why doesn't the Sun's blast of energy wreck everything on Earth?\n\nA **magnetosphere** is the invisible bubble around a planet where the planet's own **magnetic field** is the boss. A magnetic field is the area around a magnet where its pushing and pulling force works. Earth's core makes a magnetic field, and that field makes the bubble.\n\nThe Sun constantly sends out a stream of tiny charged particles called the **solar wind**. Think of holding a big umbrella in a rainstorm. The rain hits the umbrella and flows around you instead of soaking you. A magnetosphere works like that umbrella. It pushes most of the solar wind around the planet.\n\nIn the article, Mercury has a magnetosphere too, but it sits much closer to the Sun, so the solar wind hits it much harder. The Japanese orbiter Mio will study how the bubble and the solar wind push on each other.\n\nTakeaway: a magnetosphere is a planet's invisible magnetic bubble, and it helps shield the planet from the solar wind."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why was it hard for BepiColombo to be captured by Mercury?",
+      "options": [
+        "It had to slow down a lot, because Mercury is deep in the Sun's gravity",
+        "Mercury has a thick atmosphere that blocked it",
+        "Mercury is too far from the Sun",
+        "The spacecraft ran out of power"
+      ],
+      "answerIndex": 0,
+      "explanation": "Spacecraft heading toward Mercury speed up, so BepiColombo had to slow down enough to be caught by Mercury's gravity."
+    },
+    {
+      "question": "What is special about BepiColombo's arrival at Mercury?",
+      "options": [
+        "It is the first mission to put two probes into orbit around a planet at once",
+        "It is the first mission ever to visit Mercury",
+        "It landed people on the planet",
+        "It took only one month to get there"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mercury had been visited by two probes before, but BepiColombo is the first mission to place two probes in orbit at the same time."
+    },
+    {
+      "question": "What does 'volatile' mean in this article?",
+      "options": [
+        "Turning into a gas very easily",
+        "Very heavy",
+        "Made of iron",
+        "Hard to see"
+      ],
+      "answerIndex": 0,
+      "explanation": "Volatile elements, like sulphur, vaporise easily, so it is surprising to find them on a planet so close to the Sun."
+    },
+    {
+      "question": "What is a gravitational slingshot?",
+      "options": [
+        "Using a planet's gravity to change a spacecraft's speed or direction",
+        "A giant spring that launches rockets",
+        "A way to land on a planet",
+        "A kind of rocket fuel"
+      ],
+      "answerIndex": 0,
+      "explanation": "A spacecraft flying close to a planet can borrow some of its energy, changing speed or direction without much fuel."
+    },
+    {
+      "question": "What does a magnetosphere do?",
+      "options": [
+        "It is a bubble where a planet's magnetic field dominates, helping push away the solar wind",
+        "It is a layer of clouds that makes rain",
+        "It is a crater made by an asteroid",
+        "It is the planet's iron core"
+      ],
+      "answerIndex": 0,
+      "explanation": "A magnetosphere is the invisible bubble around a planet shaped by its magnetic field, which deflects much of the solar wind."
+    }
+  ]
+}
