@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-17",
+  "title": "An astronaut who lived in space for a whole year",
+  "articleUrl": "https://www.timeforkids.com/g34/year-in-space-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-17.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "crave",
+      "partOfSpeech": "verb",
+      "pronunciation": "KRAYV",
+      "articleQuote": "“What most of us crave when we get back is fresh food,” he told TIME.",
+      "meaning": "To crave something means to want it very, very much. The wish feels strong, and it is hard to forget. In the article, astronauts crave fresh food after months of eating food from packages.",
+      "examples": [
+        "After the long hike, I craved a cold glass of water.",
+        "My sister craves pancakes every Saturday morning."
+      ]
+    },
+    {
+      "word": "orbit",
+      "partOfSpeech": "verb",
+      "pronunciation": "OR-bit",
+      "articleQuote": "It orbits Earth from nearly 250 miles away.",
+      "meaning": "To orbit means to travel around something in a circle. You would notice it because the thing keeps coming back to the same spot. In the article, the space station orbits Earth, so it goes around our planet again and again.",
+      "examples": [
+        "The moon orbits the Earth.",
+        "My toy plane orbited the lamp as it flew in a circle."
+      ]
+    },
+    {
+      "word": "maintain",
+      "partOfSpeech": "verb",
+      "pronunciation": "mayn-TAYN",
+      "articleQuote": "Also, [we] have to put in a lot of effort toward maintaining our bodies.",
+      "meaning": "To maintain something means to take care of it so it stays in good shape. You do it again and again, not just once. In the article, astronauts maintain their bodies by exercising, so they stay strong in space.",
+      "examples": [
+        "Dad maintains our bike by pumping the tires and oiling the chain.",
+        "We maintain a clean classroom by picking up our things each day."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Gravity",
+      "articleQuote": "Gravity and the forces at play here have a stronger effect on your body.",
+      "meaning": "Astronaut Frank Rubio said coming home was hard. On Earth, gravity pulls on your body much more than it does in space.\n\nGravity is a pull that brings things toward each other. When you drop a ball, gravity pulls it down to the ground. When you jump, gravity pulls you back down. Gravity is why you stay on the floor and do not float away.\n\nThe bigger a thing is, the stronger its pull. Earth is huge, so its pull is strong. On the space station, the pull feels very weak, so astronauts float. Their bodies do not have to work as hard, so they feel heavy and tired when they come back to Earth.\n\nSo gravity is the pull that keeps your feet on the ground."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did Frank Rubio eat when he got back to Earth?",
+      "options": [
+        "A pizza",
+        "A salad",
+        "An ice cream cone",
+        "A sandwich"
+      ],
+      "answerIndex": 1,
+      "explanation": "He wanted fresh food, so he ate a salad."
+    },
+    {
+      "question": "Why did Rubio stay in space for 371 days?",
+      "options": [
+        "He did not want to come home",
+        "He was lost",
+        "The craft that was to bring him home was leaking, which delayed his return",
+        "He had too many experiments to finish"
+      ],
+      "answerIndex": 2,
+      "explanation": "A leak of coolant on the craft delayed his trip home. His mission was planned for 180 days."
+    },
+    {
+      "question": "What did Rubio say was the hardest part of being in space?",
+      "options": [
+        "Eating the food",
+        "Being away from family",
+        "Wearing a space suit",
+        "Going to sleep"
+      ],
+      "answerIndex": 1,
+      "explanation": "He said being away from family was by far the biggest challenge. Video calls helped."
+    },
+    {
+      "question": "What does it mean when the space station orbits Earth?",
+      "options": [
+        "It goes around Earth in a circle",
+        "It lands on Earth",
+        "It stands still",
+        "It flies to the moon"
+      ],
+      "answerIndex": 0,
+      "explanation": "To orbit is to travel around something in a circle."
+    },
+    {
+      "question": "What does gravity do?",
+      "options": [
+        "It makes things float away",
+        "It makes things very hot",
+        "It makes things bright",
+        "It pulls things toward each other, like a ball toward the ground"
+      ],
+      "answerIndex": 3,
+      "explanation": "Gravity is a pull. It keeps your feet on the ground."
+    }
+  ]
+}

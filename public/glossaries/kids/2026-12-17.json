@@ -1,0 +1,440 @@
+[
+  {
+    "k": "crave",
+    "t": "crave",
+    "kind": "vocab",
+    "pron": "KRAYV",
+    "forms": [
+      "crave"
+    ],
+    "text": "To crave something is to want it very, very much. Astronauts crave fresh food after months in space.",
+    "audio": true
+  },
+  {
+    "k": "orbit",
+    "t": "orbits",
+    "kind": "vocab",
+    "pron": "OR-bit",
+    "forms": [
+      "orbits"
+    ],
+    "text": "To orbit is to travel around something in a circle. The space station orbits Earth again and again.",
+    "audio": true
+  },
+  {
+    "k": "maintain",
+    "t": "maintaining",
+    "kind": "vocab",
+    "pron": "mayn-TAYN",
+    "forms": [
+      "maintaining"
+    ],
+    "text": "To maintain something is to take care of it so it stays in good shape. Astronauts exercise to keep their bodies strong.",
+    "audio": true
+  },
+  {
+    "k": "astronaut",
+    "t": "Astronaut",
+    "kind": "word",
+    "forms": [
+      "Astronaut",
+      "astronauts",
+      "astronaut"
+    ],
+    "text": "An astronaut is a person who travels into space.",
+    "audio": true
+  },
+  {
+    "k": "frank-rubio",
+    "t": "Frank Rubio",
+    "kind": "name",
+    "forms": [
+      "Frank Rubio",
+      "Rubio",
+      "Rubio’s"
+    ],
+    "text": "Frank Rubio is an American astronaut. He lived in space for 371 days.",
+    "audio": true
+  },
+  {
+    "k": "record-breaking",
+    "t": "record-breaking",
+    "kind": "word",
+    "forms": [
+      "record-breaking"
+    ],
+    "text": "Record-breaking means better, longer or bigger than anyone before. Nobody from the U.S. had stayed in space this long.",
+    "audio": true
+  },
+  {
+    "k": "spaceflight",
+    "t": "spaceflight",
+    "kind": "word",
+    "forms": [
+      "spaceflight"
+    ],
+    "text": "A spaceflight is a trip into space.",
+    "audio": true
+  },
+  {
+    "k": "international-space-station",
+    "t": "International Space Station",
+    "kind": "name",
+    "forms": [
+      "International Space Station"
+    ],
+    "text": "The International Space Station is a big home in space where astronauts live and work. It goes around Earth.",
+    "audio": true
+  },
+  {
+    "k": "iss",
+    "t": "ISS",
+    "kind": "name",
+    "forms": [
+      "ISS"
+    ],
+    "text": "ISS is short for International Space Station.",
+    "audio": true
+  },
+  {
+    "k": "salad",
+    "t": "salad",
+    "kind": "word",
+    "forms": [
+      "salad"
+    ],
+    "text": "A salad is a dish of fresh, raw vegetables like lettuce and tomatoes.",
+    "audio": true
+  },
+  {
+    "k": "fresh",
+    "t": "fresh",
+    "kind": "word",
+    "forms": [
+      "fresh"
+    ],
+    "text": "Fresh food is new and not from a can or a package. In space, fresh food is hard to get.",
+    "audio": true
+  },
+  {
+    "k": "crave-time",
+    "t": "TIME",
+    "kind": "name",
+    "forms": [
+      "TIME"
+    ],
+    "text": "TIME is a news magazine. TIME for Kids is the version for children.",
+    "audio": true
+  },
+  {
+    "k": "mission",
+    "t": "mission",
+    "kind": "word",
+    "forms": [
+      "mission",
+      "mission’s"
+    ],
+    "text": "A mission is a special job or trip with a goal.",
+    "audio": true
+  },
+  {
+    "k": "planned",
+    "t": "planned",
+    "kind": "word",
+    "forms": [
+      "planned"
+    ],
+    "text": "Planned means decided on ahead of time.",
+    "audio": true
+  },
+  {
+    "k": "leaking",
+    "t": "Leaking",
+    "kind": "word",
+    "forms": [
+      "Leaking"
+    ],
+    "text": "Leaking means a liquid is slowly getting out of a hole.",
+    "audio": true
+  },
+  {
+    "k": "coolant",
+    "t": "coolant",
+    "kind": "word",
+    "forms": [
+      "coolant"
+    ],
+    "text": "Coolant is a liquid that keeps a machine from getting too hot.",
+    "audio": true
+  },
+  {
+    "k": "craft",
+    "t": "craft",
+    "kind": "word",
+    "forms": [
+      "craft"
+    ],
+    "text": "A craft is a vehicle, like a spaceship, that travels through the air or space.",
+    "audio": true
+  },
+  {
+    "k": "delayed",
+    "t": "delayed",
+    "kind": "word",
+    "forms": [
+      "delayed"
+    ],
+    "text": "Delayed means made late.",
+    "audio": true
+  },
+  {
+    "k": "experiments",
+    "t": "experiments",
+    "kind": "word",
+    "forms": [
+      "experiments"
+    ],
+    "text": "An experiment is a test to find something out. Scientists do experiments to learn new things.",
+    "audio": true
+  },
+  {
+    "k": "crew",
+    "t": "crew",
+    "kind": "word",
+    "forms": [
+      "crew"
+    ],
+    "text": "A crew is a group of people who work together on a ship or craft.",
+    "audio": true
+  },
+  {
+    "k": "psychological",
+    "t": "psychological",
+    "kind": "word",
+    "forms": [
+      "psychological"
+    ],
+    "text": "Psychological means about your mind and feelings. Exercise helps people feel happy and calm.",
+    "audio": true
+  },
+  {
+    "k": "maintenance",
+    "t": "maintenance",
+    "kind": "word",
+    "forms": [
+      "maintenance"
+    ],
+    "text": "Maintenance is the work of fixing and cleaning things so they keep working.",
+    "audio": true
+  },
+  {
+    "k": "spacewalk",
+    "t": "spacewalk",
+    "kind": "word",
+    "forms": [
+      "spacewalk"
+    ],
+    "text": "A spacewalk is when an astronaut goes outside the spacecraft in a space suit.",
+    "audio": true
+  },
+  {
+    "k": "readjusting",
+    "t": "readjusting",
+    "kind": "word",
+    "forms": [
+      "readjusting"
+    ],
+    "text": "Readjusting means getting used to something again.",
+    "audio": true
+  },
+  {
+    "k": "readaptation",
+    "t": "readaptation",
+    "kind": "word",
+    "forms": [
+      "readaptation"
+    ],
+    "text": "Readaptation means getting used to a place again after being away.",
+    "audio": true
+  },
+  {
+    "k": "gravity",
+    "t": "Gravity",
+    "kind": "word",
+    "forms": [
+      "Gravity"
+    ],
+    "text": "Gravity is the pull that brings things toward each other. It keeps your feet on the ground.",
+    "audio": true
+  },
+  {
+    "k": "preflight",
+    "t": "preflight",
+    "kind": "word",
+    "forms": [
+      "preflight"
+    ],
+    "text": "Preflight means before the flight. His body took months to feel like it did before he left.",
+    "audio": true
+  },
+  {
+    "k": "challenge",
+    "t": "challenge",
+    "kind": "word",
+    "forms": [
+      "challenge"
+    ],
+    "text": "A challenge is something hard to do.",
+    "audio": true
+  },
+  {
+    "k": "video-conference",
+    "t": "video conference",
+    "kind": "phrase",
+    "forms": [
+      "video conference"
+    ],
+    "text": "A video conference is a call where people can see and talk to each other on a screen.",
+    "audio": true
+  },
+  {
+    "k": "memorable",
+    "t": "memorable",
+    "kind": "word",
+    "forms": [
+      "memorable"
+    ],
+    "text": "Memorable means easy to remember because it was special.",
+    "audio": true
+  },
+  {
+    "k": "launch",
+    "t": "Launch",
+    "kind": "word",
+    "forms": [
+      "Launch"
+    ],
+    "text": "A launch is when a rocket blasts off into space.",
+    "audio": true
+  },
+  {
+    "k": "engineering",
+    "t": "engineering",
+    "kind": "word",
+    "forms": [
+      "engineering"
+    ],
+    "text": "Engineering is using science to design and build things that work.",
+    "audio": true
+  },
+  {
+    "k": "mind-blowing",
+    "t": "mind-blowing",
+    "kind": "word",
+    "forms": [
+      "mind-blowing"
+    ],
+    "text": "Mind-blowing means so amazing that it is hard to believe.",
+    "audio": true
+  },
+  {
+    "k": "meteorite",
+    "t": "meteorite",
+    "kind": "word",
+    "forms": [
+      "meteorite"
+    ],
+    "text": "A meteorite is a rock from space that falls through the air and glows hot. Rubio said the returning craft felt like that.",
+    "audio": true
+  },
+  {
+    "k": "reenter",
+    "t": "reenter",
+    "kind": "word",
+    "forms": [
+      "reenter"
+    ],
+    "text": "To reenter is to come back in. The craft came back into Earth’s air.",
+    "audio": true
+  },
+  {
+    "k": "atmosphere",
+    "t": "atmosphere",
+    "kind": "word",
+    "forms": [
+      "atmosphere"
+    ],
+    "text": "The atmosphere is the layer of air around Earth.",
+    "audio": true
+  },
+  {
+    "k": "once-in-a-lifetime",
+    "t": "once-in-a-lifetime",
+    "kind": "phrase",
+    "forms": [
+      "once-in-a-lifetime"
+    ],
+    "text": "Once in a lifetime means something so special it might only happen one time in your whole life.",
+    "audio": true
+  },
+  {
+    "k": "humanity",
+    "t": "humanity",
+    "kind": "word",
+    "forms": [
+      "humanity"
+    ],
+    "text": "Humanity means all people.",
+    "audio": true
+  },
+  {
+    "k": "onward",
+    "t": "onward",
+    "kind": "word",
+    "forms": [
+      "onward"
+    ],
+    "text": "Onward means forward, farther along.",
+    "audio": true
+  },
+  {
+    "k": "football-field",
+    "t": "football-field-size",
+    "kind": "phrase",
+    "forms": [
+      "football-field-size"
+    ],
+    "text": "Football-field-size means as big as a football field. That is longer than a very long hallway.",
+    "audio": true
+  },
+  {
+    "k": "platform",
+    "t": "platform",
+    "kind": "word",
+    "forms": [
+      "platform"
+    ],
+    "text": "A platform is a flat structure that holds things or people. The space station is like a floating platform.",
+    "audio": true
+  },
+  {
+    "k": "countries",
+    "t": "countries",
+    "kind": "word",
+    "forms": [
+      "countries"
+    ],
+    "text": "A country is a land with its own name and its own leaders.",
+    "audio": true
+  },
+  {
+    "k": "moon",
+    "t": "moon",
+    "kind": "word",
+    "forms": [
+      "moon"
+    ],
+    "text": "The moon is the big round rock that goes around Earth and shines at night.",
+    "audio": true
+  }
+]
