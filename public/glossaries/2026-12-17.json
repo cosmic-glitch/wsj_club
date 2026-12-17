@@ -1,0 +1,568 @@
+[
+  {
+    "k": "copious",
+    "t": "copious",
+    "kind": "vocab",
+    "pron": "KOH-pee-us",
+    "forms": [
+      "copious"
+    ],
+    "text": "Copious means plentiful, more than enough, a large and generous amount. It is usually used for things that come in quantity, such as notes, tears, praise or rainfall, and it sounds a little formal. Here it is used as in the article: a flood of inventions from ever-smarter machines.",
+    "audio": true
+  },
+  {
+    "k": "penury",
+    "t": "penury",
+    "kind": "vocab",
+    "pron": "PEN-yuh-ree",
+    "forms": [
+      "penury"
+    ],
+    "text": "Penury is extreme poverty, the state of having almost no money at all. It is a strong, old-fashioned word, stronger than being merely short of cash, and it often appears in historical writing. Here it is used as in the article: the poverty of ordinary people in past centuries.",
+    "audio": true
+  },
+  {
+    "k": "camaraderie",
+    "t": "camaraderie",
+    "kind": "vocab",
+    "pron": "kah-muh-RAH-duh-ree",
+    "forms": [
+      "camaraderie"
+    ],
+    "text": "Camaraderie is the friendly, easy trust that grows among people who spend time working or playing together toward a shared goal. It comes from the French word for a group of comrades or roommates. Here it is used as in the article: a friendly benefit of a shared workplace that has nothing to do with pay.",
+    "audio": true
+  },
+  {
+    "k": "rogue",
+    "t": "go rogue",
+    "kind": "phrase",
+    "forms": [
+      "go rogue"
+    ],
+    "text": "To go rogue is to stop obeying the people in charge and act on your own, usually in a harmful way. Here it means an AI that slips out of human control.",
+    "audio": true
+  },
+  {
+    "k": "cataclysm",
+    "t": "cataclysm",
+    "kind": "word",
+    "forms": [
+      "cataclysm"
+    ],
+    "text": "A cataclysm is a sudden, huge disaster that changes everything, like a great flood or war. The writer sets aside the fear that AI could cause one.",
+    "audio": true
+  },
+  {
+    "k": "scarcity",
+    "t": "scarcity",
+    "kind": "word",
+    "forms": [
+      "scarcity"
+    ],
+    "text": "Scarcity means there is not enough of something to satisfy everyone who wants it. It is the starting point of economics. Here the optimists imagine AI ending it.",
+    "audio": true
+  },
+  {
+    "k": "abundance",
+    "t": "abundance",
+    "kind": "word",
+    "forms": [
+      "abundance"
+    ],
+    "text": "Abundance means a very large supply, far more than needed. It is the opposite of scarcity and the future the optimists hope AI will bring.",
+    "audio": true
+  },
+  {
+    "k": "clock",
+    "t": "punch a clock",
+    "kind": "phrase",
+    "forms": [
+      "punch a clock"
+    ],
+    "text": "To punch a clock is to record your arrival and departure at a job, so it stands for ordinary paid work with set hours. Here it means nobody would need a job.",
+    "audio": true
+  },
+  {
+    "k": "droids",
+    "t": "Servant droids",
+    "kind": "word",
+    "forms": [
+      "Servant droids",
+      "droids"
+    ],
+    "text": "A droid is a robot, especially one that looks or acts like a person. The word comes from science fiction. Here servant droids do chores such as the dishes.",
+    "audio": true
+  },
+  {
+    "k": "recursively",
+    "t": "recursively self-improving",
+    "kind": "word",
+    "forms": [
+      "recursively self-improving"
+    ],
+    "text": "Recursively self-improving means a system that makes itself better, then uses the better version to improve itself again, over and over. The idea is that AI could speed up its own progress.",
+    "audio": true
+  },
+  {
+    "k": "bounty",
+    "t": "bounty",
+    "kind": "word",
+    "forms": [
+      "bounty"
+    ],
+    "text": "A bounty is a generous supply of good things, like a big harvest. Here it means the wealth AI creates, which governments might share with citizens.",
+    "audio": true
+  },
+  {
+    "k": "stake",
+    "t": "a stake in",
+    "kind": "phrase",
+    "forms": [
+      "a stake in"
+    ],
+    "text": "To have a stake in a company is to own a share, so you gain when it does well. Here citizens would own part of the most successful tech firms.",
+    "audio": true
+  },
+  {
+    "k": "recoil",
+    "t": "recoil",
+    "kind": "word",
+    "forms": [
+      "recoil"
+    ],
+    "text": "To recoil is to pull back suddenly in dislike or shock. Here people shrink away from the idea of a life with no work.",
+    "audio": true
+  },
+  {
+    "k": "whopping",
+    "t": "whopping",
+    "kind": "word",
+    "forms": [
+      "whopping"
+    ],
+    "text": "Whopping is an informal word meaning very large. Here it stresses how many Americans, 65%, dislike a work-free future.",
+    "audio": true
+  },
+  {
+    "k": "pope",
+    "t": "The pope",
+    "kind": "name",
+    "forms": [
+      "The pope",
+      "pope"
+    ],
+    "text": "The pope is the leader of the Roman Catholic Church. Here he is quoted saying work gives dignity to human life.",
+    "audio": true
+  },
+  {
+    "k": "dignity",
+    "t": "dignity",
+    "kind": "word",
+    "forms": [
+      "dignity"
+    ],
+    "text": "Dignity is the feeling of being worthy of respect. The pope says work gives human life this quality.",
+    "audio": true
+  },
+  {
+    "k": "toiling",
+    "t": "toiling",
+    "kind": "word",
+    "forms": [
+      "toiling",
+      "toil"
+    ],
+    "text": "To toil is to work very hard, often for a long time at tiring tasks. Here it describes people working to support their families.",
+    "audio": true
+  },
+  {
+    "k": "qatar",
+    "t": "Qatar",
+    "kind": "name",
+    "forms": [
+      "Qatar"
+    ],
+    "text": "Qatar is a small, very rich country on the Persian Gulf, a monarchy with huge natural gas reserves. Its citizens enjoy state support while migrants do much of the hard work.",
+    "audio": true
+  },
+  {
+    "k": "subsidised",
+    "t": "state-subsidised",
+    "kind": "word",
+    "forms": [
+      "state-subsidised"
+    ],
+    "text": "Subsidised means that the government pays part of the cost, so people pay less. In Qatar the state helps citizens live comfortably.",
+    "audio": true
+  },
+  {
+    "k": "silicon-valley",
+    "t": "Silicon Valley",
+    "kind": "name",
+    "forms": [
+      "Silicon Valley"
+    ],
+    "text": "Silicon Valley is the area of California around San Francisco where many famous tech companies and start-ups are based.",
+    "audio": true
+  },
+  {
+    "k": "techies",
+    "t": "techies",
+    "kind": "word",
+    "forms": [
+      "techies"
+    ],
+    "text": "Techies is an informal word for people who work in technology, such as engineers and programmers.",
+    "audio": true
+  },
+  {
+    "k": "bourgeois",
+    "t": "bourgeois striving",
+    "kind": "word",
+    "forms": [
+      "bourgeois"
+    ],
+    "text": "Bourgeois describes the middle-class habits of working hard, saving and trying to get ahead. Qataris, the writer says, struck gas before building that tradition.",
+    "audio": true
+  },
+  {
+    "k": "layabout",
+    "t": "layabout",
+    "kind": "word",
+    "forms": [
+      "layabout"
+    ],
+    "text": "A layabout is a lazy person who avoids work. The writer jokes that saying so at a party would not impress anyone.",
+    "audio": true
+  },
+  {
+    "k": "pew",
+    "t": "Pew",
+    "kind": "name",
+    "forms": [
+      "Pew"
+    ],
+    "text": "Pew is a well-known American research group that runs surveys on what people think and do. The article uses its numbers on job satisfaction.",
+    "audio": true
+  },
+  {
+    "k": "pollster",
+    "t": "pollster",
+    "kind": "word",
+    "forms": [
+      "pollster"
+    ],
+    "text": "A pollster is a person or firm that asks many people questions to measure public opinion.",
+    "audio": true
+  },
+  {
+    "k": "montesquieu",
+    "t": "Montesquieu",
+    "kind": "name",
+    "forms": [
+      "Montesquieu"
+    ],
+    "text": "Montesquieu was an 18th-century French thinker who wrote about government and society. He argued that trade makes people more polite and considerate.",
+    "audio": true
+  },
+  {
+    "k": "doux",
+    "t": "doux commerce",
+    "kind": "phrase",
+    "forms": [
+      "doux commerce"
+    ],
+    "text": "Doux commerce is French for gentle commerce. It is the idea that markets teach people to think about what others want, making society less selfish.",
+    "audio": true
+  },
+  {
+    "k": "fosters",
+    "t": "fosters",
+    "kind": "word",
+    "forms": [
+      "fosters"
+    ],
+    "text": "To foster something is to help it grow and develop. Here markets encourage a habit of thinking of others.",
+    "audio": true
+  },
+  {
+    "k": "crystal-ball",
+    "t": "crystal-ball gazers",
+    "kind": "phrase",
+    "forms": [
+      "crystal-ball gazers"
+    ],
+    "text": "A crystal-ball gazer is someone who predicts the future, as a fortune-teller supposedly does. Here it means people forecasting what a jobless world looks like.",
+    "audio": true
+  },
+  {
+    "k": "aristocracies",
+    "t": "aristocracies",
+    "kind": "word",
+    "forms": [
+      "aristocracies"
+    ],
+    "text": "An aristocracy is a ruling class of nobles who inherit wealth and rank. Dukes and earls in old Europe were part of one.",
+    "audio": true
+  },
+  {
+    "k": "ferociously",
+    "t": "ferociously",
+    "kind": "word",
+    "forms": [
+      "ferociously"
+    ],
+    "text": "Ferociously means with fierce, intense energy. Here people would compete hard for the few things that stay scarce.",
+    "audio": true
+  },
+  {
+    "k": "guile",
+    "t": "guile",
+    "kind": "word",
+    "forms": [
+      "guile"
+    ],
+    "text": "Guile is clever, sneaky skill at getting what you want, often by tricking others. The writer lists it among the traits that would win success at court.",
+    "audio": true
+  },
+  {
+    "k": "charisma",
+    "t": "charisma",
+    "kind": "word",
+    "forms": [
+      "charisma"
+    ],
+    "text": "Charisma is a special charm that attracts and inspires people.",
+    "audio": true
+  },
+  {
+    "k": "tudor",
+    "t": "Tudor",
+    "kind": "name",
+    "forms": [
+      "Tudor"
+    ],
+    "text": "The Tudors were the English royal family who ruled from 1485 to 1603, including Henry VIII and Elizabeth I. Their court was full of plots.",
+    "audio": true
+  },
+  {
+    "k": "bourbon",
+    "t": "Bourbon",
+    "kind": "name",
+    "forms": [
+      "Bourbon"
+    ],
+    "text": "The Bourbons were the French royal family whose kings, such as Louis XIV, ruled from lavish courts at Versailles.",
+    "audio": true
+  },
+  {
+    "k": "wolf-hall",
+    "t": "Wolf Hall",
+    "kind": "name",
+    "forms": [
+      "Wolf Hall"
+    ],
+    "text": "Wolf Hall is a novel and TV drama about court politics under Henry VIII, in which advisers scheme against one another.",
+    "audio": true
+  },
+  {
+    "k": "intrigue",
+    "t": "intrigue",
+    "kind": "word",
+    "forms": [
+      "intrigue"
+    ],
+    "text": "Intrigue is secret plotting and scheming, especially in politics.",
+    "audio": true
+  },
+  {
+    "k": "backstabbing",
+    "t": "backstabbing",
+    "kind": "word",
+    "forms": [
+      "backstabbing"
+    ],
+    "text": "Backstabbing means betraying someone in secret while seeming friendly.",
+    "audio": true
+  },
+  {
+    "k": "opulence",
+    "t": "opulence",
+    "kind": "word",
+    "forms": [
+      "opulence"
+    ],
+    "text": "Opulence is great luxury and wealth on display.",
+    "audio": true
+  },
+  {
+    "k": "courtiers",
+    "t": "Courtiers",
+    "kind": "word",
+    "forms": [
+      "Courtiers"
+    ],
+    "text": "A courtier is a person who attends a king or queen at court, often seeking favor.",
+    "audio": true
+  },
+  {
+    "k": "lose-heads",
+    "t": "lose their heads",
+    "kind": "phrase",
+    "forms": [
+      "even their heads"
+    ],
+    "text": "Losing your head here is literal: in old monarchies, displeasing a ruler could mean execution.",
+    "audio": true
+  },
+  {
+    "k": "retirement",
+    "t": "retirement",
+    "kind": "word",
+    "forms": [
+      "retirement"
+    ],
+    "text": "Retirement is the stage of life after leaving paid work for good, usually in old age.",
+    "audio": true
+  },
+  {
+    "k": "stigma",
+    "t": "stigma",
+    "kind": "word",
+    "forms": [
+      "stigma"
+    ],
+    "text": "A stigma is a mark of shame that society attaches to something. Not working for money could lose it if it became normal.",
+    "audio": true
+  },
+  {
+    "k": "pensioners",
+    "t": "pensioners",
+    "kind": "word",
+    "forms": [
+      "pensioners"
+    ],
+    "text": "A pensioner is a retired person who lives on regular payments called a pension.",
+    "audio": true
+  },
+  {
+    "k": "adept",
+    "t": "adept",
+    "kind": "word",
+    "forms": [
+      "adept"
+    ],
+    "text": "Adept means skilled and good at something. Here retirees are good at finding purpose outside paid work.",
+    "audio": true
+  },
+  {
+    "k": "upholstering",
+    "t": "upholstering",
+    "kind": "word",
+    "forms": [
+      "upholstering"
+    ],
+    "text": "To upholster is to cover furniture with padding and fabric.",
+    "audio": true
+  },
+  {
+    "k": "mangle",
+    "t": "mangle old tunes",
+    "kind": "phrase",
+    "forms": [
+      "mangle old tunes"
+    ],
+    "text": "To mangle a tune is to sing it badly, getting it wrong. The joke is that people join choirs for friends more than for talent.",
+    "audio": true
+  },
+  {
+    "k": "rekindle",
+    "t": "rekindle",
+    "kind": "word",
+    "forms": [
+      "rekindle"
+    ],
+    "text": "To rekindle is to light again, as with a fire. Here retirees revive their interest in religion.",
+    "audio": true
+  },
+  {
+    "k": "scripture",
+    "t": "scripture",
+    "kind": "word",
+    "forms": [
+      "scripture"
+    ],
+    "text": "Scripture is a religion's holy writings, such as the Bible.",
+    "audio": true
+  },
+  {
+    "k": "down-tools",
+    "t": "down tools",
+    "kind": "phrase",
+    "forms": [
+      "down tools"
+    ],
+    "text": "To down tools is to stop working, often in protest. The heading plays on the famous slogan \"Workers of the world, unite\".",
+    "audio": true
+  },
+  {
+    "k": "upheavals",
+    "t": "upheavals",
+    "kind": "word",
+    "forms": [
+      "upheavals"
+    ],
+    "text": "An upheaval is a sudden, big disturbance or change.",
+    "audio": true
+  },
+  {
+    "k": "catastrophic",
+    "t": "catastrophic",
+    "kind": "word",
+    "forms": [
+      "catastrophic"
+    ],
+    "text": "Catastrophic means causing great harm and disaster.",
+    "audio": true
+  },
+  {
+    "k": "unprecedentedly",
+    "t": "unprecedentedly",
+    "kind": "word",
+    "forms": [
+      "unprecedentedly"
+    ],
+    "text": "Unprecedentedly means in a way that has never happened before.",
+    "audio": true
+  },
+  {
+    "k": "industrial",
+    "t": "Industrial Revolution",
+    "kind": "name",
+    "forms": [
+      "Industrial Revolution"
+    ],
+    "text": "The Industrial Revolution was the shift, starting in 18th-century Britain, from hand-made goods to machines and factories. It caused huge social upheaval.",
+    "audio": true
+  },
+  {
+    "k": "explosive",
+    "t": "politically explosive",
+    "kind": "phrase",
+    "forms": [
+      "politically explosive"
+    ],
+    "text": "Politically explosive means likely to set off angry conflict or unrest.",
+    "audio": true
+  },
+  {
+    "k": "turbulent",
+    "t": "turbulent",
+    "kind": "word",
+    "forms": [
+      "turbulent"
+    ],
+    "text": "Turbulent means rough, unsettled and stormy, like a bumpy flight.",
+    "audio": true
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-17",
+  "title": "Are we ready for a world without work?",
+  "articleUrl": "https://www.economist.com/leaders/2026/12/17/are-we-ready-for-a-world-without-work",
+  "articlePageUrl": "/articles/2026-12-17.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "copious",
+      "partOfSpeech": "adjective",
+      "pronunciation": "KOH-pee-us",
+      "articleQuote": "Ever-smarter machines would deliver copious technological breakthroughs",
+      "meaning": "Copious means plentiful, more than enough, a large and generous amount. It is usually used for things that come in quantity, such as notes, tears, praise or rainfall, and it sounds a little formal. Here the writer imagines super-smart machines producing a flood of inventions, and the word makes that flood feel overflowing rather than merely large.",
+      "examples": [
+        "She took copious notes during the lecture, filling nearly twenty pages.",
+        "The garden grew well after the copious rain of the spring."
+      ]
+    },
+    {
+      "word": "penury",
+      "partOfSpeech": "noun",
+      "pronunciation": "PEN-yuh-ree",
+      "articleQuote": "Premodern aristocracies were tiny islands of opulence in an ocean of penury.",
+      "meaning": "Penury is extreme poverty, the state of having almost no money at all. It is a strong, old-fashioned word, stronger than being merely short of cash, and it often appears in historical writing. Here it describes the vast majority of people in past centuries, set against the small group of rich nobles who lived in luxury.",
+      "examples": [
+        "After the factory closed, the family fell into penury and could barely afford food.",
+        "Many great writers lived in penury while they worked and became famous only after they died."
+      ]
+    },
+    {
+      "word": "camaraderie",
+      "partOfSpeech": "noun",
+      "pronunciation": "kah-muh-RAH-duh-ree",
+      "articleQuote": "gain pleasure from the camaraderie of an office or factory",
+      "meaning": "Camaraderie is the friendly, easy trust that grows among people who spend time working or playing together toward a shared goal. It comes from the French word for a group of comrades or roommates. Here it is one of the benefits of a job that has nothing to do with the paycheck, and so one that a world without work might lose.",
+      "examples": [
+        "The soccer team's camaraderie made even long bus rides fun.",
+        "There was real camaraderie among the volunteers as they cleaned up the park together."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Scarcity and status goods",
+      "articleQuote": "People will still compete ferociously for the assets and status-markers that will remain scarce, such as land in central London, membership of exclusive clubs, or elite romantic partners.",
+      "meaning": "The article imagines a future where AI and robots make almost everything abundant. The key idea for understanding it is **scarcity**: economics begins from the fact that people want more than there is, so we must choose, trade and compete. Technology can make some things nearly free, but not everything.\n\nThink of a school with a thousand students. A machine could print unlimited pencils, so pencils stop mattering. But there is still only one captain of the team, one lead in the play, and one front-row seat. Those things are scarce **because** they are about standing relative to other people. Economists call goods like this *positional goods*: their value comes from being limited or from showing that you rank above others. Land in the middle of a great city is limited by geography. Membership in an exclusive club is valuable only because most people are left out. Nobody can make more of either without destroying what makes it special.\n\nThat is why the writer thinks competition would not vanish in a world of plenty. It would shift toward the few things that stay limited, and toward human skills like charm and building relationships that help you win them. A useful test for any future prediction: ask which things would stay truly limited, because that is where the rivalry would go."
+    },
+    {
+      "name": "Resource wealth without work",
+      "articleQuote": "In Qatar, a gas-rich Gulf monarchy, citizens live fairly contentedly in state-subsidised ease while all the hard jobs are done by temporary migrants.",
+      "meaning": "To guess how people might act when they do not have to work, the article looks at a real case: Qatar. Some countries sit on valuable natural resources, such as gas or oil, and the money from selling them flows to the government instead of coming from the citizens' own labor. When the state shares that money, through subsidies, free services and public jobs, people can live comfortably without needing to earn it.\n\nImagine a town where a giant spring of fresh water bubbles up on the town square, and the town sells the water to the whole region. Everyone in town gets a share of the profits, so nobody must run a business to eat. Qatar works a bit like that, with gas as the spring. Citizens receive state support, and the hard jobs are done by temporary migrant workers, much as the article imagines robots doing the work in an AI future.\n\nThe article's lesson is careful: Qataris are an imperfect guide, because they never built a tradition of striving for wealth. Still, the example shows one possible reaction to abundance, a contented life of ease, set beside Silicon Valley's rich techies who keep working anyway. The point is that money flowing in without work can change how people behave, but not always in the same way."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What question does the article ask about a future where AI delivers abundance?",
+      "options": [
+        "Whether AI will become dangerous and destroy humanity",
+        "What people will do all day if almost no one needs to work",
+        "How governments can tax AI firms more fairly",
+        "Whether robots will be cheaper than human workers"
+      ],
+      "answerIndex": 1,
+      "explanation": "The writer sets aside the AI-catastrophe debate and supposes the optimists are right, then asks what people will do if AI takes nearly all the jobs."
+    },
+    {
+      "question": "Why does the writer say Qatar and Silicon Valley are imperfect guides?",
+      "options": [
+        "Both places have banned artificial intelligence",
+        "Their people got rich in different ways, so they may not predict how humanity in general would respond to abundance",
+        "Neither place has any workers at all",
+        "Their citizens are all unhappy"
+      ],
+      "answerIndex": 1,
+      "explanation": "One group relied on brains and ambition, the other struck gas before developing a tradition of striving, so neither is a perfect model."
+    },
+    {
+      "question": "Which of these would most likely stay scarce even in a world of AI plenty, according to the article?",
+      "options": [
+        "Pizza and household goods",
+        "Medical breakthroughs",
+        "Land in central London and membership of exclusive clubs",
+        "Video games"
+      ],
+      "answerIndex": 2,
+      "explanation": "The article lists land in central London, exclusive-club membership and elite romantic partners as status-markers that will remain scarce."
+    },
+    {
+      "question": "Why does the writer think a world of rich, idle people would not be as grim as the old Tudor or Bourbon courts?",
+      "options": [
+        "Because people would no longer care about status",
+        "Because premodern aristocrats were few and surrounded by poverty, and the danger of losing wealth or heads would disappear in universal plenty",
+        "Because courts never really existed",
+        "Because charisma would no longer matter"
+      ],
+      "answerIndex": 1,
+      "explanation": "Old courts were tiny islands of opulence in an ocean of penury, and displeasing the king could cost you everything. Universal plenty removes that danger."
+    },
+    {
+      "question": "What does the writer warn about the transition to a world with little work?",
+      "options": [
+        "It will be slow and boring",
+        "It will probably be unprecedentedly fast and unevenly shared, which could make it politically explosive",
+        "It will only affect Qatar and Silicon Valley",
+        "It will make retirement impossible"
+      ],
+      "answerIndex": 1,
+      "explanation": "The writer says the pace of change could be unprecedentedly fast, benefits will be uneven, and job losers may take to the streets, so governments should prepare."
+    }
+  ]
+}
