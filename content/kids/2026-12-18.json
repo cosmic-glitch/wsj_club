@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-18",
+  "title": "A visit to the workshop where puppets are made",
+  "articleUrl": "https://www.timeforkids.com/g34/a-place-for-puppets-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-18.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "transform",
+      "partOfSpeech": "verb",
+      "pronunciation": "trans-FORM",
+      "articleQuote": "Watch an actor transform her hand into a character using a simple prop.",
+      "meaning": "To transform something means to change it into something new. It looks very different afterward. In the article, an actor transforms her plain hand into a puppet character.",
+      "examples": [
+        "A caterpillar will transform into a butterfly.",
+        "We can transform a cardboard box into a pretend castle."
+      ]
+    },
+    {
+      "word": "construct",
+      "partOfSpeech": "verb",
+      "pronunciation": "kun-STRUKT",
+      "articleQuote": "Builders use pieces to construct new characters.",
+      "meaning": "To construct something means to build it by putting pieces together. You make it one part at a time. In the article, puppet builders put together fabric, fur, and other pieces to make new puppets.",
+      "examples": [
+        "We used wooden blocks to construct a tall tower.",
+        "Dad helped me construct a birdhouse for the backyard."
+      ]
+    },
+    {
+      "word": "mechanism",
+      "partOfSpeech": "noun",
+      "pronunciation": "MEK-uh-niz-um",
+      "articleQuote": "He showed visitors puppet mechs, or mechanisms.",
+      "meaning": "A mechanism is a set of small parts that work together to make something move. Often it is hidden inside. In the article, hidden mechanisms let a puppet blink or open its mouth.",
+      "examples": [
+        "There is a mechanism inside the toy car that makes the wheels spin.",
+        "A clock has a mechanism that moves the hands around."
+      ]
+    }
+  ],
+  "concepts": [],
+  "quiz": [
+    {
+      "question": "What does Jim Henson's Creature Shop make?",
+      "options": [
+        "Puppets",
+        "Toy cars",
+        "Real animals",
+        "Picture books"
+      ],
+      "answerIndex": 0,
+      "explanation": "The workshop makes puppets for movies, TV shows, and the stage."
+    },
+    {
+      "question": "Who created the Muppets?",
+      "options": [
+        "Jim Kroupa",
+        "Jennifer Barnhart",
+        "Jim Henson",
+        "Oscar the Grouch"
+      ],
+      "answerIndex": 2,
+      "explanation": "Puppeteer Jim Henson was the creator of the Muppets."
+    },
+    {
+      "question": "What does a mechanism do inside a puppet?",
+      "options": [
+        "It makes the puppet sing",
+        "It lets the puppet blink or open its mouth",
+        "It keeps the puppet warm",
+        "It turns the puppet into a real animal"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hidden mechanisms let performers make a puppet blink or open its mouth."
+    },
+    {
+      "question": "What did Jim Kroupa do in fifth grade?",
+      "options": [
+        "He joined a school play",
+        "He met Jim Henson",
+        "He painted a big mural",
+        "He built foam puppets"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kroupa said he was building foam puppets in fifth grade."
+    },
+    {
+      "question": "How did Jennifer Barnhart turn her hand into a puppet?",
+      "options": [
+        "She wore a big costume",
+        "She used a pair of eyes",
+        "She used a long string",
+        "She painted her hand green"
+      ],
+      "answerIndex": 1,
+      "explanation": "A pair of eyes turned her hand into a puppet. Then she moved her hand to show feelings."
+    }
+  ]
+}

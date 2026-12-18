@@ -1,0 +1,500 @@
+[
+  {
+    "k": "transform",
+    "t": "transform",
+    "kind": "vocab",
+    "pron": "trans-FORM",
+    "forms": [
+      "transform"
+    ],
+    "text": "To transform something is to change it into something new. An actor can transform her hand into a puppet.",
+    "audio": true
+  },
+  {
+    "k": "construct",
+    "t": "construct",
+    "kind": "vocab",
+    "pron": "kun-STRUKT",
+    "forms": [
+      "construct"
+    ],
+    "text": "To construct something is to build it by putting pieces together. Builders construct new puppet characters.",
+    "audio": true
+  },
+  {
+    "k": "mechanism",
+    "t": "mechanisms",
+    "kind": "vocab",
+    "pron": "MEK-uh-niz-um",
+    "forms": [
+      "mechanisms"
+    ],
+    "text": "A mechanism is a set of small parts that work together to make something move. Inside a puppet, it can make the eyes blink.",
+    "audio": true
+  },
+  {
+    "k": "magical",
+    "t": "magical",
+    "kind": "word",
+    "forms": [
+      "magical"
+    ],
+    "text": "Magical means so wonderful it feels like magic.",
+    "audio": true
+  },
+  {
+    "k": "peek",
+    "t": "Peek",
+    "kind": "word",
+    "forms": [
+      "Peek"
+    ],
+    "text": "To peek is to take a quick look.",
+    "audio": true
+  },
+  {
+    "k": "drawer",
+    "t": "drawer",
+    "kind": "word",
+    "forms": [
+      "drawer"
+    ],
+    "text": "A drawer is a box that slides in and out of a desk or dresser. You keep things in it.",
+    "audio": true
+  },
+  {
+    "k": "beloved",
+    "t": "beloved",
+    "kind": "word",
+    "forms": [
+      "beloved"
+    ],
+    "text": "Beloved means loved very much by many people.",
+    "audio": true
+  },
+  {
+    "k": "monsters",
+    "t": "monsters",
+    "kind": "word",
+    "forms": [
+      "monsters"
+    ],
+    "text": "A monster is a make-believe creature. These puppet monsters are friendly.",
+    "audio": true
+  },
+  {
+    "k": "actor",
+    "t": "actor",
+    "kind": "word",
+    "forms": [
+      "actor"
+    ],
+    "text": "An actor is a person who plays a part in a show or movie.",
+    "audio": true
+  },
+  {
+    "k": "character",
+    "t": "character",
+    "kind": "word",
+    "forms": [
+      "character",
+      "characters"
+    ],
+    "text": "A character is a person or creature in a story, show, or movie.",
+    "audio": true
+  },
+  {
+    "k": "prop",
+    "t": "prop",
+    "kind": "word",
+    "forms": [
+      "prop"
+    ],
+    "text": "A prop is an object an actor uses in a show.",
+    "audio": true
+  },
+  {
+    "k": "jim-henson",
+    "t": "Jim Henson",
+    "kind": "name",
+    "forms": [
+      "Jim Henson",
+      "Henson"
+    ],
+    "text": "Jim Henson was a puppeteer who made the Muppets. He made many famous puppet characters.",
+    "audio": true
+  },
+  {
+    "k": "creature-shop",
+    "t": "Creature Shop",
+    "kind": "name",
+    "forms": [
+      "Creature Shop"
+    ],
+    "text": "The Creature Shop is a workshop where puppets are built. It was started by Jim Henson's company.",
+    "audio": true
+  },
+  {
+    "k": "new-york-city",
+    "t": "New York City",
+    "kind": "name",
+    "forms": [
+      "New York City"
+    ],
+    "text": "New York City is a very big city in the state of New York.",
+    "audio": true
+  },
+  {
+    "k": "workshop",
+    "t": "workshop",
+    "kind": "word",
+    "forms": [
+      "workshop"
+    ],
+    "text": "A workshop is a place where people build or make things.",
+    "audio": true
+  },
+  {
+    "k": "puppeteer",
+    "t": "Puppeteer",
+    "kind": "word",
+    "forms": [
+      "Puppeteer"
+    ],
+    "text": "A puppeteer is a person who makes puppets move and talk.",
+    "audio": true
+  },
+  {
+    "k": "muppets",
+    "t": "Muppets",
+    "kind": "name",
+    "forms": [
+      "Muppets"
+    ],
+    "text": "The Muppets are a famous group of puppet characters from TV and movies.",
+    "audio": true
+  },
+  {
+    "k": "queens",
+    "t": "Queens",
+    "kind": "name",
+    "forms": [
+      "Queens"
+    ],
+    "text": "Queens is one part of New York City.",
+    "audio": true
+  },
+  {
+    "k": "stage",
+    "t": "stage",
+    "kind": "word",
+    "forms": [
+      "stage"
+    ],
+    "text": "A stage is the raised floor where actors perform for a crowd. Here it means plays and live shows.",
+    "audio": true
+  },
+  {
+    "k": "tours",
+    "t": "tours",
+    "kind": "word",
+    "forms": [
+      "tours"
+    ],
+    "text": "A tour is a trip where a guide shows you around a place.",
+    "audio": true
+  },
+  {
+    "k": "popped-by",
+    "t": "popped by",
+    "kind": "phrase",
+    "forms": [
+      "popped by"
+    ],
+    "text": "To pop by means to stop in for a quick visit.",
+    "audio": true
+  },
+  {
+    "k": "master",
+    "t": "master",
+    "kind": "word",
+    "forms": [
+      "master"
+    ],
+    "text": "A master is someone who is an expert and has great skill.",
+    "audio": true
+  },
+  {
+    "k": "oscar",
+    "t": "Oscar the Grouch",
+    "kind": "name",
+    "forms": [
+      "Oscar the Grouch"
+    ],
+    "text": "Oscar the Grouch is a grumpy green puppet on Sesame Street. He lives in a trash can.",
+    "audio": true
+  },
+  {
+    "k": "junior-gorg",
+    "t": "Junior Gorg",
+    "kind": "name",
+    "forms": [
+      "Junior Gorg"
+    ],
+    "text": "Junior Gorg is a giant puppet character from the show Fraggle Rock.",
+    "audio": true
+  },
+  {
+    "k": "fraggle-rock",
+    "t": "Fraggle Rock",
+    "kind": "name",
+    "forms": [
+      "Fraggle Rock"
+    ],
+    "text": "Fraggle Rock is a TV show with puppet characters called Fraggles.",
+    "audio": true
+  },
+  {
+    "k": "looms",
+    "t": "looms",
+    "kind": "word",
+    "forms": [
+      "looms"
+    ],
+    "text": "To loom is to rise up tall and large over you.",
+    "audio": true
+  },
+  {
+    "k": "overhead",
+    "t": "overhead",
+    "kind": "word",
+    "forms": [
+      "overhead"
+    ],
+    "text": "Overhead means above your head.",
+    "audio": true
+  },
+  {
+    "k": "selfies",
+    "t": "selfies",
+    "kind": "word",
+    "forms": [
+      "selfies"
+    ],
+    "text": "A selfie is a photo you take of yourself.",
+    "audio": true
+  },
+  {
+    "k": "bins",
+    "t": "bins",
+    "kind": "word",
+    "forms": [
+      "bins"
+    ],
+    "text": "A bin is a big open box for storing things.",
+    "audio": true
+  },
+  {
+    "k": "fur",
+    "t": "fur",
+    "kind": "word",
+    "forms": [
+      "fur"
+    ],
+    "text": "Fur is soft hair. These puppets use fake fur.",
+    "audio": true
+  },
+  {
+    "k": "shelves",
+    "t": "shelves",
+    "kind": "word",
+    "forms": [
+      "shelves"
+    ],
+    "text": "Shelves are flat boards on a wall that hold things.",
+    "audio": true
+  },
+  {
+    "k": "complete",
+    "t": "complete",
+    "kind": "word",
+    "forms": [
+      "complete"
+    ],
+    "text": "Complete means finished, with all the parts.",
+    "audio": true
+  },
+  {
+    "k": "adjustments",
+    "t": "adjustments",
+    "kind": "word",
+    "forms": [
+      "adjustments"
+    ],
+    "text": "An adjustment is a small change to make something better.",
+    "audio": true
+  },
+  {
+    "k": "kroupa",
+    "t": "Jim Kroupa",
+    "kind": "name",
+    "forms": [
+      "Jim Kroupa",
+      "Kroupa"
+    ],
+    "text": "Jim Kroupa is a puppet builder and performer at the Creature Shop.",
+    "audio": true
+  },
+  {
+    "k": "performers",
+    "t": "performers",
+    "kind": "word",
+    "forms": [
+      "performers",
+      "performer"
+    ],
+    "text": "A performer is a person who entertains an audience.",
+    "audio": true
+  },
+  {
+    "k": "blink",
+    "t": "blink",
+    "kind": "word",
+    "forms": [
+      "blink"
+    ],
+    "text": "To blink is to close and open your eyes fast.",
+    "audio": true
+  },
+  {
+    "k": "alongside",
+    "t": "alongside",
+    "kind": "word",
+    "forms": [
+      "alongside"
+    ],
+    "text": "Alongside means next to, or together with.",
+    "audio": true
+  },
+  {
+    "k": "foam",
+    "t": "foam",
+    "kind": "word",
+    "forms": [
+      "foam"
+    ],
+    "text": "Foam is a light, soft, squishy material.",
+    "audio": true
+  },
+  {
+    "k": "hand-in-hand",
+    "t": "hand in hand",
+    "kind": "phrase",
+    "forms": [
+      "hand in hand"
+    ],
+    "text": "Go hand in hand means two things work well together.",
+    "audio": true
+  },
+  {
+    "k": "barnhart",
+    "t": "Jennifer Barnhart",
+    "kind": "name",
+    "forms": [
+      "Jennifer Barnhart",
+      "Barnhart"
+    ],
+    "text": "Jennifer Barnhart is a puppeteer. She plays Zoe on Sesame Street.",
+    "audio": true
+  },
+  {
+    "k": "zoe",
+    "t": "Zoe",
+    "kind": "name",
+    "forms": [
+      "Zoe"
+    ],
+    "text": "Zoe is a young orange monster puppet on Sesame Street.",
+    "audio": true
+  },
+  {
+    "k": "sesame-street",
+    "t": "Sesame Street",
+    "kind": "name",
+    "forms": [
+      "Sesame Street"
+    ],
+    "text": "Sesame Street is a TV show for kids with many puppet characters.",
+    "audio": true
+  },
+  {
+    "k": "emotions",
+    "t": "emotions",
+    "kind": "word",
+    "forms": [
+      "emotions"
+    ],
+    "text": "Emotions are feelings, like being happy, sad, or mad.",
+    "audio": true
+  },
+  {
+    "k": "emote",
+    "t": "emote",
+    "kind": "word",
+    "forms": [
+      "emote"
+    ],
+    "text": "To emote is to show a feeling so others can see it.",
+    "audio": true
+  },
+  {
+    "k": "stillness",
+    "t": "stillness",
+    "kind": "word",
+    "forms": [
+      "stillness"
+    ],
+    "text": "Stillness means not moving at all.",
+    "audio": true
+  },
+  {
+    "k": "aspect",
+    "t": "aspect",
+    "kind": "word",
+    "forms": [
+      "aspect"
+    ],
+    "text": "An aspect is one part of something.",
+    "audio": true
+  },
+  {
+    "k": "rounded",
+    "t": "rounded",
+    "kind": "word",
+    "forms": [
+      "rounded"
+    ],
+    "text": "A fully rounded character feels real, with many sides to who they are.",
+    "audio": true
+  },
+  {
+    "k": "assembled",
+    "t": "assembled",
+    "kind": "word",
+    "forms": [
+      "assembled"
+    ],
+    "text": "Assembled means put together.",
+    "audio": true
+  },
+  {
+    "k": "possibilities",
+    "t": "possibilities",
+    "kind": "word",
+    "forms": [
+      "possibilities"
+    ],
+    "text": "Possibilities are different things that could happen or be done.",
+    "audio": true
+  }
+]
