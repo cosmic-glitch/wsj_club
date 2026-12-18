@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-18",
+  "title": "The Economist’s Country of the Year for 2026",
+  "articleUrl": "https://www.economist.com/leaders/2026/12/17/the-economists-country-of-the-year-for-2026",
+  "articlePageUrl": "/articles/2026-12-18.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "kleptocratic",
+      "partOfSpeech": "adjective",
+      "pronunciation": "klep-tuh-KRAT-ik",
+      "articleQuote": "But the old, incompetent, kleptocratic regime is still in charge",
+      "meaning": "Kleptocratic describes a government run by thieves: leaders who use their power mainly to steal public money and enrich themselves and their friends. The word joins the Greek roots for \"thief\" and \"rule,\" so a kleptocracy is literally rule by thieves. Here the writer uses it to say that Venezuela's rulers have changed very little, even after their leader was seized.",
+      "examples": [
+        "The kleptocratic government sold the country's oil and hid the money in foreign bank accounts.",
+        "Citizens protested against the kleptocratic officials who built mansions while schools fell apart."
+      ]
+    },
+    {
+      "word": "venal",
+      "partOfSpeech": "adjective",
+      "pronunciation": "VEE-nul",
+      "articleQuote": "it saw street protests against venal rulers culminate in their electoral defeat",
+      "meaning": "Venal describes someone who can be bought: a person who will betray their duty or bend the rules in exchange for money. It is often used for corrupt officials, police or judges. It is not the same as venial, which means a small, forgivable fault. Here the writer uses it for Serbia's leaders, whom protesters wanted out because they traded public trust for private gain.",
+      "examples": [
+        "The venal inspector approved the unsafe building after taking a bribe.",
+        "In the story, a venal judge decided cases in favor of whoever paid him the most."
+      ]
+    },
+    {
+      "word": "cabal",
+      "partOfSpeech": "noun",
+      "pronunciation": "kuh-BAL",
+      "articleQuote": "Nepalis ditched their dismal ruling cabal of “uncles” without outside help",
+      "meaning": "A cabal is a small, tight group of people who secretly work together, usually to gain power or protect their own interests. The word almost always sounds negative, hinting at backroom plotting. Here the writer uses it for the few older politicians who kept passing power among themselves in Nepal until young protesters pushed them out.",
+      "examples": [
+        "A cabal of powerful board members quietly decided who would run the company.",
+        "The students suspected a cabal of senior players was choosing the team captain in secret."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Checks and balances",
+      "articleQuote": "He steadily undermined checks and balances, from the courts to the media.",
+      "meaning": "This is an idea from political science about keeping any one person from holding too much power. In a healthy democracy, power is split among several bodies that can limit each other: a leader or government, courts that can say \"that is illegal,\" a legislature that writes laws, and a free press that reports what leaders do. Each one is a check on the others.\n\nThink of a soccer game. The players want to win, but the referee, the line judges and the video review exist so that no team can just make up the rules. If one team quietly hired the referee and switched off the video review, it would win a lot, and the game would stop being fair. The article says Hungary's Viktor Orban did something like that over 16 years: he weakened independent courts and the media, so fewer people could stop or even expose his friends getting rich, until the EU cut back aid because of the corruption.\n\nThat is why the new Hungarian government's first steps, making procurement (government buying) rules clearer and removing controls on the media and universities, count as rebuilding checks. A useful test for any country: can a judge or a newspaper embarrass the leader without being punished?"
+    },
+    {
+      "name": "Populism",
+      "articleQuote": "In 16 years as prime minister, Mr Orban had become an icon for the world’s right-wing populists.",
+      "meaning": "Populism is a style of politics that divides society into two camps: \"the real people\" and \"the corrupt elite\" (and often outsiders such as immigrants), and says one leader speaks for the real people. Populists can come from the left or the right. The label describes a method, not a set of policies.\n\nImagine a class election where one candidate says, \"The student council ignores you, and a few troublemakers are the problem. Only I speak for everyone.\" That can feel exciting, because some of the complaints may be true. The danger comes after winning: if \"the people\" are whoever agrees with the leader, then judges, reporters and rival parties start to look like enemies standing in the way. The article shows this arc. Mr Orban posed as defender of traditional values against immigrants and imaginary conspiracies, yet his cronies grew rich.\n\nThe story's lesson is the reverse side of the idea. Populists can win elections for years, but the article argues that voters, once they see the palatial homes, can also vote them out."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How does The Economist choose its country of the year?",
+      "options": ["The country with the biggest economy", "The country that has improved the most in the past 12 months", "The country with the most peaceful year in history", "The country whose leader is most popular"],
+      "answerIndex": 1,
+      "explanation": "The article says the prize goes to the country that, in the editors' view, has improved the most over the past year."
+    },
+    {
+      "question": "Why did Venezuela not win, even though life there improved?",
+      "options": ["Its economy collapsed again", "The old regime is still in charge, now led by Maduro's former deputy, and has not held free elections", "It was not on the shortlist", "Its people refused to return home"],
+      "answerIndex": 1,
+      "explanation": "Repression eased and prisoners were freed, but the old rulers remain and free elections have not been forced, so it was judged premature."
+    },
+    {
+      "question": "What did Nepal and Serbia have in common, according to the article?",
+      "options": ["Both elected a former rapper", "Street protests against bad rulers led to their defeat at the polls", "Both joined the EU this year", "Both were seized by foreign troops"],
+      "answerIndex": 1,
+      "explanation": "The article says Serbia, like Nepal, saw street protests against venal rulers end in an electoral defeat for them."
+    },
+    {
+      "question": "Why is Serbia not the winner?",
+      "options": ["Its protests were violent", "Its political situation is still unclear and the student movement has not chosen a prime minister", "Its government refused to leave", "It was too small to qualify"],
+      "answerIndex": 1,
+      "explanation": "A caretaker government is in charge and the results of the upheaval remain unclear, so Serbia cannot be the winner yet."
+    },
+    {
+      "question": "What happened in Hungary that earned it the title?",
+      "options": ["Its economy became the world's largest", "Voters removed Viktor Orban, and the new government began fighting corruption and restoring media and academic freedom", "It left the EU", "It built new palaces for its leaders"],
+      "answerIndex": 1,
+      "explanation": "Voters sacked Mr Orban after 16 years, and the new government cracked down on corruption, clarified procurement rules, and worked to get EU aid flowing."
+    }
+  ]
+}
