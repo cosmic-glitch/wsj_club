@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-18",
+  "title": "What really goes into a Christmas cracker?",
+  "articleUrl": "https://www.economist.com/culture/2026/12/17/what-really-goes-into-a-christmas-cracker",
+  "articlePageUrl": "/articles/junior/2026-12-18.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "preposterous",
+      "partOfSpeech": "adjective",
+      "pronunciation": "prih-POS-ter-us",
+      "articleQuote": "Everybody looks preposterous in the tissue-paper hats",
+      "meaning": "Something preposterous is so silly or unlikely that it is almost funny. In the article, a whole family sitting at dinner in floppy paper crowns looks ridiculous, and that is part of the fun.",
+      "examples": [
+        "My little brother's plan to build a rocket out of cardboard boxes was preposterous, but we helped him anyway.",
+        "The clown's shoes were so huge that he looked preposterous."
+      ]
+    },
+    {
+      "word": "inane",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-AYN",
+      "articleQuote": "inane as it seems",
+      "meaning": "Something inane is silly and has no real point. The writer says pulling crackers seems inane, because it is just a pop, a paper hat and a bad joke. But he argues the tradition still means a lot.",
+      "examples": [
+        "We argued for an hour about the inane question of which cereal is the best shape.",
+        "The video was inane, yet everyone in class kept watching it."
+      ]
+    },
+    {
+      "word": "communal",
+      "partOfSpeech": "adjective",
+      "pronunciation": "kuh-MYOO-nul",
+      "articleQuote": "they are inherently communal",
+      "meaning": "Communal means shared by a group instead of done alone. A cracker needs two people to pull it apart, so it is something a group does together.",
+      "examples": [
+        "The campsite had a communal kitchen that every family could use.",
+        "Our class garden is a communal project, so everybody waters the plants."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Ritual",
+      "articleQuote": "that comforting sense of continuity is what rituals are for",
+      "meaning": "Why do people do the same silly thing every single year?\n\nA **ritual** is an action a group repeats in the same way again and again, usually at a special time. The point is not what you do. The point is that you do it, and that you do it together.\n\nThink about a birthday. Every year someone brings out a cake, everyone sings the same song, and you blow out the candles. Singing is not a clever way to get cake. Yet a birthday would feel strange without it. Other rituals are standing for an anthem before a game or a team's special handshake before it starts.\n\nIn the article, pulling a Christmas cracker is a ritual. The pop and the paper hat are small, but each time you pull one you join all the other times you and your family have done it before.\n\nTakeaway: a ritual is a repeated action that gives a group a feeling of belonging and of things staying the same."
+    },
+    {
+      "name": "Victorian era",
+      "articleQuote": "this one can be traced to the Victorian age",
+      "meaning": "Why do many old British customs seem to come from the same time?\n\nThe **Victorian era** is the time when Queen Victoria ruled Britain, from 1837 to 1901. It was a time of big change. Factories, railways and cities grew fast, and more people had money to spend on things like cards, gifts and holiday treats.\n\nImagine your school suddenly got a new cafeteria, a new bus line and a bigger library all in the same few years. People would start new habits around them. That is what happened in Victorian Britain. Many customs people think of as ancient, such as sending Christmas cards and decorating a tree, took off then.\n\nIn the article, a London candy maker named Tom Smith started selling twisted-paper packages with treats, jokes and paper hats. His company grew rich and made the cracker part of Christmas.\n\nTakeaway: the Victorian era was Queen Victoria's time on the throne, and it gave us many traditions that still feel old and special today."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What happens when a Christmas cracker is pulled apart?",
+      "options": [
+        "It makes a small pop and out fall a paper crown, a trinket and a joke",
+        "It lights up like a lamp",
+        "It plays a song",
+        "It breaks into candy only"
+      ],
+      "answerIndex": 0,
+      "explanation": "A thin strip inside makes a pop like a cap gun, and out tumble tissue crowns, trinkets and slips with jokes or riddles."
+    },
+    {
+      "question": "Why does the writer say crackers are 'a democratic leveller'?",
+      "options": [
+        "Everyone wears a silly crown, so nobody can act like the king",
+        "Everyone gets exactly the same prize",
+        "Only the oldest person can pull one",
+        "They cost the same everywhere"
+      ],
+      "answerIndex": 0,
+      "explanation": "If everyone is wearing a crown, nobody can be the king, so the hats make everybody equal."
+    },
+    {
+      "question": "What does 'communal' mean in this article?",
+      "options": [
+        "Shared by a group instead of done alone",
+        "Very loud",
+        "Very expensive",
+        "Done in secret"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pulling a cracker takes two people, so it is inherently something a group does together."
+    },
+    {
+      "question": "According to the article, what is the main reason people pull a cracker every year?",
+      "options": [
+        "Because they pull one every year, and the repetition itself is comforting",
+        "Because the toys inside are valuable",
+        "Because the law says so",
+        "Because the bang scares away bad luck"
+      ],
+      "answerIndex": 0,
+      "explanation": "The writer says the pay-off comes as much from repetition as from the contents, which is what rituals are for."
+    },
+    {
+      "question": "Which is the best example of a ritual?",
+      "options": [
+        "A family that sings the same song and blows out candles at every birthday",
+        "Eating lunch whenever you feel hungry",
+        "Losing your homework one time",
+        "Buying a new backpack"
+      ],
+      "answerIndex": 0,
+      "explanation": "A ritual is an action a group repeats in the same way again and again, like a birthday song."
+    }
+  ]
+}
