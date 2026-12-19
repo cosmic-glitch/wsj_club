@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-19",
+  "title": "Forget the legions. It was concrete that made the Roman empire",
+  "articleUrl": "https://www.economist.com/christmas-specials/2026/12/17/forget-the-legions-it-was-concrete-that-made-the-roman-empire",
+  "articlePageUrl": "/articles/2026-12-19.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "retard",
+      "partOfSpeech": "verb",
+      "pronunciation": "rih-TARD",
+      "articleQuote": "helped retard the continent",
+      "meaning": "To retard something is to slow it down or hold it back so that it progresses later or more slowly than it should. It has nothing to do with the offensive slur; in older, formal English it is a plain verb meaning \"delay.\" You may also know the related musical term ritardando, a slowing of tempo. Here the writer says that losing the secret of concrete held back Europe's recovery after Rome fell for around fifteen hundred years.",
+      "examples": [
+        "Heavy rain and mud will retard the progress of the hikers.",
+        "Lack of sleep can retard a young athlete's recovery after a hard game."
+      ]
+    },
+    {
+      "word": "ballast",
+      "partOfSpeech": "noun",
+      "pronunciation": "BAL-ust",
+      "articleQuote": "acted as a marketable ballast for the journey back",
+      "meaning": "Ballast is heavy material, such as stone, sand or water, carried in the bottom of a ship to keep it steady and low in the water. An empty ship rides too high and can tip or roll in rough seas, so captains load something heavy. The word is also used for anything that weighs a thing down or steadies it. Here the clever part is that the ballast was tephra, a volcanic ash that could be sold at the next port, so the weight earned money instead of being thrown away.",
+      "examples": [
+        "The empty cargo ship took on tons of sand as ballast before crossing the stormy ocean.",
+        "The hot-air balloonist dropped a bag of ballast to rise above the clouds."
+      ]
+    },
+    {
+      "word": "plebs",
+      "partOfSpeech": "noun",
+      "pronunciation": "PLEBZ",
+      "articleQuote": "easier to amuse the plebs",
+      "meaning": "The plebs were the common people of ancient Rome, as opposed to the rich, noble families. The word is short for plebeians, and today it is often used jokingly or snobbishly for \"ordinary people,\" which can sound insulting depending on who says it. Here the writer uses the ancient sense: Roman emperors kept the crowd happy and quiet with free grain and big public shows, and concrete buildings like the Colosseum made those shows possible.",
+      "examples": [
+        "Roman senators sometimes looked down on the plebs, even though the city depended on their work.",
+        "The emperor handed out free bread to win the loyalty of the plebs."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Pozzolanic reaction (why Roman concrete lasted)",
+      "articleQuote": "adding the magic of tephra, the mixture of ash and rock fragments produced by explosive volcanic eruptions, to such mortar created a far stronger substance",
+      "meaning": "Concrete is a kind of artificial rock made by mixing a binder with gravel or rubble. The binder is the important part. Older Roman builders used lime mortar, made by heating limestone and mixing the result with water. It is good glue between bricks, but on its own it stays fairly weak.\n\nThe Roman breakthrough was to mix in tephra, the ash and rock bits thrown out by volcanoes near the Bay of Naples. Chemists call the result a pozzolanic reaction (the word comes from Pozzuoli, the town where the best ash was dug). The lime and the silicon and aluminium compounds in the ash react slowly and form a gel that hardens into a stony glue, binding the gravel into one solid mass. Think of baking: flour and water alone make paste, but add the right ingredient and heat, and you get something new and firm.\n\nIt gets better. In seawater, the ash-based mixture grows extra crystals that toughen it further, which is why Roman harbours still stand. Modern concrete, based on Portland cement, hardens faster but lacks this sea-strengthening trick, so engineers still study the Romans."
+    },
+    {
+      "name": "Bread and circuses",
+      "articleQuote": "Male citizens living in Rome itself were entitled to a handout of about 33kg a month",
+      "meaning": "\"Bread and circuses\" is a phrase from a Roman poet, Juvenal, describing a political deal: rulers keep the public calm by giving them free food (bread) and spectacular entertainment (circuses, meaning chariot races and gladiator shows) so people care less about who holds power.\n\nIn the article, the \"bread\" was a monthly grain handout to male citizens, shipped in from places like Alexandria, and the \"circuses\" were the theatres, amphitheatres, hippodromes and baths that emperors built. Concrete matters because these places were huge and needed to be strong and cheap enough to build everywhere.\n\nThe idea is not just ancient. Whenever a government spends on free benefits or grand events partly to keep people content and quiet, critics call it a modern version of bread and circuses. A useful question: is the spending improving people's lives, or only distracting them?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the article, what made Roman concrete special compared with earlier mortar?",
+      "options": [
+        "It was mixed with tephra, volcanic ash and rock fragments",
+        "It was made only from Portland cement",
+        "It contained iron slag from furnaces",
+        "It was baked in the sun for a year"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mixing tephra into lime mortar produced a far stronger material that could be shaped into domes and vaults."
+    },
+    {
+      "question": "Why was Roman concrete in ports especially impressive?",
+      "options": [
+        "Seawater made the concrete weaker over time",
+        "Seawater triggered reactions that grew crystals and toughened it",
+        "Ports used it only for decoration",
+        "It dissolved to make harbours deeper"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article says post-pozzolanic reactions in seawater precipitate minerals that strengthen the structure further."
+    },
+    {
+      "question": "How did concrete help Rome house its growing population?",
+      "options": [
+        "It let apartment blocks rise up to six storeys high",
+        "It replaced wooden boats with houses",
+        "It made roads cheaper so people moved out",
+        "It allowed cities to avoid walls"
+      ],
+      "answerIndex": 0,
+      "explanation": "Concrete's strength let insulae rise to six storeys, packing more people into the city."
+    },
+    {
+      "question": "What happened to concrete technology after Rome fell?",
+      "options": [
+        "It spread quickly across Asia",
+        "It was forgotten in most of Europe for centuries",
+        "It was replaced by Portland cement at once",
+        "It was banned by the church"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article says the ability to make concrete was lost in most of Europe, delaying recovery for a very long time."
+    },
+    {
+      "question": "What advantage does modern concrete have over the Roman kind, according to the article?",
+      "options": [
+        "It resists seawater better",
+        "It cures faster so buildings go up more quickly",
+        "It makes bigger unreinforced domes",
+        "It uses volcanic ash from Naples"
+      ],
+      "answerIndex": 1,
+      "explanation": "Modern concrete cures faster, but nobody has mastered the Roman post-pozzolanic, port-strengthening reactions."
+    }
+  ]
+}
