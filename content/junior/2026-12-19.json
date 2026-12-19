@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-19",
+  "title": "The war on fireworks",
+  "articleUrl": "https://www.economist.com/culture/2026/12/17/the-war-on-fireworks",
+  "articlePageUrl": "/articles/junior/2026-12-19.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "intimidate",
+      "partOfSpeech": "verb",
+      "pronunciation": "in-TIM-ih-dayt",
+      "articleQuote": "an effective way to intimidate rivals",
+      "meaning": "To intimidate someone is to scare them on purpose so they will back off or do what you want. In the article, gangs set off huge fireworks to frighten other gangs.",
+      "examples": [
+        "The big dog barked loudly to intimidate the mail carrier.",
+        "A good coach never tries to intimidate the players; she helps them feel brave."
+      ]
+    },
+    {
+      "word": "novel",
+      "partOfSpeech": "adjective",
+      "pronunciation": "NOV-ul",
+      "articleQuote": "drones present some novel risks to the environment",
+      "meaning": "Here, novel does not mean a book. It means new and different from anything before. Drones bring new kinds of dangers that fireworks never had, such as machines falling into the sea.",
+      "examples": [
+        "My sister came up with a novel way to keep her room tidy: a timer and a race.",
+        "The science fair judges liked the novel idea of using banana peels to clean pennies."
+      ]
+    },
+    {
+      "word": "prohibition",
+      "partOfSpeech": "noun",
+      "pronunciation": "proh-ih-BISH-un",
+      "articleQuote": "the prohibition of consumer fireworks",
+      "meaning": "A prohibition is a rule that says something is not allowed at all. In the article, a minister in Belgium wants a prohibition on fireworks that ordinary people can buy.",
+      "examples": [
+        "The pool has a prohibition on running, so everyone walks along the edge.",
+        "Our school has a prohibition on phones during tests."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Referendum",
+      "articleQuote": "Last month the Swiss voted by referendum to ban the loudest pyrotechnics",
+      "meaning": "How can a whole country decide one single question?\n\nA **referendum** is a vote where all the citizens of a place answer one question, usually yes or no. It is different from an election, where people pick a leader. In a referendum, the voters decide the question themselves.\n\nImagine your class wants to choose between pizza day and taco day. Instead of the teacher deciding, everyone raises a hand once, and the side with more hands wins. A referendum is that, but for a whole country or town.\n\nIn the article, a dog trainer collected signatures to force a referendum in Switzerland, even though the government was against it. The voters then chose to ban the loudest fireworks. That shows a referendum can let ordinary people overrule their leaders.\n\nTakeaway: a referendum is a vote on one question by all the citizens, so the people decide directly."
+    },
+    {
+      "name": "Decibel",
+      "articleQuote": "from 120 decibels to 110, about the volume of a car horn",
+      "meaning": "How do you measure how loud something is?\n\nA **decibel** (dB) is the unit used to measure loudness, the way a centimeter measures length. A bigger number means a louder sound. A whisper is about 30 decibels, normal talking is about 60, and a lawnmower is about 90.\n\nThe scale has a surprise. Every 10 more decibels sounds roughly twice as loud to your ears. So a 110-decibel car horn is not just a little louder than a 90-decibel lawnmower. It sounds about four times as loud.\n\nIn the article, Britain wants to cut the noise limit on fireworks from 120 to 110 decibels. One campaigner wants 90, which would be as quiet as a lawnmower, and the fireworks makers say that would wipe out most of their products.\n\nTakeaway: a decibel measures loudness, and a small change in the number is a big change in how loud it sounds."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What has the Netherlands done about fireworks?",
+      "options": [
+        "Banned consumers from buying or setting off most fireworks",
+        "Made fireworks free for everyone",
+        "Moved New Year's Eve to summer",
+        "Only allowed them in nightclubs"
+      ],
+      "answerIndex": 0,
+      "explanation": "A law that came into effect in August bans most fireworks for ordinary people, and many councils have also declined to allow big displays."
+    },
+    {
+      "question": "Why do gangs in the article use high-powered fireworks?",
+      "options": [
+        "To scare rivals and blow open cash machines",
+        "To celebrate holidays",
+        "To light up streets",
+        "To train dogs"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says loud bangers are an effective way to intimidate rivals or blow open cash machines."
+    },
+    {
+      "question": "What does 'intimidate' mean?",
+      "options": [
+        "To scare someone on purpose",
+        "To help someone",
+        "To teach someone",
+        "To forget someone"
+      ],
+      "answerIndex": 0,
+      "explanation": "To intimidate is to frighten someone so they back off or do what you want."
+    },
+    {
+      "question": "What is a referendum?",
+      "options": [
+        "A vote where all citizens answer one question",
+        "A meeting of only the leaders",
+        "A kind of firework",
+        "A law written by a judge"
+      ],
+      "answerIndex": 0,
+      "explanation": "In a referendum, voters decide a single question directly, like the Swiss vote on loud fireworks."
+    },
+    {
+      "question": "Which sound is louder: a 110-decibel car horn or a 90-decibel lawnmower?",
+      "options": [
+        "The car horn, by a lot",
+        "The lawnmower",
+        "They are the same",
+        "You cannot compare them"
+      ],
+      "answerIndex": 0,
+      "explanation": "A higher decibel number means louder, and every 10 more decibels sounds about twice as loud, so 20 more is about four times."
+    }
+  ]
+}
