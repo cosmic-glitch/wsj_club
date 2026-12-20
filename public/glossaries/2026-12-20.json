@@ -1,0 +1,602 @@
+[
+  {
+    "k": "dithering",
+    "t": "dithering",
+    "kind": "vocab",
+    "pron": "DITH-er-ing",
+    "forms": [
+      "dithering"
+    ],
+    "text": "To dither is to hesitate and keep changing your mind when a decision is due. Here it describes governors who have not yet said yes or no, with a January 1st deadline close.",
+    "audio": true
+  },
+  {
+    "k": "regressive",
+    "t": "regressive",
+    "kind": "vocab",
+    "pron": "rih-GRESS-iv",
+    "forms": [
+      "regressive"
+    ],
+    "text": "A regressive policy favours richer people or burdens poorer ones more, the opposite of progressive. Critics fear the scholarships will not favour poor pupils.",
+    "audio": true
+  },
+  {
+    "k": "cautionary",
+    "t": "cautionary",
+    "kind": "vocab",
+    "pron": "KAW-shuh-nair-ee",
+    "forms": [
+      "cautionary"
+    ],
+    "text": "A cautionary tale is an example that warns you what can go wrong. Critics see failed state voucher schemes this way.",
+    "audio": true
+  },
+  {
+    "k": "dilemma",
+    "t": "dilemma",
+    "kind": "word",
+    "forms": [
+      "dilemmas",
+      "dilemma"
+    ],
+    "text": "A dilemma is a hard choice between two options that both have a downside. Here Democratic governors must choose between billions of dollars and a school-choice programme many of them dislike.",
+    "audio": true
+  },
+  {
+    "k": "school-choice",
+    "t": "school-choice",
+    "kind": "word",
+    "forms": [
+      "school-choice"
+    ],
+    "text": "School choice is the idea that education money should follow the child, so families can pick a school other than the assigned public one.",
+    "audio": true
+  },
+  {
+    "k": "funnel",
+    "t": "funnel",
+    "kind": "word",
+    "forms": [
+      "funnel"
+    ],
+    "text": "To funnel is to channel something from a wide source into a narrow path, like pouring liquid through a funnel. Here public money is directed toward private schools.",
+    "audio": true
+  },
+  {
+    "k": "religious",
+    "t": "religious",
+    "kind": "word",
+    "forms": [
+      "religious"
+    ],
+    "text": "Many private schools are run by churches or other faiths. Critics worry about public money paying for religious education.",
+    "audio": true
+  },
+  {
+    "k": "opt",
+    "t": "opted",
+    "kind": "phrase",
+    "forms": [
+      "opted",
+      "opt",
+      "opts"
+    ],
+    "text": "To opt in means to choose to take part, and to opt out means to choose not to. Each state's governor decides whether the state joins the scheme.",
+    "audio": true
+  },
+  {
+    "k": "signed-up",
+    "t": "signed up",
+    "kind": "phrase",
+    "forms": [
+      "signed up",
+      "sign up",
+      "signing up"
+    ],
+    "text": "To sign up for something is to formally join it. Here states have agreed to take part in the programme.",
+    "audio": true
+  },
+  {
+    "k": "buried",
+    "t": "buried",
+    "kind": "word",
+    "forms": [
+      "buried"
+    ],
+    "text": "Buried here does not mean underground. It means hidden deep inside a long document, so few people noticed the scheme in the huge 2025 tax bill.",
+    "audio": true
+  },
+  {
+    "k": "counterpart",
+    "t": "counterpart",
+    "kind": "word",
+    "forms": [
+      "counterpart"
+    ],
+    "text": "A counterpart is someone who holds the same kind of job somewhere else. Pritzker is Shapiro's counterpart because both are governors.",
+    "audio": true
+  },
+  {
+    "k": "contender",
+    "t": "contender",
+    "kind": "word",
+    "forms": [
+      "contender"
+    ],
+    "text": "A contender is someone with a real chance of winning, here a possible presidential candidate in 2028.",
+    "audio": true
+  },
+  {
+    "k": "scholarship-granting-organisation",
+    "t": "scholarship-granting organisation",
+    "kind": "word",
+    "forms": [
+      "scholarship-granting organisation",
+      "SGO"
+    ],
+    "text": "An SGO is a nonprofit group approved by a state that collects donations and hands out scholarships to families. It is the middleman in the new federal scheme.",
+    "audio": true
+  },
+  {
+    "k": "tax-credit",
+    "t": "tax credit",
+    "kind": "word",
+    "forms": [
+      "tax credit"
+    ],
+    "text": "A tax credit cuts the tax you owe directly. A dollar-for-dollar credit means a donation of $1,000 lowers your bill by $1,000, so giving costs the donor nothing.",
+    "audio": true
+  },
+  {
+    "k": "tuition",
+    "t": "tuition",
+    "kind": "word",
+    "forms": [
+      "tuition"
+    ],
+    "text": "Tuition is the fee a school charges for teaching. Public schools are free; many private ones charge thousands of dollars a year.",
+    "audio": true
+  },
+  {
+    "k": "tutoring",
+    "t": "tutoring",
+    "kind": "word",
+    "forms": [
+      "tutoring"
+    ],
+    "text": "Tutoring is extra one-on-one or small-group teaching, often to help a child catch up or get ahead.",
+    "audio": true
+  },
+  {
+    "k": "treasury",
+    "t": "Treasury",
+    "kind": "word",
+    "forms": [
+      "Treasury"
+    ],
+    "text": "The Treasury is the federal department in charge of the government's money and taxes, including this programme's rules.",
+    "audio": true
+  },
+  {
+    "k": "title-i",
+    "t": "Title I",
+    "kind": "word",
+    "forms": [
+      "Title I"
+    ],
+    "text": "Title I is the biggest federal programme that sends extra money to schools serving many poor children.",
+    "audio": true
+  },
+  {
+    "k": "underperformed",
+    "t": "underperformed",
+    "kind": "word",
+    "forms": [
+      "underperformed"
+    ],
+    "text": "To underperform is to do worse than expected. American schools score lower than those in several other rich countries.",
+    "audio": true
+  },
+  {
+    "k": "purchasing-power",
+    "t": "purchasing power",
+    "kind": "word",
+    "forms": [
+      "purchasing power"
+    ],
+    "text": "Adjusting for purchasing power means comparing what money can actually buy in each country, so costs are compared fairly.",
+    "audio": true
+  },
+  {
+    "k": "proficiency",
+    "t": "proficiency",
+    "kind": "word",
+    "forms": [
+      "proficiency"
+    ],
+    "text": "Proficiency means having enough skill at something. Basic proficiency in maths means meeting a minimum standard.",
+    "audio": true
+  },
+  {
+    "k": "competition",
+    "t": "competition",
+    "kind": "word",
+    "forms": [
+      "competition"
+    ],
+    "text": "The supporters' idea is that when schools compete for students, weaker ones must improve or lose families.",
+    "audio": true
+  },
+  {
+    "k": "underperforming",
+    "t": "underperforming",
+    "kind": "word",
+    "forms": [
+      "underperforming"
+    ],
+    "text": "An underperforming school is one whose results are worse than they should be.",
+    "audio": true
+  },
+  {
+    "k": "conventional",
+    "t": "conventional",
+    "kind": "word",
+    "forms": [
+      "conventional"
+    ],
+    "text": "Conventional means the ordinary, usual kind. Conventional vouchers are the older, standard version of school-voucher programmes.",
+    "audio": true
+  },
+  {
+    "k": "voucher",
+    "t": "vouchers",
+    "kind": "word",
+    "forms": [
+      "vouchers",
+      "voucher"
+    ],
+    "text": "A voucher is a government payment a family can use for private-school tuition instead of the public school.",
+    "audio": true
+  },
+  {
+    "k": "regressive-scheme",
+    "t": "backs",
+    "kind": "word",
+    "forms": [
+      "backs"
+    ],
+    "text": "To back something is to support it, not to put it behind you. Arne Duncan supports joining the scheme.",
+    "audio": true
+  },
+  {
+    "k": "shape",
+    "t": "shape",
+    "kind": "word",
+    "forms": [
+      "shape"
+    ],
+    "text": "To shape a policy means to influence how it turns out. Duncan argues that joining gives states a say.",
+    "audio": true
+  },
+  {
+    "k": "median",
+    "t": "median",
+    "kind": "word",
+    "forms": [
+      "median"
+    ],
+    "text": "The median income is the middle value: half of families earn more and half earn less. It is a fairer yardstick than the average.",
+    "audio": true
+  },
+  {
+    "k": "household",
+    "t": "household",
+    "kind": "word",
+    "forms": [
+      "household"
+    ],
+    "text": "A household is everyone living together as a family unit. Bigger households get higher income limits.",
+    "audio": true
+  },
+  {
+    "k": "ceiling",
+    "t": "ceiling",
+    "kind": "word",
+    "forms": [
+      "ceiling"
+    ],
+    "text": "A ceiling here is an upper limit, not part of a room. Families earning above it cannot receive a scholarship.",
+    "audio": true
+  },
+  {
+    "k": "think-tank",
+    "t": "think-tank",
+    "kind": "word",
+    "forms": [
+      "think-tank"
+    ],
+    "text": "A think tank is an organisation of experts that studies public problems and publishes ideas and research. Brookings is a well-known one.",
+    "audio": true
+  },
+  {
+    "k": "charter",
+    "t": "charter",
+    "kind": "word",
+    "forms": [
+      "charter"
+    ],
+    "text": "Charter schools are publicly funded but run independently of the local school district.",
+    "audio": true
+  },
+  {
+    "k": "cautionary-tales",
+    "t": "trials",
+    "kind": "word",
+    "forms": [
+      "trials"
+    ],
+    "text": "Trials here are tests of an idea on a small scale, not court cases.",
+    "audio": true
+  },
+  {
+    "k": "ambitious",
+    "t": "ambitious",
+    "kind": "word",
+    "forms": [
+      "ambitious"
+    ],
+    "text": "An ambitious scheme is large and aims high. The article notes that bigger programmes often disappointed.",
+    "audio": true
+  },
+  {
+    "k": "low-income",
+    "t": "low-income",
+    "kind": "word",
+    "forms": [
+      "low-income"
+    ],
+    "text": "Low-income describes families with little money. Louisiana opened its vouchers to all of them.",
+    "audio": true
+  },
+  {
+    "k": "universal",
+    "t": "universal",
+    "kind": "word",
+    "forms": [
+      "universal"
+    ],
+    "text": "A universal programme is open to everyone, not only the poor. Fourteen states have enacted universal voucher programmes.",
+    "audio": true
+  },
+  {
+    "k": "enacted",
+    "t": "enacted",
+    "kind": "word",
+    "forms": [
+      "enacted"
+    ],
+    "text": "To enact a law is to officially pass it so it takes effect.",
+    "audio": true
+  },
+  {
+    "k": "eligible",
+    "t": "eligible",
+    "kind": "word",
+    "forms": [
+      "eligible"
+    ],
+    "text": "Eligible means allowed to receive something because you meet the rules. About half of American pupils are eligible for vouchers in these states.",
+    "audio": true
+  },
+  {
+    "k": "homeschooling",
+    "t": "homeschooling",
+    "kind": "word",
+    "forms": [
+      "homeschooling"
+    ],
+    "text": "Homeschooling means educating a child at home rather than in a school building.",
+    "audio": true
+  },
+  {
+    "k": "standardised-tests",
+    "t": "standardised tests",
+    "kind": "word",
+    "forms": [
+      "standardised tests"
+    ],
+    "text": "A standardised test gives every student the same questions under the same rules, so results can be compared. Without them, private-school results are hard to study.",
+    "audio": true
+  },
+  {
+    "k": "subsidise",
+    "t": "subsidise",
+    "kind": "word",
+    "forms": [
+      "subsidise"
+    ],
+    "text": "To subsidise is to help pay for something with public money. Critics say vouchers often pay for what parents were already buying.",
+    "audio": true
+  },
+  {
+    "k": "strongholds",
+    "t": "strongholds",
+    "kind": "word",
+    "forms": [
+      "strongholds"
+    ],
+    "text": "A stronghold is a place where a party is very strong. Iowa, Ohio and Texas are Republican strongholds.",
+    "audio": true
+  },
+  {
+    "k": "shortcomings",
+    "t": "shortcomings",
+    "kind": "word",
+    "forms": [
+      "shortcomings"
+    ],
+    "text": "Shortcomings are faults or weaknesses.",
+    "audio": true
+  },
+  {
+    "k": "gubernatorial",
+    "t": "gubernatorial",
+    "kind": "word",
+    "forms": [
+      "gubernatorial"
+    ],
+    "text": "Gubernatorial means having to do with a governor. A gubernatorial race is an election for governor.",
+    "audio": true
+  },
+  {
+    "k": "oversight",
+    "t": "oversight",
+    "kind": "word",
+    "forms": [
+      "oversight"
+    ],
+    "text": "Oversight means watching over how something is run to keep it honest. Sand wants public oversight of public dollars.",
+    "audio": true
+  },
+  {
+    "k": "pledged",
+    "t": "pledged",
+    "kind": "word",
+    "forms": [
+      "pledged"
+    ],
+    "text": "To pledge is to make a serious promise.",
+    "audio": true
+  },
+  {
+    "k": "scam",
+    "t": "scam",
+    "kind": "word",
+    "forms": [
+      "scam"
+    ],
+    "text": "A scam is a dishonest scheme to cheat people. Hinojosa used the word to attack Texas's voucher system.",
+    "audio": true
+  },
+  {
+    "k": "railing",
+    "t": "railing",
+    "kind": "word",
+    "forms": [
+      "railing"
+    ],
+    "text": "To rail against something is to complain about it angrily. It has nothing to do with a fence.",
+    "audio": true
+  },
+  {
+    "k": "repurpose",
+    "t": "repurpose",
+    "kind": "word",
+    "forms": [
+      "repurpose"
+    ],
+    "text": "To repurpose is to use something for a new job. Hinojosa wants Texas to turn its voucher money toward public pre-school.",
+    "audio": true
+  },
+  {
+    "k": "anti-discrimination",
+    "t": "anti-discrimination",
+    "kind": "word",
+    "forms": [
+      "anti-discrimination"
+    ],
+    "text": "Anti-discrimination laws forbid treating people unfairly because of things like race, religion or disability.",
+    "audio": true
+  },
+  {
+    "k": "go-awry",
+    "t": "go awry",
+    "kind": "phrase",
+    "forms": [
+      "go awry"
+    ],
+    "text": "To go awry is to go wrong, away from the plan.",
+    "audio": true
+  },
+  {
+    "k": "reluctant",
+    "t": "reluctant",
+    "kind": "word",
+    "forms": [
+      "reluctant"
+    ],
+    "text": "Reluctant means unwilling or hesitant.",
+    "audio": true
+  },
+  {
+    "k": "steer",
+    "t": "steer",
+    "kind": "word",
+    "forms": [
+      "steer"
+    ],
+    "text": "To steer money means to direct it, like steering a car.",
+    "audio": true
+  },
+  {
+    "k": "honours-classes",
+    "t": "honours classes",
+    "kind": "word",
+    "forms": [
+      "honours classes"
+    ],
+    "text": "Honours classes are tougher courses for strong students, often with a fee in Roza's idea.",
+    "audio": true
+  },
+  {
+    "k": "payroll-deductions",
+    "t": "payroll deductions",
+    "kind": "word",
+    "forms": [
+      "payroll deductions"
+    ],
+    "text": "A payroll deduction takes money out of a paycheck automatically before the worker receives it.",
+    "audio": true
+  },
+  {
+    "k": "test-case",
+    "t": "test case",
+    "kind": "phrase",
+    "forms": [
+      "test case"
+    ],
+    "text": "A test case is a first example that shows whether an idea works in real life.",
+    "audio": true
+  },
+  {
+    "k": "qualifying",
+    "t": "qualifying",
+    "kind": "word",
+    "forms": [
+      "qualifying"
+    ],
+    "text": "Qualifying means meeting the rules to be allowed. Only qualifying goods and services can be paid for with scholarships.",
+    "audio": true
+  },
+  {
+    "k": "price-tag",
+    "t": "price tag",
+    "kind": "phrase",
+    "forms": [
+      "price tag"
+    ],
+    "text": "To put a price tag on something means to charge a price for it.",
+    "audio": true
+  },
+  {
+    "k": "school-districts",
+    "t": "school districts",
+    "kind": "word",
+    "forms": [
+      "school districts"
+    ],
+    "text": "A school district is a local government area that runs the public schools in it.",
+    "audio": true
+  }
+]

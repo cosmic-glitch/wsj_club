@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-20",
+  "title": "Why some Democrats don’t want Donald Trump’s education money",
+  "articleUrl": "https://www.economist.com/united-states/2026/12/17/why-some-democrats-dont-want-donald-trumps-education-money",
+  "articlePageUrl": "/articles/2026-12-20.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "dithering",
+      "partOfSpeech": "adjective (from the verb dither)",
+      "pronunciation": "DITH-er-ing",
+      "articleQuote": "Time is running out for those still dithering.",
+      "meaning": "To dither is to hesitate and keep going back and forth because you cannot make up your mind, usually when a decision is overdue. It suggests nervous, wasted time rather than careful thinking. Here the writer is talking about Democratic governors who have not yet said yes or no to the federal scholarship programme, with a January 1st deadline close.",
+      "examples": [
+        "Stop dithering and pick a topic for your science project; it is due on Friday.",
+        "While the team dithered over which play to run, the clock ran out."
+      ]
+    },
+    {
+      "word": "regressive",
+      "partOfSpeech": "adjective",
+      "pronunciation": "rih-GRESS-iv",
+      "articleQuote": "Opponents, though, worry that it will be regressive.",
+      "meaning": "A regressive policy or tax hurts or helps people in the wrong direction: it takes a bigger share from poorer people, or gives more benefit to richer ones. It is the opposite of progressive. Here critics fear the scholarship scheme will help richer families more than poor ones, because families earning several times the local median income can still qualify.",
+      "examples": [
+        "A flat fee for using the park is regressive, because it takes a bigger bite out of a poor family's budget than a rich one's.",
+        "Critics called the rule regressive since it mostly rewarded people who were already well off."
+      ]
+    },
+    {
+      "word": "cautionary",
+      "partOfSpeech": "adjective",
+      "pronunciation": "KAW-shuh-nair-ee",
+      "articleQuote": "as cautionary tales",
+      "meaning": "A cautionary tale is a story or example that warns you about what can go wrong, so you can avoid the same mistake. Fables, movies and news stories can all serve this way. Here critics point to state school-voucher programmes that disappointed, such as Louisiana's, and treat them as warnings for the new federal scheme.",
+      "examples": [
+        "His bike crash became a cautionary tale about why we all wear helmets.",
+        "The company's sudden collapse is a cautionary example for anyone who borrows too much money."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "School choice, vouchers and scholarship tax credits",
+      "articleQuote": "which will funnel public money to private schools, many of them religious",
+      "meaning": "Normally, tax money pays for public schools, and a child goes to the one assigned to their neighbourhood. \"School choice\" is the idea that the money should follow the child, so parents can pick another school, including a private one. Supporters say this works like shopping: if families can leave, schools must compete and improve. Critics say it drains money from public schools and that private schools can pick their students and skip public oversight.\n\nThere are a few versions. A voucher is a government cheque a parent spends on private-school tuition. A charter school is publicly funded but run independently. The new federal scheme is a third kind: instead of the government handing out money, individuals donate to a state-approved scholarship-granting organisation (SGO), which pays for tuition, tutoring or books for families under an income limit. Because donors get their money back as a tax credit, it is really public money passing through private hands.\n\nThe article shows why this splits Democrats. Texas and Florida have run voucher programmes where about two-thirds of the money went to children already in private school, so critics say the schemes subsidise choices already made. Supporters answer that scholarships could even pay for tutoring inside public schools."
+    },
+    {
+      "name": "Tax credit vs. tax deduction",
+      "articleQuote": "Donors then receive a dollar-for-dollar tax credit.",
+      "meaning": "Two things can lower your tax bill, and they work very differently. A deduction lowers the income you are taxed on. If you donate $100 and are in a 20% tax bracket, a deduction saves you only about $20. A credit lowers the tax bill itself, pound for pound or dollar for dollar. A $100 credit cuts your bill by a full $100.\n\nSo a dollar-for-dollar credit means a donation costs the donor nothing: money you would have paid to the government goes to a scholarship fund instead. Picture owing $1,000 in tax and giving $1,000 to a scholarship group. With a full credit, you now owe the government zero. You never lose anything, which makes people very willing to give.\n\nThat is why the article calls this programme big. The Treasury expects about $26bn a year to flow to scholarship groups by 2030, money that would otherwise have gone to the federal government. Even in states that opt out, residents can give to groups in states that join and still claim the credit, so a governor's refusal does not stop the money from flowing."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why does the article say Democratic governors face a dilemma?",
+      "options": [
+        "Taking the federal money means joining a school-choice scheme that sends public money to private schools",
+        "Taking the money would force them to close every public school",
+        "The money must be spent on private universities only",
+        "They must repay the money with interest by January 1st"
+      ],
+      "answerIndex": 0,
+      "explanation": "The money comes attached to a programme that funnels public money to private schools, many of them religious."
+    },
+    {
+      "question": "How does the Federal Scholarship Tax Credit work?",
+      "options": [
+        "The government mails cheques straight to every family",
+        "Donors give up to $1,700 to a scholarship-granting organisation and get a dollar-for-dollar tax credit",
+        "States must raise taxes to fund private schools",
+        "Only teachers may donate, and only through payroll deductions"
+      ],
+      "answerIndex": 1,
+      "explanation": "Donations to a state-approved scholarship-granting organisation are matched by a dollar-for-dollar credit against the donor's tax."
+    },
+    {
+      "question": "What is the main reason critics call the scheme regressive?",
+      "options": [
+        "It charges poor families a fee",
+        "It only applies in rich states",
+        "Families earning up to three times the local median income can qualify, so it may not favour poor pupils",
+        "It bans scholarships for tutoring"
+      ],
+      "answerIndex": 2,
+      "explanation": "The income ceiling is three times the local median, which allows a family earning $493,000 on Long Island to qualify."
+    },
+    {
+      "question": "What did experience with state voucher programmes teach critics, according to the article?",
+      "options": [
+        "Every scheme raised test scores",
+        "Results were mixed: early small schemes did well, but bigger ones often disappointed, and in Texas and Florida most money went to pupils already in private school",
+        "Private schools always refused vouchers",
+        "Voucher programmes were never tried in Republican states"
+      ],
+      "answerIndex": 1,
+      "explanation": "Louisiana's recipients did worse on maths, and about two-thirds of voucher money in Texas and Florida went to pupils already in private school."
+    },
+    {
+      "question": "What creative idea might let Democrats steer the money towards public schools?",
+      "options": [
+        "Ban donations in their state",
+        "Have public schools charge for things like honours classes or dances and let scholarships pay the fees",
+        "Turn every public school into a private school",
+        "Ask the Treasury to rewrite the law"
+      ],
+      "answerIndex": 1,
+      "explanation": "Marguerite Roza suggests schools could price extras and encourage parents to pay with scholarships, as in Colorado's 17-district effort."
+    }
+  ]
+}
