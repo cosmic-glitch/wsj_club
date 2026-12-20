@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-20",
+  "title": "How Italian panettone became a British Christmas staple",
+  "articleUrl": "https://www.economist.com/britain/2026/12/17/how-italian-panettone-became-a-british-christmas-staple",
+  "articlePageUrl": "/articles/junior/2026-12-20.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "ornate",
+      "partOfSpeech": "adjective",
+      "pronunciation": "or-NAYT",
+      "articleQuote": "ornate as the shopping arches of Milan",
+      "meaning": "Something ornate is covered in fancy decoration, with lots of curls, patterns and details. In the article, the smell of the panettone box is compared to the decorated arches of an Italian shopping street.",
+      "examples": [
+        "The old theater had an ornate ceiling with golden swirls painted everywhere.",
+        "My grandmother's ornate mirror has tiny carved flowers all around the frame."
+      ]
+    },
+    {
+      "word": "replete",
+      "partOfSpeech": "adjective",
+      "pronunciation": "rih-PLEET",
+      "articleQuote": "it is replete with candied fruit",
+      "meaning": "Replete means completely full of something, packed with it. The panettone cake is stuffed with bits of candied fruit.",
+      "examples": [
+        "The school library is replete with books about space and dinosaurs.",
+        "After the picnic, the basket was replete with sandwiches, apples and cookies."
+      ]
+    },
+    {
+      "word": "cachet",
+      "partOfSpeech": "noun",
+      "pronunciation": "ka-SHAY",
+      "articleQuote": "Britons buy into the foreign cachet",
+      "meaning": "Cachet is the special, fancy feeling that makes people think something is cool or high-class. Many British shoppers like panettone partly because it feels fancy and foreign.",
+      "examples": [
+        "Wearing the team captain's jersey gave him a certain cachet at school.",
+        "A cake from the famous bakery has cachet, even if it tastes like any other cake."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Fermentation",
+      "articleQuote": "requires a long fermentation",
+      "meaning": "How does bread dough puff up into a soft, airy cake?\n\n**Fermentation** is what happens when tiny living things called yeast eat the sugars in dough. As the yeast eats, it gives off gas bubbles, like the fizz in soda. The bubbles get trapped in the dough, so it swells up and turns light and fluffy. Fermentation also creates new flavors.\n\nThink of blowing air into a balloon, except the yeast is blowing the air from the inside, very slowly. If you rush it, the dough stays flat and heavy. If you wait, it grows soft and full of holes.\n\nIn the article, panettone needs a long fermentation. That is one reason few people bake it at home, and why a store-bought one feels special.\n\nTakeaway: fermentation is yeast making gas and flavor in dough, and giving it time is what makes bread and cake fluffy."
+    },
+    {
+      "name": "Mass production",
+      "articleQuote": "became cheaper to produce industrially in the 1930s",
+      "meaning": "Why can a store sell thousands of the same cake?\n\n**Mass production** means making huge numbers of the same thing in a factory, using machines and a step-by-step process. When you make many at once, each one costs less to make, so the price can drop.\n\nImagine making cookies for your class. Baking one at a time takes all afternoon. But if a team shares jobs, one mixing, one scooping, one boxing, you can make hundreds. That is the idea of a factory line.\n\nIn the article, panettone used to be made by Milan bakers. Once factories could make it cheaply in the 1930s, it spread across Italy and then to other countries, including Britain.\n\nTakeaway: mass production makes lots of the same item cheaply, which is how a local treat can become a worldwide product."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did panettone do at the supermarket Waitrose last year?",
+      "options": [
+        "It sold more than mince pies, Christmas pudding and Christmas cake",
+        "It sold out in one day",
+        "It was too expensive to sell",
+        "It was only sold in Italy"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says panettone outsold mince pies, Christmas pudding and Christmas cake at Waitrose last year."
+    },
+    {
+      "question": "According to the article, which dessert was still the most widely eaten on Christmas Day itself?",
+      "options": [
+        "Christmas pudding",
+        "Panettone",
+        "Stollen",
+        "Tiramisu"
+      ],
+      "answerIndex": 0,
+      "explanation": "Even with panettone's success, Christmas pudding stayed the most widely eaten dessert on the day itself."
+    },
+    {
+      "question": "What does 'replete' mean?",
+      "options": [
+        "Completely full of something",
+        "Totally empty",
+        "Very old",
+        "Burnt"
+      ],
+      "answerIndex": 0,
+      "explanation": "Replete means packed or filled with something, like the cake with candied fruit."
+    },
+    {
+      "question": "What is fermentation?",
+      "options": [
+        "Yeast eating sugar and making gas that makes dough rise",
+        "Freezing dough until it is hard",
+        "Baking bread in a very hot oven",
+        "Adding icing to a cake"
+      ],
+      "answerIndex": 0,
+      "explanation": "Yeast gives off gas bubbles as it eats sugar, which makes dough puff up and gain flavor."
+    },
+    {
+      "question": "Why did panettone spread across Italy and beyond after the 1930s?",
+      "options": [
+        "Factories could make it more cheaply",
+        "It was banned in Milan",
+        "Bakers stopped using yeast",
+        "It became a type of bread for soup"
+      ],
+      "answerIndex": 0,
+      "explanation": "Industrial production made panettone cheaper, which helped it spread."
+    }
+  ]
+}
