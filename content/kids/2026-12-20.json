@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-20",
+  "title": "A teen raises oysters to clean the water",
+  "articleUrl": "https://www.timeforkids.com/g34/service-stars-oyster-duty-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-20.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "conservation",
+      "partOfSpeech": "noun",
+      "pronunciation": "kon-sur-VAY-shun",
+      "articleQuote": "That’s the process of raising oysters in cages for conservation purposes.",
+      "meaning": "Conservation means taking care of nature so it stays healthy. People who do it protect plants, animals, and places. In the article, Demi raises oysters for conservation, to help the ocean near her home.",
+      "examples": [
+        "Our class planted a tree for conservation at the park.",
+        "Turning off the water while I brush my teeth is a small act of conservation."
+      ]
+    },
+    {
+      "word": "harvested",
+      "partOfSpeech": "verb",
+      "pronunciation": "HAR-vuh-stid",
+      "articleQuote": "This spring, Demi’s oysters will be big enough to be harvested.",
+      "meaning": "To harvest something is to pick it or collect it when it is ready. Farmers harvest food that they grew. In the article, the oysters will be harvested when they are big enough to be moved to a reef.",
+      "examples": [
+        "We harvested ripe tomatoes from the garden for dinner.",
+        "Grandpa harvested the apples before the first frost."
+      ]
+    },
+    {
+      "word": "ambassador",
+      "partOfSpeech": "noun",
+      "pronunciation": "am-BASS-uh-dur",
+      "articleQuote": "“She’s a great ambassador for the program,”",
+      "meaning": "An ambassador is a person who speaks up for a group or an idea. They show others why it is good. In the article, Demi is an ambassador for oyster gardening, because she helps other people want to try it.",
+      "examples": [
+        "Our school picked Mia as an ambassador to welcome the new kids.",
+        "The dog shelter asked my sister to be an ambassador and tell her friends about adopting pets."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Reef",
+      "articleQuote": "Groups of oysters form reefs, which provide habitat for other sea creatures and protect against erosion.",
+      "meaning": "Demi raises oysters, and oysters live together in big groups called reefs. A reef is a hard, bumpy home that is built by living things in the water.\n\nThink of a reef like a city for sea animals. Oysters stick to each other and pile up. Crabs, small fish, and snails hide in the gaps and find food there. Many animals can live in one reef.\n\nA reef also helps the land. Waves can wash away the edge of the shore. An oyster reef is like a wall that slows the waves down, so the shore stays in place.\n\nSo a reef is a home for many animals and a shield for the shore. That is why people plant young oysters on reefs."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What can one oyster do in a day?",
+      "options": [
+        "Make a pearl every hour",
+        "Clean up to 50 gallons of seawater",
+        "Walk across the sand",
+        "Build a cage"
+      ],
+      "answerIndex": 1,
+      "explanation": "A single oyster can filter up to 50 gallons of seawater a day, removing algae and harmful things."
+    },
+    {
+      "question": "Where does Demi keep her oyster cages?",
+      "options": [
+        "In her backyard pool",
+        "On a boat far out at sea",
+        "In the water by a pier on Biloxi Bay",
+        "Inside her school"
+      ],
+      "answerIndex": 2,
+      "explanation": "Demi and her mom go to Schooner Pier on Biloxi Bay to care for nine cages."
+    },
+    {
+      "question": "What does Demi do when she checks her cages each week?",
+      "options": [
+        "She paints them",
+        "She feeds the oysters cookies",
+        "She counts the pearls",
+        "She shakes off algae and mud and looks for snails and crabs"
+      ],
+      "answerIndex": 3,
+      "explanation": "She pulls the cages up, shakes off algae and mud, and checks for predators like snails and crabs."
+    },
+    {
+      "question": "What will happen to the oysters when they are big enough?",
+      "options": [
+        "They will be harvested and planted on reefs",
+        "They will be sold at a store",
+        "They will be put in a museum",
+        "They will be sent home with Demi"
+      ],
+      "answerIndex": 0,
+      "explanation": "The harvested oysters will be planted on existing reefs in the Mississippi Sound."
+    },
+    {
+      "question": "How is an oyster reef helpful?",
+      "options": [
+        "It makes the water warm",
+        "It gives animals a home and helps protect the shore",
+        "It makes waves bigger",
+        "It keeps boats from sailing"
+      ],
+      "answerIndex": 1,
+      "explanation": "A reef is a home for sea animals, and it helps protect the shore from being worn away."
+    }
+  ]
+}
