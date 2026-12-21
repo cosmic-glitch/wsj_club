@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-21",
+  "title": "The sweaty business of saunas is booming",
+  "articleUrl": "https://www.economist.com/christmas-specials/2026/12/17/the-sweaty-business-of-saunas-is-booming",
+  "articlePageUrl": "/articles/junior/2026-12-21.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "ramshackle",
+      "partOfSpeech": "adjective",
+      "pronunciation": "RAM-shak-ul",
+      "articleQuote": "The ramshackle craft",
+      "meaning": "Something ramshackle is so rickety and badly put together that it looks like it could fall apart. In the article, a floating sauna built from driftwood is described this way.",
+      "examples": [
+        "Our ramshackle treehouse leaned to one side and creaked in the wind.",
+        "The team rode to the game in a ramshackle old van with a door tied shut."
+      ]
+    },
+    {
+      "word": "precarious",
+      "partOfSpeech": "adjective",
+      "pronunciation": "prih-KAIR-ee-us",
+      "articleQuote": "his country’s precarious position",
+      "meaning": "Precarious means unsafe or unsteady, so that things could go wrong at any moment. Finland sits right next to Russia, which makes its situation feel risky.",
+      "examples": [
+        "The glass of juice sat in a precarious spot at the very edge of the table.",
+        "She was in a precarious position on the top of the ladder."
+      ]
+    },
+    {
+      "word": "erosion",
+      "partOfSpeech": "noun",
+      "pronunciation": "ih-ROH-zhun",
+      "articleQuote": "an erosion of",
+      "meaning": "Erosion is the slow wearing away of something until less and less of it is left. Rivers wear away rock this way, and the article says places where people meet are slowly disappearing in a similar way.",
+      "examples": [
+        "Years of rain caused erosion of the hill beside our school.",
+        "The constant teasing led to an erosion of his confidence."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Third spaces",
+      "articleQuote": "places outside the home or office where people can spend time with others",
+      "meaning": "Where do you hang out when you are not at home or at school?\n\nA **third space** is a place that is not your home (the first place) and not your school or workplace (the second place), where people go just to spend time together. Parks, libraries, pools, and community centers are examples.\n\nThink of the playground after school. Nobody is in charge of your fun there, and you meet kids from other classes. That kind of place helps people make friends and feel part of a community.\n\nIn the article, many adults have fewer such places, because fewer people go to church or to pubs. Saunas are becoming a new third space where people sit together and talk.\n\nTakeaway: a third space is a shared hangout outside home and work, and communities feel stronger when they have them."
+    },
+    {
+      "name": "Diplomacy",
+      "articleQuote": "to thaw relations during the cold war",
+      "meaning": "How do countries solve problems without fighting?\n\n**Diplomacy** is the work of countries talking and bargaining with each other to settle disagreements peacefully. The people who do it are called diplomats, and they often meet in private to build trust.\n\nImagine two friends who are angry about a broken game. If they sit down, listen, and agree on a fix, that is a small version of diplomacy.\n\nIn the article, Finland's leaders invited rivals into a sauna, where everyone is equal and talks stay private. That helped warm up relations during the cold war, a long, tense standoff between the Soviet Union and the West.\n\nTakeaway: diplomacy means solving problems between countries by talking, and the setting can help people trust each other."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How did the Oslo Sauna Association begin?",
+      "options": [
+        "Diplomats met anarchists who had built a floating sauna",
+        "A king ordered public saunas built",
+        "Doctors opened a clinic",
+        "A football star started it"
+      ],
+      "answerIndex": 0,
+      "explanation": "Diplomats swimming in the fjord found a driftwood floating sauna built by anarchists, and the two groups teamed up."
+    },
+    {
+      "question": "Why is Finland called the sauna's world ambassador?",
+      "options": [
+        "It invented the word sauna and has about one for every two people",
+        "It banned saunas",
+        "It has no cold weather",
+        "It sells only infrared saunas"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sauna is a Finnish word, and Finland has about one sauna for every two people."
+    },
+    {
+      "question": "What does 'precarious' mean?",
+      "options": [
+        "Unsafe or unsteady",
+        "Very tasty",
+        "Extremely loud",
+        "Perfectly safe"
+      ],
+      "answerIndex": 0,
+      "explanation": "Precarious describes something that could go wrong at any moment."
+    },
+    {
+      "question": "What is a third space?",
+      "options": [
+        "A shared place to spend time that is not home or work",
+        "A room in your house",
+        "A place only for studying",
+        "A spaceship"
+      ],
+      "answerIndex": 0,
+      "explanation": "Third spaces like parks and saunas sit outside home and work and bring people together."
+    },
+    {
+      "question": "Why is sauna a good setting for diplomacy, according to the article?",
+      "options": [
+        "Everyone is equal, trust is shown, and talks stay private",
+        "Phones work perfectly there",
+        "Nobody is allowed to talk",
+        "It is always crowded"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says everyone is equal in a sauna, sweating together shows trust, and things stay off the record."
+    }
+  ]
+}
