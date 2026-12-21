@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-21",
+  "title": "Which economy did best in 2026?",
+  "articleUrl": "https://www.economist.com/finance-and-economics/2026/12/20/which-economy-did-best-in-2026",
+  "articlePageUrl": "/articles/2026-12-21.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "duopoly",
+      "partOfSpeech": "noun",
+      "pronunciation": "dyoo-OP-uh-lee",
+      "articleQuote": "the duopoly supplying most of the world’s data centres with high-bandwidth memory chips",
+      "meaning": "A duopoly is a market where just two companies control almost all of the supply. With only two sellers, customers have few alternatives, so the two firms can charge high prices and earn big profits. It comes from the same idea as monopoly (one seller). Here SK Hynix and Samsung Electronics are the two firms that make nearly all the memory chips that AI data centres need.",
+      "examples": [
+        "For years, two companies formed a duopoly in the market for soft drinks, leaving little room for newcomers.",
+        "A duopoly can be bad for shoppers, because two sellers may simply avoid competing on price."
+      ]
+    },
+    {
+      "word": "lacklustre",
+      "partOfSpeech": "adjective",
+      "pronunciation": "LAK-lus-ter",
+      "articleQuote": "another year of lacklustre growth and political squabbling",
+      "meaning": "Lacklustre means dull, uninspiring, and not as good as hoped. Lustre is shine, so something lacklustre has lost its sparkle. You can use it for a performance, a result, or a sales figure. Here the writer says France and Germany have had yet another year of weak economic growth, which helps drag them towards the bottom of the rankings.",
+      "examples": [
+        "The team gave a lacklustre performance and lost to the last-place side.",
+        "After a lacklustre holiday season, the shop cut its prices."
+      ]
+    },
+    {
+      "word": "hale",
+      "partOfSpeech": "adjective",
+      "pronunciation": "HAYL",
+      "articleQuote": "powered by hale household spending and hearty business investment",
+      "meaning": "Hale means strong and healthy, and it is most often used for people, as in a hale and hearty grandfather. Writers sometimes stretch it to describe something robust, like a healthy economy. Here the Economist uses it for Slovenian families' spending, which is strong rather than weak, and pairs it with another old-fashioned healthy word, hearty.",
+      "examples": [
+        "Even at ninety, my great-uncle was hale enough to climb the hill every morning.",
+        "The farm's hale crop surprised everyone after the dry summer."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Core inflation",
+      "articleQuote": "core inflation (which excludes volatile food and energy prices)",
+      "meaning": "Inflation is the rate at which prices rise over time. If a basket of things you buy cost $100 last year and costs $103 now, inflation is 3%. But some prices jump around wildly. Oil can double in a few months because of a war, and vegetables get cheaper or dearer with the weather. Those swings can make the overall number a poor guide to the underlying trend.\n\nSo economists compute core inflation, which leaves out food and energy. The idea is to see what is happening to prices more steadily, in rent, clothes, haircuts, and services. If core inflation is high, prices are rising broadly and may keep doing so, which is harder to stop. Central banks, like the Federal Reserve in America, watch it closely and raise interest rates, making borrowing dearer, to cool things down.\n\nThe article uses core inflation as one of its five scores. America's is around 3%, so the Fed raised rates again in December, while Japan's sits close to the 2% that central banks treat as the healthy goal. Iceland, at close to 7%, is the worst case in the list."
+    },
+    {
+      "name": "Deficits, debt and the primary balance",
+      "articleQuote": "the primary balance—which excludes interest payments—rewards countries for keeping their borrowing in check",
+      "meaning": "Think of a government like a household. In a year when it spends more than it collects in taxes, it runs a deficit and must borrow the difference. Add up all that borrowing over many years and you get its debt. The article says debt is near 110% of GDP across advanced economies, meaning the countries owe about as much as they produce in a year, plus 10% more.\n\nThe primary balance is a cleaner way to judge a government's current habits. It is taxes minus spending, leaving out interest payments on old debt. Why leave them out? Interest is the bill for past borrowing, which today's leaders may not control. The primary balance shows whether they are living within their means now. A primary surplus means they collect more than they spend on everything except interest.\n\nThat is why Greece and Portugal, once rescued with bailouts in the 2010s, now look good: they run large primary surpluses. Germany, famous for thrift, runs one of the largest deficits, and America comes dead last."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which country does the Economist crown the best-performing economy of 2026?",
+      "options": ["South Korea", "Slovenia", "Denmark", "Poland"],
+      "answerIndex": 1,
+      "explanation": "Slovenia is this year's surprise winner, with strong household spending, business investment and wage growth; South Korea came second."
+    },
+    {
+      "question": "Which five indicators does the Economist combine into its overall score?",
+      "options": [
+        "GDP, stock-market returns, core inflation, unemployment and government deficits",
+        "Exports, imports, house prices, wages and tourism",
+        "Oil prices, interest rates, population, debt and trade",
+        "GDP, consumer confidence, immigration, exports and rent"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article lists GDP, stock-market returns, core inflation, unemployment and government deficits for 38 mostly rich countries."
+    },
+    {
+      "question": "Why does core inflation leave out food and energy prices?",
+      "options": [
+        "Because food and energy do not matter to households",
+        "Because governments fix those prices",
+        "Because they swing a lot, so leaving them out shows the steadier underlying trend",
+        "Because they are always rising slowly"
+      ],
+      "answerIndex": 2,
+      "explanation": "The article describes food and energy as volatile, and removing them gives a clearer view of broad price pressures."
+    },
+    {
+      "question": "Why did Greece and Portugal score well on the government-finance measure?",
+      "options": [
+        "They were bailed out again this year",
+        "They have no debt at all",
+        "They run large primary surpluses, collecting more than they spend before interest",
+        "They cut interest rates to zero"
+      ],
+      "answerIndex": 2,
+      "explanation": "Both needed bailouts in the early 2010s, but now boast large primary surpluses, which the last measure rewards."
+    },
+    {
+      "question": "What is the article's closing point about the winners?",
+      "options": [
+        "Fashionable, high-tech economies always win",
+        "Boring-seeming economies kept growth strong and inflation in check, yet their citizens often do not feel like winners",
+        "Slovenia's citizens are the most confident in the world",
+        "Rankings like this are meaningless"
+      ],
+      "answerIndex": 1,
+      "explanation": "Most top performers found unsexy ways to keep growth strong and inflation low, but consumer confidence in places like Slovenia, Denmark and Portugal is still negative."
+    }
+  ]
+}
