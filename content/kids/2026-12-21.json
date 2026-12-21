@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-21",
+  "title": "A teen turns old cans and bottles into cash",
+  "articleUrl": "https://www.timeforkids.com/g34/service-stars-green-teen-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-21.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "litter",
+      "partOfSpeech": "noun",
+      "pronunciation": "LIT-er",
+      "articleQuote": "Container laws are intended to reduce litter and protect the environment.",
+      "meaning": "Litter is trash that people leave on the ground instead of putting it in a bin. You might see it on a road or at a park. In the article, litter is the cans and bottles left along roads.",
+      "examples": [
+        "We picked up litter at the park, like wrappers and cups.",
+        "A little litter on the beach can hurt the birds."
+      ]
+    },
+    {
+      "word": "community",
+      "partOfSpeech": "noun",
+      "pronunciation": "kuh-MYOO-nuh-tee",
+      "articleQuote": "Mateo, 15, leads a community recycling program in Indian River, Michigan, his hometown.",
+      "meaning": "A community is a group of people who live in the same place. They share the same town or neighborhood. In the article, Mateo's community is the town where he lives, and his program helps it.",
+      "examples": [
+        "Our whole community came to the school's holiday show.",
+        "The library is a place where people in the community can borrow books."
+      ]
+    },
+    {
+      "word": "redeem",
+      "partOfSpeech": "verb",
+      "pronunciation": "ree-DEEM",
+      "articleQuote": "Then they can be redeemed for cash.",
+      "meaning": "To redeem something means to trade it in for something it is worth. You give it back and get money or a prize. In the article, empty cans are redeemed, so people get cash for them.",
+      "examples": [
+        "I can redeem this ticket for a prize at the fair.",
+        "Dad will redeem the coupon to get a cheaper box of cereal."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Deposit law",
+      "articleQuote": "Michigan has a beverage container deposit law.",
+      "meaning": "Mateo's plan worked because of a rule in Michigan. It is called a deposit law.\n\nWhen you buy a can of soda there, you pay a few extra cents. That extra money is called a deposit. It is like lending the money to the store. When you bring the empty can back, you get your money back. In Michigan, you get 10 cents for each can or bottle.\n\nWhy have this rule? Cans and bottles can be recycled and used again. The rule gives people a good reason to bring them back and not toss them on the ground. That means less litter and a cleaner planet.\n\nSo an empty can is worth 10 cents, and that is why Mateo could raise so much money."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does Mateo Lange do on weekends?",
+      "options": [
+        "He sorts bottles and cans",
+        "He plays video games",
+        "He sells lemonade",
+        "He paints signs"
+      ],
+      "answerIndex": 0,
+      "explanation": "Mateo sorts bottles and cans for his recycling program."
+    },
+    {
+      "question": "Why did Mateo start his first bottle and can drive?",
+      "options": [
+        "He wanted a new bike",
+        "His baseball team needed money to travel",
+        "His school needed a new roof",
+        "He wanted to win a prize"
+      ],
+      "answerIndex": 1,
+      "explanation": "His baseball team needed money to travel to tournaments."
+    },
+    {
+      "question": "What does it mean to redeem a can?",
+      "options": [
+        "To paint it",
+        "To throw it away",
+        "To trade it in for cash",
+        "To fill it up"
+      ],
+      "answerIndex": 2,
+      "explanation": "To redeem something is to trade it in for what it is worth. Here, that is cash."
+    },
+    {
+      "question": "How much money do you get for returning a can in Michigan?",
+      "options": [
+        "1 cent",
+        "5 cents",
+        "25 cents",
+        "10 cents"
+      ],
+      "answerIndex": 3,
+      "explanation": "Michigan's deposit law gives you 10 cents for each can or bottle."
+    },
+    {
+      "question": "What advice does Mateo give?",
+      "options": [
+        "Wait until you are older",
+        "Have an idea and build on it",
+        "Let someone else do it",
+        "Only work alone"
+      ],
+      "answerIndex": 1,
+      "explanation": "Mateo says to be creative, have an idea, and build on it."
+    }
+  ]
+}

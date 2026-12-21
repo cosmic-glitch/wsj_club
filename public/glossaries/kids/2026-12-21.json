@@ -1,0 +1,420 @@
+[
+  {
+    "k": "litter",
+    "t": "litter",
+    "kind": "vocab",
+    "pron": "LIT-er",
+    "forms": [
+      "litter"
+    ],
+    "text": "Litter is trash left on the ground instead of in a bin. Here, it means cans and bottles left by the road.",
+    "audio": true
+  },
+  {
+    "k": "community",
+    "t": "community",
+    "kind": "vocab",
+    "pron": "kuh-MYOO-nuh-tee",
+    "forms": [
+      "community"
+    ],
+    "text": "A community is a group of people who live in the same place. Mateo's community is his town.",
+    "audio": true
+  },
+  {
+    "k": "redeem",
+    "t": "redeemed",
+    "kind": "vocab",
+    "pron": "ree-DEEM",
+    "forms": [
+      "redeemed"
+    ],
+    "text": "To redeem something is to trade it in for what it is worth. Here, empty cans are traded in for cash.",
+    "audio": true
+  },
+  {
+    "k": "mateo-lange",
+    "t": "Mateo Lange",
+    "kind": "name",
+    "forms": [
+      "Mateo Lange",
+      "Mateo",
+      "Matteo"
+    ],
+    "text": "Mateo Lange is a teen from Michigan. He runs a recycling program.",
+    "audio": true
+  },
+  {
+    "k": "recycling",
+    "t": "recycling",
+    "kind": "word",
+    "forms": [
+      "recycling",
+      "recycle"
+    ],
+    "text": "Recycling means turning old things, like cans, into new things so they are not thrown away.",
+    "audio": true
+  },
+  {
+    "k": "program",
+    "t": "program",
+    "kind": "word",
+    "forms": [
+      "program"
+    ],
+    "text": "A program is a plan that is set up to do a job. Mateo's program collects cans and bottles.",
+    "audio": true
+  },
+  {
+    "k": "indian-river",
+    "t": "Indian River",
+    "kind": "name",
+    "forms": [
+      "Indian River"
+    ],
+    "text": "Indian River is a small town in Michigan. It is where Mateo lives.",
+    "audio": true
+  },
+  {
+    "k": "michigan",
+    "t": "Michigan",
+    "kind": "name",
+    "forms": [
+      "Michigan",
+      "Michigan’s"
+    ],
+    "text": "Michigan is a state in the northern United States. It has big lakes all around it.",
+    "audio": true
+  },
+  {
+    "k": "hometown",
+    "t": "hometown",
+    "kind": "word",
+    "forms": [
+      "hometown"
+    ],
+    "text": "Your hometown is the town where you grew up.",
+    "audio": true
+  },
+  {
+    "k": "launched",
+    "t": "launched",
+    "kind": "word",
+    "forms": [
+      "launched"
+    ],
+    "text": "To launch something is to start it. Mateo started his program in 2020.",
+    "audio": true
+  },
+  {
+    "k": "sixth-grade",
+    "t": "sixth grade",
+    "kind": "phrase",
+    "forms": [
+      "sixth grade"
+    ],
+    "text": "Sixth grade is a school year for kids about 11 years old.",
+    "audio": true
+  },
+  {
+    "k": "northern-michigan-cyclones",
+    "t": "Northern Michigan Cyclones",
+    "kind": "name",
+    "forms": [
+      "Northern Michigan Cyclones"
+    ],
+    "text": "The Northern Michigan Cyclones is the name of Mateo's baseball team.",
+    "audio": true
+  },
+  {
+    "k": "tournaments",
+    "t": "tournaments",
+    "kind": "word",
+    "forms": [
+      "tournaments"
+    ],
+    "text": "A tournament is a set of games where teams play to see who wins.",
+    "audio": true
+  },
+  {
+    "k": "pitched",
+    "t": "pitched",
+    "kind": "word",
+    "forms": [
+      "pitched"
+    ],
+    "text": "Here, pitched means he shared his idea to get people to like it. In baseball, to pitch is to throw the ball.",
+    "audio": true
+  },
+  {
+    "k": "drive",
+    "t": "drive",
+    "kind": "word",
+    "forms": [
+      "drive"
+    ],
+    "text": "A drive is a big effort to collect lots of something. A can drive collects cans.",
+    "audio": true
+  },
+  {
+    "k": "collected",
+    "t": "collected",
+    "kind": "word",
+    "forms": [
+      "collected"
+    ],
+    "text": "To collect things is to gather them in one place.",
+    "audio": true
+  },
+  {
+    "k": "raised",
+    "t": "raised",
+    "kind": "word",
+    "forms": [
+      "raised"
+    ],
+    "text": "To raise money is to gather money for a goal.",
+    "audio": true
+  },
+  {
+    "k": "youth-groups",
+    "t": "youth groups",
+    "kind": "phrase",
+    "forms": [
+      "youth groups"
+    ],
+    "text": "A youth group is a club or team for kids and teens.",
+    "audio": true
+  },
+  {
+    "k": "littering",
+    "t": "littering",
+    "kind": "word",
+    "forms": [
+      "littering"
+    ],
+    "text": "Littering is leaving trash on the ground.",
+    "audio": true
+  },
+  {
+    "k": "roadsides",
+    "t": "roadsides",
+    "kind": "word",
+    "forms": [
+      "roadsides"
+    ],
+    "text": "A roadside is the ground next to a road.",
+    "audio": true
+  },
+  {
+    "k": "deposit-law",
+    "t": "deposit law",
+    "kind": "phrase",
+    "forms": [
+      "deposit law"
+    ],
+    "text": "A deposit law is a rule. You pay a little extra for a can, then get it back when you return the can.",
+    "audio": true
+  },
+  {
+    "k": "beverage",
+    "t": "beverage",
+    "kind": "word",
+    "forms": [
+      "beverage"
+    ],
+    "text": "A beverage is a drink, like soda or water.",
+    "audio": true
+  },
+  {
+    "k": "container",
+    "t": "container",
+    "kind": "word",
+    "forms": [
+      "container"
+    ],
+    "text": "A container is something that holds things, like a can or a bottle.",
+    "audio": true
+  },
+  {
+    "k": "return-rate",
+    "t": "return rate",
+    "kind": "phrase",
+    "forms": [
+      "return rate"
+    ],
+    "text": "A return rate tells how many cans and bottles get brought back. Nearly 76 percent means about 3 out of 4.",
+    "audio": true
+  },
+  {
+    "k": "environment",
+    "t": "environment",
+    "kind": "word",
+    "forms": [
+      "environment"
+    ],
+    "text": "The environment is the land, water, and air around us.",
+    "audio": true
+  },
+  {
+    "k": "intended",
+    "t": "intended",
+    "kind": "word",
+    "forms": [
+      "intended"
+    ],
+    "text": "If something is intended to do a job, it was made to do that job.",
+    "audio": true
+  },
+  {
+    "k": "covid",
+    "t": "COVID-19 pandemic",
+    "kind": "name",
+    "forms": [
+      "COVID-19 pandemic"
+    ],
+    "text": "The COVID-19 pandemic was a time when a sickness spread, and many places closed for a while.",
+    "audio": true
+  },
+  {
+    "k": "paused",
+    "t": "paused",
+    "kind": "word",
+    "forms": [
+      "paused"
+    ],
+    "text": "To pause is to stop for a while. Michigan stopped the program for a time.",
+    "audio": true
+  },
+  {
+    "k": "returnables",
+    "t": "returnables",
+    "kind": "word",
+    "forms": [
+      "returnables"
+    ],
+    "text": "Returnables are cans and bottles you can bring back for money.",
+    "audio": true
+  },
+  {
+    "k": "pile",
+    "t": "pile up",
+    "kind": "phrase",
+    "forms": [
+      "pile them up"
+    ],
+    "text": "To pile up is to put things in a big heap.",
+    "audio": true
+  },
+  {
+    "k": "distributors",
+    "t": "beverage distributors",
+    "kind": "word",
+    "forms": [
+      "beverage distributors"
+    ],
+    "text": "Distributors are companies that bring drinks to stores. They also take back the cans.",
+    "audio": true
+  },
+  {
+    "k": "reimbursement",
+    "t": "reimbursement",
+    "kind": "word",
+    "forms": [
+      "reimbursement"
+    ],
+    "text": "Reimbursement is when you get your money back.",
+    "audio": true
+  },
+  {
+    "k": "pickups",
+    "t": "pickups",
+    "kind": "word",
+    "forms": [
+      "pickups"
+    ],
+    "text": "A pickup is when someone comes to get things from your house.",
+    "audio": true
+  },
+  {
+    "k": "barron",
+    "t": "Gloria Barron Prize for Young Heroes",
+    "kind": "name",
+    "forms": [
+      "Gloria Barron Prize for Young Heroes"
+    ],
+    "text": "This is a big award for kids and teens who help people and the planet.",
+    "audio": true
+  },
+  {
+    "k": "honors",
+    "t": "honors",
+    "kind": "word",
+    "forms": [
+      "honors"
+    ],
+    "text": "To honor someone is to show them respect for what they did.",
+    "audio": true
+  },
+  {
+    "k": "humbling",
+    "t": "humbling",
+    "kind": "word",
+    "forms": [
+      "humbling"
+    ],
+    "text": "Humbling means a good feeling without bragging. You feel thankful.",
+    "audio": true
+  },
+  {
+    "k": "benefitting",
+    "t": "benefitting",
+    "kind": "word",
+    "forms": [
+      "benefitting"
+    ],
+    "text": "To benefit is to get something good. The teams are getting help.",
+    "audio": true
+  },
+  {
+    "k": "service",
+    "t": "service",
+    "kind": "word",
+    "forms": [
+      "service",
+      "of service"
+    ],
+    "text": "Service means helping other people.",
+    "audio": true
+  },
+  {
+    "k": "creative",
+    "t": "creative",
+    "kind": "word",
+    "forms": [
+      "creative"
+    ],
+    "text": "Being creative means coming up with new ideas.",
+    "audio": true
+  },
+  {
+    "k": "service-stars-bingo",
+    "t": "Service Stars Bingo",
+    "kind": "name",
+    "forms": [
+      "Service Stars Bingo"
+    ],
+    "text": "Service Stars Bingo is a game from TIME for Kids. You get squares for helping others.",
+    "audio": true
+  },
+  {
+    "k": "time-for-kids",
+    "t": "TIME for Kids",
+    "kind": "name",
+    "forms": [
+      "TIME for Kids"
+    ],
+    "text": "TIME for Kids is a magazine for kids that tells news stories.",
+    "audio": true
+  }
+]
