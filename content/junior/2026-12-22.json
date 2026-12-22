@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-22",
+  "title": "California’s coastline is in retreat",
+  "articleUrl": "https://www.economist.com/united-states/2026/12/21/californias-coastline-is-in-retreat",
+  "articlePageUrl": "/articles/junior/2026-12-22.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "inundate",
+      "partOfSpeech": "verb",
+      "pronunciation": "IN-un-date",
+      "articleQuote": "inundate not just Long Beach",
+      "meaning": "To inundate a place is to flood it, covering it with so much water that it is swamped. It can also mean to overwhelm someone with too much of something. In the article, high water inundated much of California's coast.",
+      "examples": [
+        "The heavy storm began to inundate our street with water.",
+        "Fans inundate the singer with messages after every concert."
+      ]
+    },
+    {
+      "word": "palatable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "PAL-uh-tuh-bul",
+      "articleQuote": "make the idea more palatable",
+      "meaning": "Palatable means pleasant enough to accept. It first described food that tastes okay, and now it also describes ideas people can stomach. In the article, lawmakers want to make moving away from the shore easier for people to accept.",
+      "examples": [
+        "Hiding the spinach in the pasta sauce made dinner more palatable to my brother.",
+        "The coach made the long practice more palatable by ending it with a game."
+      ]
+    },
+    {
+      "word": "amenable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "uh-MEE-nuh-bul",
+      "articleQuote": "may be more amenable to the idea",
+      "meaning": "Someone who is amenable is open to a suggestion and willing to go along with it. The person is not stubborn about it. In the article, the next governor might be more willing to accept a plan that an earlier governor refused.",
+      "examples": [
+        "Mom was amenable to a later bedtime on the weekend.",
+        "Our teacher was amenable to letting us pick the project topic."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "El Niño",
+      "articleQuote": "El Niño recurs every few years",
+      "meaning": "Why can the weather in California change because of water far out in the ocean?\n\n**El Niño** is a natural pattern that returns every few years. Winds over the Pacific Ocean shift, and they push warm surface water toward the coast of the Americas.\n\nThink of a bathtub. If you push the water to one end, it piles up and sloshes against that side. In El Niño, warm water piles up near California instead of staying out in the middle of the ocean.\n\nWarm water also takes up more room than cool water, so the sea level creeps higher. Storms in warm years hit the shore harder too.\n\nIn the article, a strong El Niño helped flood homes in Long Beach.\n\nTakeaway: El Niño is a repeating shift in Pacific winds that moves warm water to the coast, and that can raise the sea and bring bigger storms."
+    },
+    {
+      "name": "Tides",
+      "articleQuote": "the highest tides of the year",
+      "meaning": "Why does the beach seem bigger at some times of day than others?\n\nA **tide** is the rise and fall of the ocean's surface, which happens about twice a day. It is caused mostly by the pull of the Moon's gravity on the water. The Sun pulls a little too.\n\nWhen the Sun and Moon line up with Earth, their pulls add together and the tides get extra big. The highest ones of the year are called king tides.\n\nPicture a swing. If you push at just the right moment, it goes higher and higher. Combined pulls make the ocean swing higher in the same way.\n\nIn the article, king tides arrived at the same time as El Niño, so the sea climbed higher than usual and flooded streets.\n\nTakeaway: tides are the ocean rising and falling because of the Moon and Sun, and king tides are the biggest ones of the year."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What helped cause the damage in Long Beach and along California's coast?",
+      "options": [
+        "El Niño, warm water and extra high tides together",
+        "A volcano under the sea",
+        "A long dry summer",
+        "A broken dam"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says El Niño, a marine heatwave and extra high tides combined to flood much of the coast."
+    },
+    {
+      "question": "What problem does the article say seawalls cause?",
+      "options": [
+        "They make beaches erode faster",
+        "They make the water warmer",
+        "They bring more storms",
+        "They block the Moon"
+      ],
+      "answerIndex": 0,
+      "explanation": "Seawalls accelerate the erosion of beaches, which are important habitat and part of California's economy."
+    },
+    {
+      "question": "What does 'palatable' mean?",
+      "options": [
+        "Pleasant enough to accept",
+        "Very expensive",
+        "Hard to find",
+        "Dangerous"
+      ],
+      "answerIndex": 0,
+      "explanation": "Palatable means acceptable, like food that tastes fine or an idea people can live with."
+    },
+    {
+      "question": "What causes tides?",
+      "options": [
+        "Mostly the pull of the Moon's gravity, plus the Sun's",
+        "Fish swimming together",
+        "Wind only",
+        "Earth's spinning only"
+      ],
+      "answerIndex": 0,
+      "explanation": "The Moon's gravity pulls on the ocean most, with the Sun adding a smaller pull. When they line up, tides get biggest."
+    },
+    {
+      "question": "What would the bill described in the article let cities do?",
+      "options": [
+        "Use state loans to buy coastal properties from willing sellers",
+        "Force owners to leave their homes",
+        "Build taller seawalls for free",
+        "Ban all beach visits"
+      ],
+      "answerIndex": 0,
+      "explanation": "The bill would create a state loan program so cities could buy coastal properties from people who want to sell."
+    }
+  ]
+}
