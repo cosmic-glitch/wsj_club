@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-22",
+  "title": "NASA crashes a spacecraft into an asteroid",
+  "articleUrl": "https://www.timeforkids.com/g34/operation-asteroid-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-22.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "collision",
+      "partOfSpeech": "noun",
+      "pronunciation": "kuh-LIZH-un",
+      "articleQuote": "The collision sped up Dimorphos’s orbit by 32 minutes.",
+      "meaning": "A collision is when two things crash into each other. You can often hear it or see it. In the article, the collision was the spacecraft crashing into a space rock.",
+      "examples": [
+        "Two toy cars had a collision on the floor.",
+        "There was a collision when two kids ran around the corner at the same time."
+      ]
+    },
+    {
+      "word": "nudge",
+      "partOfSpeech": "noun",
+      "pronunciation": "NUJ",
+      "articleQuote": "She says the point of programs like DART is to give an asteroid a “little nudge.”",
+      "meaning": "A nudge is a small, gentle push. It is not hard enough to knock something over. In the article, a little nudge could move an asteroid just enough to miss Earth.",
+      "examples": [
+        "My dog gave me a nudge with her nose to ask for a treat.",
+        "I gave the swing a little nudge to get it moving."
+      ]
+    },
+    {
+      "word": "responsibility",
+      "partOfSpeech": "noun",
+      "pronunciation": "rih-spon-suh-BIL-ih-tee",
+      "articleQuote": "All of us have a responsibility to protect our home planet,",
+      "meaning": "A responsibility is a job that you should do. People count on you to do it. In the article, the leader says everyone has a responsibility to take care of Earth.",
+      "examples": [
+        "Feeding our cat is my responsibility.",
+        "It is a student's responsibility to bring a backpack to school."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Telescope",
+      "articleQuote": "The Hubble Space Telescope is also keeping an eye on the Didymos-Dimorphos system.",
+      "meaning": "After the crash, telescopes watched the asteroid. A telescope is a tool that helps you see things that are very far away.\n\nThink of looking at the moon. It is far away, so it looks small. A telescope uses curved glass or mirrors to gather light. That makes far things look bigger and clearer.\n\nSome telescopes sit on the ground. The Hubble Space Telescope floats high above Earth. Up there, no clouds get in the way, so its pictures are very sharp.\n\nA telescope lets us see space rocks, planets, and stars that our eyes could never see alone."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did NASA's spacecraft DART do?",
+      "options": [
+        "It landed on the moon",
+        "It crashed into an asteroid",
+        "It took pictures of Earth",
+        "It brought rocks back home"
+      ],
+      "answerIndex": 1,
+      "explanation": "DART flew into the asteroid Dimorphos on purpose to see if it could change the asteroid's path."
+    },
+    {
+      "question": "How much did the crash speed up the asteroid's orbit?",
+      "options": [
+        "73 seconds",
+        "7 million miles",
+        "32 minutes",
+        "11 days"
+      ],
+      "answerIndex": 2,
+      "explanation": "NASA hoped for at least 73 seconds. The crash sped up the orbit by 32 minutes."
+    },
+    {
+      "question": "A \"nudge\" is a small, gentle push. Why might a nudge help Earth?",
+      "options": [
+        "It could turn an asteroid into a star",
+        "It could make the asteroid bigger",
+        "It could make the sun brighter",
+        "It could move an asteroid so it misses Earth"
+      ],
+      "answerIndex": 3,
+      "explanation": "A little nudge could change an asteroid's path enough to keep it from hitting Earth."
+    },
+    {
+      "question": "Why could hitting some asteroids make a problem worse?",
+      "options": [
+        "Some are rubble piles that could break into many little pieces",
+        "They would turn bright red",
+        "They would get too cold",
+        "They would fly back to NASA"
+      ],
+      "answerIndex": 0,
+      "explanation": "A rubble pile might break apart. Then many little rocks could head toward Earth instead of one."
+    },
+    {
+      "question": "What does the Hubble Space Telescope do in this story?",
+      "options": [
+        "It crashes into the asteroid",
+        "It helps people see far away things, like the asteroids and their dust",
+        "It carries astronauts to the moon",
+        "It makes asteroids go faster"
+      ],
+      "answerIndex": 1,
+      "explanation": "A telescope helps us see things far away. Hubble takes pictures of the asteroids and the dust from the crash."
+    }
+  ]
+}

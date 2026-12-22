@@ -1,0 +1,465 @@
+[
+  {
+    "k": "collision",
+    "t": "collision",
+    "kind": "vocab",
+    "pron": "kuh-LIZH-un",
+    "forms": [
+      "collision"
+    ],
+    "text": "A collision is when two things crash into each other. Here, the spacecraft crashed into a space rock.",
+    "audio": true
+  },
+  {
+    "k": "nudge",
+    "t": "nudge",
+    "kind": "vocab",
+    "pron": "NUJ",
+    "forms": [
+      "nudge"
+    ],
+    "text": "A nudge is a small, gentle push. A little nudge could move an asteroid so it misses Earth.",
+    "audio": true
+  },
+  {
+    "k": "responsibility",
+    "t": "responsibility",
+    "kind": "vocab",
+    "pron": "rih-spon-suh-BIL-ih-tee",
+    "forms": [
+      "responsibility"
+    ],
+    "text": "A responsibility is a job that you should do. Everyone should help take care of Earth.",
+    "audio": true
+  },
+  {
+    "k": "nasa",
+    "t": "NASA",
+    "kind": "name",
+    "forms": [
+      "NASA"
+    ],
+    "text": "NASA is the space agency of the United States. Its people build rockets and spacecraft.",
+    "audio": true
+  },
+  {
+    "k": "mission-managers",
+    "t": "Mission managers",
+    "kind": "phrase",
+    "forms": [
+      "Mission managers"
+    ],
+    "text": "Mission managers are the leaders of a space job. They make plans and help it go well.",
+    "audio": true
+  },
+  {
+    "k": "refrigerator-size",
+    "t": "refrigerator-size",
+    "kind": "phrase",
+    "forms": [
+      "refrigerator-size"
+    ],
+    "text": "It means as big as a refrigerator, the cold box in your kitchen.",
+    "audio": true
+  },
+  {
+    "k": "craft",
+    "t": "craft",
+    "kind": "word",
+    "forms": [
+      "craft"
+    ],
+    "text": "A craft is a vehicle that travels. Here it means a spacecraft.",
+    "audio": true
+  },
+  {
+    "k": "punch",
+    "t": "punch",
+    "kind": "word",
+    "forms": [
+      "punch"
+    ],
+    "text": "To punch is to hit hard. Here it is a funny way to say the spacecraft crashed into the asteroid.",
+    "audio": true
+  },
+  {
+    "k": "asteroid",
+    "t": "asteroid",
+    "kind": "word",
+    "forms": [
+      "asteroid"
+    ],
+    "text": "An asteroid is a rocky object in space. It goes around the sun.",
+    "audio": true
+  },
+  {
+    "k": "earth",
+    "t": "Earth",
+    "kind": "name",
+    "forms": [
+      "Earth"
+    ],
+    "text": "Earth is the planet we live on.",
+    "audio": true
+  },
+  {
+    "k": "spacecraft",
+    "t": "spacecraft",
+    "kind": "word",
+    "forms": [
+      "spacecraft"
+    ],
+    "text": "A spacecraft is a vehicle that travels in space.",
+    "audio": true
+  },
+  {
+    "k": "dart",
+    "t": "DART",
+    "kind": "name",
+    "forms": [
+      "DART"
+    ],
+    "text": "DART is the name of the spacecraft. Its name is made from the first letters of longer words.",
+    "audio": true
+  },
+  {
+    "k": "redirection",
+    "t": "Redirection",
+    "kind": "word",
+    "forms": [
+      "Redirection"
+    ],
+    "text": "Redirection means changing which way something goes.",
+    "audio": true
+  },
+  {
+    "k": "launched",
+    "t": "launched",
+    "kind": "word",
+    "forms": [
+      "launched"
+    ],
+    "text": "Launched means sent up into the sky or space.",
+    "audio": true
+  },
+  {
+    "k": "dimorphos",
+    "t": "Dimorphos",
+    "kind": "name",
+    "forms": [
+      "Dimorphos"
+    ],
+    "text": "Dimorphos is a small asteroid. It goes around a bigger asteroid.",
+    "audio": true
+  },
+  {
+    "k": "impact",
+    "t": "impact",
+    "kind": "word",
+    "forms": [
+      "impact"
+    ],
+    "text": "An impact is a hard hit when one thing crashes into another.",
+    "audio": true
+  },
+  {
+    "k": "orbit",
+    "t": "orbit",
+    "kind": "word",
+    "forms": [
+      "orbit"
+    ],
+    "text": "An orbit is the path one thing takes around another, like Earth going around the sun.",
+    "audio": true
+  },
+  {
+    "k": "didymos",
+    "t": "Didymos",
+    "kind": "name",
+    "forms": [
+      "Didymos"
+    ],
+    "text": "Didymos is a big asteroid. Dimorphos goes around it.",
+    "audio": true
+  },
+  {
+    "k": "space-rock",
+    "t": "space rock",
+    "kind": "phrase",
+    "forms": [
+      "space rock"
+    ],
+    "text": "A space rock is a rock that floats in space, like an asteroid.",
+    "audio": true
+  },
+  {
+    "k": "poses-a-danger",
+    "t": "poses a danger",
+    "kind": "phrase",
+    "forms": [
+      "poses a danger"
+    ],
+    "text": "It means could hurt someone. These asteroids will not hurt Earth.",
+    "audio": true
+  },
+  {
+    "k": "cosmic",
+    "t": "cosmic",
+    "kind": "word",
+    "forms": [
+      "cosmic"
+    ],
+    "text": "Cosmic means having to do with space.",
+    "audio": true
+  },
+  {
+    "k": "calculated",
+    "t": "calculated",
+    "kind": "word",
+    "forms": [
+      "calculated"
+    ],
+    "text": "Calculated means worked out with math.",
+    "audio": true
+  },
+  {
+    "k": "kennedy-space-center",
+    "t": "Kennedy Space Center",
+    "kind": "name",
+    "forms": [
+      "Kennedy Space Center"
+    ],
+    "text": "The Kennedy Space Center is a place in Florida. Rockets blast off from there.",
+    "audio": true
+  },
+  {
+    "k": "florida",
+    "t": "Florida",
+    "kind": "name",
+    "forms": [
+      "Florida"
+    ],
+    "text": "Florida is a warm state in the United States.",
+    "audio": true
+  },
+  {
+    "k": "announced",
+    "t": "announced",
+    "kind": "word",
+    "forms": [
+      "announced"
+    ],
+    "text": "Announced means told everyone the news.",
+    "audio": true
+  },
+  {
+    "k": "administrator",
+    "t": "administrator",
+    "kind": "word",
+    "forms": [
+      "administrator"
+    ],
+    "text": "An administrator is a person who is in charge of a big group.",
+    "audio": true
+  },
+  {
+    "k": "bill-nelson",
+    "t": "Bill Nelson",
+    "kind": "name",
+    "forms": [
+      "Bill Nelson"
+    ],
+    "text": "Bill Nelson was the leader of NASA at the time.",
+    "audio": true
+  },
+  {
+    "k": "universe",
+    "t": "universe",
+    "kind": "word",
+    "forms": [
+      "universe"
+    ],
+    "text": "The universe is all of space and everything in it.",
+    "audio": true
+  },
+  {
+    "k": "throws-at-us",
+    "t": "throws at us",
+    "kind": "phrase",
+    "forms": [
+      "throws at us"
+    ],
+    "text": "It means whatever surprises might come our way. The universe does not really throw things.",
+    "audio": true
+  },
+  {
+    "k": "telescopes",
+    "t": "telescopes",
+    "kind": "word",
+    "forms": [
+      "telescopes"
+    ],
+    "text": "Telescopes are tools that help you see far away things.",
+    "audio": true
+  },
+  {
+    "k": "hubble-space-telescope",
+    "t": "Hubble Space Telescope",
+    "kind": "name",
+    "forms": [
+      "Hubble Space Telescope"
+    ],
+    "text": "The Hubble Space Telescope is a big telescope that floats in space and takes pictures.",
+    "audio": true
+  },
+  {
+    "k": "keeping-an-eye-on",
+    "t": "keeping an eye on",
+    "kind": "phrase",
+    "forms": [
+      "keeping an eye on"
+    ],
+    "text": "It means watching something to see what happens.",
+    "audio": true
+  },
+  {
+    "k": "capturing",
+    "t": "capturing",
+    "kind": "word",
+    "forms": [
+      "capturing"
+    ],
+    "text": "Here, capturing means taking pictures.",
+    "audio": true
+  },
+  {
+    "k": "ejecta",
+    "t": "ejecta",
+    "kind": "word",
+    "forms": [
+      "ejecta"
+    ],
+    "text": "Ejecta is the rock and dust that flew out when the spacecraft hit the asteroid.",
+    "audio": true
+  },
+  {
+    "k": "velocity",
+    "t": "velocity",
+    "kind": "word",
+    "forms": [
+      "velocity"
+    ],
+    "text": "Velocity is how fast something moves and which way it goes.",
+    "audio": true
+  },
+  {
+    "k": "nancy-chabot",
+    "t": "Nancy Chabot",
+    "kind": "name",
+    "forms": [
+      "Nancy Chabot"
+    ],
+    "text": "Nancy Chabot is a scientist who works on the DART team.",
+    "audio": true
+  },
+  {
+    "k": "laurel-maryland",
+    "t": "Laurel, Maryland",
+    "kind": "name",
+    "forms": [
+      "Laurel, Maryland"
+    ],
+    "text": "Laurel is a town in the state of Maryland, in the United States.",
+    "audio": true
+  },
+  {
+    "k": "colliding",
+    "t": "colliding",
+    "kind": "word",
+    "forms": [
+      "colliding"
+    ],
+    "text": "Colliding means crashing into something.",
+    "audio": true
+  },
+  {
+    "k": "redirect",
+    "t": "redirect",
+    "kind": "word",
+    "forms": [
+      "redirect"
+    ],
+    "text": "To redirect something is to make it go a different way.",
+    "audio": true
+  },
+  {
+    "k": "rubble-piles",
+    "t": "rubble piles",
+    "kind": "phrase",
+    "forms": [
+      "rubble piles"
+    ],
+    "text": "A rubble pile is a heap of loose rocks and dust. It is not one solid rock.",
+    "audio": true
+  },
+  {
+    "k": "tom-statler",
+    "t": "Tom Statler",
+    "kind": "name",
+    "forms": [
+      "Tom Statler"
+    ],
+    "text": "Tom Statler is a NASA scientist who helps plan space science.",
+    "audio": true
+  },
+  {
+    "k": "program-scientist",
+    "t": "program scientist",
+    "kind": "phrase",
+    "forms": [
+      "program scientist"
+    ],
+    "text": "A program scientist is a scientist who helps lead a big science project.",
+    "audio": true
+  },
+  {
+    "k": "diameter",
+    "t": "diameter",
+    "kind": "word",
+    "forms": [
+      "diameter"
+    ],
+    "text": "Diameter is the distance straight across a round thing.",
+    "audio": true
+  },
+  {
+    "k": "solar-system",
+    "t": "solar system",
+    "kind": "phrase",
+    "forms": [
+      "solar system"
+    ],
+    "text": "Our solar system is the sun and all the planets and space rocks that go around it.",
+    "audio": true
+  },
+  {
+    "k": "vesta",
+    "t": "Vesta",
+    "kind": "name",
+    "forms": [
+      "Vesta"
+    ],
+    "text": "Vesta is one of the biggest asteroids.",
+    "audio": true
+  },
+  {
+    "k": "pictured",
+    "t": "pictured",
+    "kind": "word",
+    "forms": [
+      "pictured"
+    ],
+    "text": "Pictured means shown in a picture on the page.",
+    "audio": true
+  }
+]
