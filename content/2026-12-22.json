@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-22",
+  "title": "Space: the final frontier of war",
+  "articleUrl": "https://www.economist.com/international/2026/12/10/space-the-final-frontier-of-war",
+  "articlePageUrl": "/articles/2026-12-22.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "brinkmanship",
+      "partOfSpeech": "noun",
+      "pronunciation": "BRINK-mun-ship",
+      "articleQuote": "a much less risky form of brinkmanship than, say, nuclear threats",
+      "meaning": "Brinkmanship is the tactic of pushing a dangerous situation right to the edge of disaster, hoping the other side will blink and back down first. The \"brink\" is the edge of a cliff. It is a risky game of chicken, used in wars, trade fights and negotiations. Here the Economist says China might see attacking satellites as a way to scare America that feels less extreme than threatening nuclear weapons.",
+      "examples": [
+        "Both sides practised brinkmanship in the talks, each threatening to walk out until the last minute.",
+        "The two leaders' brinkmanship over the budget nearly shut down the government."
+      ]
+    },
+    {
+      "word": "inviolable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-VY-uh-luh-bul",
+      "articleQuote": "They were also deemed almost inviolable.",
+      "meaning": "Inviolable means so protected or so sacred that it must never be attacked, broken or disrespected. It comes from the same root as violate, with in- meaning not. You can speak of an inviolable rule, right or border. Here it describes Cold War satellites: both superpowers treated them as off-limits, because hitting one was seen as a step toward nuclear war.",
+      "examples": [
+        "Many people think a person's right to a fair trial should be inviolable.",
+        "The old king declared the temple grounds inviolable, so no soldier could enter."
+      ]
+    },
+    {
+      "word": "proliferated",
+      "partOfSpeech": "adjective",
+      "pronunciation": "pruh-LIF-uh-ray-tid",
+      "articleQuote": "as proliferated constellations of satellites—being so resilient to conventional strikes—become a military standard",
+      "meaning": "To proliferate is to multiply and spread quickly in number. Rabbits proliferate; so do rumours and, sometimes, weapons. Here \"proliferated\" describes a network made of huge numbers of cheap, small satellites rather than a few big ones. If an enemy destroys some, the rest keep working, which makes the whole system hard to knock out.",
+      "examples": [
+        "Coffee shops proliferated across the city until there was one on almost every corner.",
+        "Fake videos have proliferated online, making it harder to know what is true."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Earth's orbits (LEO, MEO, GEO)",
+      "articleQuote": "LEO, the home of Starlink, stretches from about 160km above Earth to 2,000km",
+      "meaning": "A satellite stays up because it is falling around the Earth as fast as it is moving sideways, and where it circles decides what it is good for. Think of the Earth as the centre of several racetracks at different heights.\n\nLow-Earth orbit (LEO) runs from about 160km to 2,000km up. Satellites there zip around in about an hour and a half, at roughly 7.8km per second, and are close enough for fast internet, which is why Starlink lives there. Medium-Earth orbit (MEO) is higher, and is where GPS satellites sit. Geostationary orbit (GEO), about 36,000km up, is special: a satellite there circles once a day, exactly matching Earth's spin, so it seems to hover over one spot. That suits broadcasting and missile-warning.\n\nWhy this matters in the story: orbits are predictable, so an attacker knows where a satellite will be. Big, lone satellites in GEO are easy targets, so militaries are shifting to swarms in LEO and MEO. And a wreck in orbit does not fall away: its debris keeps circling and can hit other satellites, including the attacker's."
+    },
+    {
+      "name": "Deterrence and escalation",
+      "articleQuote": "During the cold war it was understood that if you touched space assets that would be considered a prelude to nuclear war",
+      "meaning": "Deterrence means stopping an enemy from attacking by making sure they fear the response more than they want the gain. In the Cold War, America and the Soviet Union each had enough nuclear weapons to destroy the other, so neither dared strike first.\n\nSatellites helped keep that balance: they watched for missile launches, so a surprise attack was unlikely to work. That made them almost sacred. Hitting one would blind the other side and could look like the first move of a nuclear attack, so everybody left them alone.\n\nEscalation is the ladder of steps by which a conflict grows more serious. The danger the article describes is that the rungs are blurring. If shooting a satellite is thought of as an ordinary part of war, perhaps hard to trace or dressed up as an accident, a country may do it more readily. But the victim may not see it that way, and one step up the ladder can trigger the next, all the way toward nuclear weapons. The article also notes that a nuclear launch from the ground could be misread as an attack on a country, which is why some argue a nuclear blast in orbit might look less provocative, though it would be far more destructive to everyone's satellites."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did the article say happened in October that surprised American space planners?",
+      "options": [
+        "China landed a probe on the far side of the Moon",
+        "A Chinese interceptor satellite is believed to have fired a projectile at a missile",
+        "Russia put a nuclear weapon into orbit",
+        "America destroyed one of its own satellites"
+      ],
+      "answerIndex": 1,
+      "explanation": "The \"latest and rudest surprise\" was a new Chinese interceptor satellite believed to have fired a projectile at a missile launched from northern China, though details are murky."
+    },
+    {
+      "question": "Why is a nuclear explosion in space so dangerous, according to the article?",
+      "options": [
+        "It would poison the oceans",
+        "It would knock out most satellites and could create chain reactions of debris",
+        "It would only hurt the country that set it off",
+        "It would move the Moon out of orbit"
+      ],
+      "answerIndex": 1,
+      "explanation": "A one-megaton blast could disable 98% of low-Earth-orbit satellites within a week, and dead satellites collide and make more debris."
+    },
+    {
+      "question": "Why do militaries want \"proliferated\" constellations of many satellites in LEO and MEO?",
+      "options": [
+        "They are cheaper to name",
+        "If some are destroyed the system still works",
+        "They fly slower than big satellites",
+        "They are immune to jamming"
+      ],
+      "answerIndex": 1,
+      "explanation": "Pioneered by Starlink, the idea is that the system as a whole keeps functioning with relative normalcy even if some satellites are destroyed."
+    },
+    {
+      "question": "What is special about geostationary orbit (GEO)?",
+      "options": [
+        "It is the lowest orbit, just above the clouds",
+        "Satellites there circle once a day so they appear fixed over one spot",
+        "It is where debris falls back to Earth fastest",
+        "It is only reachable from the poles"
+      ],
+      "answerIndex": 1,
+      "explanation": "GEO lies about 36,000km up; satellites circle the equator once a day, so they look fixed relative to Earth, which suits broadcasting and missile warning."
+    },
+    {
+      "question": "Why does the article say satellites were once treated as almost inviolable?",
+      "options": [
+        "International law makes them impossible to destroy",
+        "Attacking them was seen as a prelude to nuclear war",
+        "They were too small to target",
+        "Only private companies owned them"
+      ],
+      "answerIndex": 1,
+      "explanation": "During the Cold War, satellites helped nuclear deterrence, and touching them was understood as a possible step toward nuclear war."
+    }
+  ]
+}
