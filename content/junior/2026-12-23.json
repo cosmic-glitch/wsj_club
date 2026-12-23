@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-23",
+  "title": "Why Dolly Parton mattered to America",
+  "articleUrl": "https://www.economist.com/culture/2026/08/26/why-dolly-parton-mattered-to-america",
+  "articlePageUrl": "/articles/junior/2026-12-23.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "incognito",
+      "partOfSpeech": "adjective or adverb",
+      "pronunciation": "in-kog-NEE-toh",
+      "articleQuote": "incognito and lost",
+      "meaning": "To do something incognito is to do it in disguise, or without letting people know who you are. In the article, the famous singer entered a lookalike contest of herself without telling anyone who she was.",
+      "examples": [
+        "The famous chef ate at the little diner incognito, wearing a cap and glasses.",
+        "My teacher sat in the back row incognito, so nobody knew she was watching the play."
+      ]
+    },
+    {
+      "word": "bemused",
+      "partOfSpeech": "adjective",
+      "pronunciation": "bih-MYOOZD",
+      "articleQuote": "weary and bemused",
+      "meaning": "Bemused means a little puzzled or confused, often in a way that makes you almost smile. It does not mean amused. In the article, a song makes the singer sound tired and slightly baffled by her bad boss.",
+      "examples": [
+        "My dog looked bemused when the vacuum cleaner started moving by itself.",
+        "Dad was bemused by the card trick and could not work out how it was done."
+      ]
+    },
+    {
+      "word": "toil",
+      "partOfSpeech": "verb",
+      "pronunciation": "TOYL",
+      "articleQuote": "toiling for an indifferent boss",
+      "meaning": "To toil is to work very hard for a long time, usually at something tiring. In the article, a song describes a worker toiling all day for a boss who does not care.",
+      "examples": [
+        "The farmers toil in the fields from sunrise until dark.",
+        "We toiled all weekend to build the tree house."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Copyright",
+      "articleQuote": "sign over half the rights to the tune",
+      "meaning": "Who owns a song after someone writes it?\n\nWhen you create a song, a story or a drawing, the law says it belongs to you. That ownership is called **copyright**. It means other people cannot copy it or earn money from it unless you say yes.\n\nSay you draw a comic and your friend wants to sell copies at the school fair. You can say no. Or you can say yes, if he gives you part of the money. Your copyright lets you decide.\n\nOwners can also sell or share their rights. If you give half the rights away, you give away half of the money the work earns later.\n\nIn the article, a famous singer was asked to hand over half of her song's rights so a superstar would sing it. She said no, and she later earned millions when another singer made the song a huge hit.\n\nTakeaway: copyright means the maker of a creation owns it, and whoever holds the rights collects the money it earns."
+    },
+    {
+      "name": "Appalachia",
+      "articleQuote": "twangy Appalachian accent",
+      "meaning": "Why do some people in the eastern United States talk, sing and cook in their own special way?\n\n**Appalachia** is a region of the eastern United States built around the Appalachian Mountains. They stretch from New York State down to Alabama, and Tennessee sits in the middle of them.\n\nFor a long time, mountain towns were hard to reach, so many families farmed small plots and made their own music. Folk songs, fiddles and banjos passed from grandparents to grandchildren. A local accent grew up too.\n\nThink of a school with its own cheer that every student knows. Mountain communities kept their own songs and sayings in the same way.\n\nIn the article, the singer grew up poor in the Tennessee hills, and her voice and her songs carried that mountain sound across the country.\n\nTakeaway: Appalachia is a mountain region in the eastern United States known for its own music, accent and way of life."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did the singer say no to Elvis Presley's manager?",
+      "options": [
+        "He wanted half of the rights to her song",
+        "She did not like Elvis's voice",
+        "She had not finished writing the song",
+        "She wanted to sing it only in English"
+      ],
+      "answerIndex": 0,
+      "explanation": "The manager demanded that she sign over half the rights to \"I Will Always Love You\", and she refused."
+    },
+    {
+      "question": "What does the article say was striking about Dolly Parton's career?",
+      "options": [
+        "How few people did not love her",
+        "How few songs she wrote",
+        "How quickly she left music",
+        "How much she argued about politics"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says it was not how many people loved her but how few didn't."
+    },
+    {
+      "question": "What does 'incognito' mean?",
+      "options": [
+        "In disguise, with nobody knowing who you are",
+        "Very loud and proud",
+        "Late for an event",
+        "Famous around the world"
+      ],
+      "answerIndex": 0,
+      "explanation": "She entered a lookalike contest of herself incognito, meaning without revealing who she was."
+    },
+    {
+      "question": "What charity did Dolly Parton create?",
+      "options": [
+        "One that gave more than 300 million books to children",
+        "One that built mountain cabins",
+        "One that gave guitars to schools",
+        "One that fed farm animals"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says she created a charity that gave more than 300m books to children."
+    },
+    {
+      "question": "How did she handle controversy and politics?",
+      "options": [
+        "She stayed out of it and said she was an entertainer",
+        "She ran for office",
+        "She wrote songs attacking politicians",
+        "She only spoke to reporters about it"
+      ],
+      "answerIndex": 0,
+      "explanation": "She said, \"I'm not in politics; I'm an entertainer,\" and shunned controversy."
+    }
+  ]
+}
