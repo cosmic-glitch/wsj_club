@@ -1,0 +1,422 @@
+[
+  {
+    "k": "native",
+    "t": "native",
+    "kind": "vocab",
+    "pron": "NAY-tiv",
+    "forms": [
+      "native"
+    ],
+    "text": "Native means belonging in a place for a very long time. Native trees grew there long ago.",
+    "audio": true
+  },
+  {
+    "k": "nutrients",
+    "t": "nutrients",
+    "kind": "vocab",
+    "pron": "NOO-tree-unts",
+    "forms": [
+      "nutrients"
+    ],
+    "text": "Nutrients are the good things that help living things grow. Plants get them from soil.",
+    "audio": true
+  },
+  {
+    "k": "preserve",
+    "t": "preserve",
+    "kind": "vocab",
+    "pron": "pri-ZURV",
+    "forms": [
+      "preserve"
+    ],
+    "text": "To preserve something is to keep it the way it is. The rainforests keep the air wet.",
+    "audio": true
+  },
+  {
+    "k": "biologist",
+    "t": "Biologist",
+    "kind": "word",
+    "forms": [
+      "Biologist"
+    ],
+    "text": "A biologist is a scientist who studies living things, like plants and animals.",
+    "audio": true
+  },
+  {
+    "k": "paula-costa",
+    "t": "Paula Costa",
+    "kind": "name",
+    "forms": [
+      "Paula Costa",
+      "Costa"
+    ],
+    "text": "Paula Costa is a scientist in Brazil. She is growing a new kind of farm.",
+    "audio": true
+  },
+  {
+    "k": "brazil",
+    "t": "Brazil",
+    "kind": "name",
+    "forms": [
+      "Brazil",
+      "Brazil’s"
+    ],
+    "text": "Brazil is a very large country in South America. It has a huge rainforest.",
+    "audio": true
+  },
+  {
+    "k": "sao-paulo",
+    "t": "São Paulo State",
+    "kind": "name",
+    "forms": [
+      "São Paulo State"
+    ],
+    "text": "São Paulo is a part of Brazil, like a state in the United States.",
+    "audio": true
+  },
+  {
+    "k": "rainforest",
+    "t": "rainforest",
+    "kind": "word",
+    "forms": [
+      "rainforest",
+      "rainforests"
+    ],
+    "text": "A rainforest is a thick forest with lots of rain. It is warm and wet all year.",
+    "audio": true
+  },
+  {
+    "k": "mata-atlantica",
+    "t": "Mata Atlântica",
+    "kind": "name",
+    "forms": [
+      "Mata Atlântica"
+    ],
+    "text": "The Mata Atlântica is a rainforest in Brazil. Most of it has been cut down.",
+    "audio": true
+  },
+  {
+    "k": "cleared",
+    "t": "cleared",
+    "kind": "word",
+    "forms": [
+      "cleared",
+      "clear"
+    ],
+    "text": "Cleared means all the trees were cut down to make open land.",
+    "audio": true
+  },
+  {
+    "k": "monoculture",
+    "t": "monoculture farming",
+    "kind": "word",
+    "forms": [
+      "monoculture farming"
+    ],
+    "text": "Monoculture farming means growing only one kind of plant in a field.",
+    "audio": true
+  },
+  {
+    "k": "crop",
+    "t": "crop",
+    "kind": "word",
+    "forms": [
+      "crop",
+      "crops"
+    ],
+    "text": "A crop is a plant that farmers grow, like corn or bananas.",
+    "audio": true
+  },
+  {
+    "k": "soil",
+    "t": "soil",
+    "kind": "word",
+    "forms": [
+      "soil"
+    ],
+    "text": "Soil is the dirt that plants grow in.",
+    "audio": true
+  },
+  {
+    "k": "shoots",
+    "t": "shoots",
+    "kind": "word",
+    "forms": [
+      "shoots"
+    ],
+    "text": "Shoots are tiny new plants just starting to grow out of the ground.",
+    "audio": true
+  },
+  {
+    "k": "popped-up",
+    "t": "popped up",
+    "kind": "phrase",
+    "forms": [
+      "popped up"
+    ],
+    "text": "Popped up means showed up quickly and by surprise.",
+    "audio": true
+  },
+  {
+    "k": "comeback",
+    "t": "comeback",
+    "kind": "word",
+    "forms": [
+      "comeback"
+    ],
+    "text": "A comeback is when something that was gone returns.",
+    "audio": true
+  },
+  {
+    "k": "jack-beans",
+    "t": "jack beans",
+    "kind": "word",
+    "forms": [
+      "jack beans"
+    ],
+    "text": "Jack beans are big beans that grow on a plant. They help make soil healthy.",
+    "audio": true
+  },
+  {
+    "k": "radishes",
+    "t": "radishes",
+    "kind": "word",
+    "forms": [
+      "radishes"
+    ],
+    "text": "Radishes are small round red vegetables that grow in the ground.",
+    "audio": true
+  },
+  {
+    "k": "reforestation",
+    "t": "reforestation",
+    "kind": "word",
+    "forms": [
+      "reforestation"
+    ],
+    "text": "Reforestation means planting trees again where a forest used to be.",
+    "audio": true
+  },
+  {
+    "k": "topsoil",
+    "t": "topsoil",
+    "kind": "word",
+    "forms": [
+      "topsoil"
+    ],
+    "text": "Topsoil is the top layer of soil, where plants find food.",
+    "audio": true
+  },
+  {
+    "k": "roots",
+    "t": "roots",
+    "kind": "word",
+    "forms": [
+      "roots"
+    ],
+    "text": "Roots are the parts of a plant under the ground. They drink water.",
+    "audio": true
+  },
+  {
+    "k": "function",
+    "t": "function",
+    "kind": "word",
+    "forms": [
+      "function"
+    ],
+    "text": "A function is a job. Each plant has a job on this farm.",
+    "audio": true
+  },
+  {
+    "k": "pretaterra",
+    "t": "Pretaterra",
+    "kind": "name",
+    "forms": [
+      "Pretaterra"
+    ],
+    "text": "Pretaterra is the name of the project. It teaches farmers a new way to grow food.",
+    "audio": true
+  },
+  {
+    "k": "agroforestry",
+    "t": "agroforestry",
+    "kind": "word",
+    "forms": [
+      "agroforestry"
+    ],
+    "text": "Agroforestry means growing trees and crops together on the same land.",
+    "audio": true
+  },
+  {
+    "k": "ecosystems",
+    "t": "ecosystems",
+    "kind": "word",
+    "forms": [
+      "ecosystems"
+    ],
+    "text": "An ecosystem is all the plants, animals, and land in one place, working together.",
+    "audio": true
+  },
+  {
+    "k": "indigenous",
+    "t": "Indigenous",
+    "kind": "word",
+    "forms": [
+      "Indigenous"
+    ],
+    "text": "Indigenous people are the first people who lived in a place.",
+    "audio": true
+  },
+  {
+    "k": "century",
+    "t": "20th century",
+    "kind": "phrase",
+    "forms": [
+      "20th century"
+    ],
+    "text": "The 20th century means the years from 1901 to 2000.",
+    "audio": true
+  },
+  {
+    "k": "climate",
+    "t": "climate",
+    "kind": "word",
+    "forms": [
+      "climate"
+    ],
+    "text": "Climate is the usual weather in a place over many years.",
+    "audio": true
+  },
+  {
+    "k": "landscape",
+    "t": "landscape",
+    "kind": "word",
+    "forms": [
+      "landscape"
+    ],
+    "text": "A landscape is all the land you can see, like fields and hills.",
+    "audio": true
+  },
+  {
+    "k": "sprinklers",
+    "t": "sprinklers",
+    "kind": "word",
+    "forms": [
+      "sprinklers"
+    ],
+    "text": "Sprinklers are tools that spray water on plants.",
+    "audio": true
+  },
+  {
+    "k": "air-conditioner",
+    "t": "air conditioner",
+    "kind": "word",
+    "forms": [
+      "air conditioner"
+    ],
+    "text": "An air conditioner is a machine that cools the air in a room.",
+    "audio": true
+  },
+  {
+    "k": "avocado",
+    "t": "avocado",
+    "kind": "word",
+    "forms": [
+      "avocado"
+    ],
+    "text": "An avocado is a green fruit with a big seed inside.",
+    "audio": true
+  },
+  {
+    "k": "cecilia-whately",
+    "t": "Cecilia Whately",
+    "kind": "name",
+    "forms": [
+      "Cecilia Whately",
+      "Whately"
+    ],
+    "text": "Cecilia Whately is a farmer in Brazil. She grows avocados.",
+    "audio": true
+  },
+  {
+    "k": "deforestation",
+    "t": "deforestation",
+    "kind": "word",
+    "forms": [
+      "deforestation"
+    ],
+    "text": "Deforestation means cutting down many trees in a forest.",
+    "audio": true
+  },
+  {
+    "k": "savanna",
+    "t": "savanna",
+    "kind": "word",
+    "forms": [
+      "savanna"
+    ],
+    "text": "A savanna is a hot, dry land with grass and just a few trees.",
+    "audio": true
+  },
+  {
+    "k": "minas-gerais",
+    "t": "Minas Gerais State",
+    "kind": "name",
+    "forms": [
+      "Minas Gerais State"
+    ],
+    "text": "Minas Gerais is a part of Brazil, next to São Paulo.",
+    "audio": true
+  },
+  {
+    "k": "cameroon",
+    "t": "Cameroon",
+    "kind": "name",
+    "forms": [
+      "Cameroon"
+    ],
+    "text": "Cameroon is a country in Africa.",
+    "audio": true
+  },
+  {
+    "k": "colombia",
+    "t": "Colombia",
+    "kind": "name",
+    "forms": [
+      "Colombia"
+    ],
+    "text": "Colombia is a country in South America.",
+    "audio": true
+  },
+  {
+    "k": "indonesia",
+    "t": "Indonesia",
+    "kind": "name",
+    "forms": [
+      "Indonesia"
+    ],
+    "text": "Indonesia is a country in Southeast Asia, made of many islands.",
+    "audio": true
+  },
+  {
+    "k": "forefront",
+    "t": "at the forefront",
+    "kind": "phrase",
+    "forms": [
+      "at the forefront"
+    ],
+    "text": "At the forefront means being out in front, leading the way.",
+    "audio": true
+  },
+  {
+    "k": "valter",
+    "t": "Valter Ziantoni",
+    "kind": "name",
+    "forms": [
+      "Valter Ziantoni",
+      "Ziantoni"
+    ],
+    "text": "Valter Ziantoni is a farming teacher in Brazil. He works with Paula Costa.",
+    "audio": true
+  }
+]

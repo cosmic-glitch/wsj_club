@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-23",
+  "title": "Farmers in Brazil grow crops and trees together",
+  "articleUrl": "https://www.timeforkids.com/g34/good-growing-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-23.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "native",
+      "partOfSpeech": "adjective",
+      "pronunciation": "NAY-tiv",
+      "articleQuote": "There will be native trees.",
+      "meaning": "A native plant or animal is one that belongs in a place. It has lived there for a very long time, without people bringing it in. In the article, native trees are the trees that grew in that part of Brazil long ago.",
+      "examples": [
+        "Oak trees are native to our park, so they grow here on their own.",
+        "The bird in our yard is native, but the parrot in the cage came from far away."
+      ]
+    },
+    {
+      "word": "nutrients",
+      "partOfSpeech": "noun",
+      "pronunciation": "NOO-tree-unts",
+      "articleQuote": "Some of the plants will pull nutrients to the topsoil with their roots.",
+      "meaning": "Nutrients are the good things that help living things grow. Plants get them from soil. You get them from food like milk, carrots, and beans. In the article, some plants bring nutrients up to the top of the soil so other plants can use them.",
+      "examples": [
+        "Carrots have nutrients that help me grow strong.",
+        "We put plant food in the pot to give the flower more nutrients."
+      ]
+    },
+    {
+      "word": "preserve",
+      "partOfSpeech": "verb",
+      "pronunciation": "pri-ZURV",
+      "articleQuote": "Brazil’s rainforests preserve the wet climate that makes things grow.",
+      "meaning": "To preserve something means to keep it the way it is. You protect it so it does not go away. In the article, the rainforests keep the air wet, which helps plants grow.",
+      "examples": [
+        "My grandma uses a special box to preserve her old photos.",
+        "The park workers preserve the pond so the ducks can keep living there."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Rainforest",
+      "articleQuote": "The land was once part of a rainforest called the Mata Atlântica.",
+      "meaning": "In the article, farmers are growing trees back on land that used to be a rainforest. So what is a rainforest?\n\nA rainforest is a thick forest where lots of rain falls. It is warm and wet all year. Think of a bathroom after a long hot shower. The air is warm and full of water.\n\nBecause of the warmth and water, many kinds of plants and animals live there. Tall trees make a green roof over the ground. Birds, frogs, and monkeys live under it. Trees also drink water and let it go into the air. That helps keep the forest wet and cool.\n\nSo a rainforest is a warm, wet forest full of life. When people cut down the trees, the land can get hotter and drier."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What are Paula Costa and Valter Ziantoni trying to do?",
+      "options": [
+        "Build a new city",
+        "Grow crops and trees together on old farmland",
+        "Sell coffee in Europe",
+        "Dig a very deep well"
+      ],
+      "answerIndex": 1,
+      "explanation": "They teach agroforestry. It means growing trees alongside crops."
+    },
+    {
+      "question": "What was the land in Brazil once?",
+      "options": [
+        "A desert",
+        "A big lake",
+        "A rainforest",
+        "A city park"
+      ],
+      "answerIndex": 2,
+      "explanation": "The land was part of a rainforest called the Mata Atlântica."
+    },
+    {
+      "question": "Why did Brazil become hotter and drier?",
+      "options": [
+        "Many trees were cleared",
+        "Too many people planted trees",
+        "The sun got closer",
+        "Farmers stopped working"
+      ],
+      "answerIndex": 0,
+      "explanation": "Trees cool the land by letting water go into the air. With fewer trees, it got hotter and drier."
+    },
+    {
+      "question": "What are nutrients?",
+      "options": [
+        "Loud noises",
+        "Tools for farmers",
+        "Tiny bugs",
+        "Good things that help living things grow"
+      ],
+      "answerIndex": 3,
+      "explanation": "Plants get nutrients from soil. People get them from food."
+    },
+    {
+      "question": "In the article, growing trees with crops is like what?",
+      "options": [
+        "A big blanket",
+        "An air conditioner and sprinklers",
+        "A winter coat",
+        "A school bus"
+      ],
+      "answerIndex": 1,
+      "explanation": "Trees help cool the land and bring water, like an air conditioner and sprinklers."
+    }
+  ]
+}
