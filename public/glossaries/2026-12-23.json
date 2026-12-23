@@ -1,0 +1,358 @@
+[
+  {
+    "k": "mercurial",
+    "t": "mercurial",
+    "kind": "vocab",
+    "pron": "mer-KYUR-ee-ul",
+    "forms": [
+      "mercurial"
+    ],
+    "text": "Mercurial describes someone whose mood or plans change quickly and unpredictably. It comes from Mercury, the fast messenger god. Here it is applied to Larry Ellison, Oracle's boss.",
+    "audio": true
+  },
+  {
+    "k": "insolvent",
+    "t": "insolvent",
+    "kind": "vocab",
+    "pron": "in-SOL-vent",
+    "forms": [
+      "insolvent"
+    ],
+    "text": "Insolvent means unable to pay your debts when they are due. If OpenAI became insolvent, it could not pay Oracle for the computing built for it.",
+    "audio": true
+  },
+  {
+    "k": "coffers",
+    "t": "coffers",
+    "kind": "vocab",
+    "pron": "KOF-erz",
+    "forms": [
+      "coffers"
+    ],
+    "text": "Coffers are an organisation's stored-up money, from the word for a strongbox. OpenAI's coffers hold over $100bn, but it spends so fast they could drain quickly.",
+    "audio": true
+  },
+  {
+    "k": "ubiquitous",
+    "t": "ubiquitous",
+    "kind": "word",
+    "forms": [
+      "ubiquitous"
+    ],
+    "text": "Ubiquitous means found everywhere. The article says Oracle's database software is so widespread that nearly every big company uses it.",
+    "audio": true
+  },
+  {
+    "k": "cloud-computing",
+    "t": "cloud computing",
+    "kind": "word",
+    "forms": [
+      "cloud-computing"
+    ],
+    "text": "Cloud computing means renting computing power and storage over the internet instead of owning machines yourself. The 'cloud' is really big warehouses of computers run by firms such as Amazon.",
+    "audio": true
+  },
+  {
+    "k": "data-centres",
+    "t": "data centres",
+    "kind": "word",
+    "forms": [
+      "data centres",
+      "data centre",
+      "data-centre"
+    ],
+    "text": "A data centre is a huge building full of computers that store information and run programs for other people. Oracle is building many of them to serve OpenAI.",
+    "audio": true
+  },
+  {
+    "k": "lament",
+    "t": "lament",
+    "kind": "word",
+    "forms": [
+      "lament"
+    ],
+    "text": "To lament is to express sadness or complaint about something. Rival bosses complain that Oracle's software is hard to remove from their customers' systems.",
+    "audio": true
+  },
+  {
+    "k": "hinges",
+    "t": "hinges",
+    "kind": "word",
+    "forms": [
+      "hinges"
+    ],
+    "text": "A hinge lets a door swing, so to hinge on something means to depend on it completely. Oracle's OpenAI business depends on five big data-centre projects.",
+    "audio": true
+  },
+  {
+    "k": "high-stakes",
+    "t": "high-stakes",
+    "kind": "phrase",
+    "forms": [
+      "high-stakes"
+    ],
+    "text": "High-stakes means that a lot can be won or lost. Each of the five projects is expensive enough that failure would hurt Oracle badly.",
+    "audio": true
+  },
+  {
+    "k": "setbacks",
+    "t": "setbacks",
+    "kind": "word",
+    "forms": [
+      "setbacks"
+    ],
+    "text": "A setback is a problem that delays progress. Several projects were held up by trouble finding power equipment or getting permission to operate.",
+    "audio": true
+  },
+  {
+    "k": "permits",
+    "t": "permits",
+    "kind": "word",
+    "forms": [
+      "permits"
+    ],
+    "text": "A permit is official permission to do something, such as run a power plant or switch on a data centre. Waiting for permits slowed construction.",
+    "audio": true
+  },
+  {
+    "k": "turbines",
+    "t": "turbines",
+    "kind": "word",
+    "forms": [
+      "turbines"
+    ],
+    "text": "A turbine is a machine that spins, driven by gas, steam or wind, to generate electricity. Data centres need huge amounts of power, and turbines can supply it.",
+    "audio": true
+  },
+  {
+    "k": "sceptical",
+    "t": "sceptical",
+    "kind": "word",
+    "forms": [
+      "sceptical"
+    ],
+    "text": "Sceptical means doubtful and not easily convinced. Investors doubt that Oracle can become a big player in the cloud despite good quarterly results.",
+    "audio": true
+  },
+  {
+    "k": "big-league",
+    "t": "big league",
+    "kind": "phrase",
+    "forms": [
+      "big league"
+    ],
+    "text": "To leap into the big league means to join the top, most important group in a field, as a baseball player moves up to the major leagues.",
+    "audio": true
+  },
+  {
+    "k": "bled",
+    "t": "bled",
+    "kind": "word",
+    "forms": [
+      "bled"
+    ],
+    "text": "Here bled is a figure of speech for losing something steadily, like blood from a wound. Oracle has spent $43bn more cash than it took in over the year.",
+    "audio": true
+  },
+  {
+    "k": "fallen-angel",
+    "t": "fallen angel",
+    "kind": "phrase",
+    "forms": [
+      "fallen angel"
+    ],
+    "text": "In finance, a fallen angel is a company whose debt was rated safe, 'investment grade', but is downgraded to risky 'junk' status. It makes borrowing more expensive.",
+    "audio": true
+  },
+  {
+    "k": "downgraded",
+    "t": "downgraded",
+    "kind": "word",
+    "forms": [
+      "downgraded"
+    ],
+    "text": "Downgraded means given a lower rating. When a rating agency downgrades a company's debt, it is saying the company is now riskier to lend to.",
+    "audio": true
+  },
+  {
+    "k": "junk",
+    "t": "junk status",
+    "kind": "phrase",
+    "forms": [
+      "junk status"
+    ],
+    "text": "Junk is the nickname for bonds with a poor credit rating. Lenders see them as risky, so they charge higher interest.",
+    "audio": true
+  },
+  {
+    "k": "fuel-cells",
+    "t": "fuel cells",
+    "kind": "word",
+    "forms": [
+      "fuel cells"
+    ],
+    "text": "A fuel cell makes electricity from a chemical reaction, such as with hydrogen or gas, rather than by burning fuel to spin a turbine. They cost more here.",
+    "audio": true
+  },
+  {
+    "k": "pipeline",
+    "t": "pipeline",
+    "kind": "word",
+    "forms": [
+      "pipeline"
+    ],
+    "text": "Here a pipeline is a long underground tube that carries natural gas to where it is used. Delays building them forced Oracle to truck gas in.",
+    "audio": true
+  },
+  {
+    "k": "burn",
+    "t": "burn",
+    "kind": "phrase",
+    "forms": [
+      "burn"
+    ],
+    "text": "To burn money means to spend it faster than you earn it. OpenAI expects to burn $45bn this year, so its cash pile shrinks.",
+    "audio": true
+  },
+  {
+    "k": "public-listing",
+    "t": "public listing",
+    "kind": "phrase",
+    "forms": [
+      "public listing"
+    ],
+    "text": "A public listing, or flotation, is when a company first sells shares on the stock market. It would raise a lot of money for OpenAI.",
+    "audio": true
+  },
+  {
+    "k": "bankrupt",
+    "t": "bankrupt",
+    "kind": "word",
+    "forms": [
+      "bankrupt"
+    ],
+    "text": "A bankrupt company has been declared legally unable to pay what it owes. Investors now ask openly what would happen if OpenAI went bankrupt.",
+    "audio": true
+  },
+  {
+    "k": "prop-up",
+    "t": "prop it up",
+    "kind": "phrase",
+    "forms": [
+      "prop it up"
+    ],
+    "text": "To prop something up is to support it so it does not fall. Analysts think OpenAI's investors would give it money to keep it afloat.",
+    "audio": true
+  },
+  {
+    "k": "go-bust",
+    "t": "go bust",
+    "kind": "phrase",
+    "forms": [
+      "go bust"
+    ],
+    "text": "To go bust is an informal way to say a company fails and runs out of money.",
+    "audio": true
+  },
+  {
+    "k": "get-out-provisions",
+    "t": "get-out provisions",
+    "kind": "phrase",
+    "forms": [
+      "get-out provisions"
+    ],
+    "text": "A get-out provision is a clause in a contract that lets someone cancel or leave. Looser ones make OpenAI's other cloud contracts easier to cut back than Oracle's.",
+    "audio": true
+  },
+  {
+    "k": "perky",
+    "t": "perky",
+    "kind": "word",
+    "forms": [
+      "perky"
+    ],
+    "text": "Perky means cheerful and lively. The Economist calls Oracle's financial report perky because it was better than expected.",
+    "audio": true
+  },
+  {
+    "k": "doubters",
+    "t": "doubters",
+    "kind": "word",
+    "forms": [
+      "doubters"
+    ],
+    "text": "Doubters are people who are not convinced. Despite the share jump, many investors still doubt Oracle's strategy.",
+    "audio": true
+  },
+  {
+    "k": "research-note",
+    "t": "research note",
+    "kind": "phrase",
+    "forms": [
+      "research note"
+    ],
+    "text": "A research note is a short report an analyst sends to investors giving views on a company.",
+    "audio": true
+  },
+  {
+    "k": "larry-ellison",
+    "t": "Larry Ellison",
+    "kind": "name",
+    "forms": [
+      "Mr Ellison",
+      "Larry Ellison"
+    ],
+    "text": "Larry Ellison co-founded Oracle and is its executive chair. He is among the world's richest people and is pushing the firm into cloud computing.",
+    "audio": true
+  },
+  {
+    "k": "oracle",
+    "t": "Oracle",
+    "kind": "name",
+    "forms": [
+      "Oracle"
+    ],
+    "text": "Oracle is an American technology company best known for database software, now trying to build a large cloud business.",
+    "audio": true
+  },
+  {
+    "k": "openai",
+    "t": "OpenAI",
+    "kind": "name",
+    "forms": [
+      "OpenAI"
+    ],
+    "text": "OpenAI is the company behind ChatGPT. It rents huge amounts of computing power to train its AI models.",
+    "audio": true
+  },
+  {
+    "k": "amazon-web-services",
+    "t": "Amazon Web Services",
+    "kind": "name",
+    "forms": [
+      "Amazon Web Services"
+    ],
+    "text": "Amazon Web Services (AWS) is Amazon's cloud business, the biggest in the world, and the benchmark Oracle wants to challenge.",
+    "audio": true
+  },
+  {
+    "k": "nvidia",
+    "t": "Nvidia",
+    "kind": "name",
+    "forms": [
+      "Nvidia"
+    ],
+    "text": "Nvidia is the company whose powerful chips are used to train most AI models, so data centres are filled with them.",
+    "audio": true
+  },
+  {
+    "k": "bernstein",
+    "t": "Bernstein",
+    "kind": "name",
+    "forms": [
+      "Bernstein"
+    ],
+    "text": "Bernstein is a Wall Street research and brokerage firm whose analyst, Mark Moerdler, is quoted here.",
+    "audio": true
+  }
+]

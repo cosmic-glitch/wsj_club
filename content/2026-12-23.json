@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-23",
+  "title": "Is Oracle betting the house on OpenAI?",
+  "articleUrl": "https://www.economist.com/business/2026/12/15/is-oracle-betting-the-house-on-openai",
+  "articlePageUrl": "/articles/2026-12-23.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "mercurial",
+      "partOfSpeech": "adjective",
+      "pronunciation": "mer-KYUR-ee-ul",
+      "articleQuote": "its mercurial executive chair, Larry Ellison",
+      "meaning": "Mercurial describes a person whose mood or behaviour changes quickly and unpredictably, sometimes brilliant, sometimes volatile. It comes from Mercury, the fast-moving messenger god (and the liquid metal that skitters about). Here the Economist uses it for Larry Ellison, Oracle's founder, hinting at a boss whose bold, shifting ambitions make the company hard to predict.",
+      "examples": [
+        "The mercurial coach could be cheerful at breakfast and furious by lunch.",
+        "Her mercurial temper made it hard to guess how she would react to the news."
+      ]
+    },
+    {
+      "word": "insolvent",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-SOL-vent",
+      "articleQuote": "if OpenAI becomes insolvent",
+      "meaning": "A person or company is insolvent when it cannot pay its debts as they come due, because it owes more than it has or earns. It is the step before, or another word for, going bust. Here investors worry that OpenAI, which spends far more than it earns, might run out of money and be unable to pay Oracle for the data centres built for it.",
+      "examples": [
+        "The shop became insolvent when sales dried up and it could not pay its suppliers.",
+        "Lawyers warned that the bank was nearly insolvent and might need a rescue."
+      ]
+    },
+    {
+      "word": "coffers",
+      "partOfSpeech": "noun",
+      "pronunciation": "KOF-erz",
+      "articleQuote": "its coffers could drain quickly",
+      "meaning": "Coffers are the money a government, company or organisation has saved up, its treasury. The word began as a word for strongboxes, chests used to store valuables. People say 'filling the coffers' when money comes in and 'draining the coffers' when it goes out. Here it means OpenAI's cash pile, over $100bn, which could shrink fast because it spends so heavily.",
+      "examples": [
+        "The festival's ticket sales filled the town's coffers for the year.",
+        "Years of costly wars emptied the king's coffers."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "The cloud and data centres",
+      "articleQuote": "Oracle has nonetheless struggled to turn that advantage to building a cloud-computing business to challenge the likes of Amazon Web Services",
+      "meaning": "'The cloud' is a friendly name for something very physical: huge warehouses called data centres, packed with thousands of computers, which companies rent over the internet instead of buying and running their own. Think of it like renting power from the electric grid rather than owning a generator. Customers pay for the computing they use, and the cloud company, such as Amazon Web Services, takes care of the machines.\n\nTraining an AI model like ChatGPT needs enormous computing power: tens of thousands of special chips from firms like Nvidia, wired together in one place, all running at once. Few companies can afford to build that, so AI developers such as OpenAI rent it. That is the deal in the article: OpenAI agreed to rent about $300bn of computing from Oracle over five years.\n\nWhy this matters in the story: a data centre has to be built before anyone pays to use it. Oracle must buy chips, find electricity and win permits first, and only then can it start earning. That gap between spending now and being paid later is where the risk lives."
+    },
+    {
+      "name": "Credit ratings and 'junk' debt",
+      "articleQuote": "Creditors now fear Oracle could become the largest-ever “fallen angel” to have its debt downgraded to junk status",
+      "meaning": "When a company wants to borrow a lot of money, it sells bonds, which are IOUs promising to pay lenders back with interest. Agencies give each borrower a credit rating, like a grade for how likely it is to repay. Ratings in the top group are called 'investment grade': safe enough that big careful investors, such as pension funds, are happy to hold the bonds. Below that line lies 'junk' (or 'high-yield') debt, which is riskier, so lenders demand higher interest.\n\nA 'fallen angel' is a company that was once investment grade and gets downgraded to junk. It is costly twice over: borrowing becomes more expensive, and some investors are not allowed to hold junk bonds, so they sell, pushing prices down.\n\nWhy this matters in the story: Oracle has 'bled' $43bn in cash in a year building data centres, much of it paid for with borrowed money. If its rating slipped to junk, borrowing more to finish the projects would get pricier just when it needs the money most. That is why creditors are nervous even though quarterly sales beat expectations."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is Oracle's business with OpenAI, according to the article?",
+      "options": [
+        "It sells OpenAI database software for its offices",
+        "It is building data centres to rent OpenAI computing power in a $300bn contract",
+        "It owns a large share of OpenAI",
+        "It is making Nvidia chips for OpenAI"
+      ],
+      "answerIndex": 1,
+      "explanation": "OpenAI chose Oracle for the biggest cloud-computing contract yet, worth $300bn over five years, and Oracle raced to build huge data centres filled with Nvidia chips."
+    },
+    {
+      "question": "Which problem has slowed some of Oracle's data-centre projects?",
+      "options": [
+        "A shortage of programmers",
+        "Setbacks getting power machines and permits",
+        "Customers cancelling their orders",
+        "Rules banning Nvidia chips"
+      ],
+      "answerIndex": 1,
+      "explanation": "Several projects faced setbacks securing the machines that produce electricity and getting permits to switch on the facilities."
+    },
+    {
+      "question": "Why are creditors worried about Oracle's debt?",
+      "options": [
+        "Oracle has refused to pay them",
+        "They fear it could be downgraded to junk status after burning $43bn in cash",
+        "Oracle's shares rose too fast",
+        "Oracle plans to stop selling database software"
+      ],
+      "answerIndex": 1,
+      "explanation": "The firm has bled $43bn in cash in a year building data centres, and creditors fear it could become the largest-ever 'fallen angel'."
+    },
+    {
+      "question": "Why might OpenAI struggle to pay Oracle?",
+      "options": [
+        "It expects to burn tens of billions of dollars while relying on a planned stock-market listing and revenue growth",
+        "It has no cash at all",
+        "Google has bought it",
+        "Its models have been banned"
+      ],
+      "answerIndex": 0,
+      "explanation": "OpenAI reportedly expects to burn $45bn this year and $40bn in 2027; its cash could drain quickly if the listing or revenue growth falls short."
+    },
+    {
+      "question": "Why does the article say an OpenAI bankruptcy may not be a catastrophe for Oracle?",
+      "options": [
+        "Oracle has insurance against it",
+        "Other AI developers are short of computing power and could replace OpenAI as customers",
+        "Oracle would take over OpenAI's models",
+        "Oracle's debts would be cancelled"
+      ],
+      "answerIndex": 1,
+      "explanation": "Many AI developers still lack computing power, so Oracle should be able to plug them in as replacements, as it has with other chip clusters."
+    }
+  ]
+}
