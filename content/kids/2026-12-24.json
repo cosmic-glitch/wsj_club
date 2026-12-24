@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-24",
+  "title": "Scientists test solar power from space",
+  "articleUrl": "https://www.timeforkids.com/g34/going-solar-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-24.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "tremendous",
+      "partOfSpeech": "adjective",
+      "pronunciation": "truh-MEN-dus",
+      "articleQuote": "The cost of launching the parts into orbit would be tremendous.",
+      "meaning": "Tremendous means very, very big. It can be a big size, a big amount, or a big feeling. In the article, the cost of sending solar panels into space would be tremendous, so it would take a huge amount of money.",
+      "examples": [
+        "The dog made a tremendous splash when it jumped into the pool.",
+        "We heard a tremendous cheer when our team scored."
+      ]
+    },
+    {
+      "word": "obstacle",
+      "partOfSpeech": "noun",
+      "pronunciation": "OB-stuh-kul",
+      "articleQuote": "The biggest obstacle to building solar power stations in space is not the technology.",
+      "meaning": "An obstacle is something that gets in your way. It makes a job harder to finish. In the article, the high cost is the biggest obstacle to building solar power stations in space.",
+      "examples": [
+        "A big puddle was an obstacle on the way to the playground.",
+        "The toy box in the hallway was an obstacle for the rolling ball."
+      ]
+    },
+    {
+      "word": "practical",
+      "partOfSpeech": "adjective",
+      "pronunciation": "PRAK-tih-kul",
+      "articleQuote": "And that will make it more practical.",
+      "meaning": "Practical means easy and sensible to do or use in real life. A practical idea really works and is not too hard or too costly. In the article, cheaper rockets make solar power from space more practical.",
+      "examples": [
+        "Rain boots are practical because they keep your feet dry in puddles.",
+        "A backpack with big pockets is practical for carrying books and snacks."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Satellite",
+      "articleQuote": "The satellite was 300 miles out in space.",
+      "meaning": "The scientists in the article tested their idea on a satellite. A satellite is an object that circles around a bigger object in space.\n\nThe Moon is a natural satellite. It circles around Earth. People also build satellites and launch them into space on rockets. These satellites circle Earth too. The path a satellite follows is called its orbit.\n\nSatellites are very useful. Some help your family find the way with a map on a phone. Some take pictures of clouds for the weather report. The satellite in the article collected sunlight.\n\nSo a satellite is an object that travels around Earth, high above us, and does a special job."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did the scientists' satellite do in space?",
+      "options": [
+        "It took pictures of the Moon",
+        "It collected sunlight and turned it into power",
+        "It carried people to a space station",
+        "It made rain clouds"
+      ],
+      "answerIndex": 1,
+      "explanation": "The satellite collected sunlight. The equipment turned that solar energy into electrical power."
+    },
+    {
+      "question": "Why would solar panels in space work even on a cloudy day on Earth?",
+      "options": [
+        "Space has no clouds, so the sun is always shining",
+        "The panels make their own light",
+        "The panels hide under the clouds",
+        "Clouds help the panels grow"
+      ],
+      "answerIndex": 0,
+      "explanation": "One scientist said that in space it is always noon on a sunny day."
+    },
+    {
+      "question": "What is the biggest obstacle to building solar power stations in space?",
+      "options": [
+        "Nobody likes the sun",
+        "Space is too warm",
+        "The cost of launching the parts",
+        "The panels are too small"
+      ],
+      "answerIndex": 2,
+      "explanation": "An obstacle is something in the way. Launching the materials is too expensive."
+    },
+    {
+      "question": "What is a satellite?",
+      "options": [
+        "A kind of rocket fuel",
+        "A very big solar panel on the ground",
+        "A star far away",
+        "An object that circles around a bigger object in space"
+      ],
+      "answerIndex": 3,
+      "explanation": "The Moon is a natural satellite of Earth. People also build satellites and launch them into orbit."
+    },
+    {
+      "question": "How are reusable rockets helping?",
+      "options": [
+        "They make launches cost less",
+        "They make the sun brighter",
+        "They carry people to the Moon",
+        "They are made of ants"
+      ],
+      "answerIndex": 0,
+      "explanation": "Reusing rockets brings down the cost of a launch. That makes solar power from space more practical."
+    }
+  ]
+}
