@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-24",
+  "title": "Everyone's a star in China's Hollywood",
+  "articleUrl": "https://www.economist.com/china/2026/12/17/everyones-a-star-in-chinas-hollywood",
+  "articlePageUrl": "/articles/junior/2026-12-24.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "pummel",
+      "partOfSpeech": "verb",
+      "pronunciation": "PUM-ul",
+      "articleQuote": "pummelled by artificial intelligence",
+      "meaning": "To pummel something is to hit it again and again, hard. People also say a business is pummelled when something keeps damaging it. In the article, AI is hurting the microdrama business in Hengdian.",
+      "examples": [
+        "The boxer pummelled the punching bag until the timer rang.",
+        "Heavy rain pummelled our tent all night, and we got very little sleep."
+      ]
+    },
+    {
+      "word": "mingle",
+      "partOfSpeech": "verb",
+      "pronunciation": "MING-gul",
+      "articleQuote": "mingle, in costume, with tourists",
+      "meaning": "To mingle is to mix and move around among a group of people, chatting with different ones. In the article, actors in costume walk around among visitors to the town.",
+      "examples": [
+        "At the school fair, parents mingled and talked with the teachers.",
+        "The mascot mingled with the crowd before the big game."
+      ]
+    },
+    {
+      "word": "desperation",
+      "partOfSpeech": "noun",
+      "pronunciation": "dess-per-AY-shun",
+      "articleQuote": "showing signs of desperation",
+      "meaning": "Desperation is the feeling of being so worried and out of options that you will try almost anything. In the article, the film company gives away free space because it badly needs customers.",
+      "examples": [
+        "In desperation, I searched every pocket for my lost bus pass.",
+        "The team's last-minute throw was an act of desperation."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Province",
+      "articleQuote": "Zhejiang province",
+      "meaning": "What is a province, and why do some countries use them?\n\nA big country is hard to run from one office. So many countries cut their land into large regions. In China, and in Canada, these regions are called **provinces**. Each one has its own local government that handles things close to home, like roads and schools.\n\nThink of a school with several grades. One principal runs the whole school, but each grade has its own teachers who know their students best. A province works a little like a grade inside a country.\n\nIn the article, the town of Hengdian is in Zhejiang province, and its local government put money into the town's new AI project.\n\nTakeaway: a province is a large region of a country with its own local government."
+    },
+    {
+      "name": "Box office",
+      "articleQuote": "slashed box-office earnings",
+      "meaning": "How do we know whether a movie did well?\n\nThe **box office** is the money a movie earns from selling tickets. The name comes from the little booth where tickets were once sold. When people say a film was a \"box-office hit,\" they mean lots of people paid to see it.\n\nImagine your class sells tickets to a school play at two dollars each. If 100 people come, the play earns 200 dollars. That total is its box office.\n\nIn the article, short phone dramas are cheap and easy to watch, so fewer people buy movie tickets and the box-office earnings of regular films went down.\n\nTakeaway: box office means the ticket money a movie earns, and it shows how many people chose to see it."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why is the town of Hengdian called \"China's Hollywood\"?",
+      "options": [
+        "It has huge filmsets where many movies are made",
+        "Many famous American actors live there",
+        "It is the capital of China",
+        "It is where phones are built"
+      ],
+      "answerIndex": 0,
+      "explanation": "Hengdian's vast filmsets include copies of the Forbidden City and Shanghai's Bund, and film crews flock there."
+    },
+    {
+      "question": "What has hurt the microdrama business in Hengdian?",
+      "options": [
+        "Artificial intelligence that can make sets and characters",
+        "A shortage of tourists",
+        "New laws against filming",
+        "A fire at the studio"
+      ],
+      "answerIndex": 0,
+      "explanation": "AI can help make films with computer-generated sets and characters, so fewer crews need to travel to Hengdian."
+    },
+    {
+      "question": "What does 'mingle' mean?",
+      "options": [
+        "To mix and move around among a group of people",
+        "To sing very loudly",
+        "To hide from a crowd",
+        "To build a stage"
+      ],
+      "answerIndex": 0,
+      "explanation": "Actors in costume mingle with tourists, walking among them."
+    },
+    {
+      "question": "How has Hengdian World Studios tried to attract crews?",
+      "options": [
+        "Free studio space and help paying for hotel rooms",
+        "Banning phones on set",
+        "Raising its prices",
+        "Closing the tourist area"
+      ],
+      "answerIndex": 0,
+      "explanation": "The company offers free studio-space and subsidises hotel rooms for visiting crews."
+    },
+    {
+      "question": "What can a visitor get for 1,299 yuan?",
+      "options": [
+        "To be filmed in a mini-movie with a director and make-up",
+        "A ticket to a famous movie premiere",
+        "A new phone",
+        "A tour of the Forbidden City"
+      ],
+      "answerIndex": 0,
+      "explanation": "The package includes a director, extensive make-up and hairstyling, and even an assistant."
+    }
+  ]
+}
