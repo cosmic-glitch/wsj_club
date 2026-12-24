@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-24",
+  "title": "Harry Potter and the economist's nightmare",
+  "articleUrl": "https://www.economist.com/britain/2026/12/24/harry-potter-and-the-economists-nightmare",
+  "articlePageUrl": "/articles/2026-12-24.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "apparatchik",
+      "partOfSpeech": "noun",
+      "pronunciation": "ap-uh-RAH-chik",
+      "articleQuote": "Percy, an apparatchik if ever there was one",
+      "meaning": "An apparatchik is a loyal official in a large organisation, usually a government or political party, who follows the rules and the boss without much independent thought. The word comes from Russian, where it described Communist Party functionaries, and it is almost always mildly insulting. Here the Economist jokes that Percy Weasley, who happily drafts rules about cauldrons for the Ministry of Magic, is the perfect example.",
+      "examples": [
+        "The mayor's apparatchik spent all day stamping forms and never questioned a single rule.",
+        "Nobody expected the party apparatchik to challenge the leader's plan."
+      ]
+    },
+    {
+      "word": "incorrigibly",
+      "partOfSpeech": "adverb",
+      "pronunciation": "in-KOR-ij-ib-lee",
+      "articleQuote": "an incorrigibly neoliberal think-tank",
+      "meaning": "Incorrigibly means in a way that cannot be corrected or changed, no matter how much people try. It is usually used for a bad or amusing habit, as in 'incorrigibly late' or 'incorrigibly optimistic'. Here the Economist teases the Adam Smith Institute for being so devoted to free-market ideas that it never wavers; the 'incorrigible' adjective is the form you will meet most often.",
+      "examples": [
+        "My little brother is incorrigibly messy, and no amount of nagging has changed it.",
+        "The incorrigibly cheerful host kept smiling even as the rain ruined the picnic."
+      ]
+    },
+    {
+      "word": "unencumbered",
+      "partOfSpeech": "adjective",
+      "pronunciation": "un-in-KUM-berd",
+      "articleQuote": "unencumbered by the private sector’s profit motive",
+      "meaning": "Unencumbered means free from a burden, weight or obligation that would hold you back. A hiker with no backpack is unencumbered; so is a house with no mortgage. Here the Economist says government departments are not weighed down by the need to make a profit, so they can afford to create jobs that a business would never pay for.",
+      "examples": [
+        "Unencumbered by heavy luggage, she walked quickly through the airport.",
+        "The young inventor, unencumbered by old habits, tried an idea no one else would."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Monopoly: what happens without competition",
+      "articleQuote": "textbook version of a perfect monopoly",
+      "meaning": "A monopoly is a market with only one seller. Imagine your town has a single bakery and no other place to buy bread. The baker can charge high prices, bake the same loaf forever and be rude to customers, because you have nowhere else to go. Competition is what normally stops this: if one shop is expensive or unfriendly, shoppers leave for another, so every shop has to keep improving.\n\nEconomists say a monopoly shows typical flaws: high prices and fees, little innovation and poor service. The article lists exactly these at Gringotts, the only bank in the wizarding world: customers must collect physical cash in person, and the service is so bad that you can be executed for entering the wrong vault. It also treats Ollivanders (wands) and Hogwarts (schools) as monopolies, and compares Hogwarts to Oxford and Cambridge, which once shared a duopoly, meaning two sellers, over English higher education.\n\nWhy this matters in the story: the article's joke is that the real danger in Harry's world is not only Voldemort but an economy where nobody has to compete, so everything stays old-fashioned and stagnant."
+    },
+    {
+      "name": "Positional goods",
+      "articleQuote": "confer status, and remain the preserve of the rich",
+      "meaning": "A positional good is something whose value comes from being scarce and from showing that you are ahead of other people, not just from what it does. A seat in the top box at a big match is a good example: there are only so many, and having one signals status. If everybody had one, it would stop being special.\n\nThe key idea is that you cannot make positional goods plentiful by making everything else cheaper. Technology can make bread, clothes and phones abundant, but it cannot create more front-row seats or more houses in the most desirable spot. That is why land in sought-after places is the classic example: there is only so much of it, and people compete to be near the best bits.\n\nWhy this matters in the story: the article asks what happens if artificial intelligence (AI), like magic, makes most things easy to produce. Its answer is that even then, scarce status goods such as Quidditch World Cup tickets, Taylor Swift tickets or Mayfair town houses would still go to the rich, so AI would not bring perfect equality."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the Economist's main joke about the Harry Potter world?",
+      "options": [
+        "It is a dangerous place because Voldemort has returned",
+        "Its real problems are bad economic policies such as monopolies and big government",
+        "Its schools are too cheap",
+        "Its banks compete too fiercely"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article says economists see the series as a parable of good versus bad economic policy, with a stagnant, state-dominated economy and monopolies."
+    },
+    {
+      "question": "Why does the article call Gringotts a 'perfect monopoly'?",
+      "options": [
+        "It is the only lender and bank in wizarding Britain",
+        "It is the biggest bank in the muggle world",
+        "It is owned by the Ministry of Magic",
+        "It has hundreds of rivals"
+      ],
+      "answerIndex": 0,
+      "explanation": "All wizards in England bank at Gringotts, and with no competition it shows high costs, weak innovation and poor service."
+    },
+    {
+      "question": "What does the article say about Rita Skeeter's job in an AI-like world?",
+      "options": [
+        "She loses it because her quill writes everything",
+        "She keeps it, since magic alone struggles to hunt down stories or get people to talk",
+        "She becomes a banker",
+        "She becomes a government minister"
+      ],
+      "answerIndex": 1,
+      "explanation": "Even with a quick-quotes quill, she is still needed to find stories and persuade people to talk, as human reporters might still be needed alongside AI."
+    },
+    {
+      "question": "Why might government jobs survive in an economy fuelled by AI, according to the article?",
+      "options": [
+        "Governments never use technology",
+        "They often demand accountability and human relationships, and are unencumbered by profit",
+        "Wizards are banned from private firms",
+        "AI is illegal in government"
+      ],
+      "answerIndex": 1,
+      "explanation": "The article says government jobs involve accountability and human relationships, and departments are well placed to create jobs because they are not driven by profit."
+    },
+    {
+      "question": "Which is the best example of a 'positional good' from the article?",
+      "options": [
+        "Water from a tap",
+        "Seats in the top box at the Quidditch World Cup",
+        "A school pencil",
+        "Floo powder for everyone"
+      ],
+      "answerIndex": 1,
+      "explanation": "Top-box seats are scarce and confer status, so they stay with the rich even in a world of magic or AI."
+    }
+  ]
+}
