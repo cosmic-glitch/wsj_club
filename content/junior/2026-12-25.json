@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-25",
+  "title": "How fast do you lose fitness?",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/25/how-fast-do-you-lose-fitness",
+  "articlePageUrl": "/articles/junior/2026-12-25.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "plateau",
+      "partOfSpeech": "noun",
+      "pronunciation": "pla-TOH",
+      "articleQuote": "some evidence of a plateau",
+      "meaning": "A plateau is a flat, steady stretch. On a map it is high, flat land. When people say something hits a plateau, they mean it stops rising or falling and stays about the same. In the article, fitness drops for a while after a break and then seems to level off.",
+      "examples": [
+        "My reading speed climbed all fall, then hit a plateau in December.",
+        "The hikers climbed the steep hill and rested on a wide plateau."
+      ]
+    },
+    {
+      "word": "caveat",
+      "partOfSpeech": "noun",
+      "pronunciation": "KAV-ee-at",
+      "articleQuote": "that caveat in mind",
+      "meaning": "A caveat is a warning or a small \"but\" you add so people do not trust a claim too much. In the article, the scientists could only say a break's effect was \"small\" or \"large\" and not give exact numbers. That is a caveat you should remember.",
+      "examples": [
+        "Mom said I could go, with one caveat: homework first.",
+        "The coach's caveat was that the plan only works if everyone shows up."
+      ]
+    },
+    {
+      "word": "scant",
+      "partOfSpeech": "adjective",
+      "pronunciation": "SKANT",
+      "articleQuote": "data are comparatively scant",
+      "meaning": "Scant means very little, hardly enough. In the article, scientists have not done many studies on how endurance fades, so there is not much information to go on.",
+      "examples": [
+        "There was scant food left in the fridge after the party.",
+        "We had scant time to finish, so we worked fast."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Cardiovascular fitness",
+      "articleQuote": "cardiovascular fitness as well as strength",
+      "meaning": "What does it mean to be \"fit\" besides being strong?\n\nYour **cardiovascular fitness** is how well your heart, lungs, and blood work together to give your body oxygen while you move. It is also called endurance or \"cardio.\" Running, swimming, and biking build it.\n\nStrength is different. Strength is how much force your muscles can make, like lifting a heavy box. A person can be strong but get out of breath quickly, or be able to jog for an hour but not lift much.\n\nThink of a soccer game. The player who can run up and down the field the whole match has great cardiovascular fitness. The player who wins the tackle has great strength.\n\nIn the article, scientists say the two kinds of fitness fade at different speeds when you stop exercising. Cardio drops faster, and strength hangs around longer.\n\nTakeaway: cardiovascular fitness is your body's staying power, how long your heart and lungs can keep you going, and it is different from strength."
+    },
+    {
+      "name": "Reps and sets",
+      "articleQuote": "how many reps you can manage",
+      "meaning": "How do people count exercise?\n\nA **rep**, short for repetition, is doing one movement one time, such as one push-up. A **set** is a group of reps done in a row. If you do 10 push-ups, rest, and do 10 more, you did two sets of 10 reps.\n\nImagine practicing free throws. Every shot is one rep. Ten shots in a row is one set. If you can make more shots before your arms get tired, you are getting stronger and your stamina is growing.\n\nIn the article, one kind of strength is measured by how many reps you can do with a heavy weight. That number drops the fastest after a long break from training.\n\nTakeaway: reps count how many times you do a movement, sets are the groups of reps, and together they measure how much work a person did."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What happens to fitness when you take time off from exercise?",
+      "options": [
+        "Cardio fitness and strength both decline, at different speeds",
+        "Only strength declines",
+        "Nothing changes for months",
+        "Fitness goes up"
+      ],
+      "answerIndex": 0,
+      "explanation": "The article says adaptability works both ways: cardio fitness drops fairly quickly, while strength hangs around longer."
+    },
+    {
+      "question": "What does 'plateau' mean?",
+      "options": [
+        "A flat, steady stretch where something stops changing",
+        "A sudden drop",
+        "A kind of exercise",
+        "A strong weight"
+      ],
+      "answerIndex": 0,
+      "explanation": "After a few weeks off, the drop in fitness seems to level off into a plateau."
+    },
+    {
+      "question": "After a 28-day break, how much did the maximum force a person can produce change?",
+      "options": [
+        "Only a minimal amount",
+        "It was cut in half",
+        "It doubled",
+        "It disappeared"
+      ],
+      "answerIndex": 0,
+      "explanation": "Even a 28-day break made only a minimal difference; it took about four months off before the effect was \"large.\""
+    },
+    {
+      "question": "In the weight-lifting study from 2024, how long did it take people to get back to their earlier best?",
+      "options": [
+        "About five weeks",
+        "About ten months",
+        "Never",
+        "One day"
+      ],
+      "answerIndex": 0,
+      "explanation": "Participants reached their previous high point within just five weeks of starting again."
+    },
+    {
+      "question": "What is the article's cheerful message for the new year?",
+      "options": [
+        "A short break is unlikely to cause lasting losses",
+        "You should never rest",
+        "Cardio does not matter",
+        "Gyms should close in winter"
+      ],
+      "answerIndex": 0,
+      "explanation": "The writer says not to worry about a week or two away; the first session back may feel uncomfortable but the losses will not last."
+    }
+  ]
+}

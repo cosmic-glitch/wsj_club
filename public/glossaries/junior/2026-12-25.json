@@ -1,0 +1,336 @@
+[
+  {
+    "k": "plateau",
+    "t": "plateau",
+    "kind": "vocab",
+    "pron": "pla-TOH",
+    "forms": [
+      "plateau"
+    ],
+    "text": "A plateau is a flat, steady stretch. Here, fitness stops dropping and stays about the same.",
+    "audio": true
+  },
+  {
+    "k": "caveat",
+    "t": "caveat",
+    "kind": "vocab",
+    "pron": "KAV-ee-at",
+    "forms": [
+      "caveat"
+    ],
+    "text": "A caveat is a warning or a small \"but\" that tells you not to trust a claim too much.",
+    "audio": true
+  },
+  {
+    "k": "scant",
+    "t": "scant",
+    "kind": "vocab",
+    "pron": "SKANT",
+    "forms": [
+      "scant"
+    ],
+    "text": "Scant means very little, hardly enough. Few studies have measured endurance, so there is little information.",
+    "audio": true
+  },
+  {
+    "k": "adaptable",
+    "t": "adaptable",
+    "kind": "word",
+    "forms": [
+      "adaptable"
+    ],
+    "text": "Adaptable means able to change to fit new conditions. Your body gets stronger when you train, and that is how it adapts.",
+    "audio": true
+  },
+  {
+    "k": "cardio-nuts",
+    "t": "cardio nuts",
+    "kind": "phrase",
+    "forms": [
+      "cardio nuts"
+    ],
+    "text": "A nut about something is a person who loves it a lot. Cardio nuts love running, biking, and other exercise that works the heart and lungs.",
+    "audio": true
+  },
+  {
+    "k": "gym-rats",
+    "t": "gym rats",
+    "kind": "phrase",
+    "forms": [
+      "Gym rats"
+    ],
+    "text": "A gym rat is a person who spends lots of time at the gym lifting weights.",
+    "audio": true
+  },
+  {
+    "k": "liminal",
+    "t": "liminal",
+    "kind": "word",
+    "forms": [
+      "liminal"
+    ],
+    "text": "Liminal describes an in-between time, like the days between Christmas and New Year, when one thing has ended and the next has not begun.",
+    "audio": true
+  },
+  {
+    "k": "surfeit",
+    "t": "surfeit",
+    "kind": "word",
+    "forms": [
+      "surfeit"
+    ],
+    "text": "A surfeit is more of something than you need, a big too-much helping.",
+    "audio": true
+  },
+  {
+    "k": "sedentary",
+    "t": "sedentary",
+    "kind": "word",
+    "forms": [
+      "sedentary"
+    ],
+    "text": "Sedentary means sitting a lot and moving very little.",
+    "audio": true
+  },
+  {
+    "k": "mince-pies",
+    "t": "mince pies",
+    "kind": "word",
+    "forms": [
+      "mince pies"
+    ],
+    "text": "Mince pies are small sweet pies filled with dried fruit and spices, a traditional treat at Christmas in Britain.",
+    "audio": true
+  },
+  {
+    "k": "novelty-jumpers",
+    "t": "novelty jumpers",
+    "kind": "word",
+    "forms": [
+      "novelty jumpers"
+    ],
+    "text": "A jumper is what British people call a sweater. A novelty one has a silly design, like a reindeer.",
+    "audio": true
+  },
+  {
+    "k": "cardiovascular",
+    "t": "cardiovascular",
+    "kind": "word",
+    "forms": [
+      "cardiovascular"
+    ],
+    "text": "Cardiovascular means having to do with the heart and the blood vessels that carry blood around your body.",
+    "audio": true
+  },
+  {
+    "k": "strength",
+    "t": "strength",
+    "kind": "word",
+    "forms": [
+      "strength"
+    ],
+    "text": "Strength is how much force your muscles can make, like lifting something heavy.",
+    "audio": true
+  },
+  {
+    "k": "albeit",
+    "t": "albeit",
+    "kind": "word",
+    "forms": [
+      "albeit"
+    ],
+    "text": "Albeit means \"although.\" The writer means both kinds of fitness drop, though at different speeds.",
+    "audio": true
+  },
+  {
+    "k": "endurance",
+    "t": "endurance",
+    "kind": "word",
+    "forms": [
+      "endurance"
+    ],
+    "text": "Endurance is the power to keep going for a long time without getting too tired.",
+    "audio": true
+  },
+  {
+    "k": "meta-analysis",
+    "t": "meta-analysis",
+    "kind": "word",
+    "forms": [
+      "meta-analysis"
+    ],
+    "text": "A meta-analysis is a study of many other studies. Scientists combine their results to see the bigger pattern.",
+    "audio": true
+  },
+  {
+    "k": "vo2-max",
+    "t": "VO2 max",
+    "kind": "word",
+    "forms": [
+      "VO2 max"
+    ],
+    "text": "VO2 max measures the most oxygen your body can use while exercising hard. A higher number usually means better endurance.",
+    "audio": true
+  },
+  {
+    "k": "proxy",
+    "t": "proxy",
+    "kind": "word",
+    "forms": [
+      "proxy"
+    ],
+    "text": "A proxy is a stand-in. Scientists use VO2 max as a stand-in for how fit a person is, since fitness is hard to measure directly.",
+    "audio": true
+  },
+  {
+    "k": "metabolise",
+    "t": "metabolise",
+    "kind": "word",
+    "forms": [
+      "metabolise"
+    ],
+    "text": "To metabolise something is to have your body break it down and use it. Your body metabolises oxygen to make energy.",
+    "audio": true
+  },
+  {
+    "k": "methodological",
+    "t": "methodological",
+    "kind": "word",
+    "forms": [
+      "Methodological"
+    ],
+    "text": "Methodological means about the methods, or the ways scientists run their studies. Different methods make studies hard to compare.",
+    "audio": true
+  },
+  {
+    "k": "caveat-in-mind",
+    "t": "with that caveat in mind",
+    "kind": "phrase",
+    "forms": [
+      "With that caveat in mind"
+    ],
+    "text": "This phrase means \"keeping that warning in your thoughts.\"",
+    "audio": true
+  },
+  {
+    "k": "minimal",
+    "t": "minimal",
+    "kind": "word",
+    "forms": [
+      "minimal"
+    ],
+    "text": "Minimal means as small as possible, hardly any.",
+    "audio": true
+  },
+  {
+    "k": "effect-size",
+    "t": "effect size",
+    "kind": "word",
+    "forms": [
+      "effect size",
+      "effect"
+    ],
+    "text": "Effect size tells how big a change is. Scientists label it small, moderate, or large.",
+    "audio": true
+  },
+  {
+    "k": "explosivity",
+    "t": "explosivity",
+    "kind": "word",
+    "forms": [
+      "explosivity"
+    ],
+    "text": "Explosivity is how fast and powerful a sudden movement is, like a jump or a sprint start.",
+    "audio": true
+  },
+  {
+    "k": "submaximal",
+    "t": "submaximal",
+    "kind": "word",
+    "forms": [
+      "submaximal"
+    ],
+    "text": "Submaximal means less than your very top effort. Here it means doing many reps with a heavy weight, not one all-out lift.",
+    "audio": true
+  },
+  {
+    "k": "reps",
+    "t": "reps",
+    "kind": "word",
+    "forms": [
+      "reps"
+    ],
+    "text": "Reps is short for repetitions, how many times you do a movement, such as push-ups.",
+    "audio": true
+  },
+  {
+    "k": "exhausted",
+    "t": "exhausted",
+    "kind": "word",
+    "forms": [
+      "exhausted"
+    ],
+    "text": "Exhausted means completely worn out, with no energy left.",
+    "audio": true
+  },
+  {
+    "k": "participants",
+    "t": "participants",
+    "kind": "word",
+    "forms": [
+      "participants"
+    ],
+    "text": "Participants are the people who take part in a study.",
+    "audio": true
+  },
+  {
+    "k": "less-rosy",
+    "t": "less rosy",
+    "kind": "phrase",
+    "forms": [
+      "less rosy"
+    ],
+    "text": "Rosy means hopeful and bright. Less rosy means the news is not as good.",
+    "audio": true
+  },
+  {
+    "k": "volume",
+    "t": "volume",
+    "kind": "word",
+    "forms": [
+      "volume"
+    ],
+    "text": "Here, volume means the total amount of exercise, like how many sets and reps you do. It does not mean loudness.",
+    "audio": true
+  },
+  {
+    "k": "dose",
+    "t": "dose",
+    "kind": "word",
+    "forms": [
+      "dose"
+    ],
+    "text": "A dose is an amount of something, like medicine. Here, it means an amount of exercise.",
+    "audio": true
+  },
+  {
+    "k": "qualified",
+    "t": "qualified",
+    "kind": "word",
+    "forms": [
+      "qualified"
+    ],
+    "text": "Here, qualified means limited by a small \"but.\" The cheer comes with conditions, so it is not total.",
+    "audio": true
+  },
+  {
+    "k": "pavements",
+    "t": "pavements",
+    "kind": "word",
+    "forms": [
+      "pavements"
+    ],
+    "text": "Pavement is what British people call the sidewalk. Here it means going out for walks or runs.",
+    "audio": true
+  }
+]
