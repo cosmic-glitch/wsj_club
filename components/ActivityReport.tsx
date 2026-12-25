@@ -20,7 +20,8 @@ import { TRACK_LABEL } from "@/lib/track";
  * student's per-reading timeline / who did which step and when). All numbers
  * arrive
  * pre-aggregated from lib/analytics.ts; this component only lays them out.
- * Client only for the expand/collapse state — nothing is fetched here.
+ * Client only for the expand/collapse and column-sort state — nothing is
+ * fetched here.
  *
  * Logged-out visitors arrive as one pseudo-person (`ANON`, owner's view
  * only) and are laid out like any row, labelled "Logged out". `parentNames`
@@ -134,6 +135,86 @@ function Section({
   );
 }
 
+/* ---------------------------------------------------------------- sorting */
+
+type Sort<K extends string> = { key: K; dir: "desc" | "asc" } | null;
+
+/** A header click: largest first → smallest first → back to the default order. */
+function nextSort<K extends string>(cur: Sort<K>, key: K): Sort<K> {
+  if (cur?.key !== key) return { key, dir: "desc" };
+  return cur.dir === "desc" ? { key, dir: "asc" } : null;
+}
+
+/** Sorted copy; ties keep the default order. `pinLast` rows stay at the end. */
+function sortRows<T, K extends string>(
+  rows: T[],
+  sort: Sort<K>,
+  values: Record<K, (row: T) => number>,
+  pinLast: (row: T) => boolean = () => false
+): T[] {
+  if (!sort) return rows;
+  const value = values[sort.key];
+  const sign = sort.dir === "desc" ? -1 : 1;
+  return [...rows].sort(
+    (a, b) => Number(pinLast(a)) - Number(pinLast(b)) || sign * (value(a) - value(b))
+  );
+}
+
+/** A sortable column header. The arrow sits in the cell's own padding, so it adds no width. */
+function SortTh<K extends string>({
+  k,
+  sort,
+  onSort,
+  children,
+}: {
+  k: K;
+  sort: Sort<K>;
+  onSort: (s: Sort<K>) => void;
+  children: React.ReactNode;
+}) {
+  const dir = sort?.key === k ? sort.dir : null;
+  return (
+    <th
+      className={`${th} ${dir ? "bg-[#ffe600]" : ""}`}
+      aria-sort={dir === "desc" ? "descending" : dir === "asc" ? "ascending" : undefined}
+    >
+      <button
+        type="button"
+        onClick={() => onSort(nextSort(sort, k))}
+        className="group relative cursor-pointer whitespace-nowrap font-bold uppercase tracking-[.1em]"
+      >
+        {children}
+        <span
+          aria-hidden
+          className={`absolute left-full top-0 pl-0.5 tracking-normal ${dir ? "" : "text-stone-400 group-hover:text-[#0a0a0a]"}`}
+        >
+          {dir === "desc" ? "↓" : dir === "asc" ? "↑" : "↕"}
+        </span>
+      </button>
+    </th>
+  );
+}
+
+type ReadingSortKey = "date" | "article" | "read" | "handout" | "quiz" | "taps";
+const READING_SORT: Record<ReadingSortKey, (r: ReadingActivity) => number> = {
+  date: (r) => Date.parse(r.date),
+  article: (r) => r.articlePeople,
+  read: (r) => r.readTotalSeconds,
+  handout: (r) => r.handoutPeople,
+  quiz: (r) => r.quizPeople,
+  taps: (r) => r.glossTaps,
+};
+
+type StudentSortKey = "articles" | "handouts" | "quizzes" | "read" | "taps" | "lastActive";
+const STUDENT_SORT: Record<StudentSortKey, (s: StudentRow) => number> = {
+  articles: (s) => s.articles,
+  handouts: (s) => s.handouts,
+  quizzes: (s) => s.quizzes,
+  read: (s) => s.readSeconds,
+  taps: (s) => s.glossTaps,
+  lastActive: (s) => (s.lastActive ? Date.parse(s.lastActive) : 0),
+};
+
 /* ------------------------------------------------------------- by reading */
 
 function PeopleTable({ r }: { r: ReadingActivity }) {
@@ -203,6 +284,7 @@ function PeopleTable({ r }: { r: ReadingActivity }) {
 
 function ReadingsTable({ tr }: { tr: TrackReadings }) {
   const [open, setOpen] = useState<Set<string>>(new Set());
+  const [sort, setSort] = useState<Sort<ReadingSortKey>>(null);
   const toggle = (k: string) =>
     setOpen((s) => {
       const n = new Set(s);
@@ -215,7 +297,7 @@ function ReadingsTable({ tr }: { tr: TrackReadings }) {
   return (
     <Section
       title={`${TRACK_LABEL[tr.track]} readings`}
-      note="The funnel per reading: article → handout → AI quiz, as the number of people who took each step (everyone logged out counts as one). Read = total time the article page was visible, everyone together (logged out included). Click a row for who did what, with their opens; logged-out opens get their own row."
+      note="The funnel per reading: article → handout → AI quiz, as the number of people who took each step (everyone logged out counts as one). Read = total time the article page was visible, everyone together (logged out included). Click a row for who did what, with their opens; logged-out opens get their own row. Click a column heading to sort by it."
     >
       {tr.readings.length === 0 ? (
         <Empty>No readings in this window.</Empty>
@@ -225,17 +307,17 @@ function ReadingsTable({ tr }: { tr: TrackReadings }) {
             <thead>
               <tr>
                 <th className={th}></th>
-                <th className={th}>Date</th>
+                <SortTh k="date" sort={sort} onSort={setSort}>Date</SortTh>
                 <th className={`${th} w-full`}>Reading</th>
-                <th className={th}>Article</th>
-                <th className={th}>Read</th>
-                <th className={th}>Handout</th>
-                <th className={th}>AI quiz</th>
-                <th className={th}>Taps</th>
+                <SortTh k="article" sort={sort} onSort={setSort}>Article</SortTh>
+                <SortTh k="read" sort={sort} onSort={setSort}>Read</SortTh>
+                <SortTh k="handout" sort={sort} onSort={setSort}>Handout</SortTh>
+                <SortTh k="quiz" sort={sort} onSort={setSort}>AI quiz</SortTh>
+                <SortTh k="taps" sort={sort} onSort={setSort}>Taps</SortTh>
               </tr>
             </thead>
             <tbody>
-              {tr.readings.map((r) => {
+              {sortRows(tr.readings, sort, READING_SORT).map((r) => {
                 const isOpen = open.has(r.date);
                 return (
                   <ReadingRows
@@ -376,6 +458,7 @@ function StudentsTable({
   places?: Record<string, AccessPlace[]>;
 }) {
   const [open, setOpen] = useState<Set<string>>(new Set());
+  const [sort, setSort] = useState<Sort<StudentSortKey>>(null);
   const toggle = (k: string) =>
     setOpen((s) => {
       const n = new Set(s);
@@ -391,7 +474,7 @@ function StudentsTable({
   return (
     <Section
       title="By student"
-      note={`Everyone with any activity in this window, both tracks (${published} published). Each step counts the readings that person took it on. Read = total time on article pages. Parents follow the students; opens with no login are one "Logged out" row at the end. Click a row for the per-reading timeline, with each non-high-school reading marked by its track.`}
+      note={`Everyone with any activity in this window, both tracks (${published} published). Each step counts the readings that person took it on. Read = total time on article pages. Parents follow the students; opens with no login are one "Logged out" row at the end. Click a column heading to sort by it. Click a row for the per-reading timeline, with each non-high-school reading marked by its track.`}
     >
       {data.students.length === 0 ? (
         <Empty>No activity in this window.</Empty>
@@ -403,17 +486,17 @@ function StudentsTable({
                 <th className={th}></th>
                 <th className={`${th} w-full`}>Who</th>
                 {parentNames && <th className={th}>Parent</th>}
-                <th className={th}>Articles</th>
-                <th className={th}>Handouts</th>
-                <th className={th}>AI quizzes</th>
-                <th className={th}>Read</th>
-                <th className={th}>Taps</th>
-                <th className={th}>Last active</th>
+                <SortTh k="articles" sort={sort} onSort={setSort}>Articles</SortTh>
+                <SortTh k="handouts" sort={sort} onSort={setSort}>Handouts</SortTh>
+                <SortTh k="quizzes" sort={sort} onSort={setSort}>AI quizzes</SortTh>
+                <SortTh k="read" sort={sort} onSort={setSort}>Read</SortTh>
+                <SortTh k="taps" sort={sort} onSort={setSort}>Taps</SortTh>
+                <SortTh k="lastActive" sort={sort} onSort={setSort}>Last active</SortTh>
                 {places && <th className={th}>Last location</th>}
               </tr>
             </thead>
             <tbody>
-              {data.students.map((s: StudentRow) => {
+              {sortRows(data.students, sort, STUDENT_SORT, (s) => s.role === "anon").map((s) => {
                 const isOpen = open.has(s.username);
                 return (
                   <StudentRows
