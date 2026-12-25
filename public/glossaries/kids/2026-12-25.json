@@ -1,0 +1,463 @@
+[
+  {
+    "k": "professional",
+    "t": "professional",
+    "kind": "vocab",
+    "pron": "pruh-FESH-uh-nul",
+    "forms": [
+      "professional"
+    ],
+    "text": "A professional is paid to do a job or play a sport. Jaxon is not paid to race yet.",
+    "audio": true
+  },
+  {
+    "k": "sponsor",
+    "t": "sponsor",
+    "kind": "vocab",
+    "pron": "SPON-sur",
+    "forms": [
+      "sponsor"
+    ],
+    "text": "A sponsor is a company that gives money to help someone. Often its name is put on the car.",
+    "audio": true
+  },
+  {
+    "k": "sacrifice",
+    "t": "sacrifice",
+    "kind": "vocab",
+    "pron": "SAK-ruh-fise",
+    "forms": [
+      "sacrifice"
+    ],
+    "text": "A sacrifice is giving up something you like for something that matters more. The family gives up time and money.",
+    "audio": true
+  },
+  {
+    "k": "go-kart",
+    "t": "go-kart",
+    "kind": "phrase",
+    "forms": [
+      "go-kart",
+      "go-karts",
+      "go-karter",
+      "go-karters"
+    ],
+    "text": "A go-kart is a small, low race car with no roof. Kids drive them on a track.",
+    "audio": true
+  },
+  {
+    "k": "wheel",
+    "t": "wheel",
+    "kind": "phrase",
+    "forms": [
+      "wheel"
+    ],
+    "text": "The wheel here is the steering wheel. The driver turns it to guide the car.",
+    "audio": true
+  },
+  {
+    "k": "gear",
+    "t": "high gear",
+    "kind": "phrase",
+    "forms": [
+      "high gear"
+    ],
+    "text": "Gears help a car go at different speeds. High gear is for going fast.",
+    "audio": true
+  },
+  {
+    "k": "accelerate",
+    "t": "accelerates",
+    "kind": "phrase",
+    "forms": [
+      "accelerates"
+    ],
+    "text": "To accelerate is to go faster and faster.",
+    "audio": true
+  },
+  {
+    "k": "mph",
+    "t": "m.p.h.",
+    "kind": "phrase",
+    "forms": [
+      "m.p.h."
+    ],
+    "text": "M.p.h. means miles per hour. It tells how far something would go in one hour.",
+    "audio": true
+  },
+  {
+    "k": "turn",
+    "t": "turn",
+    "kind": "phrase",
+    "forms": [
+      "turn"
+    ],
+    "text": "A turn is a bend in the track where the car curves.",
+    "audio": true
+  },
+  {
+    "k": "track",
+    "t": "track",
+    "kind": "phrase",
+    "forms": [
+      "track",
+      "tracks"
+    ],
+    "text": "A track is the road where races happen. It goes in a big loop.",
+    "audio": true
+  },
+  {
+    "k": "pro",
+    "t": "going pro",
+    "kind": "phrase",
+    "forms": [
+      "going pro",
+      "pros"
+    ],
+    "text": "Going pro means becoming a professional. Pros get paid to race.",
+    "audio": true
+  },
+  {
+    "k": "supermarket",
+    "t": "supermarket",
+    "kind": "phrase",
+    "forms": [
+      "supermarket"
+    ],
+    "text": "A supermarket is a big store that sells food.",
+    "audio": true
+  },
+  {
+    "k": "chain",
+    "t": "chain",
+    "kind": "phrase",
+    "forms": [
+      "chain"
+    ],
+    "text": "A chain is a group of stores with the same name in many places.",
+    "audio": true
+  },
+  {
+    "k": "hy-vee",
+    "t": "Hy-Vee",
+    "kind": "name",
+    "forms": [
+      "Hy-Vee"
+    ],
+    "text": "Hy-Vee is a company that runs supermarkets in the middle of the United States.",
+    "audio": true
+  },
+  {
+    "k": "maintain",
+    "t": "maintain",
+    "kind": "phrase",
+    "forms": [
+      "maintain"
+    ],
+    "text": "To maintain a car is to keep it fixed up and working well.",
+    "audio": true
+  },
+  {
+    "k": "competition",
+    "t": "competitions",
+    "kind": "phrase",
+    "forms": [
+      "competitions",
+      "compete",
+      "competing"
+    ],
+    "text": "A competition is a contest. People try to beat each other to win.",
+    "audio": true
+  },
+  {
+    "k": "veteran",
+    "t": "veteran",
+    "kind": "phrase",
+    "forms": [
+      "veteran"
+    ],
+    "text": "A veteran is someone who has done something for many years. They know it well.",
+    "audio": true
+  },
+  {
+    "k": "indycar",
+    "t": "IndyCar",
+    "kind": "name",
+    "forms": [
+      "IndyCar"
+    ],
+    "text": "IndyCar is a kind of race with very fast cars made just for racing.",
+    "audio": true
+  },
+  {
+    "k": "phoenix",
+    "t": "Phoenix",
+    "kind": "name",
+    "forms": [
+      "Phoenix"
+    ],
+    "text": "Phoenix is a big city in the state of Arizona. It is hot and sunny there.",
+    "audio": true
+  },
+  {
+    "k": "arizona",
+    "t": "Arizona",
+    "kind": "name",
+    "forms": [
+      "Arizona"
+    ],
+    "text": "Arizona is a state in the southwest of the United States.",
+    "audio": true
+  },
+  {
+    "k": "crisscross",
+    "t": "crisscrossing",
+    "kind": "phrase",
+    "forms": [
+      "crisscrossing"
+    ],
+    "text": "To crisscross is to travel back and forth across a place again and again.",
+    "audio": true
+  },
+  {
+    "k": "national",
+    "t": "national",
+    "kind": "phrase",
+    "forms": [
+      "national"
+    ],
+    "text": "National means for the whole country. Kids come from many states.",
+    "audio": true
+  },
+  {
+    "k": "age-group",
+    "t": "age group",
+    "kind": "phrase",
+    "forms": [
+      "age group"
+    ],
+    "text": "An age group is a set of kids who are about the same age.",
+    "audio": true
+  },
+  {
+    "k": "mckenna-haase",
+    "t": "McKenna Haase",
+    "kind": "name",
+    "forms": [
+      "McKenna Haase",
+      "Haase"
+    ],
+    "text": "McKenna Haase is a race car driver. She helps families who are new to racing.",
+    "audio": true
+  },
+  {
+    "k": "youth-racers",
+    "t": "Youth Racers of America",
+    "kind": "name",
+    "forms": [
+      "Youth Racers of America"
+    ],
+    "text": "This is a group that teaches young kids how to race. It holds camps.",
+    "audio": true
+  },
+  {
+    "k": "camp",
+    "t": "camps",
+    "kind": "phrase",
+    "forms": [
+      "camps"
+    ],
+    "text": "A camp is a place where people go to learn and practice something together.",
+    "audio": true
+  },
+  {
+    "k": "coach",
+    "t": "coaches",
+    "kind": "phrase",
+    "forms": [
+      "coaches"
+    ],
+    "text": "To coach is to teach and help people get better at something.",
+    "audio": true
+  },
+  {
+    "k": "expense",
+    "t": "expense",
+    "kind": "phrase",
+    "forms": [
+      "expense"
+    ],
+    "text": "An expense is the money something costs. Racing costs a lot.",
+    "audio": true
+  },
+  {
+    "k": "contribute",
+    "t": "contributing",
+    "kind": "phrase",
+    "forms": [
+      "contributing"
+    ],
+    "text": "To contribute is to help. Everyone in the family does a part.",
+    "audio": true
+  },
+  {
+    "k": "siblings",
+    "t": "siblings",
+    "kind": "phrase",
+    "forms": [
+      "siblings"
+    ],
+    "text": "Siblings are brothers and sisters.",
+    "audio": true
+  },
+  {
+    "k": "mechanic",
+    "t": "mechanic",
+    "kind": "phrase",
+    "forms": [
+      "mechanic"
+    ],
+    "text": "A mechanic is a person who fixes cars and machines.",
+    "audio": true
+  },
+  {
+    "k": "homeschool",
+    "t": "homeschooled",
+    "kind": "phrase",
+    "forms": [
+      "homeschooled"
+    ],
+    "text": "A homeschooled kid learns at home, not in a school building.",
+    "audio": true
+  },
+  {
+    "k": "online",
+    "t": "online",
+    "kind": "phrase",
+    "forms": [
+      "online"
+    ],
+    "text": "Online means on the internet. Kids can take class on a computer.",
+    "audio": true
+  },
+  {
+    "k": "audrey-littrell",
+    "t": "Audrey Littrell",
+    "kind": "name",
+    "forms": [
+      "Audrey Littrell"
+    ],
+    "text": "Audrey Littrell is a 7-year-old go-kart racer.",
+    "audio": true
+  },
+  {
+    "k": "indiana",
+    "t": "Indiana",
+    "kind": "name",
+    "forms": [
+      "Indiana"
+    ],
+    "text": "Indiana is a state in the middle of the United States.",
+    "audio": true
+  },
+  {
+    "k": "new-gen",
+    "t": "New Gen Motorsports",
+    "kind": "name",
+    "forms": [
+      "New Gen Motorsports"
+    ],
+    "text": "New Gen Motorsports is a racing team and a car company.",
+    "audio": true
+  },
+  {
+    "k": "frame",
+    "t": "frame",
+    "kind": "phrase",
+    "forms": [
+      "frame"
+    ],
+    "text": "The frame is the strong metal body that holds the kart together.",
+    "audio": true
+  },
+  {
+    "k": "trend",
+    "t": "trend",
+    "kind": "phrase",
+    "forms": [
+      "trend"
+    ],
+    "text": "A trend is something that more and more people are doing.",
+    "audio": true
+  },
+  {
+    "k": "zipping",
+    "t": "zipping",
+    "kind": "phrase",
+    "forms": [
+      "zipping"
+    ],
+    "text": "Zipping means moving very fast.",
+    "audio": true
+  },
+  {
+    "k": "drag-racing",
+    "t": "drag racing",
+    "kind": "phrase",
+    "forms": [
+      "drag racing"
+    ],
+    "text": "Drag racing is a race in a straight line. The fastest car at the end wins.",
+    "audio": true
+  },
+  {
+    "k": "sprint-cars",
+    "t": "sprint cars",
+    "kind": "phrase",
+    "forms": [
+      "sprint cars"
+    ],
+    "text": "Sprint cars are small, powerful race cars. They race on dirt.",
+    "audio": true
+  },
+  {
+    "k": "outlaw-karts",
+    "t": "outlaw karts",
+    "kind": "phrase",
+    "forms": [
+      "outlaw karts"
+    ],
+    "text": "Outlaw karts are go-karts that race on dirt tracks.",
+    "audio": true
+  },
+  {
+    "k": "nascar",
+    "t": "NASCAR",
+    "kind": "name",
+    "forms": [
+      "NASCAR"
+    ],
+    "text": "NASCAR is a famous kind of car racing in the United States.",
+    "audio": true
+  },
+  {
+    "k": "mini-stock",
+    "t": "mini stock cars",
+    "kind": "phrase",
+    "forms": [
+      "mini stock cars"
+    ],
+    "text": "Mini stock cars are small copies of the big cars NASCAR drivers use.",
+    "audio": true
+  },
+  {
+    "k": "burning-rubber",
+    "t": "Burning Rubber",
+    "kind": "phrase",
+    "forms": [
+      "Burning Rubber"
+    ],
+    "text": "Burning rubber is a saying. It means the tires are spinning so fast they smoke.",
+    "audio": true
+  }
+]

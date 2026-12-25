@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-25",
+  "title": "Kids race go-karts at 70 miles per hour",
+  "articleUrl": "https://www.timeforkids.com/g34/start-your-engines-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-25.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "professional",
+      "partOfSpeech": "adjective",
+      "pronunciation": "pruh-FESH-uh-nul",
+      "articleQuote": "Jaxon is not a professional driver—yet.",
+      "meaning": "A professional is a person who is paid to do a job or play a sport. It is how they earn money. In the article, Jaxon is only 10, so he does not get paid to race yet. He hopes he will someday.",
+      "examples": [
+        "My uncle is a professional baker, so people pay him for his bread.",
+        "A professional soccer player gets paid to play games."
+      ]
+    },
+    {
+      "word": "sponsor",
+      "partOfSpeech": "noun",
+      "pronunciation": "SPON-sur",
+      "articleQuote": "He already has a sponsor: the supermarket chain Hy-Vee.",
+      "meaning": "A sponsor is a company or person that gives money to help someone. Often the helper gets its name on a shirt or a car. In the article, a supermarket helps pay for Jaxon's go-kart and his trips.",
+      "examples": [
+        "A pizza shop was the sponsor of our school's soccer team.",
+        "The team wore shirts with the name of their sponsor on the front."
+      ]
+    },
+    {
+      "word": "sacrifice",
+      "partOfSpeech": "noun",
+      "pronunciation": "SAK-ruh-fise",
+      "articleQuote": "“It’s a sacrifice for the whole family,” says Elysia Porter, Jaxon’s mom.",
+      "meaning": "A sacrifice is when you give up something you like so you can do something that matters more to you. It can be time, money, or fun. In the article, the family gives up many weekends and vacations so Jaxon can race.",
+      "examples": [
+        "It was a sacrifice to skip the park, but I stayed home to help my sister study.",
+        "Dad made a sacrifice and gave up his free Saturday to drive us to the game."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Miles per hour",
+      "articleQuote": "he pops his go-kart into high gear and accelerates to 70 m.p.h.",
+      "meaning": "Jaxon's go-kart can go 70 m.p.h. That is short for miles per hour. It tells us how fast something moves.\n\nA mile is a long way. It is about as far as 20 laps around a school playground. Miles per hour tells us how many miles something would travel in one hour if it kept going the same speed.\n\nThink about a walk. A person walks about 3 miles per hour. A bike goes about 10. A family car on a big road goes about 60. So a go-kart at 70 is faster than most cars on the highway, even though it sits very close to the ground!\n\nSo when you see m.p.h., think of it as a speed number. A bigger number means faster."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "How old is Jaxon Porter?",
+      "options": [
+        "5 years old",
+        "7 years old",
+        "10 years old",
+        "15 years old"
+      ],
+      "answerIndex": 2,
+      "explanation": "Jaxon is 10. He started racing when he was 5."
+    },
+    {
+      "question": "Who is Jaxon's sponsor?",
+      "options": [
+        "A car company",
+        "A supermarket chain",
+        "His school",
+        "A TV show"
+      ],
+      "answerIndex": 1,
+      "explanation": "A supermarket chain called Hy-Vee helps pay for Jaxon's car and trips."
+    },
+    {
+      "question": "Why does Jaxon's mom call racing a \"sacrifice\" for the family?",
+      "options": [
+        "Racing is not fun",
+        "The family gives up time and money so he can race",
+        "Jaxon always loses",
+        "Go-karts are too slow"
+      ],
+      "answerIndex": 1,
+      "explanation": "A sacrifice means giving something up. The family spends many days and a lot of money on racing."
+    },
+    {
+      "question": "How fast can Jaxon's go-kart go?",
+      "options": [
+        "7 m.p.h.",
+        "17 m.p.h.",
+        "70 m.p.h.",
+        "700 m.p.h."
+      ],
+      "answerIndex": 2,
+      "explanation": "The go-kart can speed up to 70 miles per hour."
+    },
+    {
+      "question": "Where did Audrey Littrell first get into a go-kart?",
+      "options": [
+        "At a track in Indiana",
+        "At a track in Phoenix",
+        "On her school playground",
+        "At a TV studio"
+      ],
+      "answerIndex": 0,
+      "explanation": "Audrey was 4 when she first got in a go-kart at a track in Indiana."
+    }
+  ]
+}
