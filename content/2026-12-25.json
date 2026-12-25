@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-25",
+  "title": "China has an anaconda strategy for unifying with Taiwan",
+  "articleUrl": "https://www.economist.com/china/2026/12/24/china-has-an-anaconda-strategy-for-unifying-with-taiwan",
+  "articlePageUrl": "/articles/2026-12-25.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "fait accompli",
+      "partOfSpeech": "noun",
+      "pronunciation": "fayt ah-kom-PLEE",
+      "articleQuote": "China is turning “unilateral claims into a maritime fait accompli”",
+      "meaning": "A fait accompli (French for \"an accomplished fact\") is something that has already been done, so that everyone else is left to accept it because undoing it is too hard or too costly. The trick is to act first and argue later. Here Taiwan's minister warns that China is quietly turning its claims over the seas east of Taiwan into facts on the water, one patrol at a time, before anyone has agreed to them.",
+      "examples": [
+        "By the time the club president told us, the new schedule was a fait accompli, and complaining was pointless.",
+        "He bought the puppy first and asked his parents second, hoping it would be a fait accompli."
+      ]
+    },
+    {
+      "word": "delineating",
+      "partOfSpeech": "verb",
+      "pronunciation": "dih-LIN-ee-ay-ting",
+      "articleQuote": "an agreement between Japan and the Philippines in May to start negotiations on delineating their EEZs in the area",
+      "meaning": "To delineate is to describe or mark out something precisely, whether with a pencil line on a drawing or with words in a treaty. It is most often used for boundaries, roles, or rules. Here Japan and the Philippines have agreed to talk about exactly where each country's sea zone ends and the other's begins, because the two zones overlap.",
+      "examples": [
+        "The teacher spent ten minutes delineating which parts of the project each group would handle.",
+        "A white line delineates the soccer field from the track."
+      ]
+    },
+    {
+      "word": "coercing",
+      "partOfSpeech": "verb",
+      "pronunciation": "koh-ER-sing",
+      "articleQuote": "aimed at coercing Taiwan into unifying with the mainland",
+      "meaning": "To coerce someone is to force them to do something by using threats or pressure rather than by persuading them. The pressure can be violence, but it can also be quieter, such as cutting off something they need. Here China is accused of squeezing Taiwan's shipping so that Taiwan will feel it has no choice but to accept unification.",
+      "examples": [
+        "The bully was coercing younger kids into handing over their lunch money.",
+        "A contract signed because someone was coercing you is usually not considered fair."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Exclusive economic zone",
+      "articleQuote": "it claims an exclusive economic zone, or EEZ, extending 200 nautical miles from the island",
+      "meaning": "Who owns the sea? International law, in a treaty called the UN Convention on the Law of the Sea, gives every coastal country layers of ocean. The first 12 nautical miles off the coast are the country's **territorial sea**, which is treated almost like its land: it can make laws there and control who enters. Beyond that, out to 200 nautical miles (about 370 kilometres), is the **exclusive economic zone**, or EEZ. In the EEZ the country does not own the water, but it alone has the right to fish, drill for oil and gas, and build wind farms there. Ships of other countries may still sail through freely.\n\nThat last part is why the article matters. Taiwan's east coast faces open ocean, and China says that because Taiwan is its territory, a 200-mile EEZ around Taiwan is China's. Japan and the Philippines have their own EEZs that overlap that circle, which is why they are negotiating where the lines go. And a coastguard that patrols and radios ships in an area is acting as though it were a police force on its own waters, even though an EEZ gives no right to stop ordinary ships passing through.\n\nWhenever two countries' claims at sea overlap, look at who is sending coastguard ships to act as if the claim is already settled."
+    },
+    {
+      "name": "Naval blockade",
+      "articleQuote": "A quarantine would involve Chinese authorities claiming the right to inspect all shipping to and from Taiwan.",
+      "meaning": "A **blockade** is when a country uses its warships to stop ships from entering or leaving another country's ports. Under international law, a blockade is an act of war. Because a blockade is a use of force, the country being blockaded can fight back, and its allies can fairly say they are defending it.\n\nThat is exactly what a country that wants to squeeze a neighbour without starting a war would like to avoid. So the idea in this article is a **quarantine** instead. The word is borrowed from medicine and from a famous moment in 1962, when the United States called its naval cordon around Cuba a quarantine, not a blockade. A quarantine is described as a customs or safety check: officials board or radio ships and ask what they carry and where they are going, and perhaps turn some away. Nobody fires a shot, and the ships doing it are coastguard vessels, which look like police, not warships.\n\nThe effect on the ground can be the same as a blockade: if Taiwan cannot import fuel and food or export its computer chips, its economy is strangled. When a country says its pressure is just \"inspections\", ask whether the result is the same as the thing the law would call an attack."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What has China's coastguard been doing east of Taiwan since late May?",
+      "options": ["Holding one large exercise that ended after a week", "Keeping a constant presence, rotating ships monthly and radioing cargo vessels for their names and destinations", "Escorting Taiwanese fishing boats", "Blocking all ships from entering Taiwan's ports"],
+      "answerIndex": 1,
+      "explanation": "The article says China maintained a constant presence, rotating ships monthly and often radioing cargo vessels to demand their names and destinations."
+    },
+    {
+      "question": "Why would a \"quarantine\" carried out by nominally civilian ships suit China better than a military blockade?",
+      "options": ["It would cost far more money", "It stops short of military action, making it harder for America to justify intervening", "It is allowed by every country's laws", "It would let China avoid inspecting any ships"],
+      "answerIndex": 1,
+      "explanation": "Using civilian-looking coastguard vessels stops short of military action, which could make American intervention harder to justify."
+    },
+    {
+      "question": "What does \"fait accompli\" mean in the phrase \"a maritime fait accompli\"?",
+      "options": ["A deal agreed by all sides", "Something already done that others must accept", "A secret plan", "A temporary rule"],
+      "answerIndex": 1,
+      "explanation": "A fait accompli is an accomplished fact, which is how Taiwan's minister describes China's claims becoming established by patrols."
+    },
+    {
+      "question": "How far does an exclusive economic zone extend from a coast, and what does it give the country?",
+      "options": ["12 nautical miles; full ownership of the water", "200 nautical miles; the sole right to fish and extract resources, while others may still sail through", "200 nautical miles; the right to stop any ship", "1,000 nautical miles; control of the airspace"],
+      "answerIndex": 1,
+      "explanation": "An EEZ extends 200 nautical miles and gives the coastal state exclusive rights to resources, but ships of other countries can still pass through."
+    },
+    {
+      "question": "Why do America's intelligence agencies not expect an actual invasion of Taiwan in 2027?",
+      "options": ["Taiwan has already signed a peace treaty", "They think the PLA is reeling from purges of its top commanders, and Mr Xi is prioritising stability before a party congress", "China has abandoned its claim to Taiwan", "America has stationed its fleet around Taiwan"],
+      "answerIndex": 1,
+      "explanation": "The article says the PLA is reeling from purges and that Mr Xi wants stability before seeking another term at the autumn congress."
+    }
+  ]
+}
