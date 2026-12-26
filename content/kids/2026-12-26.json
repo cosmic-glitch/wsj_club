@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-26",
+  "title": "A boy helps build a playground for every kid",
+  "articleUrl": "https://www.timeforkids.com/g34/service-stars-a-place-to-play-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-26.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "campaign",
+      "partOfSpeech": "noun",
+      "pronunciation": "kam-PAYN",
+      "articleQuote": "So he started a campaign called Kason’s Kause.",
+      "meaning": "A campaign is a plan to get something done. People work on it step by step, often for a long time. In the article, Kason's campaign was his plan to get a playground that all kids can use.",
+      "examples": [
+        "Our class started a campaign to collect books for the school library.",
+        "Mia's campaign to get a class pet worked, and we got a hamster."
+      ]
+    },
+    {
+      "word": "accessible",
+      "partOfSpeech": "adjective",
+      "pronunciation": "ak-SESS-uh-bul",
+      "articleQuote": "There’s also a We-saw, which is an accessible see-saw.",
+      "meaning": "Something accessible is made so that everyone can use it. That includes people who use wheelchairs. In the article, an accessible see-saw is one that a child in a wheelchair can ride too.",
+      "examples": [
+        "Our library has a ramp, so it is accessible to everyone.",
+        "The new park is accessible, so my cousin can roll his wheelchair right up to the swings."
+      ]
+    },
+    {
+      "word": "inclusive",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-KLOO-siv",
+      "articleQuote": "He told them about the need for inclusive playgrounds.",
+      "meaning": "Inclusive means that everyone is welcome and can join in. Nobody is left out. In the article, an inclusive playground is one where all kids can play together.",
+      "examples": [
+        "Our soccer team is inclusive, so every kid gets a turn to play.",
+        "The inclusive birthday party had games that everyone could enjoy."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "City council",
+      "articleQuote": "In 2022, Kason and his grandmother started going to city council meetings.",
+      "meaning": "Kason shared his idea at city council meetings. A city council is a group of people who help make choices for a city. Cities have parks, streets, libraries, and schools. Someone has to decide how to take care of them.\n\nThe people on a city council are chosen by the people who live in the city. They meet together to talk and make plans. They might decide where to build a new park or fix a road.\n\nThe meetings are open to people who live in the city. Anyone can come and share an idea, even a kid. That is what Kason did. The leaders listened, and soon there was a new playground.\n\nSo a city council is a group that helps make choices for a city, and it listens to the people who live there."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Kason want a new kind of playground?",
+      "options": [
+        "He wanted a bigger slide",
+        "There was no playground near his home that he could easily use",
+        "He did not like the old park",
+        "His school had no playground"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kason uses a wheelchair. There was no playground like the one he loved near his home."
+    },
+    {
+      "question": "What did Kason do to share his idea?",
+      "options": [
+        "He went to city council meetings and spoke",
+        "He wrote a book",
+        "He built the playground himself",
+        "He made a movie"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kason and his grandmother went to city council meetings. He told local leaders about his idea."
+    },
+    {
+      "question": "What is a We-Go-Round?",
+      "options": [
+        "A kind of swing",
+        "A game with a ball",
+        "A merry-go-round that can fit wheelchairs",
+        "A slide for dogs"
+      ],
+      "answerIndex": 2,
+      "explanation": "The We-Go-Round is a merry-go-round that has room for wheelchairs."
+    },
+    {
+      "question": "An accessible see-saw is one that...",
+      "options": [
+        "is very tall",
+        "is painted bright colors",
+        "only grown-ups can use",
+        "more kids can ride, including kids in wheelchairs"
+      ],
+      "answerIndex": 3,
+      "explanation": "Accessible means that everyone can use it, including kids who use wheelchairs."
+    },
+    {
+      "question": "What is a city council?",
+      "options": [
+        "A group that helps make choices for a city",
+        "A team that plays sports",
+        "A kind of playground",
+        "A school club"
+      ],
+      "answerIndex": 0,
+      "explanation": "A city council is a group of people who make choices for a city, like where to build a park."
+    }
+  ]
+}
