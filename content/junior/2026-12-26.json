@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-26",
+  "title": "A newly discovered material superconducts at a record-breaking 0°C",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/16/a-newly-discovered-material-superconducts-at-a-record-breaking-0c",
+  "articlePageUrl": "/articles/junior/2026-12-26.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "colossal",
+      "partOfSpeech": "adjective",
+      "pronunciation": "kuh-LOSS-ul",
+      "articleQuote": "only under colossal amounts of pressure",
+      "meaning": "Colossal means extremely large, much bigger than normal. In the article, the new material only works as a superconductor when it is squeezed with an enormous amount of force.",
+      "examples": [
+        "A colossal wave rolled in and the surfers paddled back to shore.",
+        "Building the whole castle out of LEGO took a colossal pile of bricks."
+      ]
+    },
+    {
+      "word": "sceptic",
+      "partOfSpeech": "noun",
+      "pronunciation": "SKEP-tik",
+      "articleQuote": "This week’s papers should convince any remaining sceptics.",
+      "meaning": "A sceptic (spelled skeptic in the US) is someone who does not believe a claim until they see good proof. Being a sceptic is not rude. Scientists are often sceptics on purpose. In the article, some experts doubted that these metals could superconduct at all.",
+      "examples": [
+        "I was a sceptic about the magic trick until my sister showed me how it worked.",
+        "The sceptic in our group asked for the data before agreeing with the plan."
+      ]
+    },
+    {
+      "word": "delicate",
+      "partOfSpeech": "adjective",
+      "pronunciation": "DEL-ih-kit",
+      "articleQuote": "a delicate form of collective motion easily disrupted by heat-induced vibrations",
+      "meaning": "Delicate means easy to break or upset, so it needs careful handling. A soap bubble is delicate. In the article, the electrons' smooth flow is delicate because a little heat can shake it apart.",
+      "examples": [
+        "The delicate glass ornament cracked when it fell off the shelf.",
+        "Winning back a friend's trust is a delicate job."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Atmospheric pressure",
+      "articleQuote": "About 2m times atmospheric pressure at sea level",
+      "meaning": "Why does your sealed bag of chips puff up on a mountain road trip?\n\nAir is made of tiny particles, and they have weight. The whole sky above you is a tall stack of air, and it pushes down on everything underneath. That push is **atmospheric pressure**. At sea level it is the push of the whole stack, and scientists use it as a standard to compare other pressures against. Higher up a mountain there is less air above you, so the push is smaller.\n\nYour body is used to this push, so you do not feel it. But it is real. Inside the chip bag, the air is pushing out with the pressure from sea level. Up on the mountain, the air outside pushes less, so the bag swells.\n\nPressure can also go the other way. Dive to the bottom of a deep pool and your ears hurt, because the water above adds more push. The article says the new material needs about 2 million times the sea-level push. Pressure is how hard something squeezes on each patch of surface, and scientists often measure it in pascals."
+    },
+    {
+      "name": "Peer review",
+      "articleQuote": "Three papers published in Nature this week",
+      "meaning": "How do you know a scientist is not just making something up?\n\nWhen scientists finish an experiment, they write a paper and send it to a journal, a magazine for research like *Nature*. Before the journal prints it, other experts in the same field read it closely and try to find mistakes. That check is called **peer review**. A peer is someone of equal standing, so scientists are checked by other scientists.\n\nThink of a group project where a classmate must check your math before the teacher sees it. A second pair of eyes catches errors you missed.\n\nPeer review is not perfect, so scientists also try to repeat each other's experiments to see whether they get the same result. That is why the article makes a point of three separate papers from different teams. If several teams get the same answer, it is much more likely to be true. The takeaway: one surprising result is a claim, and the same result from other teams is evidence."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is special about a superconductor?",
+      "options": ["It carries electricity with no resistance", "It never gets warm", "It makes its own magnets from nothing", "It stores heat for months"],
+      "answerIndex": 0,
+      "explanation": "The article says superconductors can carry electricity without any resistance under the right conditions."
+    },
+    {
+      "question": "Why is the new discovery a breakthrough, even though it is not yet useful?",
+      "options": ["The material superconducts at around 0°C, much warmer than earlier ones", "It works at normal air pressure", "It is cheap to make at home", "It is the first superconductor ever found"],
+      "answerIndex": 0,
+      "explanation": "It reaches about 0°C, a record, but it still needs colossal pressure, so it is a symbolic breakthrough."
+    },
+    {
+      "question": "What does Dr Guo's team do differently from most hydride experiments?",
+      "options": ["It automates the process so nobody touches the sample by hand", "It tests the sample at normal pressure", "It uses liquid helium instead of pressure", "It tests only one sample once"],
+      "answerIndex": 0,
+      "explanation": "Automation means one researcher's skillful touch cannot explain the result, so others can repeat it."
+    },
+    {
+      "question": "A sceptic about the new material would most likely say:",
+      "options": ["Show me proof that other teams get the same result", "I already believe it completely", "Nobody should ever study it", "It must be easy to make"],
+      "answerIndex": 0,
+      "explanation": "A sceptic wants good evidence before believing a claim."
+    },
+    {
+      "question": "Which is closest to 2 million times atmospheric pressure at sea level?",
+      "options": ["The huge squeeze used on hydrides in the experiments", "The air pressure inside a bike tire", "The pressure on top of a mountain", "The push of a light breeze"],
+      "answerIndex": 0,
+      "explanation": "The article says pressures near 200 gigapascals are about 2 million times sea-level air pressure."
+    }
+  ]
+}

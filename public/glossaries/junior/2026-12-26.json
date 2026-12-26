@@ -1,0 +1,449 @@
+[
+  {
+    "k": "colossal",
+    "t": "colossal",
+    "kind": "vocab",
+    "pron": "kuh-LOSS-ul",
+    "forms": [
+      "colossal"
+    ],
+    "text": "Colossal means extremely large. The new material only works when it is squeezed with an enormous force.",
+    "audio": true
+  },
+  {
+    "k": "sceptic",
+    "t": "sceptic",
+    "kind": "vocab",
+    "pron": "SKEP-tik",
+    "forms": [
+      "sceptics"
+    ],
+    "text": "A sceptic is someone who does not believe a claim until they see good proof. Some scientists doubted that hydrides could superconduct at all.",
+    "audio": true
+  },
+  {
+    "k": "delicate",
+    "t": "delicate",
+    "kind": "vocab",
+    "pron": "DEL-ih-kit",
+    "forms": [
+      "delicate"
+    ],
+    "text": "Delicate means easy to break or upset. The smooth flow of electrons can be shaken apart by a little heat.",
+    "audio": true
+  },
+  {
+    "k": "superconductor",
+    "t": "superconductor",
+    "kind": "word",
+    "forms": [
+      "superconductors",
+      "superconducts",
+      "superconduct",
+      "superconductivity"
+    ],
+    "text": "A superconductor is a material that carries electricity with no resistance, so no energy is wasted as heat. Until now, they only worked when extremely cold or squeezed hard.",
+    "audio": true
+  },
+  {
+    "k": "resistance",
+    "t": "resistance",
+    "kind": "word",
+    "forms": [
+      "resistance"
+    ],
+    "text": "Resistance is how much a material slows down electricity, like friction slows a sliding box. Wires usually waste some energy as heat because of it.",
+    "audio": true
+  },
+  {
+    "k": "electrons",
+    "t": "electrons",
+    "kind": "word",
+    "forms": [
+      "electrons"
+    ],
+    "text": "Electrons are tiny particles that carry electric charge. When they flow through a wire, that flow is electricity.",
+    "audio": true
+  },
+  {
+    "k": "in-unison",
+    "t": "in unison",
+    "kind": "phrase",
+    "forms": [
+      "in unison"
+    ],
+    "text": "In unison means all together at the same time, like a class singing one note.",
+    "audio": true
+  },
+  {
+    "k": "collective",
+    "t": "collective",
+    "kind": "word",
+    "forms": [
+      "collective"
+    ],
+    "text": "Collective means done by a whole group together, not by one alone.",
+    "audio": true
+  },
+  {
+    "k": "disrupted",
+    "t": "disrupted",
+    "kind": "word",
+    "forms": [
+      "disrupted"
+    ],
+    "text": "Disrupted means interrupted or broken up. Here, heat shakes the electrons and stops their smooth flow.",
+    "audio": true
+  },
+  {
+    "k": "vibrations",
+    "t": "vibrations",
+    "kind": "word",
+    "forms": [
+      "vibrations"
+    ],
+    "text": "Vibrations are tiny quick back-and-forth shakes. Heat makes the atoms in a material jiggle.",
+    "audio": true
+  },
+  {
+    "k": "critical-temperature",
+    "t": "critical temperature",
+    "kind": "word",
+    "forms": [
+      "critical temperature"
+    ],
+    "text": "The critical temperature is the point below which a material becomes a superconductor. Warmer than that, it stops working.",
+    "audio": true
+  },
+  {
+    "k": "liquid-helium",
+    "t": "liquid helium",
+    "kind": "word",
+    "forms": [
+      "liquid helium"
+    ],
+    "text": "Helium is a gas that becomes a liquid at about 270 degrees below zero Celsius. It is used to chill things to extreme cold.",
+    "audio": true
+  },
+  {
+    "k": "magnetic-fields",
+    "t": "magnetic fields",
+    "kind": "word",
+    "forms": [
+      "magnetic fields"
+    ],
+    "text": "A magnetic field is the invisible area around a magnet where it pulls or pushes on metal.",
+    "audio": true
+  },
+  {
+    "k": "mri",
+    "t": "MRI",
+    "kind": "word",
+    "forms": [
+      "MRI"
+    ],
+    "text": "An MRI machine uses strong magnets to take pictures of the inside of your body.",
+    "audio": true
+  },
+  {
+    "k": "particle-colliders",
+    "t": "particle colliders",
+    "kind": "word",
+    "forms": [
+      "particle colliders"
+    ],
+    "text": "A particle collider is a giant machine that smashes tiny particles together at high speed so scientists can study what they are made of.",
+    "audio": true
+  },
+  {
+    "k": "quantum-computer",
+    "t": "quantum-computer",
+    "kind": "word",
+    "forms": [
+      "quantum-computer"
+    ],
+    "text": "A quantum computer is a new kind of computer that uses the strange rules of very tiny particles to solve certain problems.",
+    "audio": true
+  },
+  {
+    "k": "essential",
+    "t": "essential",
+    "kind": "word",
+    "forms": [
+      "essential"
+    ],
+    "text": "Essential means absolutely needed.",
+    "audio": true
+  },
+  {
+    "k": "extreme",
+    "t": "extreme",
+    "kind": "word",
+    "forms": [
+      "extreme"
+    ],
+    "text": "Extreme means far beyond normal, like very hot or very cold.",
+    "audio": true
+  },
+  {
+    "k": "attractive-proposition",
+    "t": "attractive proposition",
+    "kind": "phrase",
+    "forms": [
+      "attractive proposition"
+    ],
+    "text": "An attractive proposition is an idea that looks appealing and worth trying.",
+    "audio": true
+  },
+  {
+    "k": "lossless",
+    "t": "lossless",
+    "kind": "word",
+    "forms": [
+      "lossless"
+    ],
+    "text": "Lossless means with nothing lost. Here, electricity travels without any energy wasted.",
+    "audio": true
+  },
+  {
+    "k": "transmission",
+    "t": "transmission",
+    "kind": "word",
+    "forms": [
+      "transmission"
+    ],
+    "text": "Transmission means sending something from one place to another, like power along wires.",
+    "audio": true
+  },
+  {
+    "k": "vast",
+    "t": "vast",
+    "kind": "word",
+    "forms": [
+      "vast"
+    ],
+    "text": "Vast means huge in size or distance.",
+    "audio": true
+  },
+  {
+    "k": "candidates",
+    "t": "candidates",
+    "kind": "word",
+    "forms": [
+      "candidates"
+    ],
+    "text": "Candidates are the options that might turn out to be the best choice.",
+    "audio": true
+  },
+  {
+    "k": "hydrides",
+    "t": "hydrides",
+    "kind": "word",
+    "forms": [
+      "hydrides",
+      "hydride"
+    ],
+    "text": "A hydride is a compound that contains hydrogen atoms. In these metals the hydrogen sits inside a cage of metal atoms.",
+    "audio": true
+  },
+  {
+    "k": "atmospheric-pressure",
+    "t": "atmospheric pressure",
+    "kind": "word",
+    "forms": [
+      "atmospheric pressure"
+    ],
+    "text": "Atmospheric pressure is the push of the air above you. At sea level it is the standard used to compare other pressures.",
+    "audio": true
+  },
+  {
+    "k": "gigapascals",
+    "t": "gigapascals",
+    "kind": "word",
+    "forms": [
+      "GPa"
+    ],
+    "text": "A gigapascal is a unit for measuring pressure. One gigapascal is about ten thousand times the air pressure at sea level.",
+    "audio": true
+  },
+  {
+    "k": "compound",
+    "t": "compound",
+    "kind": "word",
+    "forms": [
+      "compound"
+    ],
+    "text": "A compound is a substance made of two or more kinds of atoms joined together.",
+    "audio": true
+  },
+  {
+    "k": "lanthanum-scandium-hydride",
+    "t": "lanthanum-scandium hydride",
+    "kind": "word",
+    "forms": [
+      "lanthanum-scandium hydride"
+    ],
+    "text": "This is a compound of two metals, lanthanum and scandium, with hydrogen. Scientists shorten it to La-Sc-H.",
+    "audio": true
+  },
+  {
+    "k": "synthesise",
+    "t": "synthesise",
+    "kind": "word",
+    "forms": [
+      "synthesise"
+    ],
+    "text": "To synthesise something is to make it in a lab by combining ingredients.",
+    "audio": true
+  },
+  {
+    "k": "potential",
+    "t": "potential",
+    "kind": "word",
+    "forms": [
+      "potential"
+    ],
+    "text": "Potential means what something could become or do.",
+    "audio": true
+  },
+  {
+    "k": "lab",
+    "t": "lab",
+    "kind": "word",
+    "forms": [
+      "lab"
+    ],
+    "text": "A lab is a room where scientists run experiments.",
+    "audio": true
+  },
+  {
+    "k": "replicate",
+    "t": "replicate",
+    "kind": "word",
+    "forms": [
+      "replicate"
+    ],
+    "text": "To replicate is to repeat an experiment and see whether you get the same result.",
+    "audio": true
+  },
+  {
+    "k": "automation",
+    "t": "automation",
+    "kind": "word",
+    "forms": [
+      "automation"
+    ],
+    "text": "Automation means machines doing the steps instead of people.",
+    "audio": true
+  },
+  {
+    "k": "envisaged",
+    "t": "envisaged",
+    "kind": "word",
+    "forms": [
+      "envisaged"
+    ],
+    "text": "Envisaged means pictured in the mind as a plan.",
+    "audio": true
+  },
+  {
+    "k": "legitimate",
+    "t": "legitimate",
+    "kind": "word",
+    "forms": [
+      "legitimate"
+    ],
+    "text": "Legitimate means real and honest, not fake.",
+    "audio": true
+  },
+  {
+    "k": "alloy",
+    "t": "alloy",
+    "kind": "word",
+    "forms": [
+      "alloy"
+    ],
+    "text": "An alloy is a mix of two or more metals.",
+    "audio": true
+  },
+  {
+    "k": "flakes",
+    "t": "flakes",
+    "kind": "word",
+    "forms": [
+      "flakes"
+    ],
+    "text": "Flakes are small thin pieces.",
+    "audio": true
+  },
+  {
+    "k": "belt-and-braces",
+    "t": "belt-and-braces",
+    "kind": "phrase",
+    "forms": [
+      "belt-and-braces"
+    ],
+    "text": "Belt-and-braces means being extra careful by using two safety measures, like wearing both a belt and suspenders.",
+    "audio": true
+  },
+  {
+    "k": "controversies",
+    "t": "controversies",
+    "kind": "word",
+    "forms": [
+      "controversies"
+    ],
+    "text": "Controversies are big public arguments.",
+    "audio": true
+  },
+  {
+    "k": "high-profile",
+    "t": "high-profile",
+    "kind": "phrase",
+    "forms": [
+      "high-profile"
+    ],
+    "text": "High-profile means getting a lot of public attention.",
+    "audio": true
+  },
+  {
+    "k": "scandals",
+    "t": "scandals",
+    "kind": "word",
+    "forms": [
+      "scandals"
+    ],
+    "text": "Scandals are shocking events where people are accused of wrongdoing.",
+    "audio": true
+  },
+  {
+    "k": "bred",
+    "t": "bred",
+    "kind": "word",
+    "forms": [
+      "bred"
+    ],
+    "text": "Bred means caused or produced. Here, the scandals produced doubt.",
+    "audio": true
+  },
+  {
+    "k": "pervasive",
+    "t": "pervasive",
+    "kind": "word",
+    "forms": [
+      "pervasive"
+    ],
+    "text": "Pervasive means spread everywhere.",
+    "audio": true
+  },
+  {
+    "k": "mistrust",
+    "t": "mistrust",
+    "kind": "word",
+    "forms": [
+      "mistrust"
+    ],
+    "text": "Mistrust means not trusting someone or something.",
+    "audio": true
+  }
+]
