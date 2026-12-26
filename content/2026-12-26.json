@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-26",
+  "title": "The significance of 19th-century postal scams",
+  "articleUrl": "https://www.economist.com/christmas-specials/2026/12/17/the-significance-of-19th-century-postal-scams",
+  "articlePageUrl": "/articles/2026-12-26.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "evade",
+      "partOfSpeech": "verb",
+      "pronunciation": "ih-VAYD",
+      "articleQuote": "one of many such tricks used in Britain at the time to evade postal charges",
+      "meaning": "To evade something is to slip away from it, usually by cleverness rather than by openly refusing: you dodge a tax, a question, or a pursuer. It often suggests a duty you were supposed to meet. Here Victorian Britons used pinpricked newspapers and coded names to get their messages delivered without paying the postage they owed.",
+      "examples": [
+        "The thief tried to evade the guards by hiding in a delivery truck.",
+        "She evaded the question by changing the subject to the weather."
+      ]
+    },
+    {
+      "word": "preferential",
+      "partOfSpeech": "adjective",
+      "pronunciation": "pref-uh-REN-shul",
+      "articleQuote": "newspapers continued to receive preferential treatment",
+      "meaning": "Preferential describes treatment that favours one person or group over others, giving them a better deal than everyone else gets. It is often used for prices, rates and access. Here newspapers paid much less to be posted than ordinary letters, so publications had every reason to be classed as newspapers.",
+      "examples": [
+        "Members of the club get preferential seating at the concert.",
+        "The company gave its biggest customers preferential prices."
+      ]
+    },
+    {
+      "word": "sedition",
+      "partOfSpeech": "noun",
+      "pronunciation": "sih-DISH-un",
+      "articleQuote": "one Conservative politician denounced this as “sedition made easy”",
+      "meaning": "Sedition is speech or writing meant to stir people up against their government or its authority. It is a step short of open rebellion, and governments have often used the charge against critics. Here a worried politician feared cheap postage would let rebels spread their pamphlets across the country.",
+      "examples": [
+        "The pamphlet was banned for sedition after it urged soldiers to disobey orders.",
+        "Rulers who fear sedition often try to control the printing press."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Uniform, prepaid pricing (the penny post)",
+      "articleQuote": "Uniform pricing would cut costs, Hill claimed, because bureaucracy, not transport, accounted for most of the cost of operating the postal service.",
+      "meaning": "Before 1840, sending a letter in Britain was like a taxi ride with a meter: the price depended on how far it went and how many sheets it had, and **the person who received it paid**. That caused trouble. Clerks had to measure, count and collect, and recipients who could not pay simply refused the letter, so the post office carried it for nothing. Rowland Hill noticed that carrying a letter was cheap; the **bureaucracy** of working out and collecting each price was what cost the money.\n\nHis fix was to charge **one flat price, paid in advance by the sender**, proved by an adhesive stamp stuck on the letter. No distance sums, no haggling at the door, no refusals. Hill bet that a low price would bring so much more mail that revenue would rise anyway. He was partly wrong, because it took until the railways arrived in the 1850s for the post to turn a profit. But cheap, simple postage let ordinary people write to each other, and it gave the world letterboxes and Christmas cards.\n\nWhenever a service has a complicated price, ask how much of that price is just the cost of working out the price."
+    },
+    {
+      "name": "Loopholes and the definitions that create them",
+      "articleQuote": "their content had to consist “wholly or in great part of political or other news, or of articles relating thereto”",
+      "meaning": "When a law gives a **special deal** to one kind of thing, such as a cheap postage rate for newspapers, it has to say exactly what counts. That definition becomes a line, and people with something to gain will work out how to stand just on the right side of it. In this article the line was drawn in the 1870 law: a newspaper had to come out at least weekly and be mostly news.\n\nThat is how the Miller magazine got caught. Its ordinary weekly edition passed the test, but once a month it printed a 100-page \"technical\" edition and claimed the cheap rate for that too. The postmaster-general ruled it a magazine, so it had to pay more. The Economist faced the same line from the other side, which is why it insisted on calling itself a newspaper, a habit it keeps today.\n\nThe lesson is that the bigger the prize for being on one side of a definition, the harder people will push on the edge of it, and the more careful the rule-writers must be."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Rowland Hill take a bundle of old newspapers on his trip to Scotland in 1823?",
+      "options": [
+        "To read on the journey",
+        "To post them home, using the postmark and a code of politicians' names to send news without paying postage",
+        "To sell them in Scotland",
+        "To wrap his luggage"
+      ],
+      "answerIndex": 1,
+      "explanation": "Newspapers could be mailed free because of the stamp tax, so Hill posted them back, with a code in politicians' names telling his family how he was."
+    },
+    {
+      "question": "Before 1840, who usually paid for a letter in Britain?",
+      "options": [
+        "The sender, with a stamp",
+        "The government",
+        "The person who received it",
+        "Nobody; letters were free"
+      ],
+      "answerIndex": 2,
+      "explanation": "Postage depended on weight and distance and was paid by the recipient, so a letter could land as an unexpected bill."
+    },
+    {
+      "question": "According to Hill, why would uniform pricing cut costs?",
+      "options": [
+        "Trains were cheaper than coaches",
+        "Bureaucracy, not transport, made up most of the cost of the postal service",
+        "Letters would be lighter",
+        "Fewer people would write"
+      ],
+      "answerIndex": 1,
+      "explanation": "Hill claimed that working out and collecting prices cost more than carrying the mail."
+    },
+    {
+      "question": "What does \"preferential\" mean in \"preferential treatment\" for newspapers?",
+      "options": [
+        "Harsher than others get",
+        "Favouring them with a better deal than others",
+        "Identical to everyone else's",
+        "Temporary"
+      ],
+      "answerIndex": 1,
+      "explanation": "Newspapers got a special, lower postage rate, which is a favourable deal."
+    },
+    {
+      "question": "Why was the Miller's 100-page monthly edition not allowed the newspaper postage rate?",
+      "options": [
+        "It was printed late",
+        "It was deemed practically a magazine, not mostly news in the sense of the 1870 law",
+        "It was too heavy for the mail coach",
+        "It was written in another language"
+      ],
+      "answerIndex": 1,
+      "explanation": "The postmaster-general said it was practically a magazine, so it had to pay the higher rate."
+    }
+  ]
+}

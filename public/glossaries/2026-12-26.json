@@ -1,0 +1,691 @@
+[
+  {
+    "k": "evade",
+    "t": "evade",
+    "kind": "vocab",
+    "pron": "ih-VAYD",
+    "forms": [
+      "evade"
+    ],
+    "text": "To evade is to slip away from something, usually by cleverness rather than by openly refusing. Here Victorian Britons used pinpricked newspapers and coded names to get messages delivered without paying the postage they owed.",
+    "audio": true
+  },
+  {
+    "k": "preferential",
+    "t": "preferential",
+    "kind": "vocab",
+    "pron": "pref-uh-REN-shul",
+    "forms": [
+      "preferential"
+    ],
+    "text": "Preferential describes treatment that favours one group with a better deal than others get. Newspapers paid far less to be posted than letters did.",
+    "audio": true
+  },
+  {
+    "k": "sedition",
+    "t": "sedition",
+    "kind": "vocab",
+    "pron": "sih-DISH-un",
+    "forms": [
+      "sedition"
+    ],
+    "text": "Sedition is speech or writing meant to stir people up against their government. A politician feared cheap postage would let rebels spread their pamphlets everywhere.",
+    "audio": true
+  },
+  {
+    "k": "postal-scam",
+    "t": "postal scams",
+    "kind": "word",
+    "forms": [
+      "postal scams",
+      "postal scam"
+    ],
+    "text": "Here a scam means a clever trick for getting around the rules, not a fraud that steals money. Victorian letter-writers dodged postage fees with tricks like coded newspapers.",
+    "audio": true
+  },
+  {
+    "k": "postage",
+    "t": "postage",
+    "kind": "word",
+    "forms": [
+      "postage"
+    ],
+    "text": "Postage is the fee for sending something by mail. In Britain before 1840 it was paid by the person receiving the letter, not the sender.",
+    "audio": true
+  },
+  {
+    "k": "recipient",
+    "t": "recipient",
+    "kind": "word",
+    "forms": [
+      "recipient"
+    ],
+    "text": "The recipient is the person who receives something. Here that person was stuck with the bill for a letter they had not asked for.",
+    "audio": true
+  },
+  {
+    "k": "addressee",
+    "t": "addressee",
+    "kind": "word",
+    "forms": [
+      "addressee"
+    ],
+    "text": "The addressee is the person a letter is addressed to. If the addressee could not pay the postage, the letter was refused.",
+    "audio": true
+  },
+  {
+    "k": "pawnshop",
+    "t": "pawnshop",
+    "kind": "word",
+    "forms": [
+      "pawnshop"
+    ],
+    "text": "A pawnshop lends money in exchange for items left as security. Young Hill once had to take family possessions to one just to pay the postman.",
+    "audio": true
+  },
+  {
+    "k": "stamp-tax",
+    "t": "stamp tax",
+    "kind": "phrase",
+    "forms": [
+      "stamp tax",
+      "stamp duty"
+    ],
+    "text": "A stamp tax was a government charge on a printed item, shown by a stamp. Newspapers paid it and in return could travel through the mail free.",
+    "audio": true
+  },
+  {
+    "k": "postmark",
+    "t": "postmark",
+    "kind": "word",
+    "forms": [
+      "postmark"
+    ],
+    "text": "A postmark is the official mark a post office stamps on mail showing the place and date it was sent. Hill used it to tell his family where he was.",
+    "audio": true
+  },
+  {
+    "k": "conservative",
+    "t": "Conservative",
+    "kind": "name",
+    "forms": [
+      "Conservative"
+    ],
+    "text": "The Conservatives were one of Britain's two main political parties of the era, opposed to the Liberals. Hill used the names of politicians from each party as a secret code for good or bad health.",
+    "audio": true
+  },
+  {
+    "k": "liberal",
+    "t": "Liberal",
+    "kind": "name",
+    "forms": [
+      "Liberal"
+    ],
+    "text": "The Liberals were the other main British party of the time, rivals of the Conservatives. In Hill's code a Liberal's name meant he was well.",
+    "audio": true
+  },
+  {
+    "k": "ruse",
+    "t": "ruse",
+    "kind": "word",
+    "forms": [
+      "ruse"
+    ],
+    "text": "A ruse is a clever trick used to fool someone or get around a rule. Sending a letter addressed to a made-up name the recipient would refuse was one such ruse.",
+    "audio": true
+  },
+  {
+    "k": "john-iswell",
+    "t": "John Iswell",
+    "kind": "phrase",
+    "forms": [
+      "John Iswell"
+    ],
+    "text": "This is a joke name: read aloud it sounds like \"John is well\". The recipient would read the message in the name and then refuse the letter, paying nothing.",
+    "audio": true
+  },
+  {
+    "k": "candle",
+    "t": "candle",
+    "kind": "phrase",
+    "forms": [
+      "candle"
+    ],
+    "text": "To candle a letter meant holding it up to a flame so the light shone through the paper. Clerks did this to spot hidden sheets that would raise the price.",
+    "audio": true
+  },
+  {
+    "k": "enclosures",
+    "t": "enclosures",
+    "kind": "word",
+    "forms": [
+      "enclosures"
+    ],
+    "text": "Enclosures are extra items placed inside a letter or package. Clerks checked for them because each extra sheet raised the charge.",
+    "audio": true
+  },
+  {
+    "k": "cross-writing",
+    "t": "cross writing",
+    "kind": "phrase",
+    "forms": [
+      "cross writing"
+    ],
+    "text": "Cross writing meant turning the page ninety degrees and writing over the first layer of text. It squeezed more onto one sheet, so it cost less, though it was hard to read.",
+    "audio": true
+  },
+  {
+    "k": "mps",
+    "t": "MPs",
+    "kind": "name",
+    "forms": [
+      "mps"
+    ],
+    "text": "MPs are Members of Parliament, elected lawmakers in Britain. They had the right to send mail for free.",
+    "audio": true
+  },
+  {
+    "k": "peers",
+    "t": "peers",
+    "kind": "word",
+    "forms": [
+      "peers"
+    ],
+    "text": "Peers are members of Britain's nobility, who sit in the House of Lords. Here they shared with MPs the privilege of free postage.",
+    "audio": true
+  },
+  {
+    "k": "privilege",
+    "t": "privilege",
+    "kind": "word",
+    "forms": [
+      "privilege",
+      "privileges"
+    ],
+    "text": "A privilege is a special right that only some people have. Free postage for the powerful was a privilege that the reformers wanted to end.",
+    "audio": true
+  },
+  {
+    "k": "maidservants",
+    "t": "maidservants",
+    "kind": "word",
+    "forms": [
+      "maidservants"
+    ],
+    "text": "Maidservants were women employed as household servants. The list of things MPs mailed for free was so absurd that it included them.",
+    "audio": true
+  },
+  {
+    "k": "scandal",
+    "t": "scandal",
+    "kind": "word",
+    "forms": [
+      "scandal"
+    ],
+    "text": "A scandal is something that shocks the public because it seems wrong or unfair. By the late 1830s the free postage abuses had become one.",
+    "audio": true
+  },
+  {
+    "k": "postal-reformers",
+    "t": "reformers",
+    "kind": "word",
+    "forms": [
+      "reformers"
+    ],
+    "text": "Reformers are people who campaign to change a system they think is unfair or inefficient. Hill led those who wanted cheap, uniform postage.",
+    "audio": true
+  },
+  {
+    "k": "abolish",
+    "t": "abolish",
+    "kind": "word",
+    "forms": [
+      "abolish"
+    ],
+    "text": "To abolish is to officially end something for good. The reformers wanted to abolish the old postal privileges.",
+    "audio": true
+  },
+  {
+    "k": "uniform",
+    "t": "uniform",
+    "kind": "word",
+    "forms": [
+      "uniform"
+    ],
+    "text": "Uniform means the same everywhere and for everyone. Under uniform pricing a letter cost the same however far it went.",
+    "audio": true
+  },
+  {
+    "k": "pre-paid",
+    "t": "pre-paid",
+    "kind": "word",
+    "forms": [
+      "pre-paid"
+    ],
+    "text": "Pre-paid means paid for in advance. Hill's plan made the sender pay up front instead of the recipient paying on arrival.",
+    "audio": true
+  },
+  {
+    "k": "facilitate",
+    "t": "facilitate",
+    "kind": "word",
+    "forms": [
+      "facilitate"
+    ],
+    "text": "To facilitate is to make something easier to do. Reformers said cheap postage would make trade smoother.",
+    "audio": true
+  },
+  {
+    "k": "commerce",
+    "t": "commerce",
+    "kind": "word",
+    "forms": [
+      "commerce"
+    ],
+    "text": "Commerce is the buying and selling of goods and services. Businesses were among those who gained from cheap, predictable postage.",
+    "audio": true
+  },
+  {
+    "k": "bureaucracy",
+    "t": "bureaucracy",
+    "kind": "word",
+    "forms": [
+      "bureaucracy"
+    ],
+    "text": "Bureaucracy is the paperwork and rule-following needed to run an organisation. Hill argued that this, not carrying the mail, was the biggest postal cost.",
+    "audio": true
+  },
+  {
+    "k": "revenues",
+    "t": "revenues",
+    "kind": "word",
+    "forms": [
+      "revenues"
+    ],
+    "text": "Revenues are the money an organisation takes in. Hill predicted that a penny price would bring in more mail and so more total money.",
+    "audio": true
+  },
+  {
+    "k": "volumes",
+    "t": "volumes",
+    "kind": "word",
+    "forms": [
+      "volumes"
+    ],
+    "text": "Here volumes means the quantity of letters sent. Hill expected volumes to jump after prices fell, but they rose less than he hoped.",
+    "audio": true
+  },
+  {
+    "k": "penny-post",
+    "t": "penny post",
+    "kind": "phrase",
+    "forms": [
+      "penny post"
+    ],
+    "text": "The penny post was Britain's 1840 system of one flat penny for a letter, paid by the sender with a stamp. It started the modern postal service.",
+    "audio": true
+  },
+  {
+    "k": "adhesive",
+    "t": "adhesive",
+    "kind": "word",
+    "forms": [
+      "adhesive"
+    ],
+    "text": "Adhesive means sticky, able to stick to a surface. The new stamps had glue on the back so senders could stick them on letters.",
+    "audio": true
+  },
+  {
+    "k": "penny-black",
+    "t": "penny black",
+    "kind": "name",
+    "forms": [
+      "penny black"
+    ],
+    "text": "The penny black was the world's first adhesive postage stamp, issued in 1840. Its black ink let the franking mark show poorly.",
+    "audio": true
+  },
+  {
+    "k": "franking",
+    "t": "franking mark",
+    "kind": "phrase",
+    "forms": [
+      "franking mark"
+    ],
+    "text": "A franking mark is the postal stamp-cancel that marks a stamp as used. It stops people reusing stamps, so the penny red was made so the mark showed up better.",
+    "audio": true
+  },
+  {
+    "k": "royal-mail",
+    "t": "Royal Mail",
+    "kind": "name",
+    "forms": [
+      "Royal Mail"
+    ],
+    "text": "The Royal Mail is Britain's national postal service, which dates back to the 1500s.",
+    "audio": true
+  },
+  {
+    "k": "profitable",
+    "t": "profitable",
+    "kind": "word",
+    "forms": [
+      "profitable"
+    ],
+    "text": "Profitable means earning more money than it costs. The post only became profitable in the mid-1850s.",
+    "audio": true
+  },
+  {
+    "k": "advent",
+    "t": "advent",
+    "kind": "word",
+    "forms": [
+      "advent"
+    ],
+    "text": "The advent of something is its arrival. Here it refers to the arrival of railways, which moved mail cheaply in bulk.",
+    "audio": true
+  },
+  {
+    "k": "deluge",
+    "t": "deluge",
+    "kind": "word",
+    "forms": [
+      "deluge"
+    ],
+    "text": "A deluge is an overwhelming flood, whether of water or, as here, of mail. London's post office was swamped on Valentine's Day.",
+    "audio": true
+  },
+  {
+    "k": "disgorged",
+    "t": "disgorged",
+    "kind": "word",
+    "forms": [
+      "disgorged"
+    ],
+    "text": "To disgorge is to pour out something in large amounts. Sacks of letters were disgorged into the sorting office.",
+    "audio": true
+  },
+  {
+    "k": "tenour",
+    "t": "tenour",
+    "kind": "word",
+    "forms": [
+      "tenour"
+    ],
+    "text": "Tenour is an old spelling of tenor, meaning the general sense or drift of something. A postman could guess the tenour of a letter from its cover.",
+    "audio": true
+  },
+  {
+    "k": "tinted",
+    "t": "tinted",
+    "kind": "word",
+    "forms": [
+      "tinted"
+    ],
+    "text": "Tinted means lightly coloured. Valentines came in tinted, lace-bordered envelopes.",
+    "audio": true
+  },
+  {
+    "k": "valentines",
+    "t": "Valentines",
+    "kind": "word",
+    "forms": [
+      "Valentines"
+    ],
+    "text": "Valentines are cards sent to a sweetheart on St Valentine's Day. They arrived in great numbers and helped swell the Victorian mail.",
+    "audio": true
+  },
+  {
+    "k": "letterbox",
+    "t": "letterbox",
+    "kind": "word",
+    "forms": [
+      "letterboxes",
+      "letterbox"
+    ],
+    "text": "A letterbox is a slot or box where letters are posted or delivered. It was invented to speed up delivery once letters multiplied.",
+    "audio": true
+  },
+  {
+    "k": "henry-cole",
+    "t": "Henry Cole",
+    "kind": "name",
+    "forms": [
+      "Henry Cole"
+    ],
+    "text": "Henry Cole was Hill's assistant who sent the first Christmas card in 1843 and later founded the Victoria & Albert Museum in London.",
+    "audio": true
+  },
+  {
+    "k": "victoria-albert",
+    "t": "Victoria & Albert Museum",
+    "kind": "name",
+    "forms": [
+      "Victoria & Albert Museum"
+    ],
+    "text": "The Victoria & Albert Museum in London is a famous museum of art and design, founded by Henry Cole.",
+    "audio": true
+  },
+  {
+    "k": "tropes",
+    "t": "tropes",
+    "kind": "word",
+    "forms": [
+      "tropes"
+    ],
+    "text": "Tropes are familiar, often repeated images or themes. Holly, robins and Father Christmas became the standard tropes of Christmas cards.",
+    "audio": true
+  },
+  {
+    "k": "ruddy",
+    "t": "ruddy",
+    "kind": "word",
+    "forms": [
+      "ruddy"
+    ],
+    "text": "Ruddy means healthy-looking and reddish, like rosy cheeks. It describes the cheerful Father Christmas.",
+    "audio": true
+  },
+  {
+    "k": "denounced",
+    "t": "denounced",
+    "kind": "word",
+    "forms": [
+      "denounced"
+    ],
+    "text": "To denounce is to publicly condemn something as bad or wrong. One politician denounced cheap postage as dangerous.",
+    "audio": true
+  },
+  {
+    "k": "circulate",
+    "t": "circulate",
+    "kind": "word",
+    "forms": [
+      "circulate"
+    ],
+    "text": "To circulate is to pass around from person to person. Politicians feared political pamphlets would circulate freely.",
+    "audio": true
+  },
+  {
+    "k": "pamphlets",
+    "t": "pamphlets",
+    "kind": "word",
+    "forms": [
+      "pamphlets"
+    ],
+    "text": "Pamphlets are short, unbound printed booklets, often arguing a political case.",
+    "audio": true
+  },
+  {
+    "k": "periodicals",
+    "t": "periodicals",
+    "kind": "word",
+    "forms": [
+      "periodicals"
+    ],
+    "text": "Periodicals are magazines and journals published at regular intervals.",
+    "audio": true
+  },
+  {
+    "k": "free-trade",
+    "t": "free trade",
+    "kind": "phrase",
+    "forms": [
+      "free trade",
+      "free-trade"
+    ],
+    "text": "Free trade means buying and selling across borders without heavy taxes or limits. Its supporters used cheap post to spread their arguments.",
+    "audio": true
+  },
+  {
+    "k": "richard-cobden",
+    "t": "Richard Cobden",
+    "kind": "name",
+    "forms": [
+      "Richard Cobden"
+    ],
+    "text": "Richard Cobden was a British politician and a leading champion of free trade.",
+    "audio": true
+  },
+  {
+    "k": "corn-laws",
+    "t": "Corn Laws",
+    "kind": "name",
+    "forms": [
+      "Corn Laws"
+    ],
+    "text": "The Corn Laws were British taxes on imported grain that kept bread expensive. They were repealed in 1846 after a long campaign.",
+    "audio": true
+  },
+  {
+    "k": "monopoly",
+    "t": "monopoly",
+    "kind": "word",
+    "forms": [
+      "monopoly"
+    ],
+    "text": "A monopoly is when one seller or group controls a market and shuts out competition. Cobden thought the penny post helped break up such privileges.",
+    "audio": true
+  },
+  {
+    "k": "the-economist",
+    "t": "The Economist",
+    "kind": "name",
+    "forms": [
+      "The Economist"
+    ],
+    "text": "The Economist is the weekly newspaper whose article this is, founded in 1843 by James Wilson.",
+    "audio": true
+  },
+  {
+    "k": "preferential-rate",
+    "t": "rates",
+    "kind": "word",
+    "forms": [
+      "rates"
+    ],
+    "text": "Here rates means the prices charged for a service. Newspapers were given lower postage rates than letters.",
+    "audio": true
+  },
+  {
+    "k": "reposting",
+    "t": "reposting",
+    "kind": "word",
+    "forms": [
+      "reposting"
+    ],
+    "text": "Reposting means sending an item through the mail a second time. Newspapers could be reposted free for a limited time.",
+    "audio": true
+  },
+  {
+    "k": "revoked",
+    "t": "revoked",
+    "kind": "word",
+    "forms": [
+      "revoked"
+    ],
+    "text": "To revoke is to officially cancel a right or law. The free reposting privilege was finally revoked in 1870.",
+    "audio": true
+  },
+  {
+    "k": "postmaster-general",
+    "t": "postmaster-general",
+    "kind": "name",
+    "forms": [
+      "postmaster-general"
+    ],
+    "text": "The postmaster-general was the government minister in charge of the postal service.",
+    "audio": true
+  },
+  {
+    "k": "abuse",
+    "t": "abuse",
+    "kind": "word",
+    "forms": [
+      "abuse",
+      "abuses"
+    ],
+    "text": "Here abuse means using a rule or privilege in a way it was never meant to be used. The postmaster-general said claiming the newspaper rate for a magazine was just that.",
+    "audio": true
+  },
+  {
+    "k": "concession",
+    "t": "concession",
+    "kind": "word",
+    "forms": [
+      "concession"
+    ],
+    "text": "A concession is something granted or given up, often a favour. The lower newspaper rate was a great concession.",
+    "audio": true
+  },
+  {
+    "k": "magazine",
+    "t": "magazine",
+    "kind": "word",
+    "forms": [
+      "magazine"
+    ],
+    "text": "Legally a magazine was not a newspaper: it did not carry mainly news, so it could not use the cheap newspaper postal rate.",
+    "audio": true
+  },
+  {
+    "k": "test-case",
+    "t": "test case",
+    "kind": "phrase",
+    "forms": [
+      "test case"
+    ],
+    "text": "A test case is a legal case that decides how a rule applies to everyone after it. The Miller was such a case.",
+    "audio": true
+  },
+  {
+    "k": "supplement",
+    "t": "supplement",
+    "kind": "word",
+    "forms": [
+      "supplement"
+    ],
+    "text": "A supplement is an extra section added to a publication. The Miller's monthly supplement was what got it into trouble.",
+    "audio": true
+  },
+  {
+    "k": "wilson",
+    "t": "James Wilson",
+    "kind": "name",
+    "forms": [
+      "James Wilson"
+    ],
+    "text": "James Wilson founded The Economist in 1843 and described it as a weekly paper published every Saturday.",
+    "audio": true
+  },
+  {
+    "k": "this-newspaper",
+    "t": "this newspaper",
+    "kind": "phrase",
+    "forms": [
+      "this newspaper"
+    ],
+    "text": "The Economist still calls itself \"this newspaper\" even though it looks like a magazine, a habit that goes back to Victorian postal rules.",
+    "audio": true
+  }
+]
