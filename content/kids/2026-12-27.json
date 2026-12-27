@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-27",
+  "title": "Kids team up to stop a pest bug",
+  "articleUrl": "https://www.timeforkids.com/g34/service-stars-squash-it-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-27.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "infested",
+      "partOfSpeech": "verb",
+      "pronunciation": "in-FEST-ed",
+      "articleQuote": "Spotted lanternflies had recently infested the area.",
+      "meaning": "When pests infest a place, they fill it up in large numbers. You would see them everywhere you look. In the article, so many lanternflies came to the park that the kids had to do something.",
+      "examples": [
+        "Ants infested our picnic, and they were on every snack.",
+        "The old barn was infested with mice."
+      ]
+    },
+    {
+      "word": "nutritious",
+      "partOfSpeech": "adjective",
+      "pronunciation": "noo-TRISH-us",
+      "articleQuote": "It’s a nutritious food for pollinators such as monarch butterflies.",
+      "meaning": "Nutritious food is good for your body. It helps you grow and stay strong. In the article, milkweed is nutritious food for monarch butterflies.",
+      "examples": [
+        "Carrots and beans are nutritious snacks.",
+        "My dog eats nutritious food so he stays healthy."
+      ]
+    },
+    {
+      "word": "toxic",
+      "partOfSpeech": "adjective",
+      "pronunciation": "TOK-sik",
+      "articleQuote": "But it’s toxic to lanternflies.",
+      "meaning": "Something toxic is poison. It can make a living thing sick or even kill it. In the article, milkweed is toxic to lanternflies, so it can help get rid of them.",
+      "examples": [
+        "Never drink cleaning spray. It is toxic.",
+        "Some wild berries are toxic, so ask a grown-up before you eat them."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Invasive species",
+      "articleQuote": "Spotted lanternflies are an invasive species. They’re native to China.",
+      "meaning": "The kids in the article were fighting spotted lanternflies. These bugs are an invasive species.\n\nA species is one kind of living thing, like a house cat or a lion. Every place has species that belong there. They are called native species. An invasive species is one that came from far away and does not belong. Lanternflies came from China. People may have carried them across the ocean by accident.\n\nWhy is that a problem? In their old home, other animals and plants keep them in check. In a new place, nothing does. They can grow in huge numbers. They eat plants that other animals need. Think of a stranger who moves in and eats all the snacks in your house.\n\nSo an invasive species is a newcomer that spreads fast and hurts the place it moved into."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did the students sell at their fundraiser?",
+      "options": [
+        "Lemonade, cookies, and origami figures",
+        "Books and toys",
+        "Pizza and juice",
+        "Flowers and seeds"
+      ],
+      "answerIndex": 0,
+      "explanation": "They sold lemonade, cookies, and origami figures at a table in the park."
+    },
+    {
+      "question": "What is the name of the club Joy started?",
+      "options": [
+        "Bug Busters",
+        "Squash",
+        "Park Pals",
+        "Lantern Club"
+      ],
+      "answerIndex": 1,
+      "explanation": "Joy started a club called Squash to kill lanternflies around the school."
+    },
+    {
+      "question": "Milkweed is toxic to lanternflies. What does toxic mean?",
+      "options": [
+        "Tasty",
+        "Very tall",
+        "Bright and shiny",
+        "Poison that can make a living thing sick"
+      ],
+      "answerIndex": 3,
+      "explanation": "Toxic means poison. Milkweed can kill lanternflies."
+    },
+    {
+      "question": "Why are lanternflies called an invasive species?",
+      "options": [
+        "They are very small",
+        "They came from far away and hurt the new place",
+        "They only come out at night",
+        "They are loved by butterflies"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lanternflies are native to China. They spread in the United States and harm plants."
+    },
+    {
+      "question": "What did Joy learn from the project?",
+      "options": [
+        "Bugs are scary",
+        "Money is hard to save",
+        "Two minds are better than one",
+        "Recess is too short"
+      ],
+      "answerIndex": 2,
+      "explanation": "Joy says that working with other students made their progress grow."
+    }
+  ]
+}

@@ -1,0 +1,458 @@
+[
+  {
+    "k": "infested",
+    "t": "infested",
+    "kind": "vocab",
+    "pron": "in-FEST-ed",
+    "forms": [
+      "infested"
+    ],
+    "text": "To infest a place is to fill it with pests in big numbers. Lanternflies were all over the park.",
+    "audio": true
+  },
+  {
+    "k": "nutritious",
+    "t": "nutritious",
+    "kind": "vocab",
+    "pron": "noo-TRISH-us",
+    "forms": [
+      "nutritious"
+    ],
+    "text": "Nutritious food is good for your body. It helps you grow and stay strong.",
+    "audio": true
+  },
+  {
+    "k": "toxic",
+    "t": "toxic",
+    "kind": "vocab",
+    "pron": "TOK-sik",
+    "forms": [
+      "toxic"
+    ],
+    "text": "Toxic means poison. It can make a living thing sick.",
+    "audio": true
+  },
+  {
+    "k": "gathered",
+    "t": "gathered",
+    "kind": "word",
+    "forms": [
+      "gathered"
+    ],
+    "text": "Gathered means came together in one place.",
+    "audio": true
+  },
+  {
+    "k": "columbus-park",
+    "t": "Columbus Park",
+    "kind": "name",
+    "forms": [
+      "Columbus Park"
+    ],
+    "text": "Columbus Park is a park in New York City.",
+    "audio": true
+  },
+  {
+    "k": "new-york-city",
+    "t": "New York City",
+    "kind": "name",
+    "forms": [
+      "New York City"
+    ],
+    "text": "New York City is the biggest city in the United States.",
+    "audio": true
+  },
+  {
+    "k": "p-s-124",
+    "t": "P.S. 124",
+    "kind": "name",
+    "forms": [
+      "P.S. 124"
+    ],
+    "text": "P.S. 124 is the name of a public school. P.S. stands for public school.",
+    "audio": true
+  },
+  {
+    "k": "origami",
+    "t": "origami",
+    "kind": "word",
+    "forms": [
+      "origami"
+    ],
+    "text": "Origami is the art of folding paper into shapes, like birds or boats.",
+    "audio": true
+  },
+  {
+    "k": "fundraiser",
+    "t": "fundraiser",
+    "kind": "word",
+    "forms": [
+      "fundraiser",
+      "fundraisers"
+    ],
+    "text": "A fundraiser is an event to get money for a goal. The kids sold treats to raise money.",
+    "audio": true
+  },
+  {
+    "k": "raise-money",
+    "t": "raise money",
+    "kind": "phrase",
+    "forms": [
+      "raise money"
+    ],
+    "text": "To raise money means to collect money for a purpose.",
+    "audio": true
+  },
+  {
+    "k": "address",
+    "t": "address",
+    "kind": "word",
+    "forms": [
+      "address"
+    ],
+    "text": "Here, to address a problem means to work on fixing it.",
+    "audio": true
+  },
+  {
+    "k": "spotted-lanternflies",
+    "t": "Spotted lanternflies",
+    "kind": "name",
+    "forms": [
+      "Spotted lanternflies",
+      "lanternflies",
+      "lanternfly"
+    ],
+    "text": "Spotted lanternflies are insects with spotted wings. They hurt plants and trees.",
+    "audio": true
+  },
+  {
+    "k": "struggled",
+    "t": "struggled",
+    "kind": "word",
+    "forms": [
+      "struggled"
+    ],
+    "text": "Struggled means had a hard time doing something.",
+    "audio": true
+  },
+  {
+    "k": "passersby",
+    "t": "Passersby",
+    "kind": "word",
+    "forms": [
+      "Passersby"
+    ],
+    "text": "Passersby are people who walk past a place.",
+    "audio": true
+  },
+  {
+    "k": "took-notice",
+    "t": "took notice",
+    "kind": "phrase",
+    "forms": [
+      "took notice"
+    ],
+    "text": "To take notice means to see something and pay attention to it.",
+    "audio": true
+  },
+  {
+    "k": "equipment",
+    "t": "equipment",
+    "kind": "word",
+    "forms": [
+      "equipment"
+    ],
+    "text": "Equipment is the tools and gear you need for a job.",
+    "audio": true
+  },
+  {
+    "k": "invasive-species",
+    "t": "invasive species",
+    "kind": "word",
+    "forms": [
+      "invasive species"
+    ],
+    "text": "An invasive species is a kind of plant or animal that came from far away. It spreads fast and harms the new place.",
+    "audio": true
+  },
+  {
+    "k": "native",
+    "t": "native",
+    "kind": "word",
+    "forms": [
+      "native"
+    ],
+    "text": "Native means from a place originally. These bugs are native to China.",
+    "audio": true
+  },
+  {
+    "k": "china",
+    "t": "China",
+    "kind": "name",
+    "forms": [
+      "China"
+    ],
+    "text": "China is a big country in Asia, far across the ocean from the United States.",
+    "audio": true
+  },
+  {
+    "k": "eastern-united-states",
+    "t": "eastern United States",
+    "kind": "name",
+    "forms": [
+      "eastern United States"
+    ],
+    "text": "The eastern United States is the half of the country on the Atlantic Ocean side.",
+    "audio": true
+  },
+  {
+    "k": "insects",
+    "t": "insects",
+    "kind": "word",
+    "forms": [
+      "insects"
+    ],
+    "text": "Insects are small animals with six legs, like ants and bees.",
+    "audio": true
+  },
+  {
+    "k": "harmful",
+    "t": "harmful",
+    "kind": "word",
+    "forms": [
+      "harmful"
+    ],
+    "text": "Harmful means able to hurt something.",
+    "audio": true
+  },
+  {
+    "k": "disturb",
+    "t": "disturb",
+    "kind": "word",
+    "forms": [
+      "disturb"
+    ],
+    "text": "To disturb something is to mess it up or upset it.",
+    "audio": true
+  },
+  {
+    "k": "ecosystems",
+    "t": "ecosystems",
+    "kind": "word",
+    "forms": [
+      "ecosystems"
+    ],
+    "text": "An ecosystem is all the living things in a place and how they depend on each other.",
+    "audio": true
+  },
+  {
+    "k": "officials",
+    "t": "officials",
+    "kind": "word",
+    "forms": [
+      "officials"
+    ],
+    "text": "Officials are people who work for the government.",
+    "audio": true
+  },
+  {
+    "k": "urged",
+    "t": "urged",
+    "kind": "word",
+    "forms": [
+      "urged"
+    ],
+    "text": "Urged means strongly asked people to do something.",
+    "audio": true
+  },
+  {
+    "k": "pests",
+    "t": "pests",
+    "kind": "word",
+    "forms": [
+      "pests"
+    ],
+    "text": "Pests are bugs or animals that cause trouble for people or plants.",
+    "audio": true
+  },
+  {
+    "k": "courtyard",
+    "t": "courtyard",
+    "kind": "word",
+    "forms": [
+      "courtyard"
+    ],
+    "text": "A courtyard is an open space with walls around it, like at a school.",
+    "audio": true
+  },
+  {
+    "k": "mission",
+    "t": "mission",
+    "kind": "word",
+    "forms": [
+      "mission"
+    ],
+    "text": "A mission is an important job or goal.",
+    "audio": true
+  },
+  {
+    "k": "trapped",
+    "t": "trapped",
+    "kind": "word",
+    "forms": [
+      "trapped"
+    ],
+    "text": "Trapped means caught so it could not get away.",
+    "audio": true
+  },
+  {
+    "k": "squashed",
+    "t": "squashed",
+    "kind": "word",
+    "forms": [
+      "squashed"
+    ],
+    "text": "Squashed means pressed flat.",
+    "audio": true
+  },
+  {
+    "k": "milkweed",
+    "t": "milkweed",
+    "kind": "name",
+    "forms": [
+      "milkweed"
+    ],
+    "text": "Milkweed is a tall plant with a milky juice. Monarch butterflies love it.",
+    "audio": true
+  },
+  {
+    "k": "pollinators",
+    "t": "pollinators",
+    "kind": "word",
+    "forms": [
+      "pollinators"
+    ],
+    "text": "Pollinators are animals, like bees and butterflies, that carry pollen from flower to flower. That helps plants make seeds.",
+    "audio": true
+  },
+  {
+    "k": "monarch-butterflies",
+    "t": "monarch butterflies",
+    "kind": "name",
+    "forms": [
+      "monarch butterflies"
+    ],
+    "text": "Monarch butterflies are orange and black butterflies. They travel very far each year.",
+    "audio": true
+  },
+  {
+    "k": "eventually",
+    "t": "Eventually",
+    "kind": "word",
+    "forms": [
+      "Eventually"
+    ],
+    "text": "Eventually means after some time had passed.",
+    "audio": true
+  },
+  {
+    "k": "paid-off",
+    "t": "paid off",
+    "kind": "phrase",
+    "forms": [
+      "paid off"
+    ],
+    "text": "Paid off means worked out well in the end.",
+    "audio": true
+  },
+  {
+    "k": "sustainability-coordinator",
+    "t": "sustainability coordinator",
+    "kind": "phrase",
+    "forms": [
+      "sustainability coordinator"
+    ],
+    "text": "A sustainability coordinator is a person who helps a school care for nature and use less.",
+    "audio": true
+  },
+  {
+    "k": "purchased",
+    "t": "purchased",
+    "kind": "word",
+    "forms": [
+      "purchased"
+    ],
+    "text": "Purchased means bought.",
+    "audio": true
+  },
+  {
+    "k": "recess",
+    "t": "recess",
+    "kind": "word",
+    "forms": [
+      "recess"
+    ],
+    "text": "Recess is the break at school when kids go out to play.",
+    "audio": true
+  },
+  {
+    "k": "individual",
+    "t": "individual",
+    "kind": "word",
+    "forms": [
+      "individual"
+    ],
+    "text": "An individual project is one you do by yourself.",
+    "audio": true
+  },
+  {
+    "k": "initially",
+    "t": "Initially",
+    "kind": "word",
+    "forms": [
+      "Initially"
+    ],
+    "text": "Initially means at the start.",
+    "audio": true
+  },
+  {
+    "k": "hatch",
+    "t": "hatch",
+    "kind": "word",
+    "forms": [
+      "hatch"
+    ],
+    "text": "To hatch is to come out of an egg.",
+    "audio": true
+  },
+  {
+    "k": "cider",
+    "t": "cider",
+    "kind": "word",
+    "forms": [
+      "cider"
+    ],
+    "text": "Cider is a drink made from apples.",
+    "audio": true
+  },
+  {
+    "k": "service-project",
+    "t": "service project",
+    "kind": "phrase",
+    "forms": [
+      "service project"
+    ],
+    "text": "A service project is a job you do to help other people or your town.",
+    "audio": true
+  },
+  {
+    "k": "well-being",
+    "t": "well-being",
+    "kind": "word",
+    "forms": [
+      "well-being"
+    ],
+    "text": "Well-being means being healthy and happy.",
+    "audio": true
+  }
+]
