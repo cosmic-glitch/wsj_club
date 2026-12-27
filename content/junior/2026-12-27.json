@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-27",
+  "title": "Can you ruin the wonder of “Harry Potter”?",
+  "articleUrl": "https://www.economist.com/culture/2026/12/26/can-you-ruin-the-wonder-of-harry-potter",
+  "articlePageUrl": "/articles/junior/2026-12-27.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "faithful",
+      "partOfSpeech": "adjective",
+      "pronunciation": "FAYTH-ful",
+      "articleQuote": "its faithful adaptation of J.K. Rowling’s novels",
+      "meaning": "Faithful has two meanings. It can mean loyal, like a faithful friend who always sticks by you. It can also mean true to the original, staying close to the real thing. In the article, the TV show is faithful because it copies the books closely instead of changing the story.",
+      "examples": [
+        "My dog is faithful and waits at the door every day after school.",
+        "The movie was faithful to the book, so the ending was the same."
+      ]
+    },
+    {
+      "word": "squabble",
+      "partOfSpeech": "verb",
+      "pronunciation": "SKWOB-ul",
+      "articleQuote": "fans are squabbling over which Gryffindor common room is more realistic",
+      "meaning": "To squabble means to argue noisily about something small or silly. A squabble is not a big fight. In the article, fans argue over small details, like which version of a room looks more real.",
+      "examples": [
+        "My brother and I squabble about who gets the front seat.",
+        "The team squabbled over whose turn it was to pick the game."
+      ]
+    },
+    {
+      "word": "mesmerising",
+      "partOfSpeech": "adjective",
+      "pronunciation": "MEZ-muh-ry-zing",
+      "articleQuote": "mesmerising set design",
+      "meaning": "Mesmerising (spelled mesmerizing in the US) means so interesting or beautiful that you cannot look away. It is as if the thing casts a spell on you. In the article, the sets are so detailed that viewers stare at them.",
+      "examples": [
+        "The mesmerising fireworks made everyone go quiet.",
+        "I watched the mesmerising ripples spread across the pond."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Currency",
+      "articleQuote": "That’s roughly 41m in Galleons, or wizard currency",
+      "meaning": "Why can't you pay for a snack at a movie theater with Galleons?\n\nA **currency** is the kind of money a country or place uses. The US uses dollars. Britain uses pounds. In the Harry Potter books, wizards use gold Galleons. A shop will only take the money its customers agree is worth something.\n\nDifferent currencies are worth different amounts, so you can swap one for another. The price of one currency in another is the **exchange rate**. If one pound buys about one and a quarter dollars, then a toy that costs 10 pounds costs about 12 and a half dollars. Think of trading cards: one rare card might be worth three common ones.\n\nThe article jokes that $200 million is about 41 million Galleons. That is just the exchange rate in a made-up world. The takeaway: money only has value because people agree on it, and a currency's value is always measured against another."
+    },
+    {
+      "name": "Merchandise",
+      "articleQuote": "have not tired of the endless lines of merchandise",
+      "meaning": "Why does a movie that you watch for two hours also sell you a lunchbox?\n\n**Merchandise** is the stuff a company sells that is based on a story or brand: toys, T-shirts, mugs, backpacks and candy. Fans buy it to feel part of the story they love.\n\nThink of a sports team. The game is the main show, but the team also sells jerseys, caps and foam fingers. Those often earn a lot of money, sometimes as much as the games.\n\nThat is why the article says a small change, like making chocolate frog boxes pink, can look like a ploy to sell more in gift shops. A new design makes fans buy a new version of something they already own. The takeaway: for a big story, the show can be only part of how it makes money."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why does the article say the new show is slow?",
+      "options": ["It adds extra scenes and details from the books", "It skips most of the story", "It has no magic at all", "It is only one episode long"],
+      "answerIndex": 0,
+      "explanation": "The slower pace of TV lets it include extra details, so it takes a long time for things to happen."
+    },
+    {
+      "question": "What does the article mean by a \"faithful\" adaptation?",
+      "options": ["It stays close to the books", "It is loyal to the actors", "It is shown on Christmas Day", "It changes the ending"],
+      "answerIndex": 0,
+      "explanation": "Most of the dialogue and details are lifted straight out of the book."
+    },
+    {
+      "question": "What is merchandise?",
+      "options": ["Products like toys and shirts based on a story", "The scripts for a show", "The ticket price for a theme park", "A review of a movie"],
+      "answerIndex": 0,
+      "explanation": "Merchandise is the stuff sold that is based on a story or brand."
+    },
+    {
+      "question": "What do fans squabble about, according to the article?",
+      "options": ["Small details, like which common room looks more realistic", "Who should pay for the show", "Whether to read the books", "Which theme park is biggest"],
+      "answerIndex": 0,
+      "explanation": "Fans squabble, or argue over small things, such as the Gryffindor common room."
+    },
+    {
+      "question": "What is the article's guess about whether the franchise can be ruined?",
+      "options": ["It has survived other troubles and fans still buy things", "It is certainly ruined", "Nobody watches the show", "The theme parks have closed"],
+      "answerIndex": 0,
+      "explanation": "The franchise has survived boycotts and a weak sequel, and fans still flock to theme parks."
+    }
+  ]
+}

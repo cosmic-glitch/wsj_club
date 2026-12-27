@@ -1,0 +1,485 @@
+[
+  {
+    "k": "faithful",
+    "t": "faithful",
+    "kind": "vocab",
+    "pron": "FAYTH-ful",
+    "forms": [
+      "faithful"
+    ],
+    "text": "Faithful can mean loyal, or true to the original. Here the show copies the books closely.",
+    "audio": true
+  },
+  {
+    "k": "squabble",
+    "t": "squabbling",
+    "kind": "vocab",
+    "pron": "SKWOB-ul",
+    "forms": [
+      "squabbling"
+    ],
+    "text": "To squabble is to argue noisily over something small. Fans argue about little details.",
+    "audio": true
+  },
+  {
+    "k": "mesmerising",
+    "t": "mesmerising",
+    "kind": "vocab",
+    "pron": "MEZ-muh-ry-zing",
+    "forms": [
+      "mesmerising"
+    ],
+    "text": "Mesmerising means so beautiful or interesting that you cannot look away, as if under a spell.",
+    "audio": true
+  },
+  {
+    "k": "stupefying",
+    "t": "stupefying",
+    "kind": "word",
+    "forms": [
+      "stupefying"
+    ],
+    "text": "Stupefying means so big or surprising that it leaves you stunned. The huge cost of the show shocks people.",
+    "audio": true
+  },
+  {
+    "k": "reboot",
+    "t": "reboot",
+    "kind": "word",
+    "forms": [
+      "reboot"
+    ],
+    "text": "A reboot is a fresh start of an old story, told again with new actors and a new look.",
+    "audio": true
+  },
+  {
+    "k": "hbo",
+    "t": "HBO",
+    "kind": "name",
+    "forms": [
+      "HBO"
+    ],
+    "text": "HBO is an American company that makes TV shows. It made this new Harry Potter series.",
+    "audio": true
+  },
+  {
+    "k": "muggles",
+    "t": "Muggles",
+    "kind": "name",
+    "forms": [
+      "Muggles"
+    ],
+    "text": "In the books, Muggles are people with no magic, like most of us.",
+    "audio": true
+  },
+  {
+    "k": "galleons",
+    "t": "Galleons",
+    "kind": "name",
+    "forms": [
+      "Galleons"
+    ],
+    "text": "Galleons are the gold coins wizards use as money in Harry Potter. They are made up.",
+    "audio": true
+  },
+  {
+    "k": "dobby",
+    "t": "Dobby",
+    "kind": "name",
+    "forms": [
+      "Dobby"
+    ],
+    "text": "Dobby is a house-elf in the books who is freed from his master and works for pay.",
+    "audio": true
+  },
+  {
+    "k": "novels",
+    "t": "novels",
+    "kind": "word",
+    "forms": [
+      "novels"
+    ],
+    "text": "Novels are long made-up stories published as books.",
+    "audio": true
+  },
+  {
+    "k": "inventiveness",
+    "t": "inventiveness",
+    "kind": "word",
+    "forms": [
+      "inventiveness"
+    ],
+    "text": "Inventiveness is the skill of coming up with new and clever ideas.",
+    "audio": true
+  },
+  {
+    "k": "clangers",
+    "t": "clangers",
+    "kind": "word",
+    "forms": [
+      "clangers"
+    ],
+    "text": "A clanger is an embarrassing mistake. Here it means a clumsy line in the writing.",
+    "audio": true
+  },
+  {
+    "k": "simile",
+    "t": "simile",
+    "kind": "word",
+    "forms": [
+      "simile"
+    ],
+    "text": "A simile compares two things using like or as, such as red to green faster than traffic lights.",
+    "audio": true
+  },
+  {
+    "k": "blockbuster",
+    "t": "blockbuster",
+    "kind": "word",
+    "forms": [
+      "blockbuster"
+    ],
+    "text": "A blockbuster is a hugely popular and expensive movie.",
+    "audio": true
+  },
+  {
+    "k": "dursleys",
+    "t": "Dursleys",
+    "kind": "name",
+    "forms": [
+      "Dursleys"
+    ],
+    "text": "The Dursleys are the unkind family who raise Harry before he goes to Hogwarts.",
+    "audio": true
+  },
+  {
+    "k": "hogwarts",
+    "t": "Hogwarts",
+    "kind": "name",
+    "forms": [
+      "Hogwarts"
+    ],
+    "text": "Hogwarts is the school of magic where Harry studies.",
+    "audio": true
+  },
+  {
+    "k": "reinstate",
+    "t": "reinstate",
+    "kind": "word",
+    "forms": [
+      "reinstate"
+    ],
+    "text": "To reinstate something is to bring back what was taken out. The show puts back details the films cut.",
+    "audio": true
+  },
+  {
+    "k": "manoeuvring",
+    "t": "manoeuvring",
+    "kind": "word",
+    "forms": [
+      "manoeuvring"
+    ],
+    "text": "Manoeuvring means moving something large with care through a tight space.",
+    "audio": true
+  },
+  {
+    "k": "london-underground",
+    "t": "London Underground",
+    "kind": "name",
+    "forms": [
+      "London Underground"
+    ],
+    "text": "The London Underground is the city's subway train system.",
+    "audio": true
+  },
+  {
+    "k": "period-drama",
+    "t": "period drama",
+    "kind": "phrase",
+    "forms": [
+      "period drama"
+    ],
+    "text": "A period drama is a show set in an earlier time, with the clothes and objects of that time.",
+    "audio": true
+  },
+  {
+    "k": "aggressively",
+    "t": "aggressively",
+    "kind": "word",
+    "forms": [
+      "aggressively"
+    ],
+    "text": "Here aggressively means very strongly and on purpose, so no one can miss the 1990s look.",
+    "audio": true
+  },
+  {
+    "k": "newfangled",
+    "t": "newfangled",
+    "kind": "word",
+    "forms": [
+      "newfangled"
+    ],
+    "text": "Newfangled describes something new that older people find strange.",
+    "audio": true
+  },
+  {
+    "k": "world-wide-web",
+    "t": "world wide web",
+    "kind": "word",
+    "forms": [
+      "world wide web"
+    ],
+    "text": "The world wide web is the system of websites we use on the internet. In the 1990s it was brand new.",
+    "audio": true
+  },
+  {
+    "k": "nods",
+    "t": "Nods",
+    "kind": "phrase",
+    "forms": [
+      "Nods"
+    ],
+    "text": "A nod to something is a small hint that shows you remember it.",
+    "audio": true
+  },
+  {
+    "k": "dormitory",
+    "t": "dormitory",
+    "kind": "word",
+    "forms": [
+      "dormitory"
+    ],
+    "text": "A dormitory is a big bedroom where many people sleep.",
+    "audio": true
+  },
+  {
+    "k": "secretly",
+    "t": "secretly",
+    "kind": "word",
+    "forms": [
+      "secretly"
+    ],
+    "text": "Secretly means in a hidden way, so others do not know.",
+    "audio": true
+  },
+  {
+    "k": "fresh",
+    "t": "fresh",
+    "kind": "word",
+    "forms": [
+      "fresh"
+    ],
+    "text": "Fresh here means new and different, not fresh like food.",
+    "audio": true
+  },
+  {
+    "k": "acceptance-letters",
+    "t": "acceptance letters",
+    "kind": "phrase",
+    "forms": [
+      "acceptance letters"
+    ],
+    "text": "An acceptance letter says you have been admitted to a school.",
+    "audio": true
+  },
+  {
+    "k": "fleshed-out",
+    "t": "fleshed out",
+    "kind": "phrase",
+    "forms": [
+      "fleshed out"
+    ],
+    "text": "To flesh out a character is to add details so they seem more real.",
+    "audio": true
+  },
+  {
+    "k": "caricature",
+    "t": "caricature",
+    "kind": "word",
+    "forms": [
+      "caricature"
+    ],
+    "text": "A caricature is a silly exaggeration of a person, with their worst traits blown up.",
+    "audio": true
+  },
+  {
+    "k": "grotesque",
+    "t": "grotesque",
+    "kind": "word",
+    "forms": [
+      "grotesque"
+    ],
+    "text": "Grotesque means ugly or strange in a shocking way.",
+    "audio": true
+  },
+  {
+    "k": "curses",
+    "t": "curses",
+    "kind": "word",
+    "forms": [
+      "curses"
+    ],
+    "text": "Here curses means swears, saying a rude word, not casting a spell.",
+    "audio": true
+  },
+  {
+    "k": "potters",
+    "t": "potters",
+    "kind": "word",
+    "forms": [
+      "potters"
+    ],
+    "text": "To potter is to move slowly, doing small things. It is also a pun on Potter.",
+    "audio": true
+  },
+  {
+    "k": "buttressed",
+    "t": "buttressed",
+    "kind": "word",
+    "forms": [
+      "buttressed"
+    ],
+    "text": "Buttressed means supported and made stronger.",
+    "audio": true
+  },
+  {
+    "k": "cinematic",
+    "t": "cinematic",
+    "kind": "word",
+    "forms": [
+      "cinematic"
+    ],
+    "text": "Cinematic means like a movie, with big, grand looks.",
+    "audio": true
+  },
+  {
+    "k": "bewitched",
+    "t": "bewitched",
+    "kind": "word",
+    "forms": [
+      "bewitched"
+    ],
+    "text": "Bewitched means put under a spell.",
+    "audio": true
+  },
+  {
+    "k": "sorting-hat",
+    "t": "sorting hat",
+    "kind": "word",
+    "forms": [
+      "sorting hat"
+    ],
+    "text": "In the books the Sorting Hat decides which house each new student joins.",
+    "audio": true
+  },
+  {
+    "k": "revamp",
+    "t": "revamp",
+    "kind": "word",
+    "forms": [
+      "revamp"
+    ],
+    "text": "A revamp is a remake that gives something a new look.",
+    "audio": true
+  },
+  {
+    "k": "squashy",
+    "t": "squashy",
+    "kind": "word",
+    "forms": [
+      "squashy"
+    ],
+    "text": "Squashy means soft and easy to squeeze.",
+    "audio": true
+  },
+  {
+    "k": "inevitable",
+    "t": "inevitable",
+    "kind": "word",
+    "forms": [
+      "inevitable"
+    ],
+    "text": "Inevitable means sure to happen. Comparing the show with the movies cannot be avoided.",
+    "audio": true
+  },
+  {
+    "k": "joyless-slog",
+    "t": "joyless slog",
+    "kind": "phrase",
+    "forms": [
+      "joyless slog"
+    ],
+    "text": "A slog is a long, tiring task. A joyless slog is one with no fun in it.",
+    "audio": true
+  },
+  {
+    "k": "forum",
+    "t": "forum",
+    "kind": "word",
+    "forms": [
+      "forum"
+    ],
+    "text": "A forum is a website where people post and talk about a topic.",
+    "audio": true
+  },
+  {
+    "k": "boycotts",
+    "t": "boycotts",
+    "kind": "word",
+    "forms": [
+      "boycotts"
+    ],
+    "text": "A boycott is when people refuse to buy or support something to protest.",
+    "audio": true
+  },
+  {
+    "k": "nonsensical",
+    "t": "nonsensical",
+    "kind": "word",
+    "forms": [
+      "nonsensical"
+    ],
+    "text": "Nonsensical means making no sense.",
+    "audio": true
+  },
+  {
+    "k": "sequel",
+    "t": "sequel",
+    "kind": "word",
+    "forms": [
+      "sequel"
+    ],
+    "text": "A sequel is a story that comes after an earlier one.",
+    "audio": true
+  },
+  {
+    "k": "flock",
+    "t": "flock",
+    "kind": "word",
+    "forms": [
+      "flock"
+    ],
+    "text": "To flock means to go somewhere in large numbers, like birds.",
+    "audio": true
+  },
+  {
+    "k": "merchandise",
+    "t": "merchandise",
+    "kind": "word",
+    "forms": [
+      "merchandise"
+    ],
+    "text": "Merchandise is stuff sold that is based on a story, like toys and shirts.",
+    "audio": true
+  },
+  {
+    "k": "ploy",
+    "t": "ploy",
+    "kind": "word",
+    "forms": [
+      "ploy"
+    ],
+    "text": "A ploy is a clever trick to get something you want.",
+    "audio": true
+  }
+]
