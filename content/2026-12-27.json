@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-27",
+  "title": "The billable hour’s days are numbered",
+  "articleUrl": "https://www.economist.com/by-invitation/2026/12/26/the-billable-hours-days-are-numbered",
+  "articlePageUrl": "/articles/2026-12-27.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "fabricated",
+      "partOfSpeech": "adjective",
+      "pronunciation": "FAB-rih-kay-tid",
+      "articleQuote": "contained a fabricated quotation from a judge",
+      "meaning": "Fabricated means made up and presented as if it were real. It can describe a lie, an invented quote, or a forged document, and it suggests someone (or something) built the falsehood on purpose or carelessly. Here an AI tool produced a quotation from a judge that no judge ever said, and it ended up in a government report.",
+      "examples": [
+        "The reporter was fired for publishing a fabricated interview.",
+        "Police found that the alibi was fabricated from start to finish."
+      ]
+    },
+    {
+      "word": "scrutinise",
+      "partOfSpeech": "verb",
+      "pronunciation": "SKROO-tih-nyz",
+      "articleQuote": "Company lawyers wanted invoices they could scrutinise.",
+      "meaning": "To scrutinise something is to examine it very closely and carefully, looking for mistakes or things that do not add up. Americans usually spell it scrutinize. Here company lawyers wanted bills detailed enough that they could check every hour charged by an outside law firm.",
+      "examples": [
+        "Inspectors scrutinise every part of a plane before it is cleared to fly.",
+        "She scrutinised the contract for hidden fees before signing."
+      ]
+    },
+    {
+      "word": "contingency",
+      "partOfSpeech": "noun",
+      "pronunciation": "kun-TIN-jun-see",
+      "articleQuote": "It charges flat or contingency fees because, it says, “We should get paid more if we win and less if we lose.”",
+      "meaning": "A contingency is something that depends on an uncertain future event. A contingency fee is a payment that is due only if a particular result happens, such as a lawyer being paid only when the client wins. The word also means a backup plan for the unexpected, as in a contingency plan.",
+      "examples": [
+        "The lawyer worked on contingency, so she earned nothing unless the case was won.",
+        "The team made a contingency plan in case it rained on the day of the race."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Diagnosing versus delivering a known fix",
+      "articleQuote": "distinguished between services that diagnose difficult problems and those that deliver a known fix",
+      "meaning": "Imagine two visits to a doctor. In the first, you need a routine colonoscopy: the procedure is the same every time, so the clinic can print a price in advance. In the second, you arrive with chest pain and nobody yet knows why. The doctor must investigate first, and the treatment, its length and its cost are **unknown** until the cause is found. You cannot sensibly fix a price for that in advance.\n\nThe late business thinker Clayton Christensen noticed that **services come in these two types**: those that diagnose a hard problem and those that deliver a known fix. The article stretches the idea to lawyers, accountants and consultants. When work is **repeatable**, as when an AI-run firm chases unpaid invoices for a small fixed fee, a price per task works well. When the work is a diagnosis, charging by the hour was the old workaround.\n\nWhen you hear that a service costs a lot, ask: is the buyer paying for a known fix, or for someone to work out what is wrong?"
+    },
+    {
+      "name": "Pricing outcomes, and who carries the risk",
+      "articleQuote": "For less predictable work, pricing must reflect outcomes.",
+      "meaning": "When you pay by the hour, **you carry the risk**. If the lawyer takes ten hours or a hundred, you pay either way, and you pay even if the case is lost. Pricing by **outcome** flips this: the firm is paid for the result it promises, so if things go wrong, the firm absorbs the loss. A contingency fee is the classic version: \"we get paid more if we win and less if we lose.\" The article says about a third of McKinsey's revenue is now tied to guaranteed results.\n\nThis only works if the firm can do two hard things. First, it must **judge the odds** of success before it starts, which means studying its own records across thousands of past jobs. Second, it needs **financial reserves** (buffers) to survive the projects that fail. A firm that guesses badly, or has no cushion, can lose money fast.\n\nA useful test for any price: who pays if the work goes badly, the buyer or the seller?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Deloitte refund part of its fee to the Australian government in 2025?",
+      "options": [
+        "The report was delivered late",
+        "The report contained a made-up judge's quotation and references to papers that did not exist",
+        "The report was too short",
+        "The government cancelled the project"
+      ],
+      "answerIndex": 1,
+      "explanation": "A 237-page report had a fabricated quote and fake references, likely caused by an AI model, so Deloitte gave money back."
+    },
+    {
+      "question": "According to the article, why did clients check the hours lawyers billed in the 1970s?",
+      "options": [
+        "Hours were the only thing law firms could legally charge for",
+        "They could not easily judge the quality of the work, so they checked the time spent instead",
+        "Judges required it",
+        "Lawyers refused to share their results"
+      ],
+      "answerIndex": 1,
+      "explanation": "Time became a proxy for quality because clients could not measure the quality of legal work directly."
+    },
+    {
+      "question": "What does \"scrutinise\" mean in \"invoices they could scrutinise\"?",
+      "options": [
+        "Ignore",
+        "Pay quickly",
+        "Examine very closely",
+        "Print"
+      ],
+      "answerIndex": 2,
+      "explanation": "To scrutinise is to look at something closely and carefully, here to check each charge."
+    },
+    {
+      "question": "How does the article say AI has changed the economics of work?",
+      "options": [
+        "It makes every lawyer's hourly rate higher",
+        "When a machine does the first draft, fewer human hours go into the product, so clients question paying for time never spent",
+        "It forces firms to hire more junior staff",
+        "It makes clients trust big firms more"
+      ],
+      "answerIndex": 1,
+      "explanation": "Fewer human hours may be spent, so charging by the hour feels less fair to clients."
+    },
+    {
+      "question": "What makes Bartlit Beck's approach different from most law firms?",
+      "options": [
+        "It charges flat or contingency fees, not hourly, and most of its lawyers are partners",
+        "It uses no computers",
+        "It only takes small-claims cases",
+        "It hires junior lawyers by the dozen"
+      ],
+      "answerIndex": 0,
+      "explanation": "The firm left hourly billing in 1993, so it never needed armies of juniors whose hours a machine could replace."
+    }
+  ]
+}

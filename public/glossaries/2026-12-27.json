@@ -1,0 +1,430 @@
+[
+  {
+    "k": "fabricated",
+    "t": "fabricated",
+    "kind": "vocab",
+    "pron": "FAB-rih-kay-tid",
+    "forms": [
+      "fabricated"
+    ],
+    "text": "Fabricated means made up and presented as if real. Here an AI tool produced a quotation from a judge that no judge ever said, and it ended up in a government report.",
+    "audio": true
+  },
+  {
+    "k": "scrutinise",
+    "t": "scrutinise",
+    "kind": "vocab",
+    "pron": "SKROO-tih-nyz",
+    "forms": [
+      "scrutinise"
+    ],
+    "text": "To scrutinise is to examine something very closely, looking for mistakes. Company lawyers wanted bills detailed enough that they could check every hour charged.",
+    "audio": true
+  },
+  {
+    "k": "contingency",
+    "t": "contingency",
+    "kind": "vocab",
+    "pron": "kun-TIN-jun-see",
+    "forms": [
+      "contingency"
+    ],
+    "text": "A contingency fee is paid only if a particular result happens, such as a lawyer being paid only when the client wins. Contingency also means a backup plan for the unexpected.",
+    "audio": true
+  },
+  {
+    "k": "billable-hour",
+    "t": "billable hour",
+    "kind": "word",
+    "forms": [
+      "billable hour",
+      "billable hour’s"
+    ],
+    "text": "A billable hour is a unit of work a firm charges a client for, usually at a set hourly rate. Lawyers and consultants have long sold their time this way rather than selling a finished result.",
+    "audio": true
+  },
+  {
+    "k": "refunded",
+    "t": "refunded",
+    "kind": "word",
+    "forms": [
+      "refunded"
+    ],
+    "text": "To refund is to give money back to someone who paid it. Deloitte returned part of its fee because its report had errors.",
+    "audio": true
+  },
+  {
+    "k": "quotation",
+    "t": "quotation",
+    "kind": "word",
+    "forms": [
+      "quotation"
+    ],
+    "text": "A quotation is someone's exact words repeated in writing. A fake one is serious because readers trust that the person really said it.",
+    "audio": true
+  },
+  {
+    "k": "gpt-4o",
+    "t": "GPT-4o",
+    "kind": "name",
+    "forms": [
+      "GPT-4o"
+    ],
+    "text": "GPT-4o is an AI language model made by OpenAI. Such models write fluent text but can invent facts and sources that sound real.",
+    "audio": true
+  },
+  {
+    "k": "large-language-models",
+    "t": "large language models",
+    "kind": "word",
+    "forms": [
+      "large language models"
+    ],
+    "text": "A large language model is an AI system trained on huge amounts of text to predict and write language. ChatGPT is one example.",
+    "audio": true
+  },
+  {
+    "k": "professional-services",
+    "t": "professional-services firms",
+    "kind": "word",
+    "forms": [
+      "professional-services firms",
+      "professional-services"
+    ],
+    "text": "Professional services are jobs where people sell expert advice or skilled work, such as law, accounting and consulting. The firms that sell it are professional-services firms.",
+    "audio": true
+  },
+  {
+    "k": "proxy",
+    "t": "proxy",
+    "kind": "word",
+    "forms": [
+      "proxy"
+    ],
+    "text": "A proxy is a stand-in: something you measure because the real thing is too hard to measure. Here clients judged lawyers by hours billed because quality was hard to see.",
+    "audio": true
+  },
+  {
+    "k": "differentiation",
+    "t": "differentiation",
+    "kind": "word",
+    "forms": [
+      "differentiation"
+    ],
+    "text": "Differentiation is what makes one company's product or service stand apart from its rivals. If every firm uses the same AI, it is harder to claim you are different.",
+    "audio": true
+  },
+  {
+    "k": "invoice",
+    "t": "invoices",
+    "kind": "word",
+    "forms": [
+      "invoices",
+      "invoice"
+    ],
+    "text": "An invoice is a bill listing the work done and the money owed. Clients scrutinise it to see what they are paying for.",
+    "audio": true
+  },
+  {
+    "k": "hourly-rate",
+    "t": "hourly rate",
+    "kind": "word",
+    "forms": [
+      "hourly rate",
+      "hourly rates"
+    ],
+    "text": "An hourly rate is the price charged for each hour of work. Famous firms charged higher rates, and clients took that as a sign of quality.",
+    "audio": true
+  },
+  {
+    "k": "bargain",
+    "t": "bargain",
+    "kind": "word",
+    "forms": [
+      "bargain"
+    ],
+    "text": "Here a bargain is an unspoken deal between two sides: clients pay for time, and in return they trust that more hours mean more care. AI is breaking that deal.",
+    "audio": true
+  },
+  {
+    "k": "economics",
+    "t": "economics",
+    "kind": "word",
+    "forms": [
+      "economics"
+    ],
+    "text": "Here economics means how costs, prices and effort work out in an activity. AI changes how much human time a piece of work needs, and so what it costs.",
+    "audio": true
+  },
+  {
+    "k": "bakerm",
+    "t": "Baker McKenzie",
+    "kind": "name",
+    "forms": [
+      "Baker McKenzie"
+    ],
+    "text": "Baker McKenzie is one of the largest law firms in the world, with offices in many countries.",
+    "audio": true
+  },
+  {
+    "k": "ubs",
+    "t": "UBS",
+    "kind": "name",
+    "forms": [
+      "UBS"
+    ],
+    "text": "UBS is a large Swiss bank. It now makes outside law firms ask permission before using AI on its work.",
+    "audio": true
+  },
+  {
+    "k": "default",
+    "t": "default",
+    "kind": "word",
+    "forms": [
+      "default"
+    ],
+    "text": "Here default means the usual choice that applies unless something else is picked. Baker McKenzie stopped making hourly billing its normal way of charging.",
+    "audio": true
+  },
+  {
+    "k": "metric",
+    "t": "metric",
+    "kind": "word",
+    "forms": [
+      "metric"
+    ],
+    "text": "A metric is a number used to measure how well something is going. The firm's chair said hourly rate is not the right metric of value.",
+    "audio": true
+  },
+  {
+    "k": "clayton-christensen",
+    "t": "Clayton Christensen",
+    "kind": "name",
+    "forms": [
+      "Clayton Christensen",
+      "Christensen"
+    ],
+    "text": "Clayton Christensen was a Harvard Business School professor famous for studying how new technologies disrupt established companies.",
+    "audio": true
+  },
+  {
+    "k": "diagnose",
+    "t": "diagnose",
+    "kind": "word",
+    "forms": [
+      "diagnose"
+    ],
+    "text": "To diagnose is to work out the cause of a problem, as a doctor does with an illness. Diagnosis comes before any fix can be priced.",
+    "audio": true
+  },
+  {
+    "k": "colonoscopy",
+    "t": "colonoscopy",
+    "kind": "word",
+    "forms": [
+      "colonoscopy"
+    ],
+    "text": "A colonoscopy is a routine medical check of the large intestine using a thin camera. It is a standard procedure, so its price can be set in advance.",
+    "audio": true
+  },
+  {
+    "k": "angioplasty",
+    "t": "angioplasty",
+    "kind": "word",
+    "forms": [
+      "angioplasty"
+    ],
+    "text": "Angioplasty is a standard heart procedure that opens a blocked blood vessel. Like a colonoscopy, it is repeatable and easy to price.",
+    "audio": true
+  },
+  {
+    "k": "root-cause",
+    "t": "root cause",
+    "kind": "word",
+    "forms": [
+      "root cause"
+    ],
+    "text": "A root cause is the original reason behind a problem, not just its symptoms. With chest pain, the root cause may be unknown at first.",
+    "audio": true
+  },
+  {
+    "k": "repeatable",
+    "t": "repeatable",
+    "kind": "word",
+    "forms": [
+      "repeatable"
+    ],
+    "text": "Repeatable work is done the same way again and again. Because it is predictable, a firm can charge one price per task.",
+    "audio": true
+  },
+  {
+    "k": "small-claims",
+    "t": "small-claims court",
+    "kind": "word",
+    "forms": [
+      "small-claims court"
+    ],
+    "text": "Small-claims court is a simpler court for disputes over modest sums of money, where people can often argue their own cases.",
+    "audio": true
+  },
+  {
+    "k": "claim",
+    "t": "claim",
+    "kind": "word",
+    "forms": [
+      "claim"
+    ],
+    "text": "Here a claim is a formal demand for money owed, brought to court. The consultant claimed an unpaid debt of £7,000.",
+    "audio": true
+  },
+  {
+    "k": "witness-statements",
+    "t": "witness statements",
+    "kind": "word",
+    "forms": [
+      "witness statements"
+    ],
+    "text": "A witness statement is a written account from someone who saw or knows about the events in a case, prepared for use in court.",
+    "audio": true
+  },
+  {
+    "k": "barrister",
+    "t": "barrister",
+    "kind": "word",
+    "forms": [
+      "barrister"
+    ],
+    "text": "In Britain, a barrister is a lawyer who argues cases in court, often hired by another lawyer on the client's behalf.",
+    "audio": true
+  },
+  {
+    "k": "high-street",
+    "t": "High-street",
+    "kind": "word",
+    "forms": [
+      "High-street"
+    ],
+    "text": "In Britain, the high street is the main shopping street of a town. High-street law firms are ordinary local firms that serve the public.",
+    "audio": true
+  },
+  {
+    "k": "guaranteed",
+    "t": "guaranteed",
+    "kind": "word",
+    "forms": [
+      "guaranteed"
+    ],
+    "text": "Guaranteed means promised for certain. McKinsey ties part of its pay to results it guarantees to deliver.",
+    "audio": true
+  },
+  {
+    "k": "mckinsey",
+    "t": "McKinsey",
+    "kind": "name",
+    "forms": [
+      "McKinsey"
+    ],
+    "text": "McKinsey is one of the world's best-known management consulting firms, advising companies and governments.",
+    "audio": true
+  },
+  {
+    "k": "reserves",
+    "t": "reserves",
+    "kind": "word",
+    "forms": [
+      "reserves"
+    ],
+    "text": "Financial reserves are money saved to cover losses. A firm that bets on outcomes needs reserves in case a project fails.",
+    "audio": true
+  },
+  {
+    "k": "litigation",
+    "t": "litigation",
+    "kind": "word",
+    "forms": [
+      "litigation"
+    ],
+    "text": "Litigation is the process of taking or defending a legal case in court. A litigation firm specialises in this.",
+    "audio": true
+  },
+  {
+    "k": "kirkland",
+    "t": "Kirkland & Ellis",
+    "kind": "name",
+    "forms": [
+      "Kirkland & Ellis"
+    ],
+    "text": "Kirkland & Ellis is a very large American law firm. Bartlit Beck's founders left it in 1993.",
+    "audio": true
+  },
+  {
+    "k": "flat-fees",
+    "t": "flat",
+    "kind": "word",
+    "forms": [
+      "flat"
+    ],
+    "text": "A flat fee is one fixed price for a job, no matter how many hours it takes.",
+    "audio": true
+  },
+  {
+    "k": "juniors",
+    "t": "juniors",
+    "kind": "word",
+    "forms": [
+      "juniors"
+    ],
+    "text": "Juniors are the least experienced lawyers in a firm, who often do routine research and drafting. Those are the tasks AI can now do.",
+    "audio": true
+  },
+  {
+    "k": "partners",
+    "t": "partners",
+    "kind": "word",
+    "forms": [
+      "partners"
+    ],
+    "text": "In a law firm, partners are the senior lawyers who co-own the business and make the big decisions.",
+    "audio": true
+  },
+  {
+    "k": "assignments",
+    "t": "assignments",
+    "kind": "word",
+    "forms": [
+      "assignments"
+    ],
+    "text": "Assignments here means individual jobs a firm does for clients. Studying thousands of them shows how often each kind goes as promised.",
+    "audio": true
+  },
+  {
+    "k": "buffers",
+    "t": "buffers",
+    "kind": "word",
+    "forms": [
+      "buffers"
+    ],
+    "text": "A buffer is a cushion that absorbs shocks, here extra money kept in reserve to survive a project going badly.",
+    "audio": true
+  },
+  {
+    "k": "fool-proof",
+    "t": "fool-proof",
+    "kind": "word",
+    "forms": [
+      "fool-proof"
+    ],
+    "text": "Fool-proof means so well designed that it cannot fail. The author doubts that dropping the billable hour is entirely so.",
+    "audio": true
+  },
+  {
+    "k": "ditching",
+    "t": "ditching",
+    "kind": "word",
+    "forms": [
+      "ditching"
+    ],
+    "text": "To ditch something is to get rid of it. Here, firms would abandon hourly billing altogether.",
+    "audio": true
+  }
+]
