@@ -1,0 +1,478 @@
+[
+  {
+    "k": "quell",
+    "t": "quell",
+    "kind": "vocab",
+    "pron": "KWEL",
+    "forms": [
+      "quell"
+    ],
+    "text": "To quell is to calm something down or stop it. Higher fuel prices did not stop people from wanting cruises.",
+    "audio": true
+  },
+  {
+    "k": "exclusive",
+    "t": "Exclusive",
+    "kind": "vocab",
+    "pron": "ik-SKLOO-siv",
+    "forms": [
+      "Exclusive"
+    ],
+    "text": "Exclusive means kept for only certain people. These beaches are only for the cruise line's passengers.",
+    "audio": true
+  },
+  {
+    "k": "swell",
+    "t": "swell",
+    "kind": "vocab",
+    "pron": "SWEL",
+    "forms": [
+      "swell"
+    ],
+    "text": "To swell is to grow bigger. The number of cruise passengers is expected to grow a lot.",
+    "audio": true
+  },
+  {
+    "k": "supersize",
+    "t": "Supersize",
+    "kind": "word",
+    "forms": [
+      "Supersize"
+    ],
+    "text": "Supersize means much bigger than normal, like a giant soda. These ships are far bigger than old ones.",
+    "audio": true
+  },
+  {
+    "k": "vessels",
+    "t": "vessels",
+    "kind": "word",
+    "forms": [
+      "vessels",
+      "vessel"
+    ],
+    "text": "A vessel is a ship or large boat.",
+    "audio": true
+  },
+  {
+    "k": "luring",
+    "t": "luring",
+    "kind": "word",
+    "forms": [
+      "luring"
+    ],
+    "text": "To lure is to attract someone with something tempting. Big ships with lots of fun draw in passengers.",
+    "audio": true
+  },
+  {
+    "k": "saint-nazaire",
+    "t": "Saint-Nazaire",
+    "kind": "name",
+    "forms": [
+      "Saint-Nazaire"
+    ],
+    "text": "Saint-Nazaire is a port town on the coast of France where huge ships are built.",
+    "audio": true
+  },
+  {
+    "k": "heaving",
+    "t": "heaving",
+    "kind": "word",
+    "forms": [
+      "heaving"
+    ],
+    "text": "Heaving here means packed with people. The party was crowded and busy.",
+    "audio": true
+  },
+  {
+    "k": "revellers",
+    "t": "revellers",
+    "kind": "word",
+    "forms": [
+      "revellers"
+    ],
+    "text": "Revellers are people at a lively party, celebrating and having fun.",
+    "audio": true
+  },
+  {
+    "k": "msc-world-asia",
+    "t": "MSC World Asia",
+    "kind": "name",
+    "forms": [
+      "MSC World Asia"
+    ],
+    "text": "The MSC World Asia is a giant cruise ship with 22 decks, built in France.",
+    "audio": true
+  },
+  {
+    "k": "deck",
+    "t": "deck",
+    "kind": "word",
+    "forms": [
+      "deck",
+      "decks",
+      "22-deck"
+    ],
+    "text": "A deck is one floor of a ship.",
+    "audio": true
+  },
+  {
+    "k": "dominated-the-skyline",
+    "t": "dominated the skyline",
+    "kind": "phrase",
+    "forms": [
+      "dominated the skyline"
+    ],
+    "text": "To dominate the skyline means to be so big that it is the first thing you see against the sky.",
+    "audio": true
+  },
+  {
+    "k": "chantiers",
+    "t": "Chantiers de l’Atlantique",
+    "kind": "name",
+    "forms": [
+      "Chantiers de l’Atlantique"
+    ],
+    "text": "Chantiers de l’Atlantique is a French shipbuilder, a company that builds big ships.",
+    "audio": true
+  },
+  {
+    "k": "immensity",
+    "t": "immensity",
+    "kind": "word",
+    "forms": [
+      "immensity"
+    ],
+    "text": "Immensity means huge size. The ship is so big it is hard to picture.",
+    "audio": true
+  },
+  {
+    "k": "crew",
+    "t": "crew",
+    "kind": "word",
+    "forms": [
+      "crew"
+    ],
+    "text": "The crew are the workers who run the ship, like cooks, cleaners, and sailors.",
+    "audio": true
+  },
+  {
+    "k": "boasts",
+    "t": "boasts",
+    "kind": "word",
+    "forms": [
+      "boasts"
+    ],
+    "text": "To boast here means to have something impressive. The ship has many restaurants and pools.",
+    "audio": true
+  },
+  {
+    "k": "desalinated",
+    "t": "desalinated",
+    "kind": "word",
+    "forms": [
+      "desalinated"
+    ],
+    "text": "Desalinated water is sea water with the salt taken out, so people can drink it.",
+    "audio": true
+  },
+  {
+    "k": "liner",
+    "t": "liner",
+    "kind": "word",
+    "forms": [
+      "liner"
+    ],
+    "text": "A liner is a large passenger ship.",
+    "audio": true
+  },
+  {
+    "k": "five-a-side",
+    "t": "five-a-side",
+    "kind": "phrase",
+    "forms": [
+      "five-a-side"
+    ],
+    "text": "Five-a-side is a small soccer game with five players on each team. In British English soccer is called football.",
+    "audio": true
+  },
+  {
+    "k": "passengers",
+    "t": "passengers",
+    "kind": "word",
+    "forms": [
+      "passengers"
+    ],
+    "text": "Passengers are people who travel on a ship, plane, or bus but do not work on it.",
+    "audio": true
+  },
+  {
+    "k": "minority-pursuit",
+    "t": "minority pursuit",
+    "kind": "phrase",
+    "forms": [
+      "minority pursuit"
+    ],
+    "text": "A minority pursuit is something that only a small share of people do.",
+    "audio": true
+  },
+  {
+    "k": "tourism",
+    "t": "tourism",
+    "kind": "word",
+    "forms": [
+      "tourism"
+    ],
+    "text": "Tourism is the business of people traveling for fun and spending money on trips.",
+    "audio": true
+  },
+  {
+    "k": "revenue",
+    "t": "revenue",
+    "kind": "word",
+    "forms": [
+      "revenue"
+    ],
+    "text": "Revenue is all the money a company brings in from selling things, before costs are taken out.",
+    "audio": true
+  },
+  {
+    "k": "package-holidays",
+    "t": "package holidays",
+    "kind": "word",
+    "forms": [
+      "package holidays"
+    ],
+    "text": "A package holiday is a trip sold as one bundle, with travel, hotel, and sometimes meals together.",
+    "audio": true
+  },
+  {
+    "k": "kroll",
+    "t": "Kroll",
+    "kind": "name",
+    "forms": [
+      "Kroll"
+    ],
+    "text": "Kroll is an advisory firm, a company paid to give businesses expert advice.",
+    "audio": true
+  },
+  {
+    "k": "margins",
+    "t": "margins",
+    "kind": "word",
+    "forms": [
+      "margins"
+    ],
+    "text": "A margin is the profit left over after costs. Higher fuel costs made the margin smaller.",
+    "audio": true
+  },
+  {
+    "k": "ageing-population",
+    "t": "ageing population",
+    "kind": "word",
+    "forms": [
+      "ageing population"
+    ],
+    "text": "An ageing population means a country has more older people over time. Older people often have time and money to travel.",
+    "audio": true
+  },
+  {
+    "k": "luring2",
+    "t": "wider audience",
+    "kind": "phrase",
+    "forms": [
+      "wider audience"
+    ],
+    "text": "A wider audience means more kinds of people are interested.",
+    "audio": true
+  },
+  {
+    "k": "premium",
+    "t": "premium",
+    "kind": "word",
+    "forms": [
+      "premium"
+    ],
+    "text": "Premium means high quality and costing more than the basic kind.",
+    "audio": true
+  },
+  {
+    "k": "colossal",
+    "t": "Colossal",
+    "kind": "word",
+    "forms": [
+      "Colossal"
+    ],
+    "text": "Colossal means extremely big.",
+    "audio": true
+  },
+  {
+    "k": "berths",
+    "t": "berths",
+    "kind": "word",
+    "forms": [
+      "berths"
+    ],
+    "text": "A berth is a bed or space for a passenger on a ship. Counting berths shows how many people a ship can hold.",
+    "audio": true
+  },
+  {
+    "k": "capacity",
+    "t": "capacity",
+    "kind": "word",
+    "forms": [
+      "capacity"
+    ],
+    "text": "Capacity is the most that something can hold.",
+    "audio": true
+  },
+  {
+    "k": "gangway",
+    "t": "gangway",
+    "kind": "word",
+    "forms": [
+      "gangway"
+    ],
+    "text": "A gangway is the ramp or bridge people walk on to get on or off a ship.",
+    "audio": true
+  },
+  {
+    "k": "bumper-car",
+    "t": "bumper-car",
+    "kind": "word",
+    "forms": [
+      "bumper-car"
+    ],
+    "text": "Bumper cars are small rides where you bump into other cars for fun.",
+    "audio": true
+  },
+  {
+    "k": "unit-costs",
+    "t": "unit costs",
+    "kind": "word",
+    "forms": [
+      "unit costs"
+    ],
+    "text": "Unit cost is what it costs to serve one item or one person. Big ships make each passenger cost less.",
+    "audio": true
+  },
+  {
+    "k": "bargain",
+    "t": "bargain",
+    "kind": "word",
+    "forms": [
+      "bargain"
+    ],
+    "text": "A bargain is something that costs less than it is worth.",
+    "audio": true
+  },
+  {
+    "k": "broker",
+    "t": "broker",
+    "kind": "word",
+    "forms": [
+      "broker"
+    ],
+    "text": "A broker is a person or company that helps others buy and sell, and often studies the market.",
+    "audio": true
+  },
+  {
+    "k": "onshore",
+    "t": "onshore",
+    "kind": "word",
+    "forms": [
+      "onshore"
+    ],
+    "text": "Onshore means on land, not on the ship.",
+    "audio": true
+  },
+  {
+    "k": "perfect-day",
+    "t": "Perfect Day at CocoCay",
+    "kind": "name",
+    "forms": [
+      "Perfect Day at CocoCay"
+    ],
+    "text": "Perfect Day at CocoCay is a private island resort in the Bahamas owned by Royal Caribbean.",
+    "audio": true
+  },
+  {
+    "k": "manicured",
+    "t": "manicured",
+    "kind": "word",
+    "forms": [
+      "manicured"
+    ],
+    "text": "Manicured means neatly trimmed and cared for, like a perfect lawn.",
+    "audio": true
+  },
+  {
+    "k": "ziplines",
+    "t": "ziplines",
+    "kind": "word",
+    "forms": [
+      "ziplines"
+    ],
+    "text": "A zipline is a cable you glide down while hanging from a harness.",
+    "audio": true
+  },
+  {
+    "k": "buoyant",
+    "t": "buoyant",
+    "kind": "word",
+    "forms": [
+      "buoyant"
+    ],
+    "text": "Buoyant means floating well. For a business, it means doing well and growing.",
+    "audio": true
+  },
+  {
+    "k": "operating-profit",
+    "t": "operating profit",
+    "kind": "word",
+    "forms": [
+      "operating profit"
+    ],
+    "text": "Operating profit is what a company earns from its main business after paying the costs of running it.",
+    "audio": true
+  },
+  {
+    "k": "debt",
+    "t": "debt",
+    "kind": "word",
+    "forms": [
+      "debt"
+    ],
+    "text": "Debt is money that is owed and must be paid back.",
+    "audio": true
+  },
+  {
+    "k": "outstrips",
+    "t": "outstrips",
+    "kind": "word",
+    "forms": [
+      "outstrips"
+    ],
+    "text": "To outstrip means to go beyond. Here, people want more cruises than there are ships.",
+    "audio": true
+  },
+  {
+    "k": "shipshape",
+    "t": "shipshape",
+    "kind": "word",
+    "forms": [
+      "shipshape"
+    ],
+    "text": "Shipshape means neat and in good order. It is also a pun on ships.",
+    "audio": true
+  },
+  {
+    "k": "plain-sailing",
+    "t": "plain sailing",
+    "kind": "phrase",
+    "forms": [
+      "plain sailing"
+    ],
+    "text": "Plain sailing means easy progress with no problems. It is a pun, since the topic is ships.",
+    "audio": true
+  }
+]

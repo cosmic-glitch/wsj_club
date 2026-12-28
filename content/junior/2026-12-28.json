@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-28",
+  "title": "Cruise holidays are bigger than ever",
+  "articleUrl": "https://www.economist.com/business/2026/12/27/cruise-holidays-are-bigger-than-ever",
+  "articlePageUrl": "/articles/junior/2026-12-28.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "quell",
+      "partOfSpeech": "verb",
+      "pronunciation": "KWEL",
+      "articleQuote": "did little to quell demand",
+      "meaning": "To quell something is to calm it down or put a stop to it. You can quell a noisy crowd, a fear, or a fire. In the article, higher fuel prices did not stop people from wanting to take cruises.",
+      "examples": [
+        "The teacher raised her hand to quell the noise in the lunchroom.",
+        "A hug from my dad helped quell my fear of the dark."
+      ]
+    },
+    {
+      "word": "exclusive",
+      "partOfSpeech": "adjective",
+      "pronunciation": "ik-SKLOO-siv",
+      "articleQuote": "Exclusive beach-activity spots have been around for decades",
+      "meaning": "Exclusive means kept for only a certain group of people, not open to everyone. A club with a members-only door is exclusive. In the article, the beaches belong to the cruise company, so only its passengers can visit.",
+      "examples": [
+        "Only team members can use the exclusive locker room.",
+        "The treehouse was an exclusive club for my cousins and me."
+      ]
+    },
+    {
+      "word": "swell",
+      "partOfSpeech": "verb",
+      "pronunciation": "SWEL",
+      "articleQuote": "expected to swell to around 50m a year by 2035",
+      "meaning": "To swell is to grow bigger or rounder. A bee sting can make your skin swell, and heavy rain can make a river swell. In the article, the number of cruise passengers is expected to grow much larger.",
+      "examples": [
+        "My ankle began to swell after I twisted it at soccer.",
+        "The crowd began to swell as more fans arrived for the game."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Economies of scale",
+      "articleQuote": "Vast vessels also help to keep down unit costs",
+      "meaning": "Why does a giant pizza cost less per slice than a tiny one?\n\nImagine you run a lemonade stand. Making one cup means a cup, a lemon, and a trip to the store. Making 100 cups at once means you buy lemons in a big bag, use one pitcher, and make one trip. Each cup now costs you less.\n\nThat is called **economies of scale**: the bigger you make something, the cheaper each one costs. The cost of one cup, one slice, or one passenger is the **unit cost**. Some costs, like the captain and the engine, stay about the same whether a ship is half full or packed.\n\nThat is why cruise companies build giant ships. With 6,800 guests sharing the same ship, each guest's share of the cost is small, so the cruise can be cheaper than a flight and a hotel. The takeaway: growing bigger can make each unit cheaper."
+    },
+    {
+      "name": "Bottleneck",
+      "articleQuote": "Only four shipyards, all in Europe, can build the biggest cruise ships",
+      "meaning": "Why does a whole bottle pour slowly even if it is full?\n\nA bottle has a wide body but a narrow neck, and everything must squeeze through the neck. A **bottleneck** is the one narrow step that limits how fast everything else can go.\n\nThink of a school hallway at the final bell. Hundreds of kids want to leave, but they all must go through two doors. It doesn't matter how fast you walk. The doors set the speed.\n\nThe article describes a bottleneck. Many people want to cruise, but only four shipyards can build the biggest ships, and their schedules are full for years. So the number of new ships cannot grow quickly, no matter how much money companies want to spend. The takeaway: to speed up anything, find the narrow step first."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "About how many people can the MSC World Asia carry, not counting crew?",
+      "options": ["About 6,800 guests", "About 680 guests", "About 50,000 guests", "About 2,200 guests"],
+      "answerIndex": 0,
+      "explanation": "The ship has room for around 6,800 guests plus 2,200 crew."
+    },
+    {
+      "question": "What does it mean that higher fuel prices did little to \"quell\" demand?",
+      "options": ["People still wanted cruises", "Fuel became free", "Ships stopped sailing", "Cruises got cheaper"],
+      "answerIndex": 0,
+      "explanation": "To quell is to calm or stop something. Demand stayed strong."
+    },
+    {
+      "question": "Why can huge ships make cruises cheaper per passenger?",
+      "options": ["Sharing the ship's costs among more guests lowers each guest's share", "Bigger ships use no fuel", "Crew work for free", "Passengers bring their own food"],
+      "answerIndex": 0,
+      "explanation": "This is economies of scale: a bigger ship spreads its costs over more passengers."
+    },
+    {
+      "question": "What does \"exclusive\" mean about the cruise companies' private beach spots?",
+      "options": ["Only their passengers can use them", "They are free for everyone", "They are on no island", "They are for crew only"],
+      "answerIndex": 0,
+      "explanation": "Exclusive means kept for a certain group, here the cruise passengers."
+    },
+    {
+      "question": "Which is the bottleneck on building more of the biggest cruise ships?",
+      "options": ["Only four shipyards can build them", "Nobody wants cruises", "Ships are too small", "Passengers are too old"],
+      "answerIndex": 0,
+      "explanation": "Only four shipyards, all in Europe, can build the biggest ships, and their order books are full."
+    }
+  ]
+}
