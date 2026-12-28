@@ -1,0 +1,507 @@
+[
+  {
+    "k": "artificial",
+    "t": "artificial",
+    "kind": "vocab",
+    "pron": "ar-tuh-FISH-ul",
+    "forms": [
+      "artificial"
+    ],
+    "text": "Artificial means made by people, not by nature. A plastic flower is artificial. Here, NASA built a pretend place like Mars.",
+    "audio": true
+  },
+  {
+    "k": "limited",
+    "t": "limited",
+    "kind": "vocab",
+    "pron": "LIM-it-ed",
+    "forms": [
+      "limited"
+    ],
+    "text": "Limited means there is only a little. Here, the crew had only a small amount of supplies.",
+    "audio": true
+  },
+  {
+    "k": "volunteers",
+    "t": "volunteers",
+    "kind": "vocab",
+    "pron": "vol-un-TEERZ",
+    "forms": [
+      "volunteers"
+    ],
+    "text": "Volunteers are people who choose to do a job. Nobody makes them. These four chose to live in the base.",
+    "audio": true
+  },
+  {
+    "k": "nasa",
+    "t": "NASA",
+    "kind": "name",
+    "forms": [
+      "NASA",
+      "NASA’s"
+    ],
+    "text": "NASA is the space agency of the United States. Its people send rockets and astronauts into space.",
+    "audio": true
+  },
+  {
+    "k": "fake",
+    "t": "fake",
+    "kind": "word",
+    "forms": [
+      "fake"
+    ],
+    "text": "Fake means not real. It is made to look like the real thing.",
+    "audio": true
+  },
+  {
+    "k": "3d-printed",
+    "t": "3D-printed",
+    "kind": "phrase",
+    "forms": [
+      "3D-printed"
+    ],
+    "text": "A 3D printer builds things layer by layer from the bottom up. This whole building was made that way.",
+    "audio": true
+  },
+  {
+    "k": "designed",
+    "t": "designed",
+    "kind": "word",
+    "forms": [
+      "designed"
+    ],
+    "text": "Designed means planned and made for a purpose. The base was planned to feel like Mars.",
+    "audio": true
+  },
+  {
+    "k": "mars",
+    "t": "Mars",
+    "kind": "name",
+    "forms": [
+      "Mars",
+      "Martian"
+    ],
+    "text": "Mars is a red planet far from Earth. No person has gone there yet. Martian means about Mars.",
+    "audio": true
+  },
+  {
+    "k": "distant",
+    "t": "distant",
+    "kind": "word",
+    "forms": [
+      "distant"
+    ],
+    "text": "Distant means very far away.",
+    "audio": true
+  },
+  {
+    "k": "planet",
+    "t": "planet",
+    "kind": "word",
+    "forms": [
+      "planet"
+    ],
+    "text": "A planet is a huge round world that goes around a star. Earth is a planet.",
+    "audio": true
+  },
+  {
+    "k": "chapea",
+    "t": "CHAPEA",
+    "kind": "name",
+    "forms": [
+      "CHAPEA"
+    ],
+    "text": "CHAPEA is the name of this NASA program. It is said like chap-AY-uh.",
+    "audio": true
+  },
+  {
+    "k": "program",
+    "t": "program",
+    "kind": "word",
+    "forms": [
+      "program"
+    ],
+    "text": "A program is a big plan with a goal. People work on it for a long time.",
+    "audio": true
+  },
+  {
+    "k": "analog",
+    "t": "analog",
+    "kind": "word",
+    "forms": [
+      "analog"
+    ],
+    "text": "Here, an analog is a close copy of the real thing. NASA uses one to practice for Mars.",
+    "audio": true
+  },
+  {
+    "k": "environment",
+    "t": "environment",
+    "kind": "word",
+    "forms": [
+      "environment"
+    ],
+    "text": "An environment is the place and things around you.",
+    "audio": true
+  },
+  {
+    "k": "real-thing",
+    "t": "the real thing",
+    "kind": "phrase",
+    "forms": [
+      "real thing"
+    ],
+    "text": "The real thing means the actual place, not a copy.",
+    "audio": true
+  },
+  {
+    "k": "astronauts",
+    "t": "astronauts",
+    "kind": "word",
+    "forms": [
+      "astronauts"
+    ],
+    "text": "Astronauts are people who travel into space.",
+    "audio": true
+  },
+  {
+    "k": "challenges",
+    "t": "challenges",
+    "kind": "word",
+    "forms": [
+      "challenges"
+    ],
+    "text": "Challenges are hard things that are tricky to do.",
+    "audio": true
+  },
+  {
+    "k": "johnson-space-center",
+    "t": "Johnson Space Center",
+    "kind": "name",
+    "forms": [
+      "Johnson Space Center"
+    ],
+    "text": "The Johnson Space Center is a NASA place in Houston, Texas. Astronauts train there.",
+    "audio": true
+  },
+  {
+    "k": "houston",
+    "t": "Houston",
+    "kind": "name",
+    "forms": [
+      "Houston"
+    ],
+    "text": "Houston is a big city in the state of Texas.",
+    "audio": true
+  },
+  {
+    "k": "habitat",
+    "t": "habitat",
+    "kind": "word",
+    "forms": [
+      "habitat"
+    ],
+    "text": "A habitat is a place where living things live. Here, it is the home built for the crew.",
+    "audio": true
+  },
+  {
+    "k": "mars-dune-alpha",
+    "t": "Mars Dune Alpha",
+    "kind": "name",
+    "forms": [
+      "Mars Dune Alpha"
+    ],
+    "text": "Mars Dune Alpha is the name of the pretend Mars base.",
+    "audio": true
+  },
+  {
+    "k": "landscape",
+    "t": "landscape",
+    "kind": "word",
+    "forms": [
+      "landscape"
+    ],
+    "text": "A landscape is what the land looks like, such as hills, sand or fields.",
+    "audio": true
+  },
+  {
+    "k": "complete-with",
+    "t": "complete with",
+    "kind": "phrase",
+    "forms": [
+      "complete with"
+    ],
+    "text": "Complete with means it also has this extra thing included.",
+    "audio": true
+  },
+  {
+    "k": "sand",
+    "t": "red sand",
+    "kind": "phrase",
+    "forms": [
+      "red sand"
+    ],
+    "text": "Mars is covered in red dust and sand. The base had red sand outside to match.",
+    "audio": true
+  },
+  {
+    "k": "crew",
+    "t": "crew",
+    "kind": "word",
+    "forms": [
+      "crew"
+    ],
+    "text": "A crew is a team of people who work together.",
+    "audio": true
+  },
+  {
+    "k": "ross-elder",
+    "t": "Ross Elder",
+    "kind": "name",
+    "forms": [
+      "Ross Elder"
+    ],
+    "text": "Ross Elder is the crew leader. He is a test pilot.",
+    "audio": true
+  },
+  {
+    "k": "test-pilot",
+    "t": "test pilot",
+    "kind": "phrase",
+    "forms": [
+      "test pilot"
+    ],
+    "text": "A test pilot flies new planes to see if they are safe and work well.",
+    "audio": true
+  },
+  {
+    "k": "air-force",
+    "t": "US Air Force",
+    "kind": "name",
+    "forms": [
+      "US Air Force"
+    ],
+    "text": "The Air Force is part of the United States military. Its people fly airplanes.",
+    "audio": true
+  },
+  {
+    "k": "ellen-ellis",
+    "t": "Ellen Ellis",
+    "kind": "name",
+    "forms": [
+      "Ellen Ellis"
+    ],
+    "text": "Ellen Ellis is the crew member who helped with health. She is the medical expert.",
+    "audio": true
+  },
+  {
+    "k": "medical",
+    "t": "medical",
+    "kind": "word",
+    "forms": [
+      "medical"
+    ],
+    "text": "Medical means about health and doctors.",
+    "audio": true
+  },
+  {
+    "k": "flight-engineer",
+    "t": "flight engineer",
+    "kind": "phrase",
+    "forms": [
+      "flight engineer"
+    ],
+    "text": "A flight engineer keeps the machines on a spacecraft working.",
+    "audio": true
+  },
+  {
+    "k": "communications",
+    "t": "communications",
+    "kind": "word",
+    "forms": [
+      "communications"
+    ],
+    "text": "Communications means sending and getting messages.",
+    "audio": true
+  },
+  {
+    "k": "robotics",
+    "t": "robotics",
+    "kind": "word",
+    "forms": [
+      "robotics"
+    ],
+    "text": "Robotics is the science of building and using robots.",
+    "audio": true
+  },
+  {
+    "k": "technical",
+    "t": "technical",
+    "kind": "word",
+    "forms": [
+      "technical"
+    ],
+    "text": "Technical means about machines and how they work.",
+    "audio": true
+  },
+  {
+    "k": "chance",
+    "t": "by chance",
+    "kind": "phrase",
+    "forms": [
+      "chance"
+    ],
+    "text": "By chance means with no plan, like a lucky guess.",
+    "audio": true
+  },
+  {
+    "k": "personalities",
+    "t": "personalities",
+    "kind": "word",
+    "forms": [
+      "personalities"
+    ],
+    "text": "A personality is the way a person acts and feels, such as shy or funny.",
+    "audio": true
+  },
+  {
+    "k": "stress",
+    "t": "stress",
+    "kind": "word",
+    "forms": [
+      "stress"
+    ],
+    "text": "Stress is a worried, tense feeling when things are hard.",
+    "audio": true
+  },
+  {
+    "k": "square-feet",
+    "t": "square feet",
+    "kind": "phrase",
+    "forms": [
+      "square feet"
+    ],
+    "text": "Square feet tell how big a floor is. Bigger numbers mean more space.",
+    "audio": true
+  },
+  {
+    "k": "airlock",
+    "t": "airlock",
+    "kind": "word",
+    "forms": [
+      "airlock"
+    ],
+    "text": "An airlock is a small room with two doors. It lets people go in and out without letting air escape.",
+    "audio": true
+  },
+  {
+    "k": "evas",
+    "t": "EVAs",
+    "kind": "name",
+    "forms": [
+      "EVAs"
+    ],
+    "text": "EVA is short for a walk outside. Here, the crew practiced walking on pretend Mars.",
+    "audio": true
+  },
+  {
+    "k": "drones",
+    "t": "drones",
+    "kind": "word",
+    "forms": [
+      "drones"
+    ],
+    "text": "Drones are small flying machines that people steer from far away.",
+    "audio": true
+  },
+  {
+    "k": "robotic-vehicles",
+    "t": "robotic vehicles",
+    "kind": "phrase",
+    "forms": [
+      "robotic vehicles"
+    ],
+    "text": "Robotic vehicles are machines that drive by themselves or by remote control.",
+    "audio": true
+  },
+  {
+    "k": "time-delay",
+    "t": "time delay",
+    "kind": "phrase",
+    "forms": [
+      "time delay"
+    ],
+    "text": "A time delay means waiting before something arrives. Here, messages were slow on purpose.",
+    "audio": true
+  },
+  {
+    "k": "blackout",
+    "t": "blackout",
+    "kind": "word",
+    "forms": [
+      "blackout"
+    ],
+    "text": "A blackout is when a signal or power stops completely.",
+    "audio": true
+  },
+  {
+    "k": "radio-signals",
+    "t": "radio signals",
+    "kind": "phrase",
+    "forms": [
+      "radio signals"
+    ],
+    "text": "Radio signals carry messages through the air, like a phone call without wires.",
+    "audio": true
+  },
+  {
+    "k": "jack-hathaway",
+    "t": "Jack Hathaway",
+    "kind": "name",
+    "forms": [
+      "Jack Hathaway"
+    ],
+    "text": "Jack Hathaway is a NASA astronaut. He opened the door at the end.",
+    "audio": true
+  },
+  {
+    "k": "trick-or-treat",
+    "t": "trick or treat",
+    "kind": "phrase",
+    "forms": [
+      "trick or treat"
+    ],
+    "text": "Trick or treat is what children say on Halloween when they ask for candy.",
+    "audio": true
+  },
+  {
+    "k": "vanessa-wyche",
+    "t": "Vanessa Wyche",
+    "kind": "name",
+    "forms": [
+      "Vanessa Wyche"
+    ],
+    "text": "Vanessa Wyche is the leader of the Johnson Space Center.",
+    "audio": true
+  },
+  {
+    "k": "moon",
+    "t": "Moon",
+    "kind": "name",
+    "forms": [
+      "Moon"
+    ],
+    "text": "The Moon is the big ball of rock that circles Earth. We see it in the night sky.",
+    "audio": true
+  },
+  {
+    "k": "permanent",
+    "t": "permanent",
+    "kind": "word",
+    "forms": [
+      "permanent"
+    ],
+    "text": "Permanent means meant to last a very long time.",
+    "audio": true
+  }
+]

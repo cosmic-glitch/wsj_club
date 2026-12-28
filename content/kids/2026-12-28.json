@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-28",
+  "title": "Four people live in a pretend Mars base for a year",
+  "articleUrl": "https://newsforkids.net/articles/2026/11/18/nasa-crew-completes-1-year-in-fake-mars-base/",
+  "articlePageUrl": "/articles/kids/2026-12-28.html",
+  "voiceQuiz": true,
+  "source": "News for Kids",
+  "vocab": [
+    {
+      "word": "artificial",
+      "partOfSpeech": "adjective",
+      "pronunciation": "ar-tuh-FISH-ul",
+      "articleQuote": "NASA tries to create an artificial environment that is as close to the real thing as possible.",
+      "meaning": "Artificial means made by people, not made by nature. A plastic flower is artificial. A flower in the garden is not. In the article, NASA built an artificial place that works like a base on Mars.",
+      "examples": [
+        "My grandma has an artificial Christmas tree that she puts up every year.",
+        "The toy store had artificial snow in the window."
+      ]
+    },
+    {
+      "word": "limited",
+      "partOfSpeech": "adjective",
+      "pronunciation": "LIM-it-ed",
+      "articleQuote": "Supplies were limited, so the crew had to learn how to do everything themselves.",
+      "meaning": "Limited means there is only a small amount, and no more can be had. You have to be careful with it. In the article, the crew had only a little food and few tools, so they had to grow food and fix things themselves.",
+      "examples": [
+        "We have limited time at the park, so we can only play for one hour.",
+        "There were limited cookies left, so each of us got just one."
+      ]
+    },
+    {
+      "word": "volunteers",
+      "partOfSpeech": "noun",
+      "pronunciation": "vol-un-TEERZ",
+      "articleQuote": "Though the crew members were all volunteers, NASA didn’t pick the team by chance.",
+      "meaning": "Volunteers are people who choose to do a job. Nobody forces them. They often do it to help. In the article, the four crew members chose to live in the pretend Mars base.",
+      "examples": [
+        "Volunteers came to our school to help clean the playground.",
+        "My dad was one of the volunteers who gave out water at the race."
+      ]
+    }
+  ],
+  "concepts": [],
+  "quiz": [
+    {
+      "question": "How long did the crew live in the pretend Mars base?",
+      "options": [
+        "378 days",
+        "One week",
+        "Two weeks",
+        "Ten days"
+      ],
+      "answerIndex": 0,
+      "explanation": "The crew lived in the base for 378 days, which is more than a year."
+    },
+    {
+      "question": "Where is the pretend Mars base?",
+      "options": [
+        "On the real planet Mars",
+        "At the Johnson Space Center in Houston, Texas",
+        "In the middle of the ocean",
+        "On the Moon"
+      ],
+      "answerIndex": 1,
+      "explanation": "The base, called Mars Dune Alpha, is at the Johnson Space Center in Houston."
+    },
+    {
+      "question": "The crew members were volunteers. What does that mean?",
+      "options": [
+        "They were paid a lot of money",
+        "They were made to go",
+        "They chose to do the job",
+        "They were robots"
+      ],
+      "answerIndex": 2,
+      "explanation": "Volunteers choose to do a job. Nobody forces them."
+    },
+    {
+      "question": "Why did NASA make messages take 22 minutes to arrive?",
+      "options": [
+        "The radio was broken",
+        "The crew was asleep",
+        "To save money",
+        "Because real messages between Earth and Mars are slow too"
+      ],
+      "answerIndex": 3,
+      "explanation": "NASA added the delay to make the mission feel real, like a trip to Mars."
+    },
+    {
+      "question": "What did the astronaut say when he knocked on the door at the end?",
+      "options": [
+        "Trick or treat",
+        "Happy birthday",
+        "Hello, Mars",
+        "Good night"
+      ],
+      "answerIndex": 0,
+      "explanation": "The mission ended on October 31, so the astronaut said, “trick or treat.”"
+    }
+  ]
+}
