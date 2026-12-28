@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-28",
+  "title": "Donald Trump’s justification for bombing Cuba does not add up",
+  "articleUrl": "https://www.economist.com/the-americas/2026/12/28/donald-trumps-justification-for-bombing-cuba-does-not-add-up",
+  "articlePageUrl": "/articles/2026-12-28.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "facsimile",
+      "partOfSpeech": "noun",
+      "pronunciation": "fak-SIM-uh-lee",
+      "articleQuote": "including a facsimile of a cheap Chinese hobby drone",
+      "meaning": "A facsimile is an exact copy or reproduction of something, such as a document, a painting or an object. It comes from Latin words meaning “make similar”. Here the “drones” in Mr Trump’s photos included a copy of a cheap hobby drone, which suggests they were not serious weapons. The old word “fax” is short for facsimile, because a fax machine sent a copy of a page down a phone line.",
+      "examples": [
+        "The museum displays a facsimile of the original map because the real one is too fragile.",
+        "The tourist shop sold a facsimile of the famous crown."
+      ]
+    },
+    {
+      "word": "intransigence",
+      "partOfSpeech": "noun",
+      "pronunciation": "in-TRAN-sih-jenss",
+      "articleQuote": "may hope the strike forces Cuban officials to reconsider their intransigence",
+      "meaning": "Intransigence is a stubborn refusal to change your position or to compromise, even when others are pressing you hard. The adjective is intransigent. Here the American government sees Cuba’s leaders as intransigent because they will not give up power or change their politics, and Mr Trump hopes a bombing will make them give way.",
+      "examples": [
+        "The union’s intransigence meant the strike dragged on for months.",
+        "Both sides blamed the other’s intransigence when the talks collapsed."
+      ]
+    },
+    {
+      "word": "oust",
+      "partOfSpeech": "verb",
+      "pronunciation": "OWST",
+      "articleQuote": "have made no secret of their desire to oust, or at least drastically change, the Communist regime",
+      "meaning": "To oust someone is to force them out of a position of power or a job, often by pressure rather than a normal election or retirement. You can oust a president, a company boss or a team captain. Here Mr Trump and Mr Rubio want to push Cuba’s Communist rulers out of government, or at least make them change a great deal.",
+      "examples": [
+        "Shareholders voted to oust the chief executive after three years of losses.",
+        "The rebels hoped to oust the king and set up a new government."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Who can take a country to war? Congress versus the president",
+      "articleQuote": "questioned why it had not asked Congress for authorisation",
+      "meaning": "Imagine a school where the principal can run daily life alone, but only the school board can approve a huge, risky decision such as closing the school. The US Constitution splits power over war in a similar way. The **president** is commander-in-chief, so he directs the armed forces. But **Congress**, the elected lawmakers, holds the power to **declare war** and to pay for it.\n\nIn practice presidents of both parties have ordered limited strikes without a vote, arguing they are defending the country or that a short attack is not a “war”. A law from 1973, the War Powers Resolution, tries to limit this, requiring the president to report to Congress and to end operations after about 60 days unless lawmakers approve. Presidents have often argued it does not bind them.\n\nThat is why a Republican senator asking why Congress was not asked matters: the question is whether a one-night strike counts as something lawmakers must approve. Ask of any military action: who decided, and who was supposed to?"
+    },
+    {
+      "name": "Economic pressure as a tool of regime change",
+      "articleQuote": "Mr Trump has strangled the island’s economy by cutting off fuel imports.",
+      "meaning": "A country can try to change another country’s government without firing a shot, by making life at home so hard that its rulers feel forced to give way. Think of a town where the only gas station is closed: trucks stop, shops run short, and people grow angry. Cutting off a country’s **fuel**, or banning others from trading with it, works the same way. These measures are called **sanctions** or an embargo (a trade ban).\n\nIn Cuba, the article says, fuel cuts brought blackouts and food shortages, and the regime responded with some economic reforms. But it did not collapse and has resisted political change. That is the common pattern: pressure **hurts ordinary people first**, and leaders who control the army and police can often survive it, sometimes by blaming the foreign power. Frustrated that pressure alone has not worked, the article says, some analysts see the bombing as the next step.\n\nWhen you see sanctions, ask: who feels the pain first, and does that actually move the people in charge?"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What did the American strike on 28 December hit, according to American officials?",
+      "options": [
+        "A military airfield near Guantánamo Bay",
+        "Four warehouses at a naval shipyard in Havana said to hold drones",
+        "Cuba’s parliament building",
+        "A fuel depot in Florida"
+      ],
+      "answerIndex": 1,
+      "explanation": "F-35 jets dropped 32 precision bombs on four warehouses at a naval shipyard that the administration said housed sea and aerial drones."
+    },
+    {
+      "question": "Why does the article say the evidence for Mr Trump’s drone claim is “slight”?",
+      "options": [
+        "Cuba admitted it had no drones",
+        "The images he posted showed crude aircraft, none resembling a Shahed, and most could only threaten Guantánamo Bay",
+        "Iran denied selling drones",
+        "Congress had already inspected the warehouses"
+      ],
+      "answerIndex": 1,
+      "explanation": "The pictures showed an underwhelming mix of crude aircraft, including a copy of a cheap hobby drone."
+    },
+    {
+      "question": "What does “oust” mean in “their desire to oust … the Communist regime”?",
+      "options": [
+        "To praise",
+        "To force out of power",
+        "To copy",
+        "To negotiate with"
+      ],
+      "answerIndex": 1,
+      "explanation": "To oust is to push someone or something out of a position of power."
+    },
+    {
+      "question": "Why did Mike Lee, a Republican senator, criticise the strike?",
+      "options": [
+        "He thought it was too large",
+        "He wanted Cuba’s rulers to go into exile",
+        "He asked why the administration had not asked Congress for authorisation",
+        "He doubted that F-35s were used"
+      ],
+      "answerIndex": 2,
+      "explanation": "Though an ally of Mr Trump, he demanded a briefing and questioned why Congress’s approval was not sought."
+    },
+    {
+      "question": "How did Cuba’s president respond to the bombing?",
+      "options": [
+        "He called it a “limited strike that left an injury” and made clear Cuba would not respond militarily",
+        "He ordered drone attacks on Florida",
+        "He accepted the American demands",
+        "He left the country"
+      ],
+      "answerIndex": 0,
+      "explanation": "Cuba lacks the means to strike back and does not want to invite more attacks, though it called the justification false."
+    }
+  ]
+}
