@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-29",
+  "title": "Lindt needs a new boss and a new board",
+  "articleUrl": "https://www.economist.com/business/2026/12/17/lindt-needs-a-new-boss-and-a-new-board",
+  "articlePageUrl": "/articles/junior/2026-12-29.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "frugal",
+      "partOfSpeech": "adjective",
+      "pronunciation": "FROO-gul",
+      "articleQuote": "These are frugal times at Lindt",
+      "meaning": "Frugal means careful with money and not wasting it. A frugal person saves, skips extras, and looks for a good price. In the article, the chocolate company cancelled its ski trip and its Christmas party to save money.",
+      "examples": [
+        "My brother is so frugal that he saved his allowance for a whole year to buy a bike.",
+        "We were frugal on the trip and packed our own lunches instead of eating at restaurants."
+      ]
+    },
+    {
+      "word": "balk",
+      "partOfSpeech": "verb",
+      "pronunciation": "BAWK",
+      "articleQuote": "balked when retailers asked for twice as much",
+      "meaning": "To balk is to stop and refuse to go on because something seems too much. A horse can balk at a high fence. In the article, German shoppers refused to buy chocolate bars once the price doubled.",
+      "examples": [
+        "I balked when my friend asked me to jump off the high diving board.",
+        "Many players balked at the idea of practicing at five in the morning."
+      ]
+    },
+    {
+      "word": "oust",
+      "partOfSpeech": "verb",
+      "pronunciation": "OWST",
+      "articleQuote": "Lindt ousted both Adalbert Lechner",
+      "meaning": "To oust someone is to push them out of a job or a position of power, often fast. A team can oust its captain after a bad season. In the article, Lindt removed its chief executive after sales fell.",
+      "examples": [
+        "The class voted to oust the president of the student council.",
+        "After the team lost every game, the coach was ousted."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Board of directors",
+      "articleQuote": "Six of the firm’s eight board members are over 70",
+      "meaning": "Who is the boss of the boss? At a big company, the answer is a small group called the **board of directors**.\n\nHere is how it works. A big company is owned by many people who each hold small pieces called shares. They cannot all run the company, so they elect a board. The board does not do the daily work. Instead it hires the chief executive, who runs the company every day, and it can fire that person too. That is why Lindt's board could push out its chief executive in October.\n\nPicture a school club with a president and a group of advisers who chose the president. If the club starts losing members, the advisers decide whether to keep the president. But if the advisers have been the same people for 30 years, they may keep doing things the old way. The article says some Lindt board members have served for more than 30 years, and critics want fresh leaders.\n\nThe takeaway: when a company struggles, ask both who runs it and who picked the people who run it."
+    },
+    {
+      "name": "Commodity prices",
+      "articleQuote": "the price of wholesale cocoa butter",
+      "meaning": "Why did chocolate suddenly cost more? Because of a **commodity** price. A commodity is a basic material that is sold in big amounts and is the same no matter who grows it, like cocoa, wheat, oil or copper. Economists track these prices because many products are built from them.\n\nThe price of a commodity moves up and down with supply and demand. If bad weather or disease means farmers grow fewer cocoa beans, there is less cocoa for the same number of buyers, so buyers pay more. The article says cocoa butter, the fat that makes chocolate smooth, jumped to $14,300 per tonne in December 2024, far above the old range of $4,000 to $6,000.\n\nThink of a bakery that buys flour. If flour suddenly costs twice as much, the baker must either charge more for bread or earn less on each loaf. A company that uses a lot of one ingredient, like Lindt with its cocoa-rich chocolate, feels the jump more than one that sells many kinds of treats.\n\nThe takeaway: when a basic ingredient gets expensive, the products made from it usually get expensive too."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Lindt cancel its staff ski trip and Christmas party?",
+      "options": ["The staff did not want them", "The company was trying to save money after sales fell", "The company moved to another country", "The ski resort closed"],
+      "answerIndex": 1,
+      "explanation": "The article calls these frugal times because sales dropped and the price of cocoa butter rose."
+    },
+    {
+      "question": "What made Lindt's costs jump so much?",
+      "options": ["The price of cocoa butter rose a lot", "Workers asked for higher pay", "Wafers became expensive", "Its stores closed"],
+      "answerIndex": 0,
+      "explanation": "Cocoa butter prices spiked, and Lindt's rich chocolate needs a lot of it."
+    },
+    {
+      "question": "What happened when German shoppers saw much higher prices for chocolate bars?",
+      "options": ["They bought more bars", "They balked and many stopped buying", "They started making chocolate at home", "Nothing changed"],
+      "answerIndex": 1,
+      "explanation": "Lindt's sales in Germany slumped by around 15% after it raised prices."
+    },
+    {
+      "question": "What is the main job of a company's board of directors?",
+      "options": ["Making the products every day", "Choosing and overseeing the chief executive", "Selling items in stores", "Growing the ingredients"],
+      "answerIndex": 1,
+      "explanation": "The board hires the chief executive, can fire them, and keeps watch over the company."
+    },
+    {
+      "question": "Why do some critics think Lindt's board needs to change?",
+      "options": ["It has too many members", "Most members are very old and have served for decades", "It has no members from Switzerland", "It never meets"],
+      "answerIndex": 1,
+      "explanation": "Six of eight board members are over 70, and the average tenure is 20 years, so critics want newer, younger leaders."
+    }
+  ]
+}

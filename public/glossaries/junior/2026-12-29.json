@@ -1,0 +1,489 @@
+[
+  {
+    "k": "frugal",
+    "t": "frugal",
+    "kind": "vocab",
+    "pron": "FROO-gul",
+    "forms": [
+      "frugal"
+    ],
+    "text": "Frugal means careful with money. Lindt cancelled its ski trip and Christmas party to save money.",
+    "audio": true
+  },
+  {
+    "k": "balked",
+    "t": "balked",
+    "kind": "vocab",
+    "pron": "BAWK",
+    "forms": [
+      "balked",
+      "balk"
+    ],
+    "text": "To balk is to refuse to go on because something seems too much. German shoppers would not pay twice as much for a bar.",
+    "audio": true
+  },
+  {
+    "k": "ousted",
+    "t": "ousted",
+    "kind": "vocab",
+    "pron": "OWST",
+    "forms": [
+      "ousted",
+      "oust"
+    ],
+    "text": "To oust someone is to push them out of their job. Lindt removed its chief executive after sales fell.",
+    "audio": true
+  },
+  {
+    "k": "chocolatier",
+    "t": "chocolatier",
+    "kind": "word",
+    "forms": [
+      "chocolatier",
+      "chocolatiers"
+    ],
+    "text": "A chocolatier is a person or company that makes fine chocolate.",
+    "audio": true
+  },
+  {
+    "k": "staff",
+    "t": "staff",
+    "kind": "word",
+    "forms": [
+      "staff"
+    ],
+    "text": "The staff are the people who work for a company.",
+    "audio": true
+  },
+  {
+    "k": "cancelled",
+    "t": "cancelled",
+    "kind": "word",
+    "forms": [
+      "cancelled"
+    ],
+    "text": "Cancelled means it was called off and will not happen.",
+    "audio": true
+  },
+  {
+    "k": "called-off",
+    "t": "called off",
+    "kind": "phrase",
+    "forms": [
+      "called off"
+    ],
+    "text": "To call something off is to cancel it.",
+    "audio": true
+  },
+  {
+    "k": "firm",
+    "t": "firm",
+    "kind": "word",
+    "forms": [
+      "firm",
+      "firm’s"
+    ],
+    "text": "A firm is a business or company.",
+    "audio": true
+  },
+  {
+    "k": "interim",
+    "t": "interim",
+    "kind": "word",
+    "forms": [
+      "interim"
+    ],
+    "text": "Interim means temporary, for the time between one permanent person and the next.",
+    "audio": true
+  },
+  {
+    "k": "chief-executive",
+    "t": "chief executive",
+    "kind": "word",
+    "forms": [
+      "chief executive"
+    ],
+    "text": "The chief executive is the person who runs a company day to day. People often call this person the CEO.",
+    "audio": true
+  },
+  {
+    "k": "supply-shock",
+    "t": "supply shock",
+    "kind": "phrase",
+    "forms": [
+      "supply shock"
+    ],
+    "text": "A supply shock is a sudden drop in how much of something is available, which pushes its price up. Here, cocoa became scarce and costly.",
+    "audio": true
+  },
+  {
+    "k": "forecast",
+    "t": "forecast",
+    "kind": "word",
+    "forms": [
+      "forecast"
+    ],
+    "text": "A forecast is a guess about what will happen in the future. Lindt guessed its sales would be lower, twice.",
+    "audio": true
+  },
+  {
+    "k": "crumbled",
+    "t": "crumbled",
+    "kind": "word",
+    "forms": [
+      "crumbled"
+    ],
+    "text": "To crumble is to break into small pieces. Here it means the share price fell a lot.",
+    "audio": true
+  },
+  {
+    "k": "share-price",
+    "t": "share price",
+    "kind": "phrase",
+    "forms": [
+      "share price"
+    ],
+    "text": "The share price is the cost of one small piece of a company. It goes down when people worry about the company.",
+    "audio": true
+  },
+  {
+    "k": "wholesale",
+    "t": "wholesale",
+    "kind": "word",
+    "forms": [
+      "wholesale"
+    ],
+    "text": "Wholesale means sold in big amounts to businesses, usually cheaper than in a shop.",
+    "audio": true
+  },
+  {
+    "k": "cocoa-butter",
+    "t": "cocoa butter",
+    "kind": "word",
+    "forms": [
+      "cocoa butter"
+    ],
+    "text": "Cocoa butter is the fat from roasted cocoa beans. It makes solid chocolate smooth and melt-in-your-mouth.",
+    "audio": true
+  },
+  {
+    "k": "extracted",
+    "t": "extracted",
+    "kind": "word",
+    "forms": [
+      "extracted"
+    ],
+    "text": "Extracted means pulled out. Cocoa butter is pulled out of cocoa beans.",
+    "audio": true
+  },
+  {
+    "k": "texture",
+    "t": "texture",
+    "kind": "word",
+    "forms": [
+      "texture"
+    ],
+    "text": "Texture is how something feels, like smooth, crunchy or rough.",
+    "audio": true
+  },
+  {
+    "k": "tonne",
+    "t": "tonne",
+    "kind": "word",
+    "forms": [
+      "tonne"
+    ],
+    "text": "A tonne is 1,000 kilograms, about the weight of a small car.",
+    "audio": true
+  },
+  {
+    "k": "peaked",
+    "t": "peaked",
+    "kind": "word",
+    "forms": [
+      "peaked"
+    ],
+    "text": "To peak is to reach the highest point. Cocoa butter cost the most in December 2024.",
+    "audio": true
+  },
+  {
+    "k": "norm",
+    "t": "norm",
+    "kind": "word",
+    "forms": [
+      "norm"
+    ],
+    "text": "The norm is what is normal or usual.",
+    "audio": true
+  },
+  {
+    "k": "cocoa-mass",
+    "t": "cocoa mass",
+    "kind": "word",
+    "forms": [
+      "cocoa mass"
+    ],
+    "text": "Cocoa mass is ground-up cocoa beans, the part that gives chocolate its strong chocolate taste.",
+    "audio": true
+  },
+  {
+    "k": "confectionery",
+    "t": "confectionery",
+    "kind": "word",
+    "forms": [
+      "confectionery"
+    ],
+    "text": "Confectionery means sweets and candy.",
+    "audio": true
+  },
+  {
+    "k": "giants",
+    "t": "giants",
+    "kind": "word",
+    "forms": [
+      "giants"
+    ],
+    "text": "Here, giants means very large and powerful companies.",
+    "audio": true
+  },
+  {
+    "k": "narrow-focus",
+    "t": "narrow focus",
+    "kind": "phrase",
+    "forms": [
+      "narrow focus"
+    ],
+    "text": "A narrow focus means doing only a few things. Lindt mostly sells chocolate, so a chocolate price jump hurts it more.",
+    "audio": true
+  },
+  {
+    "k": "wafers",
+    "t": "wafers",
+    "kind": "word",
+    "forms": [
+      "wafers"
+    ],
+    "text": "Wafers are thin, crisp biscuits, sometimes covered in chocolate.",
+    "audio": true
+  },
+  {
+    "k": "spiked",
+    "t": "spiked",
+    "kind": "word",
+    "forms": [
+      "spiked"
+    ],
+    "text": "To spike is to shoot up suddenly.",
+    "audio": true
+  },
+  {
+    "k": "parsimonious",
+    "t": "parsimonious",
+    "kind": "word",
+    "forms": [
+      "parsimonious"
+    ],
+    "text": "Parsimonious means very unwilling to spend money, even more than frugal.",
+    "audio": true
+  },
+  {
+    "k": "retailers",
+    "t": "retailers",
+    "kind": "word",
+    "forms": [
+      "retailers"
+    ],
+    "text": "Retailers are the shops that sell products to ordinary buyers.",
+    "audio": true
+  },
+  {
+    "k": "slumped",
+    "t": "slumped",
+    "kind": "word",
+    "forms": [
+      "slumped"
+    ],
+    "text": "To slump is to drop sharply. Sales in Germany fell by about 15%.",
+    "audio": true
+  },
+  {
+    "k": "permanent",
+    "t": "permanent",
+    "kind": "word",
+    "forms": [
+      "permanent"
+    ],
+    "text": "Permanent means meant to last, not temporary.",
+    "audio": true
+  },
+  {
+    "k": "shareholders",
+    "t": "shareholders",
+    "kind": "word",
+    "forms": [
+      "shareholders"
+    ],
+    "text": "Shareholders are people who own small pieces of a company.",
+    "audio": true
+  },
+  {
+    "k": "mould",
+    "t": "mould",
+    "kind": "word",
+    "forms": [
+      "mould"
+    ],
+    "text": "Here, a new mould means a fresh start with a different way of doing things. It also means the shape that chocolate is poured into.",
+    "audio": true
+  },
+  {
+    "k": "board",
+    "t": "board",
+    "kind": "word",
+    "forms": [
+      "board"
+    ],
+    "text": "The board is the small group that picks and watches over a company's chief executive.",
+    "audio": true
+  },
+  {
+    "k": "tenure",
+    "t": "tenure",
+    "kind": "word",
+    "forms": [
+      "tenure"
+    ],
+    "text": "Tenure is how long someone has held a job.",
+    "audio": true
+  },
+  {
+    "k": "scion",
+    "t": "scion",
+    "kind": "word",
+    "forms": [
+      "scion"
+    ],
+    "text": "A scion is a child or descendant of a famous family.",
+    "audio": true
+  },
+  {
+    "k": "stake",
+    "t": "stake",
+    "kind": "word",
+    "forms": [
+      "stake"
+    ],
+    "text": "A stake is the share of a company that a person or firm owns.",
+    "audio": true
+  },
+  {
+    "k": "recover",
+    "t": "recover",
+    "kind": "word",
+    "forms": [
+      "recover"
+    ],
+    "text": "To recover is to get better after a bad time.",
+    "audio": true
+  },
+  {
+    "k": "powerhouse",
+    "t": "powerhouse",
+    "kind": "word",
+    "forms": [
+      "powerhouse"
+    ],
+    "text": "A powerhouse is a very strong and successful company.",
+    "audio": true
+  },
+  {
+    "k": "sevenfold",
+    "t": "sevenfold",
+    "kind": "word",
+    "forms": [
+      "sevenfold"
+    ],
+    "text": "Sevenfold means seven times as much.",
+    "audio": true
+  },
+  {
+    "k": "acquisitions",
+    "t": "acquisitions",
+    "kind": "word",
+    "forms": [
+      "acquisitions"
+    ],
+    "text": "An acquisition is when one company buys another.",
+    "audio": true
+  },
+  {
+    "k": "brand-ambassador",
+    "t": "brand ambassador",
+    "kind": "phrase",
+    "forms": [
+      "brand ambassador"
+    ],
+    "text": "A brand ambassador is a famous person who is paid to represent a company's products.",
+    "audio": true
+  },
+  {
+    "k": "brainchild",
+    "t": "brainchild",
+    "kind": "word",
+    "forms": [
+      "brainchild"
+    ],
+    "text": "A brainchild is an idea that one person dreamed up.",
+    "audio": true
+  },
+  {
+    "k": "diversification",
+    "t": "diversification",
+    "kind": "word",
+    "forms": [
+      "diversification"
+    ],
+    "text": "Diversification means selling many different kinds of things or in many places, so one problem hurts less.",
+    "audio": true
+  },
+  {
+    "k": "gelato",
+    "t": "gelato",
+    "kind": "word",
+    "forms": [
+      "gelato"
+    ],
+    "text": "Gelato is Italian ice cream.",
+    "audio": true
+  },
+  {
+    "k": "old-guard",
+    "t": "old guard",
+    "kind": "phrase",
+    "forms": [
+      "old guard"
+    ],
+    "text": "The old guard are the long-serving leaders who like doing things the old way.",
+    "audio": true
+  },
+  {
+    "k": "stale",
+    "t": "stale",
+    "kind": "word",
+    "forms": [
+      "stale"
+    ],
+    "text": "Stale means no longer fresh. Here it means old-fashioned and boring.",
+    "audio": true
+  },
+  {
+    "k": "tennis",
+    "t": "tennis",
+    "kind": "word",
+    "forms": [
+      "tennis"
+    ],
+    "text": "Tennis is a sport played with rackets and a ball over a net.",
+    "audio": true
+  }
+]
