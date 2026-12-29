@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-29",
+  "title": "China scoffs at America’s new chip controls",
+  "articleUrl": "https://www.economist.com/china/2026/12/28/china-scoffs-at-americas-new-chip-controls",
+  "articlePageUrl": "/articles/2026-12-29.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "feckless",
+      "partOfSpeech": "adjective",
+      "pronunciation": "FEK-less",
+      "articleQuote": "If the controls are feckless, and may spur Chinese innovation, why bother to kick up a fuss?",
+      "meaning": "Feckless describes a person or plan that is weak, ineffective and irresponsible, one that has no real power to get results. It often suggests a lack of effort or backbone as well as a lack of success. Here Chinese commentators call America’s chip controls feckless, meaning they will not actually stop China, which makes China’s angry reaction puzzling.",
+      "examples": [
+        "The feckless captain forgot the team’s equipment and then blamed the bus driver.",
+        "After a feckless attempt to clean his room by shoving everything under the bed, he was grounded anyway."
+      ]
+    },
+    {
+      "word": "bemused",
+      "partOfSpeech": "adjective",
+      "pronunciation": "bih-MYOOZD",
+      "articleQuote": "But Chinese officials are bemused by the idea that America’s controls are consistent with the terms of the trade-war pause.",
+      "meaning": "Bemused means puzzled or confused, often with a hint of wry amusement, as when something seems oddly illogical. People often mix it up with amused, but it is closer to baffled. Here Chinese officials find it strange that America thinks its own bans fit inside a truce while China’s countermeasures would not.",
+      "examples": [
+        "The teacher was bemused when half the class handed in the same unusual answer.",
+        "She gave a bemused smile when her little brother explained his plan to train the cat."
+      ]
+    },
+    {
+      "word": "cannibalise",
+      "partOfSpeech": "verb",
+      "pronunciation": "KAN-ih-buh-lyze",
+      "articleQuote": "SMIC, China’s biggest chipmaker, might have to cannibalise its own machines for parts",
+      "meaning": "To cannibalise a machine is to take working parts out of it to repair or build something else, leaving the first thing damaged or unusable. The word comes from cannibals, who eat their own kind. In business it can also mean a new product eating into sales of a company’s existing one. Here SMIC could be forced to strip some of its chip-making machines to keep others running if foreign repair help is cut off.",
+      "examples": [
+        "The mechanic cannibalised an old bike to get parts for the one that still worked.",
+        "The school band had to cannibalise two broken trumpets to make one that played."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Export controls",
+      "articleQuote": "At their toughest, the controls would stop foreign firms from selling many hardware tools to China and from servicing those it already has.",
+      "meaning": "China calls the new American law outrageous and also says it is toothless, and the key to that puzzle is what an export control is. It is a rule from a government, part of the field of trade policy and national security, that says certain goods, software or services may not be sold abroad, or only with a licence. Governments use them on things that could help another country’s military or technology, such as advanced chips and the machines that make them.\n\nThe law works two ways. First, it bans American firms from selling these items to a named country. Second, and harder, it tries to make other countries’ firms follow too. A Dutch company such as ASML makes machines that rely on American technology, so America can pressure its government to stop it selling to China. Without allies joining, a ban leaks: the buyer just shops elsewhere.\n\nImagine one school bans a certain game from being sold in its cafeteria, but the shop across the street keeps selling it. The ban barely matters. If every shop on the block agrees, it bites. Controls can also cover repairs and spare parts, which matters because a machine you cannot service eventually stops working, even if you already own it. Whenever you read about a sanction or ban, ask who else could sell the same thing, because a rule only works as well as the number of sellers that obey it."
+    },
+    {
+      "name": "Lithography",
+      "articleQuote": "In effect it would bar ASML, a Dutch firm, from selling China many of the lithography tools that are needed for chipmaking.",
+      "meaning": "Lithography is the step in making a computer chip where the tiny circuit pattern is printed onto a silicon wafer. It belongs to engineering and manufacturing. The wafer is coated with a light-sensitive layer, and a lithography machine shines light through a stencil, called a mask, so the pattern is projected onto the wafer. The exposed parts of the coating change, and chemicals then wash away part of the layer, leaving the circuit shape behind. The process repeats many times, building up layers of tiny wires and switches.\n\nSmaller light patterns mean smaller switches, and smaller switches mean faster, more efficient chips. The most advanced machines are so complex that only a few firms in the world, led by ASML in the Netherlands, can build them. The article mentions immersion lithography, in which a thin layer of water sits between the lens and the wafer so the light can print finer detail.\n\nThat is why these machines are the choke point in chipmaking. A country can design brilliant chips, but if it cannot get the printing machines, or the spare parts to keep them running, it cannot make the chips in large numbers. Whenever a product depends on one rare machine, whoever controls that machine controls the product."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does the phrase “paper tiger” mean as China uses it about America?",
+      "options": [
+        "A threatening power that is less fearsome than it looks",
+        "A rival that is secretly very friendly",
+        "A fast-growing economy",
+        "A country that avoids all conflict"
+      ],
+      "answerIndex": 0,
+      "explanation": "The insult describes an adversary that looks frightening but is actually weak."
+    },
+    {
+      "question": "Why does the article call China’s reaction a “curious paradox”?",
+      "options": [
+        "China praises the law while privately opposing it",
+        "China calls the controls ineffective yet protests and threatens retaliation",
+        "China ignores the law completely",
+        "China asks America to extend the law"
+      ],
+      "answerIndex": 1,
+      "explanation": "If the controls were truly feckless, there would be little reason for loud anger and threats."
+    },
+    {
+      "question": "What is lithography?",
+      "options": [
+        "Mining the rare metals used in phones",
+        "Printing a circuit pattern onto a silicon wafer with light",
+        "Writing software for chips",
+        "Shipping chips across borders"
+      ],
+      "answerIndex": 1,
+      "explanation": "Lithography machines project a circuit pattern onto a wafer, a key step in making chips."
+    },
+    {
+      "question": "According to the article, why might SMIC cannibalise its own machines?",
+      "options": [
+        "To save money on electricity",
+        "To sell the parts to foreign firms",
+        "Foreign servicing could stop, so it may need parts to keep other machines running",
+        "Because the machines are obsolete"
+      ],
+      "answerIndex": 2,
+      "explanation": "If foreign firms stop servicing machines, SMIC might strip some for spare parts."
+    },
+    {
+      "question": "Why does the article say the new controls are more formidable than earlier ones?",
+      "options": [
+        "They come from Congress with bipartisan support and are meant to outlast Mr Trump",
+        "Mr Trump signed them eagerly",
+        "China has no stockpiled machines",
+        "They only target one Chinese firm"
+      ],
+      "answerIndex": 0,
+      "explanation": "The act comes from Congress with support across parties, so it is not a short-lived gambit."
+    }
+  ]
+}
