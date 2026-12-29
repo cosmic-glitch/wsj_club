@@ -1,0 +1,491 @@
+[
+  {
+    "k": "celebrate",
+    "t": "celebrates",
+    "kind": "vocab",
+    "pron": "SEL-uh-brayt",
+    "forms": [
+      "celebrates"
+    ],
+    "text": "To celebrate something is to show that it is special and good. The mural shows how important workers are.",
+    "audio": true
+  },
+  {
+    "k": "collaboration",
+    "t": "collaboration",
+    "kind": "vocab",
+    "pron": "kuh-lab-uh-RAY-shun",
+    "forms": [
+      "collaboration"
+    ],
+    "text": "Collaboration is when people work together to make something. Each person adds a part.",
+    "audio": true
+  },
+  {
+    "k": "portrait",
+    "t": "portraits",
+    "kind": "vocab",
+    "pron": "POR-trit",
+    "forms": [
+      "portraits",
+      "portrait"
+    ],
+    "text": "A portrait is a picture of a real person. The artist paints portraits of workers.",
+    "audio": true
+  },
+  {
+    "k": "mural",
+    "t": "mural",
+    "kind": "word",
+    "forms": [
+      "mural"
+    ],
+    "text": "A mural is a very big painting. It is often made on a wall.",
+    "audio": true
+  },
+  {
+    "k": "winsted",
+    "t": "Winsted, Connecticut",
+    "kind": "name",
+    "forms": [
+      "Winsted, Connecticut"
+    ],
+    "text": "Winsted is a small town in Connecticut. Connecticut is a state in the northeast United States.",
+    "audio": true
+  },
+  {
+    "k": "stories",
+    "t": "stories",
+    "kind": "word",
+    "forms": [
+      "stories",
+      "story"
+    ],
+    "text": "Here, stories means floors of a building. A five-story mural is as tall as a building with five floors. Later, a story means the tale of a person's life.",
+    "audio": true
+  },
+  {
+    "k": "feet",
+    "t": "feet",
+    "kind": "word",
+    "forms": [
+      "feet",
+      "foot"
+    ],
+    "text": "Feet are a way to measure length. A foot is about as long as a big kid's shoe.",
+    "audio": true
+  },
+  {
+    "k": "ellen",
+    "t": "Ellen Griesedieck",
+    "kind": "name",
+    "forms": [
+      "Ellen Griesedieck",
+      "Griesedieck"
+    ],
+    "text": "Ellen Griesedieck is the artist who made the mural.",
+    "audio": true
+  },
+  {
+    "k": "artist",
+    "t": "artist",
+    "kind": "word",
+    "forms": [
+      "artist"
+    ],
+    "text": "An artist is a person who makes art, like paintings or drawings.",
+    "audio": true
+  },
+  {
+    "k": "massive",
+    "t": "massive",
+    "kind": "word",
+    "forms": [
+      "massive"
+    ],
+    "text": "Massive means very big and heavy. The mural is huge.",
+    "audio": true
+  },
+  {
+    "k": "display",
+    "t": "display",
+    "kind": "word",
+    "forms": [
+      "display",
+      "displayed"
+    ],
+    "text": "On display means set out so people can see it.",
+    "audio": true
+  },
+  {
+    "k": "public",
+    "t": "public",
+    "kind": "word",
+    "forms": [
+      "public"
+    ],
+    "text": "The public means everyone. Anyone can come see the mural.",
+    "audio": true
+  },
+  {
+    "k": "amp",
+    "t": "American Mural Project",
+    "kind": "name",
+    "forms": [
+      "American Mural Project",
+      "AMP"
+    ],
+    "text": "The American Mural Project, or AMP, is the name of the mural. It is also the name of the arts center that holds it.",
+    "audio": true
+  },
+  {
+    "k": "arts-center",
+    "t": "arts center",
+    "kind": "phrase",
+    "forms": [
+      "arts center"
+    ],
+    "text": "An arts center is a building where people make and see art.",
+    "audio": true
+  },
+  {
+    "k": "steelworkers",
+    "t": "steelworkers",
+    "kind": "word",
+    "forms": [
+      "Steelworkers"
+    ],
+    "text": "Steelworkers make steel. Steel is a strong metal used to build things.",
+    "audio": true
+  },
+  {
+    "k": "surgeons",
+    "t": "heart surgeons",
+    "kind": "phrase",
+    "forms": [
+      "heart surgeons"
+    ],
+    "text": "A heart surgeon is a doctor who fixes hearts with an operation.",
+    "audio": true
+  },
+  {
+    "k": "athletes",
+    "t": "athletes",
+    "kind": "word",
+    "forms": [
+      "athletes"
+    ],
+    "text": "Athletes are people who play sports for their job.",
+    "audio": true
+  },
+  {
+    "k": "pictured",
+    "t": "pictured",
+    "kind": "word",
+    "forms": [
+      "pictured"
+    ],
+    "text": "Pictured means shown in a picture.",
+    "audio": true
+  },
+  {
+    "k": "on-the-job",
+    "t": "on the job",
+    "kind": "phrase",
+    "forms": [
+      "on the job"
+    ],
+    "text": "On the job means while they are working.",
+    "audio": true
+  },
+  {
+    "k": "aircraft",
+    "t": "aircraft factory",
+    "kind": "phrase",
+    "forms": [
+      "aircraft factory"
+    ],
+    "text": "An aircraft is a flying machine, like an airplane. A factory is a building where things are made.",
+    "audio": true
+  },
+  {
+    "k": "everett",
+    "t": "Everett, Washington",
+    "kind": "name",
+    "forms": [
+      "Everett, Washington"
+    ],
+    "text": "Everett is a city in Washington state, in the northwest United States.",
+    "audio": true
+  },
+  {
+    "k": "nyc",
+    "t": "New York City",
+    "kind": "name",
+    "forms": [
+      "New York City"
+    ],
+    "text": "New York City is the biggest city in the United States.",
+    "audio": true
+  },
+  {
+    "k": "police",
+    "t": "police officer",
+    "kind": "phrase",
+    "forms": [
+      "police officer"
+    ],
+    "text": "A police officer is a person whose job is to keep people safe.",
+    "audio": true
+  },
+  {
+    "k": "personal",
+    "t": "personal",
+    "kind": "word",
+    "forms": [
+      "personal"
+    ],
+    "text": "Personal means about one real person. A personal picture feels like it is about someone you know.",
+    "audio": true
+  },
+  {
+    "k": "team-effort",
+    "t": "A Team Effort",
+    "kind": "phrase",
+    "forms": [
+      "A Team Effort"
+    ],
+    "text": "A team effort is when a group works together toward one goal.",
+    "audio": true
+  },
+  {
+    "k": "participation",
+    "t": "participation",
+    "kind": "word",
+    "forms": [
+      "participation"
+    ],
+    "text": "Participation means taking part. Students take part by making pieces of the art.",
+    "audio": true
+  },
+  {
+    "k": "states",
+    "t": "states",
+    "kind": "word",
+    "forms": [
+      "states"
+    ],
+    "text": "States are the parts the United States is divided into. There are 50 of them.",
+    "audio": true
+  },
+  {
+    "k": "ceredo",
+    "t": "Ceredo Elementary School",
+    "kind": "name",
+    "forms": [
+      "Ceredo Elementary School"
+    ],
+    "text": "Ceredo Elementary is a school in West Virginia.",
+    "audio": true
+  },
+  {
+    "k": "glassblower",
+    "t": "glassblower",
+    "kind": "word",
+    "forms": [
+      "glassblower"
+    ],
+    "text": "A glassblower makes things from hot, melted glass by blowing air into it.",
+    "audio": true
+  },
+  {
+    "k": "ceramic",
+    "t": "ceramic",
+    "kind": "word",
+    "forms": [
+      "ceramic"
+    ],
+    "text": "Ceramic is clay that is baked hard. Plates and mugs can be ceramic.",
+    "audio": true
+  },
+  {
+    "k": "mechanic",
+    "t": "mechanic",
+    "kind": "word",
+    "forms": [
+      "mechanic"
+    ],
+    "text": "A mechanic is a person who fixes machines, like cars.",
+    "audio": true
+  },
+  {
+    "k": "life-size",
+    "t": "life-size",
+    "kind": "word",
+    "forms": [
+      "life-size"
+    ],
+    "text": "Life-size means as big as the real thing. A life-size picture of you would be as tall as you.",
+    "audio": true
+  },
+  {
+    "k": "quilt",
+    "t": "quilt",
+    "kind": "word",
+    "forms": [
+      "quilt"
+    ],
+    "text": "A quilt is a blanket made of many small pieces of cloth sewn together.",
+    "audio": true
+  },
+  {
+    "k": "grandparents",
+    "t": "grandparents",
+    "kind": "word",
+    "forms": [
+      "grandparents"
+    ],
+    "text": "Your grandparents are the parents of your mom or dad.",
+    "audio": true
+  },
+  {
+    "k": "voice",
+    "t": "voice",
+    "kind": "word",
+    "forms": [
+      "voice"
+    ],
+    "text": "Here, a voice means a say. Kids have a voice when their ideas matter.",
+    "audio": true
+  },
+  {
+    "k": "express",
+    "t": "express",
+    "kind": "word",
+    "forms": [
+      "express"
+    ],
+    "text": "To express yourself is to show how you think or feel.",
+    "audio": true
+  },
+  {
+    "k": "mill",
+    "t": "mill",
+    "kind": "word",
+    "forms": [
+      "mill"
+    ],
+    "text": "A mill is an old building with machines. Long ago, workers made things like cloth there.",
+    "audio": true
+  },
+  {
+    "k": "work-in-progress",
+    "t": "work in progress",
+    "kind": "phrase",
+    "forms": [
+      "work in progress"
+    ],
+    "text": "A work in progress is something not finished yet. People are still working on it.",
+    "audio": true
+  },
+  {
+    "k": "anticipate",
+    "t": "anticipate",
+    "kind": "word",
+    "forms": [
+      "anticipate"
+    ],
+    "text": "To anticipate something is to expect it will happen.",
+    "audio": true
+  },
+  {
+    "k": "hands-on",
+    "t": "hands-on",
+    "kind": "phrase",
+    "forms": [
+      "hands-on"
+    ],
+    "text": "Hands-on means learning by doing, not just listening.",
+    "audio": true
+  },
+  {
+    "k": "open-ended",
+    "t": "open-ended",
+    "kind": "phrase",
+    "forms": [
+      "open-ended"
+    ],
+    "text": "Open-ended means there is no one right answer. You can try many ideas.",
+    "audio": true
+  },
+  {
+    "k": "creativity",
+    "t": "creativity",
+    "kind": "word",
+    "forms": [
+      "creativity"
+    ],
+    "text": "Creativity is using your imagination to make new things.",
+    "audio": true
+  },
+  {
+    "k": "install",
+    "t": "install",
+    "kind": "word",
+    "forms": [
+      "install"
+    ],
+    "text": "To install something is to put it in place so it is ready to use or see.",
+    "audio": true
+  },
+  {
+    "k": "lift",
+    "t": "mechanical lift",
+    "kind": "phrase",
+    "forms": [
+      "mechanical lift"
+    ],
+    "text": "A mechanical lift is a machine that raises people up high.",
+    "audio": true
+  },
+  {
+    "k": "firefighter",
+    "t": "firefighter",
+    "kind": "word",
+    "forms": [
+      "firefighter"
+    ],
+    "text": "A firefighter is a person who puts out fires and helps people.",
+    "audio": true
+  },
+  {
+    "k": "marble",
+    "t": "marble",
+    "kind": "word",
+    "forms": [
+      "marble"
+    ],
+    "text": "Marble is a smooth, hard stone. Statues are often made of it.",
+    "audio": true
+  },
+  {
+    "k": "jigsaw",
+    "t": "jigsaw puzzle",
+    "kind": "phrase",
+    "forms": [
+      "jigsaw puzzle"
+    ],
+    "text": "A jigsaw puzzle is a picture cut into pieces that you fit back together.",
+    "audio": true
+  },
+  {
+    "k": "liberty",
+    "t": "Statue of Liberty",
+    "kind": "name",
+    "forms": [
+      "Statue of Liberty"
+    ],
+    "text": "The Statue of Liberty is a giant statue of a woman holding a torch. It stands in New York City.",
+    "audio": true
+  }
+]
