@@ -1,0 +1,471 @@
+[
+  {
+    "k": "intrigued",
+    "t": "intrigued",
+    "kind": "vocab",
+    "pron": "in-TREEGD",
+    "forms": [
+      "intrigued"
+    ],
+    "text": "If you are intrigued, something has made you curious. You want to know more about it. NASA was curious about a very long trip in space.",
+    "audio": true
+  },
+  {
+    "k": "accompany",
+    "t": "accompanied",
+    "kind": "vocab",
+    "pron": "uh-KUM-puh-need",
+    "forms": [
+      "accompanied"
+    ],
+    "text": "To accompany someone is to go along with them. Another astronaut went with Scott Kelly on his trip.",
+    "audio": true
+  },
+  {
+    "k": "aspire",
+    "t": "aspiring",
+    "kind": "vocab",
+    "pron": "uh-SPY-ring",
+    "forms": [
+      "aspiring"
+    ],
+    "text": "If you are aspiring to something, you hope and work to become it one day.",
+    "audio": true
+  },
+  {
+    "k": "astronaut",
+    "t": "astronaut",
+    "kind": "word",
+    "forms": [
+      "astronaut",
+      "astronauts"
+    ],
+    "text": "An astronaut is a person who travels into space.",
+    "audio": true
+  },
+  {
+    "k": "retired",
+    "t": "retired",
+    "kind": "word",
+    "forms": [
+      "retired"
+    ],
+    "text": "Retired means a person has stopped working at their job, usually because they are older.",
+    "audio": true
+  },
+  {
+    "k": "scott-kelly",
+    "t": "Scott Kelly",
+    "kind": "name",
+    "forms": [
+      "Scott Kelly",
+      "Kelly"
+    ],
+    "text": "Scott Kelly is a retired American astronaut. He spent almost a year in space.",
+    "audio": true
+  },
+  {
+    "k": "uw",
+    "t": "University of Wisconsin–Madison",
+    "kind": "name",
+    "forms": [
+      "University of Wisconsin–Madison",
+      "UW"
+    ],
+    "text": "This is a big college in the state of Wisconsin. Kelly gave a talk there.",
+    "audio": true
+  },
+  {
+    "k": "time-for-kids",
+    "t": "TIME for Kids",
+    "kind": "name",
+    "forms": [
+      "TIME for Kids"
+    ],
+    "text": "TIME for Kids is a news magazine written for children.",
+    "audio": true
+  },
+  {
+    "k": "experiences",
+    "t": "experiences",
+    "kind": "word",
+    "forms": [
+      "experiences"
+    ],
+    "text": "Experiences are the things that happen to you in your life.",
+    "audio": true
+  },
+  {
+    "k": "engineering",
+    "t": "engineering",
+    "kind": "word",
+    "forms": [
+      "engineering"
+    ],
+    "text": "Engineering is using science and math to design and build things, like bridges and machines.",
+    "audio": true
+  },
+  {
+    "k": "degree",
+    "t": "degree",
+    "kind": "word",
+    "forms": [
+      "degree"
+    ],
+    "text": "A degree is a paper from a college. It shows you finished your studies.",
+    "audio": true
+  },
+  {
+    "k": "navy",
+    "t": "Navy",
+    "kind": "name",
+    "forms": [
+      "Navy"
+    ],
+    "text": "The Navy is the part of the army of a country that works on ships and planes at sea.",
+    "audio": true
+  },
+  {
+    "k": "flight-school",
+    "t": "flight school",
+    "kind": "phrase",
+    "forms": [
+      "flight school"
+    ],
+    "text": "Flight school is a school where people learn to fly airplanes.",
+    "audio": true
+  },
+  {
+    "k": "test-pilot",
+    "t": "Test Pilot School",
+    "kind": "name",
+    "forms": [
+      "Naval Test Pilot School"
+    ],
+    "text": "A test pilot flies new airplanes to see if they are safe. This school trains them.",
+    "audio": true
+  },
+  {
+    "k": "nasa",
+    "t": "NASA",
+    "kind": "name",
+    "forms": [
+      "NASA"
+    ],
+    "text": "NASA is the United States space agency. It sends people and robots into space.",
+    "audio": true
+  },
+  {
+    "k": "application",
+    "t": "application",
+    "kind": "word",
+    "forms": [
+      "application"
+    ],
+    "text": "An application is a letter or form you send to ask for a job or a place in a school.",
+    "audio": true
+  },
+  {
+    "k": "doubted",
+    "t": "doubted",
+    "kind": "word",
+    "forms": [
+      "doubted"
+    ],
+    "text": "To doubt is to not be sure something will happen.",
+    "audio": true
+  },
+  {
+    "k": "achieve",
+    "t": "achieve",
+    "kind": "word",
+    "forms": [
+      "achieve"
+    ],
+    "text": "To achieve something is to do it, even when it is hard.",
+    "audio": true
+  },
+  {
+    "k": "fail",
+    "t": "fail",
+    "kind": "word",
+    "forms": [
+      "fail"
+    ],
+    "text": "To fail is to try something and not get it right.",
+    "audio": true
+  },
+  {
+    "k": "interview",
+    "t": "interview",
+    "kind": "word",
+    "forms": [
+      "interview"
+    ],
+    "text": "An interview is a talk where someone asks you questions. It helps them decide if you fit a job.",
+    "audio": true
+  },
+  {
+    "k": "twin",
+    "t": "twin brother",
+    "kind": "phrase",
+    "forms": [
+      "twin brother",
+      "twins"
+    ],
+    "text": "Twins are two children born at the same time to the same mother.",
+    "audio": true
+  },
+  {
+    "k": "training",
+    "t": "training",
+    "kind": "word",
+    "forms": [
+      "training"
+    ],
+    "text": "Training is practice and lessons to learn how to do something well.",
+    "audio": true
+  },
+  {
+    "k": "houston",
+    "t": "Houston, Texas",
+    "kind": "name",
+    "forms": [
+      "Houston, Texas"
+    ],
+    "text": "Houston is a big city in Texas. NASA trains astronauts there.",
+    "audio": true
+  },
+  {
+    "k": "space-shuttle",
+    "t": "space shuttle",
+    "kind": "phrase",
+    "forms": [
+      "space shuttle"
+    ],
+    "text": "A space shuttle was a spaceship with wings. It took astronauts to space and landed like a plane.",
+    "audio": true
+  },
+  {
+    "k": "pilot",
+    "t": "pilot",
+    "kind": "word",
+    "forms": [
+      "pilot"
+    ],
+    "text": "To pilot is to fly or steer a plane or spaceship.",
+    "audio": true
+  },
+  {
+    "k": "mission",
+    "t": "missions",
+    "kind": "word",
+    "forms": [
+      "missions",
+      "mission"
+    ],
+    "text": "A mission is a special job or trip with a goal.",
+    "audio": true
+  },
+  {
+    "k": "hubble",
+    "t": "Hubble Space Telescope",
+    "kind": "name",
+    "forms": [
+      "Hubble Space Telescope"
+    ],
+    "text": "The Hubble Space Telescope is a big camera in space. It takes pictures of faraway stars.",
+    "audio": true
+  },
+  {
+    "k": "repair",
+    "t": "repair",
+    "kind": "word",
+    "forms": [
+      "repair"
+    ],
+    "text": "To repair something is to fix it.",
+    "audio": true
+  },
+  {
+    "k": "commander",
+    "t": "commander",
+    "kind": "word",
+    "forms": [
+      "commander"
+    ],
+    "text": "A commander is the leader of a team or a trip.",
+    "audio": true
+  },
+  {
+    "k": "endeavour",
+    "t": "Endeavour",
+    "kind": "name",
+    "forms": [
+      "Endeavour"
+    ],
+    "text": "Endeavour was the name of one space shuttle.",
+    "audio": true
+  },
+  {
+    "k": "strap",
+    "t": "strap",
+    "kind": "word",
+    "forms": [
+      "strap"
+    ],
+    "text": "To strap someone in is to hold them in place with belts.",
+    "audio": true
+  },
+  {
+    "k": "switches",
+    "t": "switches",
+    "kind": "word",
+    "forms": [
+      "switches"
+    ],
+    "text": "A switch is a small button you flip to turn something on or off.",
+    "audio": true
+  },
+  {
+    "k": "iss",
+    "t": "International Space Station",
+    "kind": "name",
+    "forms": [
+      "International Space Station",
+      "ISS"
+    ],
+    "text": "The International Space Station is a big home in space. Astronauts live and work there.",
+    "audio": true
+  },
+  {
+    "k": "space-agency",
+    "t": "space agency",
+    "kind": "phrase",
+    "forms": [
+      "space agency"
+    ],
+    "text": "A space agency is a group of people that plans trips to space.",
+    "audio": true
+  },
+  {
+    "k": "cosmonaut",
+    "t": "cosmonaut",
+    "kind": "word",
+    "forms": [
+      "cosmonaut"
+    ],
+    "text": "A cosmonaut is an astronaut from Russia.",
+    "audio": true
+  },
+  {
+    "k": "kornienko",
+    "t": "Mikhail Kornienko",
+    "kind": "name",
+    "forms": [
+      "Mikhail Kornienko"
+    ],
+    "text": "Mikhail Kornienko is a Russian cosmonaut. He went with Kelly.",
+    "audio": true
+  },
+  {
+    "k": "human-body",
+    "t": "human body",
+    "kind": "phrase",
+    "forms": [
+      "human body"
+    ],
+    "text": "Your body is all the parts that make you, like bones, muscles and eyes.",
+    "audio": true
+  },
+  {
+    "k": "dna",
+    "t": "DNA",
+    "kind": "name",
+    "forms": [
+      "DNA"
+    ],
+    "text": "DNA is a tiny set of instructions inside you. It decides things like your eye color.",
+    "audio": true
+  },
+  {
+    "k": "researchers",
+    "t": "researchers",
+    "kind": "word",
+    "forms": [
+      "researchers"
+    ],
+    "text": "Researchers are people who study something to learn new things.",
+    "audio": true
+  },
+  {
+    "k": "gravity",
+    "t": "gravity",
+    "kind": "word",
+    "forms": [
+      "gravity"
+    ],
+    "text": "Gravity is the pull that keeps things on the ground. In low gravity, things float.",
+    "audio": true
+  },
+  {
+    "k": "muscles",
+    "t": "muscles",
+    "kind": "word",
+    "forms": [
+      "muscles"
+    ],
+    "text": "Muscles are parts of your body that help you move.",
+    "audio": true
+  },
+  {
+    "k": "work-out",
+    "t": "work out",
+    "kind": "phrase",
+    "forms": [
+      "work out"
+    ],
+    "text": "To work out means to exercise to keep your body strong.",
+    "audio": true
+  },
+  {
+    "k": "eyesight",
+    "t": "eyesight",
+    "kind": "word",
+    "forms": [
+      "eyesight"
+    ],
+    "text": "Eyesight is how well you can see.",
+    "audio": true
+  },
+  {
+    "k": "vision",
+    "t": "vision",
+    "kind": "word",
+    "forms": [
+      "vision"
+    ],
+    "text": "Vision is your ability to see.",
+    "audio": true
+  },
+  {
+    "k": "base",
+    "t": "base",
+    "kind": "word",
+    "forms": [
+      "base"
+    ],
+    "text": "A base is a place where people live and work.",
+    "audio": true
+  },
+  {
+    "k": "mars",
+    "t": "Mars",
+    "kind": "name",
+    "forms": [
+      "Mars"
+    ],
+    "text": "Mars is a red planet. It is the next planet out from Earth.",
+    "audio": true
+  }
+]

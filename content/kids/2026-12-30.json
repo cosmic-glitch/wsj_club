@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-30",
+  "title": "An astronaut who spent almost a year in space",
+  "articleUrl": "https://www.timeforkids.com/g34/g3-g5-sky-not-the-limit/",
+  "articlePageUrl": "/articles/kids/2026-12-30.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "intrigued",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-TREEGD",
+      "articleQuote": "NASA was intrigued by the idea of sending two people to space for an even longer period of time.",
+      "meaning": "If you are intrigued, something has made you very curious. You want to know more about it. In the article, NASA was curious about what a very long trip in space would do to a person.",
+      "examples": [
+        "I was intrigued by the shiny box, so I asked what was inside.",
+        "She was intrigued by the spider and watched it spin its web."
+      ]
+    },
+    {
+      "word": "accompanied",
+      "partOfSpeech": "verb",
+      "pronunciation": "uh-KUM-puh-need",
+      "articleQuote": "He was accompanied by Russian cosmonaut Mikhail Kornienko.",
+      "meaning": "To accompany someone means to go along with them. You do not go alone. In the article, another astronaut went with Scott Kelly on his long trip to space.",
+      "examples": [
+        "My dad accompanied me to the first day of school.",
+        "The puppy accompanied us on our walk to the park."
+      ]
+    },
+    {
+      "word": "aspiring",
+      "partOfSpeech": "adjective",
+      "pronunciation": "uh-SPY-ring",
+      "articleQuote": "For kids aspiring to become astronauts",
+      "meaning": "If you are aspiring to something, you hope and work to become it one day. It is a big goal for your future. In the article, kids who dream of being astronauts are aspiring astronauts.",
+      "examples": [
+        "My big sister is an aspiring singer, and she practices every day.",
+        "An aspiring baker learns how to make bread and cakes."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Gravity",
+      "articleQuote": "Space weakens your bones and muscles, because your body doesn’t have to use them much in low gravity.",
+      "meaning": "Astronauts float in space, and their bodies work less hard there. That is because of gravity.\n\nGravity is a pull. The Earth pulls everything toward it. That is why a ball you drop falls to the ground. It is also why you stay on the floor and do not float away.\n\nOn Earth, your bones and muscles work all day to hold you up against gravity. In space, gravity is very low. Astronauts float, so their bones and muscles do less work. They can get weaker. That is why astronauts exercise for at least two hours a day.\n\nGravity is the pull that keeps us on the ground. When it is low, everything floats."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did Scott Kelly send his application to NASA even though he doubted he would get in?",
+      "options": [
+        "His brother told him to",
+        "He thought he might as well try something that seemed too hard",
+        "He had already been to space",
+        "NASA asked him to apply"
+      ],
+      "answerIndex": 1,
+      "explanation": "Kelly said that if he was going to fail at something, he might as well try something he thought he could not do."
+    },
+    {
+      "question": "How long was Kelly's long mission to the space station?",
+      "options": [
+        "5 days",
+        "34 days",
+        "340 days",
+        "3,400 days"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kelly stayed in space for 340 days. That is one of the longest times anyone has spent there."
+    },
+    {
+      "question": "Why did scientists compare Scott Kelly with his twin brother, Mark?",
+      "options": [
+        "Mark was an astronaut too",
+        "They wanted to know who was taller",
+        "They wanted to know who ran faster",
+        "The twins have the same DNA, so scientists could see what space did to Scott's body"
+      ],
+      "answerIndex": 3,
+      "explanation": "Scott went to space and Mark stayed on Earth. Scientists could compare them to learn what space does to the body."
+    },
+    {
+      "question": "Why do astronauts exercise for at least two hours a day?",
+      "options": [
+        "Because low gravity can weaken their bones and muscles",
+        "Because it is fun to float",
+        "Because gravity is very strong in space",
+        "Because the space station is very cold"
+      ],
+      "answerIndex": 0,
+      "explanation": "In low gravity the body does less work, so bones and muscles get weaker. Exercise helps."
+    },
+    {
+      "question": "What advice does Kelly give to kids who want to be astronauts?",
+      "options": [
+        "Choose something that you like",
+        "Always do what your brother does",
+        "Never give up your glasses",
+        "Wait until you are grown up"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kelly says to choose something you like, because if you like it, you will do better at it."
+    }
+  ]
+}
