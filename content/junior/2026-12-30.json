@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-30",
+  "title": "The British Army has more horses than tanks",
+  "articleUrl": "https://www.economist.com/britain/2026/12/30/the-british-army-has-more-horses-than-tanks",
+  "articlePageUrl": "/articles/junior/2026-12-30.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "nimble",
+      "partOfSpeech": "adjective",
+      "pronunciation": "NIM-bul",
+      "articleQuote": "This carrier is more nimble",
+      "meaning": "Nimble means quick and light on your feet, able to move or change direction easily. It can also describe a quick mind. In the article, a horse is called more nimble than a heavy tank.",
+      "examples": [
+        "The nimble goalie leaped across the net and caught the ball.",
+        "My cat is so nimble that she walks along the fence without ever slipping."
+      ]
+    },
+    {
+      "word": "fusty",
+      "partOfSpeech": "adjective",
+      "pronunciation": "FUSS-tee",
+      "articleQuote": "Their regiments are often fusty",
+      "meaning": "Fusty describes something old-fashioned and stuffy, stuck in old ways. It first meant a stale, musty smell, like a closed-up attic. In the article, the horse regiments keep very old titles and customs.",
+      "examples": [
+        "The fusty old rule book still said students must stand when a teacher walked in.",
+        "Grandpa's fusty attic smelled like old books and dust."
+      ]
+    },
+    {
+      "word": "menagerie",
+      "partOfSpeech": "noun",
+      "pronunciation": "muh-NAJ-uh-ree",
+      "articleQuote": "Such a menagerie may sound a lot",
+      "meaning": "A menagerie is a collection of different kinds of animals kept in one place. People also use it for any big, mixed-up group. In the article, it means the army's horses, a goat, a ram, a pony and a wolfhound.",
+      "examples": [
+        "Our neighbor has a whole menagerie: two dogs, three cats, a rabbit and a parrot.",
+        "The old zoo began as a small menagerie owned by a king."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Horsepower",
+      "articleQuote": "calculated by seeing how far a dray horse could turn a mill wheel in an hour",
+      "meaning": "Why do we measure car engines in horses? Because **horsepower** is a unit that says how fast an engine can do work, and it was named after the animal engines replaced.\n\nHere is the story. About 250 years ago, steam engines were starting to take over jobs that horses had done, like turning the wheels in mills. The engineer James Watt needed a way to tell buyers how strong his engines were. So he measured how much work one strong horse could do in a set time, and called that one horsepower. An engine rated at ten horsepower could do the work of about ten horses.\n\nThink of a tug-of-war. If one strong horse can pull a heavy cart up a hill in a few minutes, an engine with 100 horsepower can do the work of 100 horses pulling at once. The article says a Challenger 2 tank has a 1,200-horsepower engine, which is far more than all the horses an army could ever line up.\n\nThe takeaway: horsepower is just a way to compare any engine to a horse, which shows how much people once depended on horses."
+    },
+    {
+      "name": "Military rank",
+      "articleQuote": "all hold military ranks",
+      "meaning": "How does an army know who gives orders and who follows them? Through **ranks**, a ladder of titles that shows each person's level of authority.\n\nHere is how it works. At the bottom are privates, the newest soldiers. Above them are corporals and sergeants, who lead small groups. Higher up are officers like captains, and at the very top are generals. A higher rank means more responsibility and the right to give orders to those below. Soldiers also salute higher-ranked people to show respect.\n\nPicture a school sports team. The new player carries the water bottles, the team captain leads warm-ups, and the coach decides the plan. Everyone knows who to listen to, so the team works together. An army does the same thing on a much bigger scale, because confusion in a crowd of thousands would be dangerous.\n\nThe article jokes that even the army's animals have ranks: a ram is a private and a pony is a lance corporal.\n\nThe takeaway: ranks give a large group a clear chain of who is in charge."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Which is true about the British Army, according to the article?",
+      "options": ["It has about 500 horses and about 300 tanks", "It has no horses left", "It has more tanks than horses", "It uses horses mostly in battle"],
+      "answerIndex": 0,
+      "explanation": "The article says the army has more horses (about 500) than tanks (about 300)."
+    },
+    {
+      "question": "What happened to the goat that was once a lance corporal?",
+      "options": ["It was promoted to general", "It was demoted after trying to head-butt a drummer", "It won a medal", "It was sent to Dover"],
+      "answerIndex": 1,
+      "explanation": "The goat was demoted to fusilier after it tried to head-butt a drummer on parade."
+    },
+    {
+      "question": "What does the word nimble mean?",
+      "options": ["Slow and heavy", "Quick and light on your feet", "Very loud", "Old-fashioned"],
+      "answerIndex": 1,
+      "explanation": "Nimble describes someone or something that moves quickly and easily, like the horse compared with a tank."
+    },
+    {
+      "question": "What does one horsepower measure?",
+      "options": ["How heavy a horse is", "How fast a horse can run", "How much work an engine can do, compared with a horse", "How old an engine is"],
+      "answerIndex": 2,
+      "explanation": "Horsepower compares an engine's work to the work of a horse, a unit James Watt came up with."
+    },
+    {
+      "question": "Why does the article say horses are still useful to the army?",
+      "options": ["They are faster than tanks", "They win public support without looking threatening", "They are cheap to feed", "They are good at hiding from drones"],
+      "answerIndex": 1,
+      "explanation": "Horses look nice and carry no threat, which helps the army stay popular with the public at ceremonies."
+    }
+  ]
+}

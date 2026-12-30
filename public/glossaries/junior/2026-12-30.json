@@ -1,0 +1,737 @@
+[
+  {
+    "k": "nimble",
+    "t": "nimble",
+    "kind": "vocab",
+    "pron": "NIM-bul",
+    "forms": [
+      "nimble"
+    ],
+    "text": "Nimble means quick and light on your feet. The article says a horse is more nimble than a heavy tank.",
+    "audio": true
+  },
+  {
+    "k": "fusty",
+    "t": "fusty",
+    "kind": "vocab",
+    "pron": "FUSS-tee",
+    "forms": [
+      "fusty"
+    ],
+    "text": "Fusty means old-fashioned and stuffy. The horse regiments keep very old titles and customs.",
+    "audio": true
+  },
+  {
+    "k": "menagerie",
+    "t": "menagerie",
+    "kind": "vocab",
+    "pron": "muh-NAJ-uh-ree",
+    "forms": [
+      "menagerie"
+    ],
+    "text": "A menagerie is a collection of different animals kept together. Here it means the army's horses, goat, ram and pony.",
+    "audio": true
+  },
+  {
+    "k": "hardware",
+    "t": "hardware",
+    "kind": "word",
+    "forms": [
+      "hardware"
+    ],
+    "text": "Hardware means machines and equipment. The writer jokes that a horse is military hardware.",
+    "audio": true
+  },
+  {
+    "k": "vulnerabilities",
+    "t": "vulnerabilities",
+    "kind": "word",
+    "forms": [
+      "vulnerabilities"
+    ],
+    "text": "Vulnerabilities are weak spots where something can be hurt or fail.",
+    "audio": true
+  },
+  {
+    "k": "cumbersome",
+    "t": "cumbersome",
+    "kind": "word",
+    "forms": [
+      "cumbersome"
+    ],
+    "text": "Cumbersome means big, heavy and awkward to handle. Tanks are slow and cumbersome.",
+    "audio": true
+  },
+  {
+    "k": "inordinately",
+    "t": "inordinately",
+    "kind": "word",
+    "forms": [
+      "inordinately"
+    ],
+    "text": "Inordinately means much more than usual. The horse is inordinately fond of mints, so it loves them a lot.",
+    "audio": true
+  },
+  {
+    "k": "snuffle",
+    "t": "snuffle",
+    "kind": "word",
+    "forms": [
+      "snuffle"
+    ],
+    "text": "To snuffle is to sniff noisily. A horse snuffles at your coat hoping to find a mint.",
+    "audio": true
+  },
+  {
+    "k": "mints",
+    "t": "mints",
+    "kind": "word",
+    "forms": [
+      "mints"
+    ],
+    "text": "Mints are small sweets with a cool, fresh taste. Polo is a brand of mint candy.",
+    "audio": true
+  },
+  {
+    "k": "polo",
+    "t": "Polo",
+    "kind": "name",
+    "forms": [
+      "Polo"
+    ],
+    "text": "Polo is a British brand of ring-shaped mint sweets. The soldiers say the horses love them.",
+    "audio": true
+  },
+  {
+    "k": "household-cavalry",
+    "t": "Household Cavalry",
+    "kind": "name",
+    "forms": [
+      "Household Cavalry"
+    ],
+    "text": "The Household Cavalry is a group of British soldiers who guard the king and queen and ride horses at ceremonies.",
+    "audio": true
+  },
+  {
+    "k": "challenger-tanks",
+    "t": "Challenger tanks",
+    "kind": "name",
+    "forms": [
+      "Challenger tanks",
+      "Challenger 2"
+    ],
+    "text": "The Challenger is the British Army's main battle tank, a heavy armored vehicle with a big gun.",
+    "audio": true
+  },
+  {
+    "k": "regiment",
+    "t": "regiment",
+    "kind": "word",
+    "forms": [
+      "regiments"
+    ],
+    "text": "A regiment is a large group of soldiers in an army that works as one unit.",
+    "audio": true
+  },
+  {
+    "k": "battlefield",
+    "t": "battlefield",
+    "kind": "word",
+    "forms": [
+      "battlefield"
+    ],
+    "text": "A battlefield is the place where a battle is fought.",
+    "audio": true
+  },
+  {
+    "k": "machineguns",
+    "t": "machineguns",
+    "kind": "word",
+    "forms": [
+      "machineguns"
+    ],
+    "text": "A machine gun is a weapon that fires many bullets very quickly.",
+    "audio": true
+  },
+  {
+    "k": "field",
+    "t": "field",
+    "kind": "word",
+    "forms": [
+      "field"
+    ],
+    "text": "Here, to field something means to send it out for use. The army fields horses and tanks.",
+    "audio": true
+  },
+  {
+    "k": "eyebrow-raising",
+    "t": "eyebrow-raising",
+    "kind": "word",
+    "forms": [
+      "Eyebrow-raising"
+    ],
+    "text": "Eyebrow-raising means surprising enough to make people wonder about it.",
+    "audio": true
+  },
+  {
+    "k": "ratios",
+    "t": "ratios",
+    "kind": "word",
+    "forms": [
+      "ratios"
+    ],
+    "text": "A ratio compares two amounts, like 500 horses to 300 tanks.",
+    "audio": true
+  },
+  {
+    "k": "armed-forces",
+    "t": "armed forces",
+    "kind": "word",
+    "forms": [
+      "armed forces"
+    ],
+    "text": "The armed forces are a country's army, navy and air force.",
+    "audio": true
+  },
+  {
+    "k": "admirals",
+    "t": "admirals",
+    "kind": "word",
+    "forms": [
+      "admirals"
+    ],
+    "text": "An admiral is a very high-ranking officer in the navy.",
+    "audio": true
+  },
+  {
+    "k": "warships",
+    "t": "warships",
+    "kind": "word",
+    "forms": [
+      "warships"
+    ],
+    "text": "Warships are navy ships built to fight.",
+    "audio": true
+  },
+  {
+    "k": "shetland-pony",
+    "t": "Shetland pony",
+    "kind": "word",
+    "forms": [
+      "Shetland pony"
+    ],
+    "text": "A Shetland pony is a small, sturdy horse that comes from the Shetland Islands in Scotland.",
+    "audio": true
+  },
+  {
+    "k": "wolfhound",
+    "t": "wolfhound",
+    "kind": "word",
+    "forms": [
+      "wolfhound"
+    ],
+    "text": "A wolfhound is a very large, tall dog that was once used to hunt wolves.",
+    "audio": true
+  },
+  {
+    "k": "ram",
+    "t": "ram",
+    "kind": "word",
+    "forms": [
+      "ram"
+    ],
+    "text": "A ram is a male sheep. Swaledale is a hardy breed from northern England.",
+    "audio": true
+  },
+  {
+    "k": "lance-corporal",
+    "t": "lance corporal",
+    "kind": "word",
+    "forms": [
+      "lance corporal"
+    ],
+    "text": "A lance corporal is a low army rank, just above a private.",
+    "audio": true
+  },
+  {
+    "k": "commissioned-officer",
+    "t": "commissioned officer",
+    "kind": "word",
+    "forms": [
+      "commissioned officer"
+    ],
+    "text": "A commissioned officer is a senior leader in the army who gets a formal appointment. Soldiers must salute one.",
+    "audio": true
+  },
+  {
+    "k": "saluted",
+    "t": "saluted",
+    "kind": "word",
+    "forms": [
+      "saluted"
+    ],
+    "text": "To salute is to raise your hand to your head to show respect to a higher rank.",
+    "audio": true
+  },
+  {
+    "k": "demoted",
+    "t": "demoted",
+    "kind": "word",
+    "forms": [
+      "demoted"
+    ],
+    "text": "To demote someone is to move them down to a lower rank as a punishment.",
+    "audio": true
+  },
+  {
+    "k": "fusilier",
+    "t": "fusilier",
+    "kind": "word",
+    "forms": [
+      "fusilier"
+    ],
+    "text": "A fusilier is a soldier in certain old British regiments. It ranks about the same as a private.",
+    "audio": true
+  },
+  {
+    "k": "on-parade",
+    "t": "on parade",
+    "kind": "word",
+    "forms": [
+      "on parade"
+    ],
+    "text": "On parade means marching or standing in formation at a ceremony.",
+    "audio": true
+  },
+  {
+    "k": "tiddly",
+    "t": "tiddly",
+    "kind": "word",
+    "forms": [
+      "tiddly"
+    ],
+    "text": "Tiddly is a British word for tiny.",
+    "audio": true
+  },
+  {
+    "k": "sweep",
+    "t": "sweep",
+    "kind": "word",
+    "forms": [
+      "sweep"
+    ],
+    "text": "The historical sweep of something means its whole long story, taken in at once.",
+    "audio": true
+  },
+  {
+    "k": "camels",
+    "t": "camels",
+    "kind": "word",
+    "forms": [
+      "camels"
+    ],
+    "text": "Camels are desert animals that can carry heavy loads. The army used thousands for transport.",
+    "audio": true
+  },
+  {
+    "k": "pigeons",
+    "t": "pigeons",
+    "kind": "word",
+    "forms": [
+      "pigeons"
+    ],
+    "text": "Pigeons are birds that can fly home carrying a message. The army used them to communicate.",
+    "audio": true
+  },
+  {
+    "k": "bengal-tiger",
+    "t": "Bengal tiger",
+    "kind": "word",
+    "forms": [
+      "Bengal tiger"
+    ],
+    "text": "A Bengal tiger is a big wild cat from India. This one was kept by the army.",
+    "audio": true
+  },
+  {
+    "k": "unhorsed",
+    "t": "unhorsed",
+    "kind": "word",
+    "forms": [
+      "unhorsed"
+    ],
+    "text": "Unhorsed means knocked off your horse.",
+    "audio": true
+  },
+  {
+    "k": "richard-iii",
+    "t": "Richard III",
+    "kind": "name",
+    "forms": [
+      "Richard III"
+    ],
+    "text": "Richard III was a king of England in the 1400s. In Shakespeare's play he shouts that he would trade his kingdom for a horse.",
+    "audio": true
+  },
+  {
+    "k": "light-brigade",
+    "t": "Light Brigade",
+    "kind": "name",
+    "forms": [
+      "Light Brigade"
+    ],
+    "text": "The Light Brigade was a group of British horse soldiers who made a famous, deadly charge in 1854. A poem by Tennyson tells the story.",
+    "audio": true
+  },
+  {
+    "k": "charged",
+    "t": "charged",
+    "kind": "word",
+    "forms": [
+      "charged"
+    ],
+    "text": "To charge is to rush forward fast to attack.",
+    "audio": true
+  },
+  {
+    "k": "first-world-war",
+    "t": "first world war",
+    "kind": "word",
+    "forms": [
+      "first world war"
+    ],
+    "text": "The first world war was a huge war from 1914 to 1918 that many countries fought in.",
+    "audio": true
+  },
+  {
+    "k": "centaurian",
+    "t": "centaurian",
+    "kind": "word",
+    "forms": [
+      "centaurian"
+    ],
+    "text": "Centaurian comes from centaur, a creature in myths that is half human and half horse. It describes people and horses working as one.",
+    "audio": true
+  },
+  {
+    "k": "pact",
+    "t": "pact",
+    "kind": "word",
+    "forms": [
+      "pact"
+    ],
+    "text": "A pact is a serious agreement between two sides.",
+    "audio": true
+  },
+  {
+    "k": "millennia",
+    "t": "millennia",
+    "kind": "word",
+    "forms": [
+      "millennia"
+    ],
+    "text": "Millennia means thousands of years.",
+    "audio": true
+  },
+  {
+    "k": "bayeux-tapestry",
+    "t": "Bayeux tapestry",
+    "kind": "name",
+    "forms": [
+      "Bayeux tapestry"
+    ],
+    "text": "The Bayeux tapestry is a very long cloth from about 1070 that shows the Norman conquest of England in stitched pictures.",
+    "audio": true
+  },
+  {
+    "k": "steeds",
+    "t": "steeds",
+    "kind": "word",
+    "forms": [
+      "steeds"
+    ],
+    "text": "Steeds is an old word for horses, especially ones that are ridden.",
+    "audio": true
+  },
+  {
+    "k": "battle-of-waterloo",
+    "t": "Battle of Waterloo",
+    "kind": "name",
+    "forms": [
+      "Battle of Waterloo"
+    ],
+    "text": "The Battle of Waterloo was a famous battle in 1815 where Napoleon was finally beaten.",
+    "audio": true
+  },
+  {
+    "k": "napoleon",
+    "t": "Napoleon",
+    "kind": "name",
+    "forms": [
+      "Napoleon"
+    ],
+    "text": "Napoleon was a French emperor and general who fought wars across Europe.",
+    "audio": true
+  },
+  {
+    "k": "flanks",
+    "t": "flanks",
+    "kind": "word",
+    "forms": [
+      "flanks"
+    ],
+    "text": "The flanks of an animal are its sides, between the ribs and the hips.",
+    "audio": true
+  },
+  {
+    "k": "industrialisation",
+    "t": "industrialisation",
+    "kind": "word",
+    "forms": [
+      "industrialisation"
+    ],
+    "text": "Industrialisation is when a country starts to use machines and factories instead of hand work and animals.",
+    "audio": true
+  },
+  {
+    "k": "idiom",
+    "t": "idiom",
+    "kind": "word",
+    "forms": [
+      "idiom"
+    ],
+    "text": "An idiom is a saying whose meaning is different from its words, like hold your horses.",
+    "audio": true
+  },
+  {
+    "k": "hold-our-horses",
+    "t": "hold our horses",
+    "kind": "word",
+    "forms": [
+      "hold our horses"
+    ],
+    "text": "To hold your horses means to wait and slow down. Few people actually hold horses today.",
+    "audio": true
+  },
+  {
+    "k": "dray-horse",
+    "t": "dray horse",
+    "kind": "word",
+    "forms": [
+      "dray horse"
+    ],
+    "text": "A dray horse is a strong horse that pulls a heavy cart.",
+    "audio": true
+  },
+  {
+    "k": "mill-wheel",
+    "t": "mill wheel",
+    "kind": "word",
+    "forms": [
+      "mill wheel"
+    ],
+    "text": "A mill wheel is a big turning wheel that powers a mill, where grain is ground into flour.",
+    "audio": true
+  },
+  {
+    "k": "james-watt",
+    "t": "James Watt",
+    "kind": "name",
+    "forms": [
+      "James Watt"
+    ],
+    "text": "James Watt was a Scottish inventor who greatly improved the steam engine.",
+    "audio": true
+  },
+  {
+    "k": "cannon-balls",
+    "t": "cannon balls",
+    "kind": "word",
+    "forms": [
+      "cannon balls"
+    ],
+    "text": "Cannon balls are heavy metal balls that old cannons shot.",
+    "audio": true
+  },
+  {
+    "k": "poetry-in-motion",
+    "t": "poetry in motion",
+    "kind": "word",
+    "forms": [
+      "poetry in motion"
+    ],
+    "text": "Poetry in motion describes something that moves so gracefully it is beautiful to watch.",
+    "audio": true
+  },
+  {
+    "k": "preposterous",
+    "t": "preposterous",
+    "kind": "word",
+    "forms": [
+      "preposterous"
+    ],
+    "text": "Preposterous means so silly it is hard to believe.",
+    "audio": true
+  },
+  {
+    "k": "desensitisation",
+    "t": "desensitisation",
+    "kind": "word",
+    "forms": [
+      "desensitisation"
+    ],
+    "text": "Desensitisation is getting something used to a thing so it stops being scared, like a horse learning not to fear loud music.",
+    "audio": true
+  },
+  {
+    "k": "euphonium",
+    "t": "euphonium",
+    "kind": "word",
+    "forms": [
+      "euphonium",
+      "euphoniums"
+    ],
+    "text": "A euphonium is a large brass instrument, like a small tuba.",
+    "audio": true
+  },
+  {
+    "k": "gold-stick",
+    "t": "Gold Stick",
+    "kind": "word",
+    "forms": [
+      "Gold Stick"
+    ],
+    "text": "Gold Stick is an old ceremonial title in the Household Cavalry. It is named after a golden staff.",
+    "audio": true
+  },
+  {
+    "k": "silver-stick-in-waiting",
+    "t": "Silver Stick-in-Waiting",
+    "kind": "word",
+    "forms": [
+      "Silver Stick-in-Waiting"
+    ],
+    "text": "Silver Stick-in-Waiting is another old, formal title. It shows how fond the regiment is of tradition.",
+    "audio": true
+  },
+  {
+    "k": "platter",
+    "t": "platter",
+    "kind": "word",
+    "forms": [
+      "platter"
+    ],
+    "text": "A platter is a large flat plate for serving food.",
+    "audio": true
+  },
+  {
+    "k": "coffin",
+    "t": "coffin",
+    "kind": "word",
+    "forms": [
+      "coffin"
+    ],
+    "text": "A coffin is the box that a dead person is buried in.",
+    "audio": true
+  },
+  {
+    "k": "coronation",
+    "t": "coronation",
+    "kind": "word",
+    "forms": [
+      "coronation"
+    ],
+    "text": "A coronation is the ceremony where a new king or queen is crowned.",
+    "audio": true
+  },
+  {
+    "k": "state-visit",
+    "t": "state visit",
+    "kind": "word",
+    "forms": [
+      "state visit"
+    ],
+    "text": "A state visit is a formal visit by the leader of one country to another.",
+    "audio": true
+  },
+  {
+    "k": "trial",
+    "t": "trial",
+    "kind": "word",
+    "forms": [
+      "trial"
+    ],
+    "text": "A trial is a test to see whether something works.",
+    "audio": true
+  },
+  {
+    "k": "detection",
+    "t": "detection",
+    "kind": "word",
+    "forms": [
+      "detection"
+    ],
+    "text": "Detection means being spotted or found.",
+    "audio": true
+  },
+  {
+    "k": "theatre",
+    "t": "theatre",
+    "kind": "word",
+    "forms": [
+      "theatre"
+    ],
+    "text": "Theatre here means a show put on for an audience. The theatre of war is the area where fighting happens.",
+    "audio": true
+  },
+  {
+    "k": "atavistic",
+    "t": "atavistic",
+    "kind": "word",
+    "forms": [
+      "atavistic"
+    ],
+    "text": "Atavistic describes feelings that seem to come from far back in humanity's past.",
+    "audio": true
+  },
+  {
+    "k": "aura",
+    "t": "aura",
+    "kind": "word",
+    "forms": [
+      "aura"
+    ],
+    "text": "An aura is a special feeling that seems to surround a person or thing.",
+    "audio": true
+  },
+  {
+    "k": "borne",
+    "t": "borne",
+    "kind": "word",
+    "forms": [
+      "borne"
+    ],
+    "text": "Borne means carried. Soldiers are borne on tanks, and on public opinion.",
+    "audio": true
+  },
+  {
+    "k": "public-opinion",
+    "t": "public opinion",
+    "kind": "word",
+    "forms": [
+      "public opinion"
+    ],
+    "text": "Public opinion is what most ordinary people think about something.",
+    "audio": true
+  },
+  {
+    "k": "military-historian",
+    "t": "military historian",
+    "kind": "word",
+    "forms": [
+      "military historian"
+    ],
+    "text": "A military historian is an expert who studies wars and armies of the past.",
+    "audio": true
+  }
+]
