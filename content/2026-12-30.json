@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-30",
+  "title": "The chip war has entered a dangerous new phase",
+  "articleUrl": "https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase",
+  "articlePageUrl": "/articles/2026-12-30.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "extraterritorial",
+      "partOfSpeech": "adjective",
+      "pronunciation": "EK-struh-ter-ih-TOR-ee-ul",
+      "articleQuote": "Ursula von der Leyen, the president of the European Commission, lamented that the European Union “regrets” a law that will impose extraterritorial controls even on America’s “closest partners”.",
+      "meaning": "Extraterritorial describes a law or power that reaches beyond the borders of the country that made it, applying to people or companies in other places. The word breaks into extra, meaning outside, and territory, meaning a country’s land. Here America’s new law would force foreign firms and governments, such as Dutch and Japanese toolmakers, to follow American rules, which is exactly why America’s allies are upset.",
+      "examples": [
+        "The principal’s extraterritorial rule would have banned phones even at the other school’s field, where she had no authority.",
+        "Many countries object when another nation tries to apply its laws extraterritorially to their own companies."
+      ]
+    },
+    {
+      "word": "lamented",
+      "partOfSpeech": "verb",
+      "pronunciation": "luh-MEN-tid",
+      "articleQuote": "Ursula von der Leyen, the president of the European Commission, lamented that the European Union “regrets” a law that will impose extraterritorial controls even on America’s “closest partners”.",
+      "meaning": "To lament something is to express sadness, regret or disappointment about it, often out loud. It is stronger than merely mentioning a problem, because it carries a sense of mourning. Journalists use it for public figures who complain sorrowfully rather than angrily. Here the European Commission’s president lamented the American law, saying Europe regrets that it will hit even America’s closest friends.",
+      "examples": [
+        "The coach lamented the missed chances that cost the team the championship.",
+        "Grandpa lamented that nobody writes letters by hand anymore."
+      ]
+    },
+    {
+      "word": "muted",
+      "partOfSpeech": "adjective",
+      "pronunciation": "MYOO-tid",
+      "articleQuote": "Japan has been more muted, but its trade minister warned that the bill could undermine the premise that “countries should co-operate in export controls”.",
+      "meaning": "Muted means softened, quieter or less forceful than it could have been. It comes from the idea of muting a sound. A muted reaction, criticism or celebration is one where people hold back. Here Japan’s objection to the American bill is more restrained than the Dutch and European complaints, though its trade minister still voiced a warning.",
+      "examples": [
+        "The crowd gave a muted cheer because the team was already losing by twenty points.",
+        "Her muted reply showed she was disappointed but did not want to argue."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Rare earths",
+      "articleQuote": "Chinese officials are considering curbs on exports of rare earths, minerals used to make most electronics, according to Reuters.",
+      "meaning": "Rare earths are a group of 17 metallic elements, such as neodymium and dysprosium, that belong to geology and industry. Despite the name they are not especially scarce in the ground. What is hard is digging them out and refining them, which is dirty, expensive work. A tiny amount does a big job: they go into the strong magnets in electric motors, wind turbines, phones, speakers and many weapons, and into parts of chipmaking equipment.\n\nChina does most of the world’s refining, so it holds something other countries need. This is called a chokepoint: one narrow place that everything must pass through, so whoever controls it has power. If China limits exports, factories elsewhere can slow down or stop within weeks, because building new mines and refineries takes years.\n\nImagine one student owns the only pencil sharpener in a class that is writing a test. They did not invent pencils, but everyone now needs a favour from them. The article notes China used this trick in October 2025 to force a trade truce. When two countries trade punches with export bans, ask what each one controls that the other cannot easily replace."
+    },
+    {
+      "name": "Renting computing power in the cloud",
+      "articleQuote": "Many Chinese AI labs, cut off from buying America’s best chips, have instead rented them in data centres abroad.",
+      "meaning": "Cloud computing means renting computer power over the internet instead of owning the machines. The computers sit in a data centre, a huge warehouse of servers, and customers pay for the time they use, the way you pay for electricity instead of building a power plant. It belongs to technology and business. Training an AI model needs thousands of top chips working together, which costs a fortune, so many labs rent.\n\nThat created a loophole. America banned selling its best AI chips to China, but a Chinese lab could still rent the same chips from a data centre in a third country, such as Malaysia. The chips never entered China, so a ban on selling them did not stop the use. The Institute for Progress estimates a third of China’s computing capacity sits overseas.\n\nThe new bill closes the loophole by limiting rentals to Chinese firms, which is why Oracle said it would refund about $13bn in prepayments. It is like a store that refuses to sell a game to someone, but lets them borrow it from a friend. A rule about owning something often has to cover renting it too, or it can be dodged."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does “extraterritorial” mean in the article’s description of the new American law?",
+      "options": [
+        "Reaching beyond America’s borders to affect foreign firms and governments",
+        "Applying only to Chinese companies",
+        "Limited to the Commerce Department",
+        "Lasting only a short time"
+      ],
+      "answerIndex": 0,
+      "explanation": "Extraterritorial rules apply outside the country that made them, which is why allies such as the Dutch and Europeans object."
+    },
+    {
+      "question": "Why is renting AI chips in overseas data centres no longer a way for Chinese labs to get around the controls?",
+      "options": [
+        "The chips are too expensive to rent",
+        "The bill restricts Chinese firms from renting American chips in data centres abroad",
+        "China banned its own labs from renting",
+        "Data centres abroad have closed"
+      ],
+      "answerIndex": 1,
+      "explanation": "The bill closes the rental loophole, which is why Oracle said it would refund about $13bn in prepayments."
+    },
+    {
+      "question": "Why are rare earths a powerful weapon for China, according to the article and the concept card?",
+      "options": [
+        "They are found only in China",
+        "China dominates their supply, so cutting exports could disrupt electronics and chipmaking supply chains",
+        "They are the only material used in chips",
+        "America has banned buying them"
+      ],
+      "answerIndex": 1,
+      "explanation": "China’s dominance of supply worked as leverage in October 2025 and could disrupt supply chains again."
+    },
+    {
+      "question": "Which firm has been barred since 2019 from selling China its most advanced extreme-ultraviolet lithography machines?",
+      "options": [
+        "Nvidia",
+        "Oracle",
+        "ASML",
+        "Tokyo Electron"
+      ],
+      "answerIndex": 2,
+      "explanation": "ASML, a Dutch firm, has been barred by American rules, and the new bill goes further by covering older tools and servicing."
+    },
+    {
+      "question": "What does the article say may encourage more smuggling of America’s AI chips?",
+      "options": [
+        "Cheaper prices in China",
+        "Weak enforcement because the BIS is short of staff",
+        "Unanimous votes in Congress",
+        "Japan’s muted reaction"
+      ],
+      "answerIndex": 1,
+      "explanation": "The Bureau of Industry and Security is short of staff for its existing duties, so enforcement may be weak."
+    }
+  ]
+}
