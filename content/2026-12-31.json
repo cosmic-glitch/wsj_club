@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-31",
+  "title": "Testing the next generation of space tech while plummeting towards Earth",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/30/testing-the-next-generation-of-space-tech-while-plummeting-towards-earth",
+  "articlePageUrl": "/articles/2026-12-31.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "atrophy",
+      "partOfSpeech": "verb",
+      "pronunciation": "AT-ruh-fee",
+      "articleQuote": "Because muscles no longer have to fight against the force, they can begin to atrophy.",
+      "meaning": "To atrophy is to waste away, shrinking and weakening because a part of the body, or a skill, is not being used. A broken leg locked in a cast for weeks will atrophy. Here the article uses it for astronauts, whose muscles get smaller and weaker in weightlessness because they no longer have to work against gravity.",
+      "examples": [
+        "After months on the couch with no practice, her piano skills began to atrophy.",
+        "Muscles atrophy quickly if a limb is kept in a cast for weeks."
+      ]
+    },
+    {
+      "word": "autonomously",
+      "partOfSpeech": "adverb",
+      "pronunciation": "aw-TON-uh-mus-lee",
+      "articleQuote": "They envisage the tiles stacked inside rockets and released in space, where they would autonomously assemble into a satellite, mirror or, eventually, even a space station.",
+      "meaning": "Autonomously means on its own, without a person or outside controller directing each step. It comes from Greek words meaning self and law. You see it in talk of self-driving cars and robots. In the article, the hexagonal tiles are meant to be released in space and then link up into a bigger structure by themselves, with no astronauts needed to build it.",
+      "examples": [
+        "The robot vacuum cleaned the whole house autonomously while we were at school.",
+        "A self-driving car must decide autonomously when to brake."
+      ]
+    },
+    {
+      "word": "indistinguishable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-dis-TING-gwish-uh-bul",
+      "articleQuote": "Do this in a sealed box that is also falling, thus shielding its contents from air resistance, and the result inside the box is indistinguishable from floating in space.",
+      "meaning": "If two things are indistinguishable, you cannot tell them apart, because they look or feel exactly the same. It is often followed by the word from. In the article, Einstein's point is that if you are inside a sealed box that is falling, the experience is impossible to tell from floating in outer space, which is why a falling airplane can imitate space.",
+      "examples": [
+        "From far away, the twins were indistinguishable from each other.",
+        "The fake painting was indistinguishable from the original, even to experts."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Weightlessness is free fall",
+      "articleQuote": "But if you fall alongside your apple, it will appear weightless to you.",
+      "meaning": "This idea belongs to physics, and it is a surprise: astronauts on the International Space Station are not floating because gravity has switched off. Gravity up there is still about 90 percent as strong as on the ground. They float because they, and the station, are falling around the Earth together, always missing it.\n\nStart with an apple. Hold it and you feel its weight because your hand pushes up against gravity. Now drop it and jump off a diving board holding it. As you both fall at the same speed, the apple does not press on your hand at all. It seems to hover next to you. Weight is really the feeling of something pushing back against you, and in free fall nothing does. This was what Einstein called the happiest thought of his life.\n\nThe airplane in the article does this on purpose. It flies up a big curve, then lets the plane fall along an arc for about 22 seconds, with the engines only cancelling air resistance. Everything inside falls at the same speed as the plane, so people and notebooks float. A sealed falling box and deep space feel the same. The same idea explains why scientists can test space equipment on Earth without leaving the atmosphere."
+    },
+    {
+      "name": "Motion sickness and the brain's mismatch",
+      "articleQuote": "The brain interprets this mismatch as a warning sign and triggers nausea.",
+      "meaning": "Motion sickness belongs to biology and the study of the senses. Your brain builds a picture of where you are and how you are moving by combining signals from several senses. Two key sources are the eyes and the vestibular system, fluid-filled loops in the inner ear that sense motion and which way is down, because gravity pulls on the fluid.\n\nUsually the signals agree. Trouble starts when they disagree. In weightlessness, the inner ear stops feeling the pull of gravity, yet the eyes see the cabin sitting still around you. The brain has no good explanation. A leading theory is that long ago, conflicting signals were most often caused by poison, so the brain plays it safe and makes you feel sick, in the hope that you will vomit it out. That is why the plane earned the nickname the vomit comet.\n\nYou can notice the same thing on a boat, where your ears feel the waves but your eyes, fixed on the cabin walls, see no movement, or reading in a moving car. The trick that helps is to give the eyes and ears the same story, such as looking at the horizon. On the flight, researchers wore anti-nausea patches for the same reason."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does “indistinguishable” mean in the article's description of a falling sealed box?",
+      "options": [
+        "Impossible to tell apart from floating in space",
+        "Impossible to see through",
+        "Much heavier than a normal box",
+        "Easy to separate from its surroundings"
+      ],
+      "answerIndex": 0,
+      "explanation": "Indistinguishable means you cannot tell two things apart, so a falling box feels the same as floating in space."
+    },
+    {
+      "question": "Why does the Airbus A310 make people float during part of each parabola?",
+      "options": [
+        "Gravity switches off at 6,000 metres",
+        "The plane and everything inside fall toward the ground at the same speed",
+        "The engines push the passengers upward",
+        "The windows are blocked off"
+      ],
+      "answerIndex": 1,
+      "explanation": "In free fall, the aircraft and its contents fall together, so nothing presses on anything else and people seem weightless."
+    },
+    {
+      "question": "Why does the article say weightlessness often makes people feel sick?",
+      "options": [
+        "The inner ear loses its sense of down while the eyes see no change, and the brain treats the mismatch as a warning",
+        "The scopolamine patches cause nausea",
+        "Eating croissants at breakfast",
+        "The cabin is too cold"
+      ],
+      "answerIndex": 0,
+      "explanation": "The inner ear and eyes send conflicting signals, which the brain reads as a warning sign and responds to with nausea."
+    },
+    {
+      "question": "What is the purpose of the Skinsuit that Dava Newman's team is testing?",
+      "options": [
+        "To protect astronauts from radiation",
+        "To help counteract muscle wasting in weightlessness by compressing the body and stimulating muscles",
+        "To make astronauts float more easily",
+        "To collect samples of lunar soil"
+      ],
+      "answerIndex": 1,
+      "explanation": "The suit mimics the force of gravity and uses electrodes to stimulate muscles, helping reduce the physical effects of weightlessness."
+    },
+    {
+      "question": "What are the TESSERAE tiles designed to do?",
+      "options": [
+        "Cushion the airplane's floor",
+        "Measure the plane's angle",
+        "Snap together magnetically in space to form structures such as satellites or even a space station",
+        "Deliver anti-nausea medicine"
+      ],
+      "answerIndex": 2,
+      "explanation": "The self-assembling hexagonal tiles track one another and join up on their own, which could one day build large structures in orbit."
+    }
+  ]
+}
