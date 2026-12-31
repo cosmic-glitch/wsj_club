@@ -1,0 +1,87 @@
+{
+  "date": "2026-12-31",
+  "title": "The inside economics of MIT’s Banana Lounge",
+  "articleUrl": "https://www.economist.com/united-states/2026/12/30/the-inside-economics-of-mits-banana-lounge",
+  "articlePageUrl": "/articles/junior/2026-12-31.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "serendipity",
+      "partOfSpeech": "noun",
+      "pronunciation": "ser-un-DIP-ih-tee",
+      "articleQuote": "that spirit of serendipity",
+      "meaning": "Serendipity is a lucky accident, when you find something good or meet someone useful without planning to. In the article, the students wanted a place where clever people from different subjects would bump into each other by chance.",
+      "examples": [
+        "By pure serendipity, I found my lost library book while looking for my shoes.",
+        "It was serendipity that the new kid sat next to me and loved the same game."
+      ]
+    },
+    {
+      "word": "savvy",
+      "partOfSpeech": "adjective",
+      "pronunciation": "SAV-ee",
+      "articleQuote": "thanks to savvy storytelling",
+      "meaning": "Savvy means smart and practical about how something works, especially in everyday life. A savvy person knows the best way to get things done. In the article, the students are savvy about telling a story that makes people care about bananas.",
+      "examples": [
+        "My savvy older sister knew exactly which line at the cafeteria moved fastest.",
+        "A savvy shopper waits for a sale before buying new sneakers."
+      ]
+    },
+    {
+      "word": "insatiable",
+      "partOfSpeech": "adjective",
+      "pronunciation": "in-SAY-shuh-bul",
+      "articleQuote": "Students’ appetites seemed insatiable",
+      "meaning": "Insatiable describes a hunger or wish that can never be fully satisfied, no matter how much you get. It is not only about food. A person can have an insatiable curiosity. In the article, the students kept wanting more and more bananas.",
+      "examples": [
+        "After soccer practice, my brother has an insatiable appetite and eats three sandwiches.",
+        "She has an insatiable curiosity and asks questions about everything she sees."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Supply and demand",
+      "articleQuote": "Managing supply and demand for the fruit is its own feat",
+      "meaning": "Why would a free banana room run out of bananas, or fill up with rotten ones? Because of **supply and demand**: supply is how much of something there is, and demand is how much people want it.\n\nHere is how it works. If people want a lot of something but there is only a little, it runs out fast, and stores can charge more. If there is a huge pile but few people want it, it sits around, and sellers often cut the price. A smart seller tries to keep the two matched.\n\nThink of a school bake sale. If you bake 100 cookies but only 20 kids show up, you are stuck with a pile of cookies. If you bake 20 and 100 kids show up, the cookies vanish in two minutes and many kids go home sad. The best plan is to guess how many kids will come and bake about that many.\n\nThe Banana Lounge does this on purpose. Yoyo Yuan counts the bananas that disappear, notices that more go when students are stressed by exams or when it is hot, and orders just enough. Only 0.1% of the roughly 24,000 weekly bananas go to waste.\n\nThe takeaway: supply is what is available, demand is what people want, and good planning keeps them in balance."
+    },
+    {
+      "name": "Brand",
+      "articleQuote": "has become a brand",
+      "meaning": "What do a swoosh on a sneaker and a yellow banana room have in common? Both are **brands**: a name, look, and story that make people remember and feel something about a product or place.\n\nHere is how it works. A brand is more than the thing itself. It is the picture that pops into your head when you hear the name. Companies and groups build brands by repeating the same name, colors, and story, so people trust them and talk about them. A good brand can make people care even when the product is simple.\n\nThink of your favorite sports team. The jersey colors, the mascot, and the team's history make you feel like part of something, even though they are just a group of players. That feeling is the brand at work.\n\nThe Banana Lounge made a brand out of a cheap fruit. The students tell a story about why bananas are special, and boxes of bananas even show up as costumes at campus parties. That attention helped bring in donors like a venture capitalist, who is someone who invests money in new ideas.\n\nThe takeaway: a brand is the story and feeling people connect to a name, and a strong one can turn something ordinary into something people love."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Why did the three classmates start the Banana Lounge in 2018?",
+      "options": ["To sell bananas to make money", "To create a space where people from different subjects would meet", "To win a science prize", "To help a banana farm"],
+      "answerIndex": 1,
+      "explanation": "They wanted a physical space to revive the spirit of serendipity, mixing clever people from different fields."
+    },
+    {
+      "question": "When does the lounge see demand for bananas go up?",
+      "options": ["When students are stressed around exams or it is hot outside", "Only on weekends", "When bananas get more expensive", "When the lounge is closed"],
+      "answerIndex": 0,
+      "explanation": "Yoyo Yuan found that demand spikes around exams, at events, and in hot weather."
+    },
+    {
+      "question": "What does the word insatiable mean?",
+      "options": ["Easily satisfied", "Never fully satisfied", "Very quiet", "Expensive"],
+      "answerIndex": 1,
+      "explanation": "Insatiable describes a hunger or wish that can't be satisfied, like the students' appetite for bananas."
+    },
+    {
+      "question": "What is a brand?",
+      "options": ["Only the price of something", "A name, look, and story people connect to", "A kind of fruit", "A store's back room"],
+      "answerIndex": 1,
+      "explanation": "A brand is the story and feeling people link to a name, which the lounge built with its banana story."
+    },
+    {
+      "question": "Why is it a problem if supply is much bigger than demand?",
+      "options": ["Things run out too fast", "Prices always go up", "A pile of stuff goes unused or wasted", "Everyone becomes savvy"],
+      "answerIndex": 2,
+      "explanation": "If there is far more than people want, it sits unused or goes to waste, which is why the lounge orders carefully."
+    }
+  ]
+}
