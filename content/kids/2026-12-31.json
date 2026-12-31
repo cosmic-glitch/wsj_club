@@ -1,0 +1,107 @@
+{
+  "date": "2026-12-31",
+  "title": "Why mangrove trees in Pakistan need help",
+  "articleUrl": "https://www.timeforkids.com/g34/miracle-trees-g3/",
+  "articlePageUrl": "/articles/kids/2026-12-31.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "document",
+      "partOfSpeech": "verb",
+      "pronunciation": "DOK-yoo-ment",
+      "articleQuote": "Qaiser is here to document the illegal cutting of the island’s mangrove trees.",
+      "meaning": "To document something means to make a record of it. You can write it down, take photos, or film a video. In the article, Qaiser films the cut trees so other people can see what is happening.",
+      "examples": [
+        "I like to document my garden by taking a photo every week.",
+        "Our teacher asked us to document the snow storm with drawings."
+      ]
+    },
+    {
+      "word": "declared",
+      "partOfSpeech": "verb",
+      "pronunciation": "dih-KLAIRD",
+      "articleQuote": "In February, a court in Karachi declared Bundal Island’s mangroves to be protected forests.",
+      "meaning": "To declare something means to say it out loud in a clear, official way. Everyone is supposed to listen. In the article, a court declared the mangroves to be protected, so people must not cut them down.",
+      "examples": [
+        "The umpire declared that the runner was safe.",
+        "Mom declared that Saturday would be pizza night."
+      ]
+    },
+    {
+      "word": "developers",
+      "partOfSpeech": "noun",
+      "pronunciation": "dih-VEL-up-erz",
+      "articleQuote": "Developers want to clear them away too.",
+      "meaning": "Developers are people or companies who build new houses, stores, and roads on land. Often they clear the land first. In the article, developers want to clear away mangrove trees to make room for new buildings.",
+      "examples": [
+        "Developers built a new park near my school.",
+        "The developers are putting up houses where the empty field used to be."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Climate",
+      "articleQuote": "Karachi has a hot climate.",
+      "meaning": "The article says Karachi has a hot climate. Climate is the kind of weather a place has over many, many years.\n\nWeather is what it is like outside today. It might rain this morning and be sunny this afternoon. Climate is the usual pattern. A place with a hot climate is hot most of the time. A place with a cold climate has lots of snow and ice.\n\nTrees can help change how hot a place feels. They give shade and make the air cooler. Cities with lots of buildings and paved roads get hotter. That is why Qaiser calls the mangroves the city's air-conditioning.\n\nWeather is today. Climate is the pattern over many years."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What does Tariq Qaiser do on Bundal Island?",
+      "options": [
+        "He plants new trees",
+        "He films the cutting of mangrove trees",
+        "He fishes in the swamp",
+        "He builds houses"
+      ],
+      "answerIndex": 1,
+      "explanation": "Qaiser films the illegal cutting and posts the videos on social media."
+    },
+    {
+      "question": "Why are mangroves helpful to a city like Karachi?",
+      "options": [
+        "They make the city louder",
+        "They give the city more roads",
+        "They help keep it cooler and protect it from the sea",
+        "They bring more birds to buildings"
+      ],
+      "answerIndex": 2,
+      "explanation": "Mangroves cool the air and could protect the coast when sea levels rise."
+    },
+    {
+      "question": "What do developers want to do with the island?",
+      "options": [
+        "Clear the trees to make room for new buildings",
+        "Turn it into a zoo",
+        "Move it to a new city",
+        "Plant a bigger forest"
+      ],
+      "answerIndex": 0,
+      "explanation": "Developers want to clear the mangroves and build on the land."
+    },
+    {
+      "question": "What has happened to mangroves in the rest of Pakistan?",
+      "options": [
+        "They all disappeared",
+        "Nothing changed",
+        "They moved to Karachi",
+        "There are three times as many as 30 years ago"
+      ],
+      "answerIndex": 3,
+      "explanation": "Pakistan has replanted the trees, and its mangrove coverage has tripled in 30 years."
+    },
+    {
+      "question": "What is climate?",
+      "options": [
+        "The usual weather of a place over many years",
+        "The weather outside right now",
+        "A kind of tree",
+        "A big storm"
+      ],
+      "answerIndex": 0,
+      "explanation": "Weather is today. Climate is the pattern of weather over many years."
+    }
+  ]
+}
