@@ -1,0 +1,107 @@
+{
+  "date": "2027-01-01",
+  "title": "An app helps beachgoers stay safe around sharks",
+  "articleUrl": "https://www.timeforkids.com/g34/shark-sighting/",
+  "articlePageUrl": "/articles/kids/2027-01-01.html",
+  "voiceQuiz": true,
+  "source": "TIME for Kids",
+  "vocab": [
+    {
+      "word": "monitor",
+      "partOfSpeech": "verb",
+      "pronunciation": "MON-ih-ter",
+      "articleQuote": "He monitors reports made to the Sharktivity app",
+      "meaning": "To monitor something means to watch it closely over time. You keep checking to see what changes. In the article, a scientist monitors the shark reports that people send in.",
+      "examples": [
+        "Mom monitors the oven so the cookies do not burn.",
+        "The lifeguard monitors the pool all day to keep everyone safe."
+      ]
+    },
+    {
+      "word": "verify",
+      "partOfSpeech": "verb",
+      "pronunciation": "VAIR-ih-fy",
+      "articleQuote": "Chisholm tries to verify a sighting.",
+      "meaning": "To verify something means to check that it is true. You look for proof. In the article, the scientist checks that a shark was really seen, and not a false alarm.",
+      "examples": [
+        "I looked at the calendar to verify that my party is on Saturday.",
+        "The teacher asked us to verify our answers before handing in the page."
+      ]
+    },
+    {
+      "word": "coexist",
+      "partOfSpeech": "verb",
+      "pronunciation": "koh-ig-ZIST",
+      "articleQuote": "People can coexist with sharks, Chisholm says.",
+      "meaning": "To coexist means to live in the same place at the same time without fighting. Each one shares the space. In the article, people and sharks both use the ocean near the beach, and people can stay safe while they share it.",
+      "examples": [
+        "Our dog and our cat coexist in the same house and nap in the sun together.",
+        "Bees and flowers coexist in the garden."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Ecosystem",
+      "articleQuote": "Sharks are a natural part of the Cape Cod ecosystem.",
+      "meaning": "The article says sharks are part of the Cape Cod ecosystem. An ecosystem is all the living things in one place, plus the air, water, and soil they share. They all depend on each other.\n\nThink about a pond. Fish, frogs, bugs, and plants all live there. The plants give food and hiding spots. The bugs eat the plants, the frogs eat the bugs, and the fish eat the frogs. Take one away and the others feel it.\n\nAt Cape Cod, seals eat fish, and great white sharks eat seals. When there are plenty of seals, there is plenty of food for sharks. Scientists say that is a sign the ecosystem is healthy.\n\nAn ecosystem is a web of living things that need each other."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is the Sharktivity app for?",
+      "options": [
+        "Playing games about sharks",
+        "Sharing safety information about great white sharks",
+        "Selling tickets to the beach",
+        "Teaching people to swim"
+      ],
+      "answerIndex": 1,
+      "explanation": "The app shares public-safety information so people know when sharks are near."
+    },
+    {
+      "question": "What happened at the beach after the shark was seen on August 8?",
+      "options": [
+        "The beach closed for a whole week",
+        "Nothing happened",
+        "The water was closed to swimmers for about an hour",
+        "Everyone went home for the year"
+      ],
+      "answerIndex": 2,
+      "explanation": "The waters were closed to swimmers for about an hour."
+    },
+    {
+      "question": "Why are more great white sharks coming near Cape Cod?",
+      "options": [
+        "There are more seals to eat",
+        "The water is warmer than Florida",
+        "They like the beach umbrellas",
+        "Lifeguards invite them"
+      ],
+      "answerIndex": 0,
+      "explanation": "A law protected seals, so there are more of them. Seals are food for sharks."
+    },
+    {
+      "question": "What does it mean to verify a sighting?",
+      "options": [
+        "To draw a picture of it",
+        "To run away from it",
+        "To check that it is true",
+        "To tell everyone about it"
+      ],
+      "answerIndex": 2,
+      "explanation": "To verify means to check that something is true."
+    },
+    {
+      "question": "What is an ecosystem?",
+      "options": [
+        "A kind of boat",
+        "A big wave",
+        "A shark's tooth",
+        "All the living things in one place that depend on each other"
+      ],
+      "answerIndex": 3,
+      "explanation": "Plants, animals, and their water and soil all share one place and need each other."
+    }
+  ]
+}

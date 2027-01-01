@@ -1,0 +1,461 @@
+[
+  {
+    "k": "monitor",
+    "t": "monitors",
+    "kind": "vocab",
+    "pron": "MON-ih-ter",
+    "forms": [
+      "monitors"
+    ],
+    "text": "To monitor is to watch something closely over time. The scientist watches the shark reports that come in.",
+    "audio": true
+  },
+  {
+    "k": "verify",
+    "t": "verify",
+    "kind": "vocab",
+    "pron": "VAIR-ih-fy",
+    "forms": [
+      "verify"
+    ],
+    "text": "To verify is to check that something is true. The scientist checks that a shark was really seen.",
+    "audio": true
+  },
+  {
+    "k": "coexist",
+    "t": "coexist",
+    "kind": "vocab",
+    "pron": "koh-ig-ZIST",
+    "forms": [
+      "coexist"
+    ],
+    "text": "To coexist is to live in the same place without fighting. People and sharks can share the ocean.",
+    "audio": true
+  },
+  {
+    "k": "shark",
+    "t": "shark",
+    "kind": "word",
+    "forms": [
+      "shark",
+      "sharks"
+    ],
+    "text": "A shark is a big fish with sharp teeth. It lives in the ocean.",
+    "audio": true
+  },
+  {
+    "k": "sighting",
+    "t": "sighting",
+    "kind": "word",
+    "forms": [
+      "sighting",
+      "sightings"
+    ],
+    "text": "A sighting is when someone sees something. Here, someone saw a shark.",
+    "audio": true
+  },
+  {
+    "k": "spotted",
+    "t": "spotted",
+    "kind": "word",
+    "forms": [
+      "spotted",
+      "spotted"
+    ],
+    "text": "Spotted means seen. Someone saw the shark in the water.",
+    "audio": true
+  },
+  {
+    "k": "shore",
+    "t": "shore",
+    "kind": "word",
+    "forms": [
+      "shore",
+      "shoreline"
+    ],
+    "text": "The shore is where the land meets the water.",
+    "audio": true
+  },
+  {
+    "k": "lecount-hollow",
+    "t": "LeCount Hollow",
+    "kind": "name",
+    "forms": [
+      "LeCount Hollow"
+    ],
+    "text": "LeCount Hollow is the name of a beach.",
+    "audio": true
+  },
+  {
+    "k": "wellfleet",
+    "t": "Wellfleet",
+    "kind": "name",
+    "forms": [
+      "Wellfleet"
+    ],
+    "text": "Wellfleet is a town by the sea in Massachusetts.",
+    "audio": true
+  },
+  {
+    "k": "massachusetts",
+    "t": "Massachusetts",
+    "kind": "name",
+    "forms": [
+      "Massachusetts"
+    ],
+    "text": "Massachusetts is a state in the northeast of the United States.",
+    "audio": true
+  },
+  {
+    "k": "app",
+    "t": "app",
+    "kind": "word",
+    "forms": [
+      "app"
+    ],
+    "text": "An app is a program you use on a phone or tablet.",
+    "audio": true
+  },
+  {
+    "k": "public-safety",
+    "t": "public-safety",
+    "kind": "phrase",
+    "forms": [
+      "public-safety"
+    ],
+    "text": "Public safety means keeping everyone in a community safe.",
+    "audio": true
+  },
+  {
+    "k": "atlantic-white-shark-conservancy",
+    "t": "Atlantic White Shark Conservancy",
+    "kind": "name",
+    "forms": [
+      "Atlantic White Shark Conservancy"
+    ],
+    "text": "This group studies great white sharks and helps people stay safe around them.",
+    "audio": true
+  },
+  {
+    "k": "biologist",
+    "t": "biologist",
+    "kind": "word",
+    "forms": [
+      "biologist"
+    ],
+    "text": "A biologist is a scientist who studies living things.",
+    "audio": true
+  },
+  {
+    "k": "alert",
+    "t": "alert",
+    "kind": "word",
+    "forms": [
+      "alert"
+    ],
+    "text": "An alert is a message that warns you about something.",
+    "audio": true
+  },
+  {
+    "k": "video",
+    "t": "video",
+    "kind": "word",
+    "forms": [
+      "video"
+    ],
+    "text": "A video is a moving picture you can watch.",
+    "audio": true
+  },
+  {
+    "k": "false-alarm",
+    "t": "false alarms",
+    "kind": "phrase",
+    "forms": [
+      "false alarms"
+    ],
+    "text": "A false alarm is a warning about something that is not real.",
+    "audio": true
+  },
+  {
+    "k": "discarded",
+    "t": "discarded",
+    "kind": "word",
+    "forms": [
+      "discarded"
+    ],
+    "text": "Discarded means thrown away.",
+    "audio": true
+  },
+  {
+    "k": "confirmed",
+    "t": "confirmed",
+    "kind": "word",
+    "forms": [
+      "confirmed"
+    ],
+    "text": "Confirmed means checked and found to be true.",
+    "audio": true
+  },
+  {
+    "k": "lifeguards",
+    "t": "Lifeguards",
+    "kind": "word",
+    "forms": [
+      "Lifeguards",
+      "lifeguards"
+    ],
+    "text": "A lifeguard is a person who watches swimmers and keeps them safe.",
+    "audio": true
+  },
+  {
+    "k": "data",
+    "t": "data",
+    "kind": "word",
+    "forms": [
+      "data"
+    ],
+    "text": "Data is information, like facts and numbers.",
+    "audio": true
+  },
+  {
+    "k": "swimmers",
+    "t": "swimmers",
+    "kind": "word",
+    "forms": [
+      "swimmers"
+    ],
+    "text": "Swimmers are people swimming in the water.",
+    "audio": true
+  },
+  {
+    "k": "great-white-sharks",
+    "t": "Great white sharks",
+    "kind": "name",
+    "forms": [
+      "Great white sharks",
+      "great whites"
+    ],
+    "text": "A great white shark is a very large shark with a white belly.",
+    "audio": true
+  },
+  {
+    "k": "east-coast",
+    "t": "East Coast",
+    "kind": "name",
+    "forms": [
+      "East Coast"
+    ],
+    "text": "The East Coast is the land along the Atlantic Ocean on the east side of the United States.",
+    "audio": true
+  },
+  {
+    "k": "florida",
+    "t": "Florida",
+    "kind": "name",
+    "forms": [
+      "Florida"
+    ],
+    "text": "Florida is a warm state in the southeast of the United States.",
+    "audio": true
+  },
+  {
+    "k": "canada",
+    "t": "Canada",
+    "kind": "name",
+    "forms": [
+      "Canada"
+    ],
+    "text": "Canada is the country just north of the United States.",
+    "audio": true
+  },
+  {
+    "k": "cape-cod",
+    "t": "Cape Cod",
+    "kind": "name",
+    "forms": [
+      "Cape Cod"
+    ],
+    "text": "Cape Cod is a curved piece of land in Massachusetts, known for its beaches.",
+    "audio": true
+  },
+  {
+    "k": "hot-spot",
+    "t": "hot spot",
+    "kind": "phrase",
+    "forms": [
+      "hot spot"
+    ],
+    "text": "A hot spot is a place where a lot of something happens.",
+    "audio": true
+  },
+  {
+    "k": "detections",
+    "t": "detections",
+    "kind": "word",
+    "forms": [
+      "detections"
+    ],
+    "text": "A detection is when a shark is noticed, like when a tracker picks up its signal.",
+    "audio": true
+  },
+  {
+    "k": "conservation",
+    "t": "conservation",
+    "kind": "word",
+    "forms": [
+      "conservation"
+    ],
+    "text": "Conservation means protecting nature and wild animals.",
+    "audio": true
+  },
+  {
+    "k": "ecosystem",
+    "t": "ecosystem",
+    "kind": "word",
+    "forms": [
+      "ecosystem"
+    ],
+    "text": "An ecosystem is all the living things in one place and how they need each other.",
+    "audio": true
+  },
+  {
+    "k": "worldwide",
+    "t": "worldwide",
+    "kind": "word",
+    "forms": [
+      "worldwide"
+    ],
+    "text": "Worldwide means all around the world.",
+    "audio": true
+  },
+  {
+    "k": "richard-nixon",
+    "t": "Richard Nixon",
+    "kind": "name",
+    "forms": [
+      "Richard Nixon"
+    ],
+    "text": "Richard Nixon was a president of the United States a long time ago.",
+    "audio": true
+  },
+  {
+    "k": "marine-mammal-protection-act",
+    "t": "Marine Mammal Protection Act",
+    "kind": "name",
+    "forms": [
+      "Marine Mammal Protection Act"
+    ],
+    "text": "This is a law that keeps sea mammals like seals safe from hunting.",
+    "audio": true
+  },
+  {
+    "k": "bans",
+    "t": "bans",
+    "kind": "word",
+    "forms": [
+      "bans"
+    ],
+    "text": "To ban something is to say it is not allowed.",
+    "audio": true
+  },
+  {
+    "k": "seals",
+    "t": "seals",
+    "kind": "word",
+    "forms": [
+      "seals"
+    ],
+    "text": "A seal is a sea animal with flippers and smooth fur. Seals eat fish.",
+    "audio": true
+  },
+  {
+    "k": "gray-seals",
+    "t": "gray seals",
+    "kind": "name",
+    "forms": [
+      "gray seals"
+    ],
+    "text": "Gray seals are a kind of seal with gray fur.",
+    "audio": true
+  },
+  {
+    "k": "center-for-coastal-studies",
+    "t": "Center for Coastal Studies",
+    "kind": "name",
+    "forms": [
+      "Center for Coastal Studies"
+    ],
+    "text": "This is a group of scientists who study the sea and the coast.",
+    "audio": true
+  },
+  {
+    "k": "gather",
+    "t": "gather",
+    "kind": "word",
+    "forms": [
+      "gather"
+    ],
+    "text": "To gather is to come together in one place.",
+    "audio": true
+  },
+  {
+    "k": "kayaks",
+    "t": "kayaks",
+    "kind": "word",
+    "forms": [
+      "kayaks"
+    ],
+    "text": "A kayak is a small, narrow boat you paddle.",
+    "audio": true
+  },
+  {
+    "k": "surfboards",
+    "t": "surfboards",
+    "kind": "word",
+    "forms": [
+      "surfboards"
+    ],
+    "text": "A surfboard is a long board people ride on ocean waves.",
+    "audio": true
+  },
+  {
+    "k": "shark-smart-beach-program",
+    "t": "Shark Smart Beach Program",
+    "kind": "name",
+    "forms": [
+      "Shark Smart Beach Program"
+    ],
+    "text": "This is a program that teaches beachgoers how to be safe around sharks.",
+    "audio": true
+  },
+  {
+    "k": "preparation",
+    "t": "Preparation",
+    "kind": "word",
+    "forms": [
+      "Preparation"
+    ],
+    "text": "Preparation means getting ready ahead of time.",
+    "audio": true
+  },
+  {
+    "k": "waist-deep",
+    "t": "waist-deep",
+    "kind": "phrase",
+    "forms": [
+      "waist-deep"
+    ],
+    "text": "Waist-deep water comes up to the middle of your body.",
+    "audio": true
+  },
+  {
+    "k": "tagged",
+    "t": "tagged",
+    "kind": "word",
+    "forms": [
+      "tagged"
+    ],
+    "text": "A tagged animal wears a small tracker so scientists can follow it.",
+    "audio": true
+  }
+]
