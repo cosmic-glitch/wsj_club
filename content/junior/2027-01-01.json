@@ -1,0 +1,87 @@
+{
+  "date": "2027-01-01",
+  "title": "How to keep your new-year resolutions",
+  "articleUrl": "https://www.economist.com/science-and-technology/2026/12/31/how-to-keep-your-new-year-resolutions",
+  "articlePageUrl": "/articles/junior/2027-01-01.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "aspiration",
+      "partOfSpeech": "noun",
+      "pronunciation": "as-puh-RAY-shun",
+      "articleQuote": "such aspirations often fade",
+      "meaning": "An aspiration is a big hope or goal you want to reach someday. It is something you aim for, not something you have yet. In the article, wishes like eating better or exercising more are aspirations that often fade during the year.",
+      "examples": [
+        "Her aspiration is to play goalie for her town's soccer team.",
+        "My brother's aspiration is to build a robot that can clean his room."
+      ]
+    },
+    {
+      "word": "loathe",
+      "partOfSpeech": "verb",
+      "pronunciation": "LOHTH",
+      "articleQuote": "If you loathe running",
+      "meaning": "To loathe something is to dislike it very, very much, even more than just not liking it. In the article, a person who loathes running is told to try something they enjoy, like dancing or tennis.",
+      "examples": [
+        "I loathe the smell of cooked cabbage, so I skip it at dinner.",
+        "Many kids loathe waking up early on school days."
+      ]
+    },
+    {
+      "word": "indolence",
+      "partOfSpeech": "noun",
+      "pronunciation": "IN-duh-lunss",
+      "articleQuote": "a day of indolence",
+      "meaning": "Indolence is laziness, a habit of avoiding work or effort. An indolent person would rather rest than do something. In the article, it describes a day when someone skips their planned activity.",
+      "examples": [
+        "After the big test, we spent a day of happy indolence on the couch.",
+        "The cat's indolence was clear: it slept in the sun all afternoon."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Sample size",
+      "articleQuote": "over 9,000 daily habit-formation questionnaires from 175 people",
+      "meaning": "Would you trust a new video game review from just one player? Probably not. Scientists feel the same way about **sample size**: the number of people, animals, or things they study to learn something.\n\nHere is how it works. Scientists usually cannot study everyone, so they study a smaller group and use it to guess about everyone else. The more people in the group, the less one unusual person can trick the results. A group of 5 might be fooled by one odd kid. A group of 175 is much harder to fool.\n\nThink of guessing which lunch your whole school likes best. If you ask only your two friends, you might hear \"pizza\" and be wrong. If you ask 200 kids from every grade, your answer will probably be much closer to the truth.\n\nIn the article, a scientist studied 175 people, but she asked each of them questions every day, which gave her over 9,000 answers. That big pile of answers makes her findings stronger than a quick chat with a few people.\n\nThe takeaway: a bigger sample size makes a study's answer more trustworthy, so always ask how many people were studied."
+    },
+    {
+      "name": "Range",
+      "articleQuote": "ranging from 18 to 254 days",
+      "meaning": "Your teacher says it took kids between 18 and 254 days to build a habit. Why is that more useful than just hearing one number? Because the **range** shows how spread out the results were: from the smallest value to the biggest.\n\nHere is how it works. To find a range, you look at the lowest number and the highest number. Everything else falls somewhere in between. A small range means the results were close together. A big range means they were all over the place.\n\nThink of how long it takes your classmates to walk to school. If everyone takes between 8 and 10 minutes, the range is small and you can guess well. If some kids take 2 minutes and others take 40, the range is huge, and one \"typical\" time would not tell you much about any one kid.\n\nIn the article, people took anywhere from 18 to 254 days to build a habit. That huge range is why the famous number of 66 days should not worry you if your habit takes longer.\n\nThe takeaway: a single number can hide a lot, and the range shows how different the results really were."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "According to the article, what is a better plan than a vague pledge like \"get fit\"?",
+      "options": ["Wait until you feel motivated", "Take a brisk walk after lunch", "Pick a goal you dislike", "Start a new habit every week"],
+      "answerIndex": 1,
+      "explanation": "The article says \"get fit\" is a vague aspiration, while a brisk walk after lunch is a real plan."
+    },
+    {
+      "question": "Why does the article say not to give up if a habit takes more than 66 days?",
+      "options": ["The study found every habit takes 66 days exactly", "Habits form only on weekends", "The real times ranged from 18 to 254 days", "Motivation never matters"],
+      "answerIndex": 2,
+      "explanation": "The 66-day number was just a middle guess; the actual results were spread out from 18 to 254 days."
+    },
+    {
+      "question": "What does the word loathe mean?",
+      "options": ["To like a little", "To dislike very much", "To forget", "To practice"],
+      "answerIndex": 1,
+      "explanation": "Loathe means to dislike something very, very much, like someone who loathes running."
+    },
+    {
+      "question": "Why does a study of 175 people give a stronger answer than a chat with a few friends?",
+      "options": ["Big groups are always happier", "A bigger sample size makes it harder for one unusual person to fool the results", "Scientists like big numbers", "Friends never tell the truth"],
+      "answerIndex": 1,
+      "explanation": "With more people, one odd answer matters less, so the findings are more trustworthy."
+    },
+    {
+      "question": "What should you do if you miss one day of your new habit?",
+      "options": ["Start over from zero", "Quit the habit", "Not worry and get back to it next time", "Delete the whole plan"],
+      "answerIndex": 2,
+      "explanation": "The study found that missing a single chance made little difference, so forget about perfect streaks."
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+[
+  {
+    "k": "aspiration",
+    "t": "aspiration",
+    "kind": "vocab",
+    "pron": "as-puh-RAY-shun",
+    "forms": [
+      "aspirations"
+    ],
+    "text": "An aspiration is a big hope or goal you want to reach someday. Wishes like eating better or exercising more are aspirations.",
+    "audio": true
+  },
+  {
+    "k": "loathe",
+    "t": "loathe",
+    "kind": "vocab",
+    "pron": "LOHTH",
+    "forms": [
+      "loathe"
+    ],
+    "text": "To loathe something is to dislike it very, very much. Someone who loathes running should try something they enjoy instead.",
+    "audio": true
+  },
+  {
+    "k": "indolence",
+    "t": "indolence",
+    "kind": "vocab",
+    "pron": "IN-duh-lunss",
+    "forms": [
+      "indolence"
+    ],
+    "text": "Indolence is laziness, a habit of avoiding effort. Here it means a day when someone skips their planned activity.",
+    "audio": true
+  },
+  {
+    "k": "resolution",
+    "t": "resolution",
+    "kind": "word",
+    "forms": [
+      "resolutions",
+      "resolution",
+      "resolve"
+    ],
+    "text": "A resolution is a promise you make to yourself, like exercising more in the new year. To resolve means to make that firm decision.",
+    "audio": true
+  },
+  {
+    "k": "self-improvement",
+    "t": "self-improvement",
+    "kind": "word",
+    "forms": [
+      "self-improvement"
+    ],
+    "text": "Self-improvement means working to become a better person, such as by learning a skill or building a healthy habit.",
+    "audio": true
+  },
+  {
+    "k": "traditionally",
+    "t": "traditionally",
+    "kind": "word",
+    "forms": [
+      "traditionally"
+    ],
+    "text": "Traditionally means the way people have done something for a very long time.",
+    "audio": true
+  },
+  {
+    "k": "grinds-on",
+    "t": "grinds on",
+    "kind": "phrase",
+    "forms": [
+      "grinds on"
+    ],
+    "text": "When a time period grinds on, it passes slowly and gets harder and more tiring, like a long school year.",
+    "audio": true
+  },
+  {
+    "k": "pledge",
+    "t": "pledge",
+    "kind": "word",
+    "forms": [
+      "pledge",
+      "pledging"
+    ],
+    "text": "To pledge is to make a serious promise. A pledge is the promise itself.",
+    "audio": true
+  },
+  {
+    "k": "vague",
+    "t": "vague",
+    "kind": "word",
+    "forms": [
+      "vague"
+    ],
+    "text": "Vague means not clear or exact. \"Get fit\" is vague, but \"walk after lunch\" is clear.",
+    "audio": true
+  },
+  {
+    "k": "brisk",
+    "t": "brisk",
+    "kind": "word",
+    "forms": [
+      "brisk"
+    ],
+    "text": "A brisk walk is a fast, energetic walk.",
+    "audio": true
+  },
+  {
+    "k": "crowbar",
+    "t": "crowbar",
+    "kind": "phrase",
+    "forms": [
+      "crowbar"
+    ],
+    "text": "A crowbar is a metal bar used to pry things open. Here, to crowbar an activity into your day means to squeeze it in, even though there is little room.",
+    "audio": true
+  },
+  {
+    "k": "automatic",
+    "t": "automatic",
+    "kind": "word",
+    "forms": [
+      "automatic"
+    ],
+    "text": "Automatic means happening without you having to think about it, like brushing your teeth.",
+    "audio": true
+  },
+  {
+    "k": "received-wisdom",
+    "t": "received wisdom",
+    "kind": "phrase",
+    "forms": [
+      "Received wisdom"
+    ],
+    "text": "Received wisdom is something everyone has heard and believes, even if nobody checked whether it is true.",
+    "audio": true
+  },
+  {
+    "k": "habit",
+    "t": "habit",
+    "kind": "word",
+    "forms": [
+      "habit"
+    ],
+    "text": "A habit is something you do so often that you do it almost without thinking.",
+    "audio": true
+  },
+  {
+    "k": "psychologist",
+    "t": "psychologist",
+    "kind": "word",
+    "forms": [
+      "psychologist"
+    ],
+    "text": "A psychologist is a scientist who studies how people think, feel, and behave.",
+    "audio": true
+  },
+  {
+    "k": "estimates",
+    "t": "estimates",
+    "kind": "word",
+    "forms": [
+      "estimates"
+    ],
+    "text": "Estimates are careful guesses about a number, not exact answers.",
+    "audio": true
+  },
+  {
+    "k": "discouraged",
+    "t": "discouraged",
+    "kind": "word",
+    "forms": [
+      "discouraged"
+    ],
+    "text": "Discouraged means feeling like giving up because something is harder than you hoped.",
+    "audio": true
+  },
+  {
+    "k": "routine",
+    "t": "routine",
+    "kind": "word",
+    "forms": [
+      "routine"
+    ],
+    "text": "A routine is the set of things you do in the same way again and again.",
+    "audio": true
+  },
+  {
+    "k": "repetition",
+    "t": "repetition",
+    "kind": "word",
+    "forms": [
+      "repetitions",
+      "repetition"
+    ],
+    "text": "A repetition is one more time doing the same thing. Doing something again and again is repeating it.",
+    "audio": true
+  },
+  {
+    "k": "mental-association",
+    "t": "mental association",
+    "kind": "phrase",
+    "forms": [
+      "mental association"
+    ],
+    "text": "A mental association is a link in your mind between two things, like feeling hungry when you smell popcorn.",
+    "audio": true
+  },
+  {
+    "k": "cement",
+    "t": "cement",
+    "kind": "word",
+    "forms": [
+      "cement"
+    ],
+    "text": "Cement is a material that hardens to hold things firmly. To cement a habit means to make it firm and lasting.",
+    "audio": true
+  },
+  {
+    "k": "questionnaires",
+    "t": "questionnaires",
+    "kind": "word",
+    "forms": [
+      "questionnaires"
+    ],
+    "text": "Questionnaires are lists of questions that people fill out so researchers can collect answers.",
+    "audio": true
+  },
+  {
+    "k": "predictor",
+    "t": "predictor",
+    "kind": "word",
+    "forms": [
+      "predictor"
+    ],
+    "text": "A predictor is something that helps you guess what will happen next. Here, how automatic an action felt helped predict whether a person would repeat it.",
+    "audio": true
+  },
+  {
+    "k": "motivation",
+    "t": "motivation",
+    "kind": "word",
+    "forms": [
+      "motivation"
+    ],
+    "text": "Motivation is the reason or energy that makes you want to do something.",
+    "audio": true
+  },
+  {
+    "k": "clocked-up",
+    "t": "clocked up",
+    "kind": "phrase",
+    "forms": [
+      "clocked up"
+    ],
+    "text": "To clock up something means to add it to your count, like clocking up miles on a run.",
+    "audio": true
+  },
+  {
+    "k": "colleague",
+    "t": "colleague",
+    "kind": "word",
+    "forms": [
+      "colleague"
+    ],
+    "text": "A colleague is someone you work with.",
+    "audio": true
+  },
+  {
+    "k": "establishing",
+    "t": "establishing",
+    "kind": "word",
+    "forms": [
+      "establishing"
+    ],
+    "text": "Establishing means setting something up so it lasts.",
+    "audio": true
+  },
+  {
+    "k": "virtue",
+    "t": "virtue",
+    "kind": "word",
+    "forms": [
+      "virtue"
+    ],
+    "text": "Virtue means being good or doing the right thing. Choosing virtue over pleasure means picking what seems right rather than what is fun.",
+    "audio": true
+  },
+  {
+    "k": "enjoyment",
+    "t": "enjoyment",
+    "kind": "word",
+    "forms": [
+      "enjoyment"
+    ],
+    "text": "Enjoyment is the happy feeling you get from something you like.",
+    "audio": true
+  },
+  {
+    "k": "anticipated",
+    "t": "anticipated",
+    "kind": "word",
+    "forms": [
+      "anticipated"
+    ],
+    "text": "Anticipated means expected. Anticipated benefits are good results you expect to get.",
+    "audio": true
+  },
+  {
+    "k": "dreaded",
+    "t": "dreaded",
+    "kind": "word",
+    "forms": [
+      "dreaded"
+    ],
+    "text": "Dreaded means feared or not looked forward to at all.",
+    "audio": true
+  },
+  {
+    "k": "back-out",
+    "t": "back out",
+    "kind": "phrase",
+    "forms": [
+      "back out"
+    ],
+    "text": "To back out means to decide not to do something you had planned.",
+    "audio": true
+  },
+  {
+    "k": "benefits",
+    "t": "benefits",
+    "kind": "word",
+    "forms": [
+      "benefits"
+    ],
+    "text": "Benefits are the good things you get from doing something.",
+    "audio": true
+  },
+  {
+    "k": "disrupt",
+    "t": "disrupt",
+    "kind": "word",
+    "forms": [
+      "disrupt"
+    ],
+    "text": "To disrupt means to interrupt something and throw it off track.",
+    "audio": true
+  },
+  {
+    "k": "accommodate",
+    "t": "accommodate",
+    "kind": "word",
+    "forms": [
+      "accommodate"
+    ],
+    "text": "To accommodate something means to make room or adjust to fit it in.",
+    "audio": true
+  },
+  {
+    "k": "substituting",
+    "t": "substituting",
+    "kind": "word",
+    "forms": [
+      "substituting"
+    ],
+    "text": "Substituting means using one thing in place of another.",
+    "audio": true
+  },
+  {
+    "k": "streaks",
+    "t": "streaks",
+    "kind": "word",
+    "forms": [
+      "streaks"
+    ],
+    "text": "A streak is a row of the same thing in a row, like doing a habit every day without missing.",
+    "audio": true
+  },
+  {
+    "k": "reset",
+    "t": "reset",
+    "kind": "word",
+    "forms": [
+      "reset"
+    ],
+    "text": "To reset means to set back to the start, like returning a score to zero.",
+    "audio": true
+  },
+  {
+    "k": "unsuccessfully",
+    "t": "unsuccessfully",
+    "kind": "word",
+    "forms": [
+      "unsuccessfully"
+    ],
+    "text": "Unsuccessfully means without reaching the goal.",
+    "audio": true
+  },
+  {
+    "k": "investigate",
+    "t": "investigate",
+    "kind": "word",
+    "forms": [
+      "investigate"
+    ],
+    "text": "To investigate means to look closely to find out the facts.",
+    "audio": true
+  }
+]
