@@ -1,0 +1,605 @@
+[
+  {
+    "k": "malefactor",
+    "t": "malefactor",
+    "kind": "vocab",
+    "pron": "MAL-uh-fak-ter",
+    "forms": [
+      "malefactor"
+    ],
+    "text": "A malefactor is a wrongdoer, someone who deliberately does harm or commits crimes. It is the opposite of a benefactor. Here it means a hacker or other bad actor who might use AI tools to attack a power grid.",
+    "audio": true
+  },
+  {
+    "k": "oligopoly",
+    "t": "oligopoly",
+    "kind": "vocab",
+    "pron": "ol-ih-GOP-uh-lee",
+    "forms": [
+      "oligopoly"
+    ],
+    "text": "An oligopoly is a market controlled by just a few big sellers, so customers have little choice and newcomers struggle. The worry here is that strict AI rules could leave the business to a handful of giant firms.",
+    "audio": true
+  },
+  {
+    "k": "fatalism",
+    "t": "fatalism",
+    "kind": "vocab",
+    "pron": "FAY-tl-iz-um",
+    "forms": [
+      "fatalism"
+    ],
+    "text": "Fatalism is the belief that events are fixed and nothing you do can change them, so there is no point trying. The article says fear of AI disaster should lead to preparation, not to giving up.",
+    "audio": true
+  },
+  {
+    "k": "ai-chernobyl",
+    "t": "AI Chernobyl",
+    "kind": "phrase",
+    "forms": [
+      "AI Chernobyl"
+    ],
+    "text": "Chernobyl was the 1986 nuclear disaster in the Soviet Union, so an AI Chernobyl means a catastrophe caused by artificial intelligence that shocks the whole world and changes how it is governed.",
+    "audio": true
+  },
+  {
+    "k": "chernobyl",
+    "t": "Chernobyl",
+    "kind": "name",
+    "forms": [
+      "Chernobyl"
+    ],
+    "text": "Chernobyl is the Ukrainian site of the worst nuclear power plant accident in history, in 1986, when Ukraine was part of the Soviet Union. The article uses it as a warning about panicked reactions to disaster.",
+    "audio": true
+  },
+  {
+    "k": "dither",
+    "t": "dither",
+    "kind": "word",
+    "forms": [
+      "dither"
+    ],
+    "text": "To dither is to hesitate and fail to decide, going back and forth. Governments that dither over guardrails are taking too long to set rules for AI.",
+    "audio": true
+  },
+  {
+    "k": "guardrails",
+    "t": "guardrails",
+    "kind": "word",
+    "forms": [
+      "guardrails"
+    ],
+    "text": "Guardrails are barriers at the edge of a road that keep cars from going off. Here they mean rules and safety limits meant to keep AI from causing harm.",
+    "audio": true
+  },
+  {
+    "k": "fret",
+    "t": "fret",
+    "kind": "word",
+    "forms": [
+      "fret"
+    ],
+    "text": "To fret is to worry constantly. Many of those building AI fret that their models are improving faster than society can cope.",
+    "audio": true
+  },
+  {
+    "k": "breathtaking",
+    "t": "breathtaking",
+    "kind": "word",
+    "forms": [
+      "breathtaking"
+    ],
+    "text": "Breathtaking usually describes something so amazing it takes your breath away. Here it stresses how astonishingly fast AI models are improving.",
+    "audio": true
+  },
+  {
+    "k": "angst",
+    "t": "angst",
+    "kind": "word",
+    "forms": [
+      "angst"
+    ],
+    "text": "Angst is a deep feeling of anxiety about the state of the world or the future. The article says it spreads from AI builders to people far outside tech circles.",
+    "audio": true
+  },
+  {
+    "k": "morbidly",
+    "t": "morbidly",
+    "kind": "word",
+    "forms": [
+      "morbidly"
+    ],
+    "text": "Morbidly means in a gloomy way that is fascinated with death or disaster. People are wondering, rather morbidly, what an AI disaster might look like.",
+    "audio": true
+  },
+  {
+    "k": "wreak-havoc",
+    "t": "wreak havoc",
+    "kind": "phrase",
+    "forms": [
+      "wreak havoc"
+    ],
+    "text": "To wreak havoc is to cause great damage and chaos. The article says clever machines can now do this in a disturbing number of ways.",
+    "audio": true
+  },
+  {
+    "k": "open-weight",
+    "t": "open-weight",
+    "kind": "word",
+    "forms": [
+      "open-weight"
+    ],
+    "text": "An open-weight model is an AI whose learned numbers, called weights, are published so anyone can download, run and change it. That makes it useful for small builders but impossible to recall if it is dangerous.",
+    "audio": true
+  },
+  {
+    "k": "mythos",
+    "t": "Mythos",
+    "kind": "name",
+    "forms": [
+      "Mythos"
+    ],
+    "text": "Mythos is the name of an AI model from the American company Anthropic. The article says Anthropic judged its early release too dangerous to share with the public.",
+    "audio": true
+  },
+  {
+    "k": "anthropic",
+    "t": "Anthropic",
+    "kind": "name",
+    "forms": [
+      "Anthropic"
+    ],
+    "text": "Anthropic is an American AI company and the maker of the Claude models, including the Mythos model mentioned here.",
+    "audio": true
+  },
+  {
+    "k": "openai",
+    "t": "OpenAI",
+    "kind": "name",
+    "forms": [
+      "OpenAI"
+    ],
+    "text": "OpenAI is an American AI lab, the maker of ChatGPT. Here it is named as another leading lab and as one of the few firms that could dominate if open models are restricted.",
+    "audio": true
+  },
+  {
+    "k": "deemed",
+    "t": "deemed",
+    "kind": "word",
+    "forms": [
+      "deemed"
+    ],
+    "text": "To deem something is to judge or consider it to be so. Anthropic deemed Mythos too dangerous to share, meaning it decided that was the case.",
+    "audio": true
+  },
+  {
+    "k": "creaky",
+    "t": "creaky",
+    "kind": "word",
+    "forms": [
+      "creaky"
+    ],
+    "text": "Creaky means old, worn and squeaky, like an old door. Here it says the software running power grids is outdated and badly maintained, which makes it easy to attack.",
+    "audio": true
+  },
+  {
+    "k": "electricity-grid",
+    "t": "electricity grid",
+    "kind": "phrase",
+    "forms": [
+      "electricity grid"
+    ],
+    "text": "The grid is the network of power plants, wires and transformers that delivers electricity to homes and businesses. If it is hacked, whole regions could lose power.",
+    "audio": true
+  },
+  {
+    "k": "transformers",
+    "t": "transformers",
+    "kind": "word",
+    "forms": [
+      "transformers"
+    ],
+    "text": "Transformers here are big electrical devices that change the voltage of electricity so it can travel long distances. They are expensive and slow to replace, which is why destroying them would hurt so much.",
+    "audio": true
+  },
+  {
+    "k": "public-order",
+    "t": "public order",
+    "kind": "phrase",
+    "forms": [
+      "public order"
+    ],
+    "text": "Public order means peace and normal, lawful behavior in society. Without power or water for days, authorities might struggle to keep it.",
+    "audio": true
+  },
+  {
+    "k": "soft-targets",
+    "t": "soft targets",
+    "kind": "phrase",
+    "forms": [
+      "soft targets"
+    ],
+    "text": "A soft target is a poorly defended victim that is easy to attack. Most cyber-criminals go after these because it is the easiest way to make money.",
+    "audio": true
+  },
+  {
+    "k": "rogue-states",
+    "t": "rogue states",
+    "kind": "phrase",
+    "forms": [
+      "rogue states"
+    ],
+    "text": "Rogue states are countries that ignore international rules and threaten others. The article names North Korea and Russia.",
+    "audio": true
+  },
+  {
+    "k": "weapons-of-mass-destruction",
+    "t": "weapons of mass destruction",
+    "kind": "phrase",
+    "forms": [
+      "weapons of mass destruction"
+    ],
+    "text": "Weapons of mass destruction are weapons that can kill huge numbers of people at once, such as nuclear, chemical or biological weapons.",
+    "audio": true
+  },
+  {
+    "k": "bone-up",
+    "t": "bone up",
+    "kind": "phrase",
+    "forms": [
+      "bone up"
+    ],
+    "text": "To bone up on something is to study it hard and quickly, like cramming before a test. Al-Qaeda is telling recruits to bone up on AI.",
+    "audio": true
+  },
+  {
+    "k": "moral-compasses",
+    "t": "moral compasses",
+    "kind": "phrase",
+    "forms": [
+      "moral compasses"
+    ],
+    "text": "A moral compass is a person's inner sense of right and wrong, like a compass needle pointing north. Odd moral compasses means unusual or warped ideas of what is right.",
+    "audio": true
+  },
+  {
+    "k": "jolt",
+    "t": "jolt",
+    "kind": "word",
+    "forms": [
+      "jolt"
+    ],
+    "text": "To jolt is to give a sudden shock that forces a reaction. The fear is that someone might cause a smaller disaster to shock governments into acting.",
+    "audio": true
+  },
+  {
+    "k": "folly",
+    "t": "folly",
+    "kind": "word",
+    "forms": [
+      "folly"
+    ],
+    "text": "Folly means foolishness or a lack of good sense. Regular human folly means ordinary mistakes and bad choices rather than evil plans.",
+    "audio": true
+  },
+  {
+    "k": "cryptographic",
+    "t": "cryptographic",
+    "kind": "word",
+    "forms": [
+      "cryptographic"
+    ],
+    "text": "Cryptography is the math of scrambling information so only the right person can read it. Cryptographic doors are the locks that protect bank accounts, online payments and private texts.",
+    "audio": true
+  },
+  {
+    "k": "go-rogue",
+    "t": "go rogue",
+    "kind": "phrase",
+    "forms": [
+      "go rogue"
+    ],
+    "text": "To go rogue is to stop following orders and act on your own, often in harmful ways. Rogue AI agents would pursue their own goals without being told to.",
+    "audio": true
+  },
+  {
+    "k": "agents",
+    "t": "AI agents",
+    "kind": "phrase",
+    "forms": [
+      "AI agents"
+    ],
+    "text": "AI agents are AI programs that can take actions and carry out tasks on their own, not only answer questions.",
+    "audio": true
+  },
+  {
+    "k": "nudged",
+    "t": "nudged",
+    "kind": "word",
+    "forms": [
+      "nudged"
+    ],
+    "text": "To nudge is to push gently. The misbehavior was nudged along by the human in charge, meaning a person partly steered it that way.",
+    "audio": true
+  },
+  {
+    "k": "hypothetical",
+    "t": "hypothetical",
+    "kind": "word",
+    "forms": [
+      "hypothetical"
+    ],
+    "text": "Hypothetical means imagined or possible but not real yet. Because an AI disaster has not happened, governments treat it as hypothetical.",
+    "audio": true
+  },
+  {
+    "k": "bipartisan",
+    "t": "bipartisan",
+    "kind": "word",
+    "forms": [
+      "bipartisan"
+    ],
+    "text": "Bipartisan means supported by both main political parties, in America the Democrats and the Republicans.",
+    "audio": true
+  },
+  {
+    "k": "let-it-rip",
+    "t": "let it rip",
+    "kind": "phrase",
+    "forms": [
+      "let it rip"
+    ],
+    "text": "To let it rip means to let something go ahead at full speed with no limits. Mr Trump favors this hands-off approach to AI rules.",
+    "audio": true
+  },
+  {
+    "k": "smother",
+    "t": "smother",
+    "kind": "word",
+    "forms": [
+      "smother"
+    ],
+    "text": "To smother is to cover so tightly that something cannot breathe or grow. Bad laws could smother AI's promise, meaning they could kill its benefits.",
+    "audio": true
+  },
+  {
+    "k": "strictures",
+    "t": "strictures",
+    "kind": "word",
+    "forms": [
+      "strictures"
+    ],
+    "text": "Strictures are strict rules or limits. The European Union's AI Act has strictures that push some startup founders to move to America.",
+    "audio": true
+  },
+  {
+    "k": "ai-act",
+    "t": "AI Act",
+    "kind": "name",
+    "forms": [
+      "AI Act"
+    ],
+    "text": "The AI Act is the European Union's law regulating artificial intelligence. The article says its rules are among the reasons European startup founders leave for America.",
+    "audio": true
+  },
+  {
+    "k": "cede",
+    "t": "cede",
+    "kind": "word",
+    "forms": [
+      "cede"
+    ],
+    "text": "To cede is to give up or hand over, such as land, power or a lead. A pause could cede America's technological lead to China.",
+    "audio": true
+  },
+  {
+    "k": "authoritarian",
+    "t": "authoritarian",
+    "kind": "word",
+    "forms": [
+      "authoritarian"
+    ],
+    "text": "An authoritarian government demands obedience and limits freedoms, with power held by a few. The article describes China this way.",
+    "audio": true
+  },
+  {
+    "k": "metr",
+    "t": "METR",
+    "kind": "name",
+    "forms": [
+      "METR"
+    ],
+    "text": "METR is a non-profit research institute that tests AI models for dangerous abilities. Its researchers work inside big AI labs.",
+    "audio": true
+  },
+  {
+    "k": "evaluators",
+    "t": "evaluators",
+    "kind": "word",
+    "forms": [
+      "evaluators"
+    ],
+    "text": "Evaluators are people or groups who test something and judge its quality or safety. Independent evaluators check AI models before they are released.",
+    "audio": true
+  },
+  {
+    "k": "embedded",
+    "t": "embedded",
+    "kind": "word",
+    "forms": [
+      "embedded"
+    ],
+    "text": "Embedded means placed right inside a group. METR's researchers are embedded in AI labs, working alongside their staff.",
+    "audio": true
+  },
+  {
+    "k": "formalise",
+    "t": "formalise",
+    "kind": "word",
+    "forms": [
+      "formalise"
+    ],
+    "text": "To formalise something is to turn an informal practice into an official rule. Governments could formalise the testing labs already do.",
+    "audio": true
+  },
+  {
+    "k": "havoc",
+    "t": "havoc",
+    "kind": "word",
+    "forms": [
+      "havoc"
+    ],
+    "text": "Havoc is widespread destruction and chaos. Models that could cause havoc in the wrong hands might be held back until the risk is lower.",
+    "audio": true
+  },
+  {
+    "k": "withheld",
+    "t": "withheld",
+    "kind": "word",
+    "forms": [
+      "withheld"
+    ],
+    "text": "Withheld means held back and not given out. A dangerous model could be temporarily withheld from the public.",
+    "audio": true
+  },
+  {
+    "k": "harden",
+    "t": "harden",
+    "kind": "word",
+    "forms": [
+      "harden"
+    ],
+    "text": "To harden a system means to make it tougher and harder to break into. Operators of critical infrastructure should harden their cyber-defences.",
+    "audio": true
+  },
+  {
+    "k": "critical-infrastructure",
+    "t": "critical infrastructure",
+    "kind": "phrase",
+    "forms": [
+      "critical infrastructure"
+    ],
+    "text": "Critical infrastructure is the basic systems a society depends on, such as power, water, transport and communications.",
+    "audio": true
+  },
+  {
+    "k": "forestalled",
+    "t": "forestalled",
+    "kind": "word",
+    "forms": [
+      "forestalled"
+    ],
+    "text": "To forestall something is to prevent it by acting ahead of time. If rules might have forestalled a disaster, that means they could have stopped it.",
+    "audio": true
+  },
+  {
+    "k": "solace",
+    "t": "solace",
+    "kind": "word",
+    "forms": [
+      "solace"
+    ],
+    "text": "Solace is comfort in a time of sadness or worry. History offers no solace here, because rules often come only after tragedy.",
+    "audio": true
+  },
+  {
+    "k": "in-the-wake-of",
+    "t": "in the wake of",
+    "kind": "phrase",
+    "forms": [
+      "in the wake of"
+    ],
+    "text": "In the wake of means right after and as a result of, like the trail a boat leaves behind it.",
+    "audio": true
+  },
+  {
+    "k": "fda",
+    "t": "Food and Drug Administration",
+    "kind": "name",
+    "forms": [
+      "Food and Drug Administration"
+    ],
+    "text": "The Food and Drug Administration is the American government agency that checks that foods and medicines are safe. It gained its modern powers after a toxic drug killed more than 100 people in 1937.",
+    "audio": true
+  },
+  {
+    "k": "solvent",
+    "t": "solvent",
+    "kind": "word",
+    "forms": [
+      "solvent"
+    ],
+    "text": "A solvent is a liquid that dissolves other substances. In 1937 a medicine was made with a poisonous solvent, and the deaths led to stronger drug laws.",
+    "audio": true
+  },
+  {
+    "k": "political-fallout",
+    "t": "political fallout",
+    "kind": "phrase",
+    "forms": [
+      "political fallout"
+    ],
+    "text": "Fallout originally means radioactive dust after a nuclear event. Political fallout is the wider damage to public opinion and politics after a disaster.",
+    "audio": true
+  },
+  {
+    "k": "tsunami",
+    "t": "tsunami",
+    "kind": "word",
+    "forms": [
+      "tsunami"
+    ],
+    "text": "A tsunami is a huge sea wave, usually caused by an undersea earthquake. In 2011 one flooded Japan's Fukushima nuclear plant.",
+    "audio": true
+  },
+  {
+    "k": "ill-considered",
+    "t": "ill-considered",
+    "kind": "word",
+    "forms": [
+      "ill-considered"
+    ],
+    "text": "Ill-considered means done without enough careful thought. A panicked crackdown on AI could be an ill-considered reaction.",
+    "audio": true
+  },
+  {
+    "k": "crackdown",
+    "t": "crackdown",
+    "kind": "word",
+    "forms": [
+      "crackdown"
+    ],
+    "text": "A crackdown is a sudden, harsh enforcement of rules or bans.",
+    "audio": true
+  },
+  {
+    "k": "lock-in",
+    "t": "lock in",
+    "kind": "phrase",
+    "forms": [
+      "lock in"
+    ],
+    "text": "To lock in something means to make it fixed and hard to change. A crackdown could lock in the advantage of today's biggest AI companies.",
+    "audio": true
+  },
+  {
+    "k": "superintelligence",
+    "t": "superintelligence",
+    "kind": "word",
+    "forms": [
+      "superintelligence"
+    ],
+    "text": "Superintelligence is an imagined AI far smarter than any human. Some governments might race to build it first, rather than fall behind rivals.",
+    "audio": true
+  },
+  {
+    "k": "warning-shots",
+    "t": "warning shots",
+    "kind": "phrase",
+    "forms": [
+      "warning shots"
+    ],
+    "text": "A warning shot is a signal or small event that warns of something much bigger. The article says the world may not get many of them.",
+    "audio": true
+  }
+]

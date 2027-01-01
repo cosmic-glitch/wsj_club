@@ -1,0 +1,112 @@
+{
+  "date": "2027-01-01",
+  "title": "An “AI Chernobyl” looks horrifyingly plausible",
+  "articleUrl": "https://www.economist.com/leaders/2026/12/30/an-ai-chernobyl-looks-horrifyingly-plausible",
+  "articlePageUrl": "/articles/2027-01-01.html",
+  "voiceQuiz": true,
+  "source": "The Economist",
+  "vocab": [
+    {
+      "word": "malefactor",
+      "partOfSpeech": "noun",
+      "pronunciation": "MAL-uh-fak-ter",
+      "articleQuote": "It is easy to imagine a malefactor using such tools to launch a cyber-attack on the creaky and ill-maintained software running an electricity grid or a water system.",
+      "meaning": "A malefactor is a person who does something wrong or harmful, especially a criminal. It comes from Latin words meaning \"to do badly\", and it is the opposite of a benefactor, someone who does good. You will meet it in news about crime and wrongdoing. In the article, the malefactor is a hacker or other bad actor who might turn powerful AI tools against a power grid or water system.",
+      "examples": [
+        "The police finally caught the malefactor who had been breaking into cars on our street.",
+        "In the old story, the clever detective always exposed the malefactor in the last chapter."
+      ]
+    },
+    {
+      "word": "oligopoly",
+      "partOfSpeech": "noun",
+      "pronunciation": "ol-ih-GOP-uh-lee",
+      "articleQuote": "An aggressive crackdown on open-weight models could lock in an oligopoly for Anthropic, OpenAI and one or two close rivals.",
+      "meaning": "An oligopoly is a market controlled by just a few big companies, so customers have little choice and newcomers struggle to break in. The word comes from Greek for \"few sellers\". Think of a few big airlines or phone carriers dominating a country. In the article, the worry is that strict rules on AI could make it too costly for small firms to compete, leaving the field to a handful of giants.",
+      "examples": [
+        "Three companies sell almost all of the country's cell phone service, which is an oligopoly.",
+        "Critics say the oligopoly of a few big airlines keeps ticket prices high."
+      ]
+    },
+    {
+      "word": "fatalism",
+      "partOfSpeech": "noun",
+      "pronunciation": "FAY-tl-iz-um",
+      "articleQuote": "But it must not lead to fatalism or inaction.",
+      "meaning": "Fatalism is the belief that events are fixed in advance and nothing you do can change them, so there is no point trying. It comes from the word fate. A fatalist might say, \"What will be will be.\" In the article, the Economist warns that fearing an AI disaster should push people to prepare, not to give up because they think a disaster cannot be avoided.",
+      "examples": [
+        "Her fatalism about the test made her stop studying, which only made things worse.",
+        "Instead of fatalism, the town built a flood wall and prepared an evacuation plan."
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "name": "Open-weight AI models and why they are hard to control",
+      "articleQuote": "The best open-weight Chinese model is roughly as good a hacker as the early release of Mythos, which its American maker, Anthropic, deemed too dangerous to share with the public less than a year ago.",
+      "meaning": "This idea belongs to technology and security. An AI model is a huge file of numbers, called weights, that the company learned during training. Those numbers are the model's brain. Everything it can do is stored in them.\n\nThere are two ways to release a model. With a closed model, the company keeps the weights on its own computers and lets you use the model only through an app or a website. It can add safety checks, watch for misuse, and switch you off. With an open-weight model, the company publishes the weights themselves. Anyone can download them, run them on their own computers, and even change them to remove safety rules. Once they are out, they cannot be called back, like a recipe posted online.\n\nThat is why the article cares. A lab can decide its newest model is too dangerous to share, as Anthropic did with Mythos. But if another developer, in this case a Chinese one, releases an open model that is nearly as skilled at hacking, the protection is gone, because anyone in the world, including criminals, can use it. Open models also have real benefits: small companies and researchers can build on them cheaply. That is why the article later warns that cracking down on them could leave only a few big firms in charge, the oligopoly it mentions.\n\nSo the puzzle is a trade-off: openness spreads benefits and competition, but also spreads risk that cannot be taken back."
+    },
+    {
+      "name": "Regulation after disaster",
+      "articleQuote": "New rules often come only in the wake of tragedy.",
+      "meaning": "This idea belongs to government and public policy. Laws are usually made by people who vote, argue, and compromise, and that is slow. Big changes often happen only after something terrible shocks everyone into agreeing. Then rules arrive fast.\n\nThe article gives real cases. In 1937 a medicine made with a toxic solvent killed more than 100 people in America, and the country gave its Food and Drug Administration much stronger powers to check drugs before they are sold. Many airline safety rules followed crashes. Each time, the rules came after people had already died.\n\nBut there is a catch: rules written in a panic can be bad rules. The article's example is the Chernobyl nuclear disaster in 1986. Its real causes were a flawed reactor design, foolish operators, and a political system that punished people for telling the truth. Yet the fear spread worldwide, and voters turned against nuclear power, which is a source of electricity that gives off no carbon. After the Fukushima accident in Japan, Germany shut down highly safe plants. The fear was bigger than the lesson.\n\nThe article's advice is to prepare calmly now, with steps like independent testing of AI models before release and stronger cyber-defences for power grids, so that if a disaster comes, leaders already have a sensible plan and do not have to make one up in the middle of the shock."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "What is a “malefactor”, as the word is used in the article?",
+      "options": [
+        "A person who does harm or commits crimes",
+        "A machine that repairs power grids",
+        "A government inspector who tests software",
+        "A company that sells AI models"
+      ],
+      "answerIndex": 0,
+      "explanation": "A malefactor is a wrongdoer; the article imagines one using AI tools to attack a power grid or water system."
+    },
+    {
+      "question": "Why does the article fear that a crackdown on open-weight models could create an “oligopoly”?",
+      "options": [
+        "Strict rules could leave the market to a few big AI firms",
+        "Open models would be sold at higher prices",
+        "Governments would take over every AI company",
+        "Chinese firms would be banned from the internet"
+      ],
+      "answerIndex": 0,
+      "explanation": "An oligopoly is a market run by a few big firms, and heavy rules on open models could squeeze out smaller competitors."
+    },
+    {
+      "question": "What is the key difference between an open-weight model and a closed model?",
+      "options": [
+        "Open-weight models are always smaller",
+        "With open weights, anyone can download and run the model, so the company cannot take it back or add controls",
+        "Closed models cannot be used over the internet",
+        "Open-weight models are never used for hacking"
+      ],
+      "answerIndex": 1,
+      "explanation": "Publishing the weights puts the model in everyone's hands, which is why a dangerous open model cannot be recalled."
+    },
+    {
+      "question": "According to the article, what is the main problem with writing rules right after a calamity?",
+      "options": [
+        "Nobody is willing to vote for new laws",
+        "Rules always come too late to matter",
+        "People's heads are seldom clear amid tragedy, so the reaction can be ill-considered",
+        "Disasters only happen once"
+      ],
+      "answerIndex": 2,
+      "explanation": "The article uses Chernobyl to show how fear after a disaster can lead to bad decisions, like turning voters against safe nuclear power."
+    },
+    {
+      "question": "Which step does the article suggest governments take now to lower AI risks without halting progress?",
+      "options": [
+        "Pause all AI development",
+        "Let it rip with no rules at all",
+        "Give independent evaluators like METR an official standing and require testing and transparency before public releases",
+        "Ban all Chinese AI models"
+      ],
+      "answerIndex": 2,
+      "explanation": "The article favours straightforward measures such as formal evaluations, transparency, and stronger cyber-defences, rather than a pause or no rules."
+    }
+  ]
+}
